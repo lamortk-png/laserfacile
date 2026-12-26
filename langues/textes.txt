@@ -868,3 +868,182 @@ Trophée trop petit pour ce nombre de couches.|Trophy too small for this number 
 Couche|Layer|Schicht|Laag
 Socle, dessus|Base, top|Sockel, oben|Voet, boven
 Socle, dessous|Base, bottom|Sockel, unten|Voet, onder
+Noël, Pâques, Halloween, lutins, lumière, LED, bougie, mariage|Christmas, Easter, Halloween, elves, light, lamp, LED, candle, wedding|Weihnachten, Ostern, Halloween, Wichtel, Licht, LED, Kerze, Hochzeit|Kerst, Pasen, Halloween, kabouters, licht, led, kaars, huwelijk
+Contreplaqué ou MDF 3 mm|Plywood or MDF, 3 mm|Sperrholz oder MDF, 3 mm|Multiplex of mdf, 3 mm
+Noël, Pâques, sapin, cadeau, enfants, école|Christmas, Easter, tree, ornament, gift, children, school|Weihnachten, Ostern, Christbaum, Geschenk, Kinder, Schule|Kerst, Pasen, kerstboom, cadeau, kinderen, school
+Mariage, table, fête, repas, communion, baptême|Wedding, table, party, dinner, christening, napkin rings|Hochzeit, Tisch, Feier, Essen, Kommunion, Taufe|Huwelijk, tafel, feest, etentje, communie, doop
+Contreplaqué 3 mm|Plywood, 3 mm|Sperrholz, 3 mm|Multiplex, 3 mm
+Cadeau, prénom, chien, médaille, étiquette|Gift, name, dog, tag, label, keychain|Geschenk, Name, Hund, Marke, Etikett|Cadeau, naam, hond, penning, label
+Chambre, enfant, naissance, lettres, porte|Bedroom, child, birth, letters, door|Kinderzimmer, Kind, Geburt, Buchstaben, Tür|Slaapkamer, kind, geboorte, letters, deur
+Contreplaqué 5 mm verni|Varnished plywood, 5 mm|Lackiertes Sperrholz, 5 mm|Gevernist multiplex, 5 mm
+Adresse, numéro de rue, boîte aux lettres, porte, enseigne|Address, street number, mailbox, door, sign|Adresse, Hausnummer, Briefkasten, Tür, Schild|Adres, huisnummer, brievenbus, deur, bord
+Contreplaqué clair 3 mm|Light plywood, 3 mm|Helles Sperrholz, 3 mm|Licht multiplex, 3 mm
+Portrait, image, souvenir, animal|Portrait, picture, memory, pet|Porträt, Bild, Andenken, Tier|Portret, afbeelding, aandenken, dier
+Lampe, lumière, LED, chambre, enfant, nuit, naissance|Lamp, light, LED, bedroom, child, night, birth|Lampe, Licht, LED, Kinderzimmer, Kind, Nacht, Geburt|Lamp, licht, led, slaapkamer, kind, nacht, geboorte
+Portrait, image, souvenir, mariage|Portrait, picture, memory, wedding|Porträt, Bild, Andenken, Hochzeit|Portret, afbeelding, aandenken, huwelijk
+Montre, heure, cuisine, mur|Watch, time, hours, kitchen, wall|Zeit, Stunden, Küche, Wand|Tijd, uur, keuken, muur
+Calendrier perpétuel|Perpetual calendar|Ewiger Kalender|Eeuwigdurende kalender
+Trois roues dentées à tourner à la main|Three gear wheels turned by hand|Drei Zahnräder, von Hand gedreht|Drie tandwielen die je met de hand draait
+Engrenages, date, jour, mois, bureau, mécanique|Gears, date, day, month, desk, mechanical|Zahnräder, Datum, Tag, Monat, Schreibtisch, Mechanik|Tandwielen, datum, dag, maand, bureau, mechaniek
+Moto, vélo, randonnée, trace, montagne, coupe, souvenir|Motorbike, motorcycle, bike, cycling, hiking, track, mountain, cup, souvenir|Motorrad, Fahrrad, Wandern, Track, Berg, Pokal, Andenken|Motor, fiets, wandelen, track, berg, beker, aandenken
+Moto, lampe, lumière, LED, montagne, vélo, Stelvio|Motorbike, motorcycle, lamp, light, LED, mountain, bike, Stelvio|Motorrad, Lampe, Licht, LED, Berg, Fahrrad, Stelvio|Motor, lamp, licht, led, berg, fiets, Stelvio
+Horloge route sinueuse|Winding road clock|Uhr Kurvenstraße|Klok met bochtige weg
+Une borne pour chaque heure|A milestone for every hour|Ein Kilometerstein für jede Stunde|Een kilometerpaal voor elk uur
+Moto, montre, heure, mur, garage|Motorbike, motorcycle, time, hours, wall, garage|Motorrad, Zeit, Stunden, Wand, Garage|Motor, tijd, uur, muur, garage
+Liège 3 à 5 mm|Cork, 3 to 5 mm|Kork, 3 bis 5 mm|Kurk, 3 tot 5 mm
+Moto, vélo, table, boisson, trace GPX, cadeau rapide|Motorbike, motorcycle, bike, table, drink, GPX track, quick gift|Motorrad, Fahrrad, Tisch, Getränk, GPX-Track, schnelles Geschenk|Motor, fiets, tafel, drank, GPX-track, snel cadeau
+Moto, vélo, coupe, club, participants|Motorbike, motorcycle, bike, cup, club, participants|Motorrad, Fahrrad, Pokal, Verein, Teilnehmer|Motor, fiets, beker, club, deelnemers
+Moto, vélo, randonnée, carte, voyage|Motorbike, motorcycle, bike, hiking, map, travel|Motorrad, Fahrrad, Wandern, Karte, Reise|Motor, fiets, wandelen, kaart, reis
+Jouer|Play|Spielen|Spelen
+Jeu, enfant, image, cadeau|Game, puzzle, child, picture, gift|Spiel, Kind, Bild, Geschenk|Spel, kind, afbeelding, cadeau
+Morpion de voyage|Travel tic-tac-toe|Tic-Tac-Toe für unterwegs|Boter-kaas-en-eieren voor onderweg
+Aux prénoms des enfants, dans sa boîte|With the children's names, in its own box|Mit den Namen der Kinder, in eigener Schachtel|Met de namen van de kinderen, in een eigen doosje
+Jeu, petits-enfants, vacances, croix et ronds, cadeau|Game, grandchildren, holidays, noughts and crosses, gift|Spiel, Enkel, Urlaub, Drei gewinnt, Geschenk|Spel, kleinkinderen, vakantie, kruisjes en rondjes, cadeau
+Coffret, rangement, couvercle, tiroir, carton, cadeau|Case, storage, lid, drawer, cardboard, gift|Schachtel, Kiste, Aufbewahrung, Deckel, Schublade, Karton, Geschenk|Doosje, kist, opbergen, deksel, lade, karton, cadeau
+Smartphone, bureau, lutrin, cuisine|Smartphone, tablet, desk, book stand, kitchen|Smartphone, Schreibtisch, Buchständer, Küche|Smartphone, bureau, boekensteun, keuken
+Contreplaqué 5 mm|Plywood, 5 mm|Sperrholz, 5 mm|Multiplex, 5 mm
+Entrée, crochet, rangement, mur|Hallway, hook, rack, storage, wall|Flur, Haken, Aufbewahrung, Wand|Hal, haak, opbergen, muur
+Une chute de votre matière|A scrap of your material|Ein Reststück Ihres Materials|Een reststuk van je materiaal
+Vitesse, puissance, essai, débuter|Speed, power, test, settings, beginner|Geschwindigkeit, Leistung, Test, Anfänger|Snelheid, vermogen, test, beginner
+Jeu, encoche, serré, débuter|Slot, notch, tight, kerf, beginner|Schlitz, Spiel, fest, Schnittbreite, Anfänger|Gleuf, speling, strak, zaagsnede, beginner
+Aide, débuter, fumée, lunettes, vernis, LED|Help, beginner, smoke, goggles, varnish, LED|Hilfe, Anfänger, Rauch, Schutzbrille, Lack, LED|Hulp, beginner, rook, bril, vernis, led
+Facile|Easy|Leicht|Makkelijk
+Moyen|Medium|Mittel|Gemiddeld
+Avancé|Advanced|Anspruchsvoll|Gevorderd
+Marque, matière, vitesses et puissances|Brand, material, speeds and powers|Marke, Material, Geschwindigkeit und Leistung|Merk, materiaal, snelheden en vermogens
+Régler mon laser, réglages, vitesse, puissance, matière, machine|Set up my laser, settings, speed, power, material, machine|Meinen Laser einstellen, Einstellungen, Geschwindigkeit, Leistung, Material, Maschine|Mijn laser instellen, instellingen, snelheid, vermogen, materiaal, machine
+Que voulez-vous faire ?|What do you want to make?|Was möchten Sie machen?|Wat wil je maken?
+Chercher un outil|Search for a tool|Werkzeug suchen|Een tool zoeken
+Rien trouvé. Essayez un autre mot, ou effacez pour tout voir.|Nothing found. Try another word, or clear the box to see everything.|Nichts gefunden. Versuchen Sie ein anderes Wort, oder leeren Sie das Feld, um alles zu sehen.|Niets gevonden. Probeer een ander woord, of maak het veld leeg om alles te zien.
+Difficulté|Difficulty|Schwierigkeit|Moeilijkheid
+Temps de machine|Machine time|Maschinenzeit|Machinetijd
+Matière conseillée|Suggested material|Empfohlenes Material|Aanbevolen materiaal
+Mini fichier d'essai|Mini test file|Mini-Testdatei|Mini-testbestand
+Gratuit, 6 × 4 cm|Free, 6 × 4 cm|Kostenlos, 6 × 4 cm|Gratis, 6 × 4 cm
+Essai|Test|Probe|Proef
+Mini essai|Mini test|Mini-Test|Minitest
+Estimation avec vos réglages. LightBurn donne le temps exact avec Aperçu.|Estimate with your settings. LightBurn shows the exact time in Preview.|Schätzung mit Ihren Einstellungen. Die genaue Zeit zeigt LightBurn in der Vorschau.|Schatting met jouw instellingen. LightBurn toont de juiste tijd in het voorbeeld.
+Mini essai dans vos Téléchargements : gravure, découpe et fente sur une petite chute.|Mini test in your Downloads: engraving, cutting and slot on a small scrap.|Mini-Test in Ihren Downloads: Gravur, Schnitt und Schlitz auf einem kleinen Reststück.|Minitest in je downloads: gravure, snede en gleuf op een klein reststuk.
+Calendrier perpétuel à engrenages|Perpetual gear calendar|Ewiger Kalender mit Zahnrädern|Eeuwigdurende kalender met tandwielen
+Janv. Févr. Mars Avril Mai Juin Juil. Août Sept. Oct. Nov. Déc.|Jan. Feb. March April May June July Aug. Sept. Oct. Nov. Dec.|Jan. Feb. März April Mai Juni Juli Aug. Sept. Okt. Nov. Dez.|Jan. Febr. Maart April Mei Juni Juli Aug. Sept. Okt. Nov. Dec.
+Lundi Mardi Mercredi Jeudi Vendredi Samedi Dimanche|Monday Tuesday Wednesday Thursday Friday Saturday Sunday|Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag|Maandag Dinsdag Woensdag Donderdag Vrijdag Zaterdag Zondag
+Le jour, la date et le mois sur trois roues dentées. Trois molettes les font tourner à la main, année après année.|Day, date and month on three gear wheels. Three knobs turn them by hand, year after year.|Wochentag, Datum und Monat auf drei Zahnrädern. Drei Drehknöpfe bewegen sie von Hand, Jahr für Jahr.|Dag, datum en maand op drie tandwielen. Met drie knoppen draai je ze met de hand, jaar na jaar.
+Chez Papy et Mamy|Grandma & Grandpa's|Bei Oma und Opa|Bij oma en opa
+Ouvertures qui montrent les engrenages|Openings that show the gears|Öffnungen, die die Zahnräder zeigen|Openingen die de tandwielen tonen
+Installation|Placement|Aufstellung|Plaatsing
+Vissé au mur|Screwed to the wall|An die Wand geschraubt|Aan de muur geschroefd
+Voir le calendrier peint|Show the calendar painted|Kalender bemalt anzeigen|Kalender geverfd tonen
+Diamètre des vis (mm)|Screw diameter (mm)|Schraubendurchmesser (mm)|Diameter van de schroeven (mm)
+Les trois roues se découpent dans les vides du cadre, pour ne pas gaspiller de bois.|The three wheels are cut inside the frame's openings, so no wood is wasted.|Die drei Räder werden in den Öffnungen des Rahmens geschnitten, um kein Holz zu verschwenden.|De drie wielen worden in de openingen van het kader gesneden, zo gaat er geen hout verloren.
+Collez les trois axes ronds sur le fond, dans les cercles gravés, puis posez les roues dessus sans colle.|Glue the three round axles to the back, in the engraved circles, then place the wheels on them without glue.|Kleben Sie die drei runden Achsen in die gravierten Kreise der Rückwand und setzen Sie die Räder ohne Leim darauf.|Lijm de drie ronde assen op de achterkant, in de gegraveerde cirkels, en leg de wielen er zonder lijm op.
+Fermez avec six vis et écrous, sans colle. Serrez juste assez pour que les roues tournent librement.|Close it with six screws and nuts, no glue. Tighten only until the wheels still turn freely.|Mit sechs Schrauben und Muttern schließen, ohne Leim. Nur so fest anziehen, dass die Räder frei drehen.|Sluit met zes schroeven en moeren, zonder lijm. Draai ze net genoeg aan zodat de wielen vrij draaien.
+Chaque molette se monte en sandwich : le pignon derrière la façade, l'axe dans le trou, le bouton devant. Glissez un papier entre le bois et le bouton pendant le collage, puis retirez-le.|Each knob is a sandwich: the pinion behind the front, the axle in the hole, the button in front. Slip a sheet of paper between the wood and the button while gluing, then remove it.|Jeder Drehknopf ist ein Sandwich: das Ritzel hinter der Front, die Achse im Loch, der Knopf davor. Legen Sie beim Kleben ein Papier zwischen Holz und Knopf und ziehen Sie es danach heraus.|Elke knop is een sandwich: het rondsel achter het front, de as in het gat, de knop ervoor. Steek tijdens het lijmen een papiertje tussen het hout en de knop en haal het daarna weg.
+Ne vernissez ni les dents ni les axes. Un peu de cire ou de mine de crayon aide les roues à glisser.|Do not varnish the teeth or the axles. A little wax or pencil lead helps the wheels turn.|Zähne und Achsen nicht lackieren. Etwas Wachs oder Bleistiftmine hilft den Rädern beim Drehen.|Vernis de tanden en de assen niet. Wat was of potloodgrafiet helpt de wielen draaien.
+Aux mois courts, passez simplement les dates en trop avec la molette.|In short months, simply skip the extra dates with the knob.|In kurzen Monaten drehen Sie einfach über die überzähligen Tage hinweg.|In korte maanden draai je gewoon voorbij de overtollige datums.
+Les pieds se glissent sous le calendrier assemblé.|The feet slide under the assembled calendar.|Die Füße werden unter den fertigen Kalender geschoben.|De voeten schuif je onder de afgewerkte kalender.
+Roue des dates|Date wheel|Datumsrad|Datumwiel
+Roue des jours|Day wheel|Wochentagsrad|Dagwiel
+Roue des mois|Month wheel|Monatsrad|Maandwiel
+Cadre et roues|Frame and wheels|Rahmen und Räder|Kader en wielen
+Axe|Axle|Achse|As
+Pignon|Pinion|Ritzel|Rondsel
+Axe de molette|Knob axle|Knopfachse|Knopas
+Molette|Knob|Drehknopf|Draaiknop
+Dents très fines : prenez au moins 210 mm de large.|Very fine teeth: use a width of at least 210 mm.|Sehr feine Zähne: Nehmen Sie mindestens 210 mm Breite.|Zeer fijne tanden: neem minstens 210 mm breedte.
+Calendrier de|Calendar of|Kalender von|Kalender van
+mm. Il faut six vis de|mm. You need six screws of|mm. Sie brauchen sechs Schrauben mit|mm. Je hebt zes schroeven nodig van
+mm, longues d'au moins|mm, at least|mm Durchmesser und mindestens|mm, minstens
+mm, et leurs écrous.|mm long, with their nuts.|mm Länge, dazu die Muttern.|mm lang, met hun moeren.
+Je débute|I'm a beginner|Ich fange an|Ik ben beginner
+Vous débutez ? Trois étapes|New here? Three steps|Neu hier? Drei Schritte|Nieuw hier? Drie stappen
+Je règle mon laser|Set up my laser|Laser einstellen|Mijn laser instellen
+Choisissez la marque, le modèle et la matière.|Choose the brand, the model and the material.|Wählen Sie Marke, Modell und Material.|Kies het merk, het model en het materiaal.
+Je fais ma grille de test|Make my test grid|Testraster machen|Mijn testraster maken
+Elle trouve la bonne vitesse et la bonne puissance.|It finds the right speed and power.|Es findet die richtige Geschwindigkeit und Leistung.|Het vindt de juiste snelheid en het juiste vermogen.
+Mon premier projet en 10 minutes|My first project in 10 minutes|Mein erstes Projekt in 10 Minuten|Mijn eerste project in 10 minuten
+Un porte-clés avec votre prénom.|A key ring with your name.|Ein Schlüsselanhänger mit Ihrem Namen.|Een sleutelhanger met je naam.
+Votre matière|Your material|Ihr Material|Je materiaal
+Réglages avancés|Advanced settings|Erweiterte Einstellungen|Geavanceerde instellingen
+Vitesses, puissances, passages. Ce sont des estimations tant que vous n'avez pas fait la grille de test.|Speeds, powers, passes. These are estimates until you have made the test grid.|Geschwindigkeiten, Leistungen, Durchgänge. Das sind Schätzwerte, bis Sie das Testraster gemacht haben.|Snelheden, vermogens, doorgangen. Dit zijn schattingen zolang je het testraster niet hebt gemaakt.
+Images de synthèse. Temps de machine estimés pour un laser diode de 22 W et du bois de 3 mm.|Computer-generated images. Machine times estimated for a 22 W diode laser and 3 mm wood.|Computerbilder. Maschinenzeiten geschätzt für einen 22-W-Diodenlaser und 3 mm Holz.|Computerbeelden. Machinetijden geschat voor een diodelaser van 22 W en hout van 3 mm.
+Un jeu de morpion aux prénoms des enfants. Le couvercle sert de plateau, et les pions se rangent dans la boîte.|A tic-tac-toe game with the children's names. The lid is the board, and the pieces fit inside the box.|Ein Tic-Tac-Toe-Spiel mit den Namen der Kinder. Der Deckel ist das Spielbrett, die Steine liegen in der Schachtel.|Een spelletje boter-kaas-en-eieren met de namen van de kinderen. Het deksel is het speelbord en de stukken passen in het doosje.
+Prénoms, un par ligne|Names, one per line|Namen, einer pro Zeile|Namen, één per regel
+Deux prénoms par jeu. Avec quatre prénoms, vous obtenez deux jeux. Exemples à remplacer.|Two names per game. Four names give you two games. Replace these examples.|Zwei Namen pro Spiel. Mit vier Namen erhalten Sie zwei Spiele. Beispiele zum Ersetzen.|Twee namen per spel. Met vier namen krijg je twee spellen. Vervang de voorbeelden.
+Titre sur le couvercle|Title on the lid|Titel auf dem Deckel|Titel op het deksel
+Morpion|Tic-tac-toe|Tic-Tac-Toe|Boter-kaas-en-eieren
+Les pions|The pieces|Die Steine|De stukken
+Signes|Symbols|Zeichen|Tekens
+Croix et ronds|Noughts and crosses|Kreuze und Kreise|Kruisjes en rondjes
+Deux dessins|Two pictures|Zwei Motive|Twee tekeningen
+Dessin du premier|First player's picture|Motiv des ersten Spielers|Tekening van de eerste speler
+Dessin du second|Second player's picture|Motiv des zweiten Spielers|Tekening van de tweede speler
+Forme des pions|Shape of the pieces|Form der Steine|Vorm van de stukken
+Carrés|Square|Quadratisch|Vierkant
+Largeur des pions (mm)|Width of the pieces (mm)|Breite der Steine (mm)|Breedte van de stukken (mm)
+Voir le jeu peint|Show the game painted|Spiel bemalt anzeigen|Spel geverfd tonen
+Collez les cadres l'un sur l'autre, sur le fond. Ne collez pas le couvercle.|Glue the frames on top of each other, onto the bottom. Do not glue the lid.|Kleben Sie die Rahmen übereinander auf den Boden. Den Deckel nicht kleben.|Lijm de kaders op elkaar, op de bodem. Lijm het deksel niet vast.
+Le couvercle a deux épaisseurs : collez le plateau percé sur l'autre.|The lid has two layers: glue the board with the holes onto the other one.|Der Deckel hat zwei Lagen: Kleben Sie das gelochte Spielbrett auf die andere.|Het deksel heeft twee lagen: lijm het bord met de gaten op de andere.
+Pour les deux cales du couvercle : posez-les dans la boîte, mettez un peu de colle dessus, puis refermez jusqu'à ce que ce soit sec.|For the two lid spacers: lay them in the box, put a little glue on top, then close the lid until it is dry.|Die zwei Einleger des Deckels: in die Schachtel legen, etwas Leim darauf geben und geschlossen trocknen lassen.|Voor de twee blokjes van het deksel: leg ze in het doosje, doe er wat lijm op en sluit het deksel tot alles droog is.
+Un élastique passé dans les encoches des côtés garde la boîte fermée.|A rubber band in the side notches keeps the box closed.|Ein Gummiband in den seitlichen Kerben hält die Schachtel geschlossen.|Een elastiek in de inkepingen aan de zijkant houdt het doosje dicht.
+Pions trop petits pour un enfant de moins de trois ans : il pourrait les avaler.|Pieces too small for a child under three: they could be swallowed.|Die Steine sind zu klein für Kinder unter drei Jahren: Verschluckungsgefahr.|Stukken te klein voor een kind jonger dan drie jaar: het zou ze kunnen inslikken.
+Un prénom est seul sur le dernier jeu : ajoutez-en un.|One name is alone on the last game: add another.|Ein Name steht im letzten Spiel allein: Fügen Sie noch einen hinzu.|Eén naam staat alleen op het laatste spel: voeg er nog een toe.
+Pion second|Second piece|Stein des zweiten Spielers|Stuk tweede speler
+Pion premier|First piece|Stein des ersten Spielers|Stuk eerste speler
+Couvercle, dessous|Lid, bottom|Deckel, unten|Deksel, onder
+Plateau percé|Board with holes|Gelochtes Spielbrett|Bord met gaten
+Cale du couvercle|Lid spacer|Deckeleinleger|Blokje van het deksel
+Boîte fermée :|Closed box:|Geschlossene Schachtel:|Gesloten doosje:
+Le cadran est une route qui serpente, avec une borne pour chaque heure. Il ne manque que le mécanisme à pile.|The dial is a winding road, with a milestone for every hour. You only need to add the battery movement.|Das Zifferblatt ist eine kurvige Straße mit einem Kilometerstein für jede Stunde. Es fehlt nur das Batterie-Uhrwerk.|De wijzerplaat is een bochtige weg, met een kilometerpaal voor elk uur. Alleen het uurwerk op batterij ontbreekt nog.
+Grandes courbes|Sweeping bends|Weite Kurven|Ruime bochten
+Virages|Bends|Kurven|Bochten
+Épingles|Hairpins|Haarnadelkurven|Haarspeldbochten
+Route en relief, à coller|Raised road, glued on|Erhabene Straße, zum Aufkleben|Weg in reliëf, om op te lijmen
+Sapins au bord de la route|Fir trees along the road|Tannen am Straßenrand|Dennen langs de weg
+Voir l'horloge peinte|Show the clock painted|Uhr bemalt anzeigen|Klok geverfd tonen
+Dessin au centre|Picture in the centre|Motiv in der Mitte|Tekening in het midden
+La route des cols|The mountain road|Die Passstraße|De bergpasweg
+L'axe ne traverse que le cadran : la route en relief passe plus loin, mais vérifiez que les aiguilles tournent au-dessus.|The shaft only goes through the dial. The raised road is further out, but check that the hands clear it.|Die Achse geht nur durch das Zifferblatt. Die erhabene Straße liegt weiter außen, prüfen Sie aber, dass die Zeiger darüber laufen.|De as gaat alleen door de wijzerplaat. De weg in reliëf ligt verder naar buiten, maar kijk na of de wijzers erboven draaien.
+Le trait fin gravé sur le cadran montre où coller la route.|The fine line engraved on the dial shows where to glue the road.|Die feine gravierte Linie auf dem Zifferblatt zeigt, wo die Straße hinkommt.|De fijne gegraveerde lijn op de wijzerplaat toont waar de weg komt.
+Route|Road|Straße|Weg
+Trophées de concentration|Motorcycle rally trophies|Pokale für Motorradtreffen|Trofeeën voor motortreffens
+Du 1er au 6e, avec le nom de chaque club|From 1st to 6th, with each club's name|Vom 1. bis zum 6. Platz, mit Vereinsnamen|Van de 1e tot de 6e plaats, met de naam van elke club
+Moto, club, rallye, coupe, prix, classement, gagnant, rassemblement, médaille|Motorbike, motorcycle, club, rally, cup, award, prize, ranking, winner, meeting, medal|Motorrad, Verein, Club, Rallye, Pokal, Preis, Platz, Sieger, Treffen, Medaille|Motor, club, rally, beker, prijs, rangschikking, winnaar, treffen, medaille
+1er 2e 3e 4e 5e 6e 7e 8e 9e 10e 11e 12e|1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th 11th 12th|1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12.|1e 2e 3e 4e 5e 6e 7e 8e 9e 10e 11e 12e
+Toute la série d'un coup, du premier au dernier, avec un relief et une plaquette pour le nom du club.|The whole set at once, from first to last, with a raised design and a name plate for the club.|Die ganze Serie auf einmal, vom ersten bis zum letzten Platz, mit Relief und Schild für den Vereinsnamen.|De hele reeks in één keer, van eerste tot laatste, met reliëf en een plaatje voor de naam van de club.
+Nom de la concentration|Name of the rally|Name des Treffens|Naam van het treffen
+Concentration 2027|Bike rally 2027|Motorradtreffen 2027|Motortreffen 2027
+Lieu ou date|Place or date|Ort oder Datum|Plaats of datum
+Nombre de trophées|Number of trophies|Anzahl der Pokale|Aantal trofeeën
+Les clubs gagnants|The winning clubs|Die Gewinnervereine|De winnende clubs
+Clubs, un par ligne, dans l'ordre|Clubs, one per line, in order|Vereine, einer pro Zeile, der Reihe nach|Clubs, één per regel, in volgorde
+Laissez vide si vous préparez les trophées à l'avance : les plaquettes seront vierges.|Leave empty if you prepare the trophies in advance: the name plates stay blank.|Leer lassen, wenn Sie die Pokale vorab machen: Die Schilder bleiben dann leer.|Laat leeg als je de trofeeën vooraf maakt: de plaatjes blijven dan blanco.
+Créer seulement les plaquettes|Make only the name plates|Nur die Schilder erstellen|Alleen de naamplaatjes maken
+Pour le jour même : quelques minutes de gravure suffisent.|For the day itself: a few minutes of engraving are enough.|Für den Tag selbst: Wenige Minuten Gravur genügen.|Voor de dag zelf: enkele minuten graveren volstaan.
+Dessin en relief|Raised picture|Motiv im Relief|Tekening in reliëf
+Contour en relief|Raised border|Rand im Relief|Rand in reliëf
+Voir les trophées peints|Show the trophies painted|Pokale bemalt anzeigen|Trofeeën geverfd tonen
+Largeur du premier (mm)|Width of first prize (mm)|Breite des ersten Pokals (mm)|Breedte van de eerste (mm)
+Taille du dernier (% du premier)|Size of the last (% of the first)|Größe des letzten (% des ersten)|Grootte van de laatste (% van de eerste)
+Collez le dessin, le contour et la médaille sur la grande plaque, dans les traits fins gravés.|Glue the picture, the border and the medal onto the large plate, following the fine engraved lines.|Kleben Sie Motiv, Rand und Medaille nach den feinen gravierten Linien auf die große Platte.|Lijm de tekening, de rand en de medaille op de grote plaat, volgens de fijne gegraveerde lijnen.
+Peignez les médailles avant de les coller : or, argent, bronze.|Paint the medals before gluing: gold, silver, bronze.|Bemalen Sie die Medaillen vor dem Kleben: Gold, Silber, Bronze.|Verf de medailles voor je ze lijmt: goud, zilver, brons.
+Le jour même, écrivez les clubs dans l'ordre, cochez « Créer seulement les plaquettes », puis collez-les sur les socles.|On the day, enter the clubs in order, tick “Make only the name plates”, then glue them onto the bases.|Am Tag selbst die Vereine der Reihe nach eintragen, „Nur die Schilder erstellen“ ankreuzen und die Schilder auf die Sockel kleben.|Vul op de dag zelf de clubs in volgorde in, vink “Alleen de naamplaatjes maken” aan en lijm ze op de voeten.
+Lettres très fines sur les plus petits : raccourcissez les noms ou agrandissez les trophées.|Very thin letters on the smallest ones: shorten the names or enlarge the trophies.|Sehr feine Buchstaben auf den kleinsten: Kürzen Sie die Namen oder vergrößern Sie die Pokale.|Zeer fijne letters op de kleinste: verkort de namen of maak de trofeeën groter.
+Conseil : gardez cette page dans vos favoris. Vos textes restent dans ce navigateur pour le jour même.|Tip: bookmark this page. Your texts stay in this browser, ready for the day.|Tipp: Speichern Sie diese Seite als Lesezeichen. Ihre Texte bleiben in diesem Browser gespeichert.|Tip: bewaar deze pagina bij je favorieten. Je teksten blijven in deze browser staan voor de dag zelf.
+Plaquette|Name plate|Schild|Naamplaatje
+Contour|Border|Rand|Rand
+Une route GPX, une photo, un logo ou un dessin, gravés sur des dessous de verre en liège ou en bois.|A GPX route, a photo, a logo or a picture, engraved on cork or wooden coasters.|Eine GPX-Strecke, ein Foto, ein Logo oder ein Motiv, graviert auf Untersetzer aus Kork oder Holz.|Een GPX-route, een foto, een logo of een tekening, gegraveerd op onderzetters van kurk of hout.
+À graver|To engrave|Gravieren|Te graveren
+La route d'un fichier GPX|The route from a GPX file|Die Strecke einer GPX-Datei|De route uit een GPX-bestand
+Une photo ou une image|A photo or an image|Ein Foto oder Bild|Een foto of afbeelding
+Un dessin du site|A picture from this site|Ein Motiv von dieser Website|Een tekening van deze site
+Photos ou images, une ou plusieurs|Photos or images, one or more|Fotos oder Bilder, eines oder mehrere|Foto's of afbeeldingen, een of meer
+JPG, PNG, WebP ou SVG. Elles restent sur votre ordinateur. À choisir de nouveau à chaque ouverture.|JPG, PNG, WebP or SVG. They stay on your computer. Choose them again each time you open the page.|JPG, PNG, WebP oder SVG. Sie bleiben auf Ihrem Computer. Bei jedem Öffnen neu auswählen.|JPG, PNG, WebP of SVG. Ze blijven op je computer. Kies ze opnieuw telkens je de pagina opent.
+Cadrage|Framing|Ausschnitt|Uitsnede
+Remplir le dessous de verre|Fill the coaster|Untersetzer ausfüllen|De onderzetter vullen
+Image entière, pour un logo|Whole image, for a logo|Ganzes Bild, für ein Logo|Hele afbeelding, voor een logo
+Noir et blanc pur, pour un logo|Pure black and white, for a logo|Reines Schwarz-Weiß, für ein Logo|Zuiver zwart-wit, voor een logo
+Vous pouvez choisir plusieurs fichiers en même temps : un dessous de verre par balade ou par photo.|You can choose several files at once: one coaster per ride or per photo.|Sie können mehrere Dateien zugleich wählen: ein Untersetzer pro Tour oder Foto.|Je kunt meerdere bestanden tegelijk kiezen: één onderzetter per rit of per foto.
+Une photo ressort mieux sur du bois clair que sur du liège. Un logo ou un dessin au trait passe bien sur les deux.|A photo shows better on light wood than on cork. A logo or line drawing works well on both.|Ein Foto wirkt auf hellem Holz besser als auf Kork. Ein Logo oder eine Strichzeichnung geht auf beiden gut.|Een foto komt beter uit op licht hout dan op kurk. Een logo of lijntekening werkt goed op allebei.
+Choisissez une photo ou une image.|Choose a photo or an image.|Wählen Sie ein Foto oder Bild.|Kies een foto of een afbeelding.
+Route GPX, photo, logo ou dessin|GPX route, photo, logo or picture|GPX-Strecke, Foto, Logo oder Motiv|GPX-route, foto, logo of tekening
+Moto, vélo, table, boisson, trace GPX, photo, image, logo, cadeau rapide|Motorbike, motorcycle, bike, table, drink, GPX track, photo, image, logo, quick gift|Motorrad, Fahrrad, Tisch, Getränk, GPX-Track, Foto, Bild, Logo, schnelles Geschenk|Motor, fiets, tafel, drank, GPX-track, foto, afbeelding, logo, snel cadeau

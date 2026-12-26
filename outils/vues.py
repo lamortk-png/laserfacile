@@ -1,0 +1,25 @@
+# Fabrique les images des résultats (vues/<langue>/<outil>.jpg) et les temps estimés : node construire.js, python3 outils/vues.py, node construire.js
+from playwright.sync_api import sync_playwright
+from PIL import Image
+import json,os,io,sys
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R+'/langues/site.json'))['pages'];SANS={'index','infos','conseils','grille-test'};DU={}
+PLAT={'dessous','trace-gpx','puzzle','photo','porte-cles','marque-places','plaque-maison','ajustement'}
+seul=set(sys.argv[1:]);f=R+'/vues/duree.json'
+if seul and os.path.exists(f):DU=json.load(open(f))
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
+    for c in('fr','en','de','nl'):
+        os.makedirs(f'{R}/vues/{c}',exist_ok=True);g=b.new_context(viewport={'width':1500,'height':900},locale=c).new_page()
+        for k,n in C.items():
+            if k in SANS or seul and k not in seul:continue
+            g.goto(f'file://{R}/public/{c}/{n[c]}.html');g.add_style_tag(content=':root{--red:#ece7dc!important}.fir{visibility:hidden}body,.hero{background:#ece7dc!important}.v3b,.v3n,nav,.mat,.barre{display:none!important}');g.wait_for_timeout(600)
+            if g.is_visible('#v3o'):g.eval_on_selector('#v3o input','(x,v)=>{x.value=v;x.dispatchEvent(new Event("input"))}',.35 if k in('boites','morpion') else 0)
+            el=g.query_selector('#v3 canvas')
+            if not el or not el.is_visible():el=g.query_selector('#vue svg') or g.query_selector('#big')
+            g.wait_for_timeout(300);im=Image.open(io.BytesIO(el.screenshot())).convert('RGB')
+            # recadre sur la pièce, puis format 4/3
+            from PIL import ImageChops
+            bx=ImageChops.difference(im,Image.new('RGB',im.size,'#ece7dc')).convert('L').point(lambda x:255 if x>10 else 0).getbbox() or (0,0,*im.size)
+            w,h=bx[2]-bx[0],bx[3]-bx[1];s=min(436/w,316/h);im=im.crop(bx).resize((max(1,round(w*s)),max(1,round(h*s))),Image.LANCZOS);o=Image.new('RGB',(480,360),'#ece7dc');o.paste(im,((480-im.width)//2,(360-im.height)//2));o.save(f'{R}/vues/{c}/{k}.jpg',quality=82)
+            if c=='fr':DU[k]=round(g.evaluate('window.DUREE_S||0'))
+json.dump(DU,open(f,'w'),indent=0);print(DU)

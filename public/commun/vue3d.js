@@ -18,7 +18,7 @@ return Object.assign(function(hote){
  const tampon=()=>({p:gl.createBuffer(),n:gl.createBuffer(),c:gl.createBuffer(),k:0}),T=tampon(),Li=tampon();let pcs=[],base=[1,1,1],ouv=0,ec=0,cen=[0,0,0],ray=100,url='',at=0;let V0=[-.5,.42,1],[lac,tan,zo]=V0,vu=false;
  const met=(b,d,dyn)=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,dyn?gl.DYNAMIC_DRAW:gl.STATIC_DRAW)};
  // forme de chaque pièce, à plat
- function maj(liste,teintes,debout){if(!vu){vu=true;if(debout)V0=[-.38,.17,1];[lac,tan,zo]=V0}base=hexa(teintes[0]);const enc=hexa(teintes[1]);pcs=liste.map(o=>{const t=o.t,co=o.co?hexa(o.co):base,ch=mix(co,enc,.55),tr=[],tc=[],li=[],lc=[],ax=o.ax||0,br=o.br||[];
+ function maj(liste,teintes,debout){if(!vu){vu=true;if(debout)V0=Array.isArray(debout)?debout:[-.38,.17,1];[lac,tan,zo]=V0}base=hexa(teintes[0]);const enc=hexa(teintes[1]);pcs=liste.map(o=>{const t=o.t,co=o.co?hexa(o.co):base,ch=mix(co,enc,.55),tr=[],tc=[],li=[],lc=[],ax=o.ax||0,br=o.br||[];
    const V=(p,c,k)=>{tr.push(p[0],p[1],c);tc.push(...k)},Lg=(p,c,q,d,k)=>{li.push(p[0],p[1],c,q[0],q[1],d);lc.push(...k,...k)};
    const tranches=rs=>{if(!br.length)return[rs];const e=[-1e4,...br,1e4],r=[];for(let i=0;i<e.length-1;i++){const z=ax?A.box2(-1e4,e[i],1e4,e[i+1]):A.box2(e[i],-1e4,e[i+1],1e4),q=A.inter(rs,[z]);if(q.length)r.push(q)}return r},surPli=(p,q)=>br.some(x=>Math.abs(p[ax]-x)<.004&&Math.abs(q[ax]-x)<.004);
    const im=o.img,uv=p=>[(p[0]-im.x)/im.w+.5,.5-(p[1]-im.y)/im.h,-1],bord=mix(ch,enc,.5);
