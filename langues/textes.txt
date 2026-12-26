@@ -619,3 +619,56 @@ Moustache et nœud|Moustache and bow tie|Schnurrbart und Fliege|Snor en strik
 Toque de diplômé|Graduation cap|Doktorhut|Afstudeerhoed
 Livre|Book|Buch|Boek
 Saint Nicolas|Saint Nicholas|Nikolaus|Sinterklaas
+Maison décorée|Decorated house|Dekohaus|Versierd huisje
+Un thème, ses personnages, une bougie LED|One theme, its characters, an LED candle|Ein Thema, seine Figuren, ein LED-Licht|Eén thema, zijn figuren, een ledkaars
+Choisissez un thème : la maison, son toit, ses fenêtres et ses personnages changent ensemble. Tout s'emboîte sur un sol en bois.|Pick a theme: the house, its roof, windows and characters all change together. Everything slots into a wooden base.|Wählen Sie ein Thema: Haus, Dach, Fenster und Figuren ändern sich gemeinsam. Alles wird in einen Holzboden gesteckt.|Kies een thema: het huis, het dak, de ramen en de figuren veranderen samen. Alles past in een houten bodem.
+Thème|Theme|Thema|Thema
+Texte sur la façade|Text on the front|Text an der Fassade|Tekst op de gevel
+Voir la maison peinte|Show the house painted|Haus bemalt anzeigen|Huis geverfd tonen
+Les personnages|Characters|Figuren|Figuren
+Personnage|Character|Figur|Figuur
+Taille des personnages (mm)|Character height (mm)|Größe der Figuren (mm)|Hoogte van de figuren (mm)
+Personnages en deux couches collées|Characters in two glued layers|Figuren aus zwei verklebten Schichten|Figuren in twee gelijmde lagen
+La maison|The house|Das Haus|Het huis
+Hauteur des murs (mm)|Wall height (mm)|Höhe der Wände (mm)|Hoogte van de muren (mm)
+Place devant la maison (mm)|Space in front of the house (mm)|Platz vor dem Haus (mm)|Ruimte voor het huis (mm)
+Fenêtres|Windows|Fenster|Ramen
+À croisillons|With crossbars|Mit Sprossen|Met roeden
+En arche|Arched|Mit Bogen|Met boog
+Rondes|Round|Rund|Rond
+En œuf|Egg-shaped|Eiförmig|Eivormig
+En cœur|Heart-shaped|Herzförmig|Hartvormig
+En étoile|Star-shaped|Sternförmig|Stervormig
+Lucarne du haut|Upper window|Giebelfenster|Bovenraampje
+Bord du toit|Roof edge|Dachkante|Dakrand
+Neige qui pend|Hanging snow|Hängender Schnee|Hangende sneeuw
+Festons|Scallops|Bögen|Schulpen
+Pointes|Points|Zacken|Punten
+Simple|Plain|Schlicht|Eenvoudig
+Porte|Door|Tür|Deur
+Cheminée|Chimney|Schornstein|Schoorsteen
+Tuiles gravées|Engraved tiles|Gravierte Ziegel|Gegraveerde dakpannen
+Trou pour une bougie LED|Hole for an LED candle|Loch für ein LED-Teelicht|Gat voor een ledkaars
+Uniquement une bougie LED de 38 mm, jamais une vraie flamme.|Only a 38 mm LED candle, never a real flame.|Nur ein LED-Teelicht mit 38 mm, nie eine echte Flamme.|Alleen een ledkaars van 38 mm, nooit een echte vlam.
+Mesurez votre bois : les fentes suivent l'épaisseur choisie. Montez tout à sec avant de coller.|Measure your wood: the slots follow the thickness you choose. Fit everything dry before gluing.|Messen Sie Ihr Holz: Die Schlitze folgen der gewählten Dicke. Erst alles trocken zusammenstecken, dann kleben.|Meet je hout: de sleuven volgen de gekozen dikte. Pas alles droog voor je lijmt.
+Collez d'abord les quatre murs, puis plantez-les dans le sol.|Glue the four walls first, then plug them into the base.|Zuerst die vier Wände kleben, dann in den Boden stecken.|Lijm eerst de vier muren en steek ze dan in de bodem.
+Posez les deux pans du toit sur les tenons des façades. Le pan gauche recouvre le droit en haut.|Fit both roof panels over the tabs of the gables. The left panel overlaps the right one at the top.|Setzen Sie beide Dachflächen auf die Zapfen der Giebel. Die linke überdeckt oben die rechte.|Zet beide dakdelen op de pennen van de gevels. Het linkerdeel ligt bovenaan over het rechter.
+Laissez un pan sans colle si vous voulez ouvrir la maison.|Leave one panel unglued if you want to open the house.|Lassen Sie eine Dachfläche ohne Leim, wenn sich das Haus öffnen soll.|Laat één dakdeel zonder lijm als je het huis wilt openen.
+Le bord du toit se colle devant, sur la tranche des deux pans.|The roof edge is glued at the front, onto the edges of both panels.|Die Dachkante wird vorn auf die Kanten beider Dachflächen geklebt.|De dakrand wordt vooraan op de randen van beide dakdelen gelijmd.
+La cheminée se colle sur le repère gravé du pan droit.|Glue the chimney onto the engraved outline on the right panel.|Der Schornstein wird auf die gravierte Markierung rechts geklebt.|Lijm de schoorsteen op de gegraveerde markering van het rechterdeel.
+Les personnages se plantent dans le sol. Peignez-les avant de les coller.|The characters plug into the base. Paint them before gluing.|Die Figuren werden in den Boden gesteckt. Vor dem Kleben bemalen.|De figuren steek je in de bodem. Verf ze voor je ze lijmt.
+La bougie LED se pose sur la table, et la maison par-dessus.|Stand the LED candle on the table and place the house over it.|Das LED-Licht steht auf dem Tisch, das Haus kommt darüber.|Zet de ledkaars op tafel en het huis eroverheen.
+Façade|Front|Fassade|Voorgevel
+Côté gauche|Left side|Linke Seite|Linkerkant
+Côté droit|Right side|Rechte Seite|Rechterkant
+Toit droit|Right roof panel|Rechte Dachfläche|Rechter dakdeel
+Toit gauche|Left roof panel|Linke Dachfläche|Linker dakdeel
+Sol|Base|Boden|Bodem
+Fond du personnage|Character backing|Rückseite der Figur|Achterkant van de figuur
+Maison trop petite pour une bougie LED de 38 mm.|House too small for a 38 mm LED candle.|Haus zu klein für ein LED-Teelicht mit 38 mm.|Huis te klein voor een ledkaars van 38 mm.
+Peu de place devant la maison : les personnages se touchent.|Little space in front of the house: the characters touch.|Wenig Platz vor dem Haus: Die Figuren berühren sich.|Weinig plaats voor het huis: de figuren raken elkaar.
+Père Noël en pied|Santa, full figure|Weihnachtsmann, ganze Figur|Kerstman, volledig
+Mère Noël en pied|Mrs Claus, full figure|Weihnachtsfrau, ganze Figur|Kerstvrouw, volledig
+Lutin au marteau|Elf with hammer|Wichtel mit Hammer|Elf met hamer
+Lutin au cadeau|Elf with present|Wichtel mit Geschenk|Elf met cadeau
+Lutine qui salue|Waving elf girl|Winkende Wichtelin|Zwaaiende elf

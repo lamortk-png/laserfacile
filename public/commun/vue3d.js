@@ -25,7 +25,9 @@ return Object.assign(function(hote){
    for(const rs of tranches(o.cut)){for(const p of tri(rs)){V(p,0,im?uv(p):co)}for(const p of tri(rs))V(p,t,co);
     for(const r of rs)r.forEach((p,i)=>{const q=r[(i+1)%r.length];if(surPli(p,q))return;V(p,0,ch);V(q,0,ch);V(q,t,ch);V(p,0,ch);V(q,t,ch);V(p,t,ch);Lg(p,0,q,0,bord);Lg(p,t,q,t,bord);
      const z=r[(i+r.length-1)%r.length],a=[p[0]-z[0],p[1]-z[1]],b=[q[0]-p[0],q[1]-p[1]];if(Math.abs(a[0]*b[1]-a[1]*b[0])>.45*Math.hypot(...a)*Math.hypot(...b)&&!br.some(x=>Math.abs(p[ax]-x)<.004))Lg(p,0,p,t,bord)})}
-   if(o.eng&&o.eng.length)for(const rs of tranches(A.eo(o.eng)))for(const p of tri(rs))V(p,-.07,enc);
+   // couleurs peintes, l'une sur l'autre, juste au-dessus du bois
+   (o.zones||[]).forEach(([c,r],i)=>{const k=hexa(c);for(const p of tri(r))V(p,-.03-i*.02,k)});const de=-.07-(o.zones||[]).length*.02;
+   if(o.eng&&o.eng.length)for(const rs of tranches(A.eo(o.eng)))for(const p of tri(rs))V(p,de,o.zones?[.2,.125,.1]:enc);
    for(const l of o.line||[])for(let i=1;i<l.length;i++)Lg(l[i-1],-.09,l[i],-.09,enc);
    for(const l of o.open||[])for(let i=1;i<l.length;i++)for(const c of[-.09,t+.09])Lg(l[i-1],c,l[i],c,bord);
    if(im&&im.url!==url){url=im.url;const i=new Image();i.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);dessine()};i.src=im.url}

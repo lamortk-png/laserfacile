@@ -332,6 +332,55 @@ def _(d):
     d.c(S((0,-8),(8,-6),(18,-10),(22,-6),(20,-26),(0,-44),(-20,-26),(-22,-6),(-18,-10),(-8,-6)),BL).c(S((0,-9),(8,-7),(15,-13),(6,-15),(0,-13),(-6,-15),(-15,-13),(-8,-7)),BL,1.4).c(el(0,-4,3.4,2.8),RO,1.3).n(el(0,-17.4,3.4,2)).l_(cour((-8,-24),(-6,-32)),cour((8,-24),(6,-32)),cour((0,-25),(0,-37)),w=1.2)
     for q in(1,-1):d.l_(arc(q*7.5,8,4,3,40,140),w=1.8)
     m=Polygon([(-20,12)]+lisse([(-20,12),(-24,28),(-14,42),(0,51),(14,42),(24,28),(20,12)],False)).buffer(0);d.c(m,R).dans(box(-3.4,16,3.4,60),OR,m,1.3).dans(box(-30,29,30,34.5),OR,m,1.3);d.t=d.t.difference(box(-3.3,28,3.3,35.4).buffer(-.2));d.c(arr(-23,9,23,17,3),OR)
+# ---- Personnages en pied : le corps est dessiné ici, la tête vient des dessins d'origine
+import subprocess
+ORIG=json.loads(subprocess.check_output(['node','-e',"const w={};new Function('window',require('fs').readFileSync('commun/dessins.js','utf8'))(w);process.stdout.write(JSON.stringify(w.DESSINS))"]))
+def forme(rs):
+    g=Polygon()
+    for r in rs:g=g.symmetric_difference(Polygon(r).buffer(0))
+    return g
+def tete(d,k,q,x,y):
+    f=lambda g:F.translate(F.scale(g,q,q,origin=(0,0)),x,y);a=ORIG[k];e=forme(a['e']);z=[(c,forme(r)) for c,r in a['z']];t=U([Polygon(g.exterior) for h in[U([e]+[g for _,g in z])] for g in(h.geoms if hasattr(h,'geoms') else[h])])
+    d.t=d.t.difference(f(t));d.z+= [(c,f(g)) for c,g in z];d.t=d.t.union(f(e).buffer(.2))
+def bottes(d,x,y,c=NO):
+    for q in(1,-1):d.c(S((q*(x-6),y+13),(q*(x+6),y+13),(q*(x+7),y+3),(q*(x+15),y-1),(q*(x+15),y-6),(q*(x-6),y-6)),c)
+@th('noelp','Père Noël en pied')
+def _(d):
+    d.c(S((22,0),(34,-10),(40,-32),(38,-46),(24,-48),(20,-26)),BR).l_(cour((26,-6),(31,-18),(32,-34)),w=1.3).c(U([el(24,0,5,4),el(30,-1,4.5,4)]),BC,1.3)
+    bottes(d,10,-64)
+    d.c(S((-20,-34),(20,-34),(20,-52),(2,-53),(0,-47),(-2,-53),(-20,-52)),R)
+    d.c(S((-18,10),(18,10),(27,-14),(28,-40),(0,-44),(-28,-40),(-27,-14)),R).c(arr(-29,-46,29,-37,4.5),BL)
+    c=S((-18,10),(18,10),(27,-14),(28,-40),(0,-44),(-28,-40),(-27,-14));d.dans(box(-40,-28,40,-20),NO,c).c(arr(-6,-30,6,-18,2).difference(arr(-2.8,-26.8,2.8,-21.2,1)),OR,1.3).dans(box(-3.6,-37,3.6,-30.5),BL,c,1.2)
+    for q in(1,-1):d.c(S((q*15,6),(q*25,2),(q*34,-12),(q*30,-22),(q*22,-18),(q*17,-8)),R).c(F.rotate(arr(q*30-7,-24,q*30+7,-18,3),q*28,origin=(q*30,-21)),BL,1.4).c(el(q*32,-27,5,5.5),V)
+    tete(d,'noel',.62,0,24)
+@th('merep','Mère Noël en pied')
+def _(d):
+    bottes(d,7,-64);d.c(S((-14,8),(14,8),(19,-16),(32,-52),(0,-58),(-32,-52),(-19,-16)),R).c(S((-34,-49),(0,-55),(34,-49),(34,-57),(0,-63),(-34,-57)),BL)
+    d.c(S((-9,-8),(9,-8),(17,-44),(0,-48),(-17,-44)),BL).c(coeur(0,-32,11),R,1.3);d.c(arr(-17,-13,17,-7,2.5),V,1.4)
+    for q in(1,-1):d.c(S((q*12,6),(q*21,2),(q*30,-10),(q*27,-19),(q*19,-15),(q*15,-7)),R).c(el(q*28,-22,4.6,5),PE)
+    d.c(el(38,-24,12,4),GR);d.c(el(35,-19,4.4,3.6),BC,1.2).c(el(42,-19,4.4,3.6),BC,1.2)
+    tete(d,'mere',.56,0,24)
+def lutin(d,k,q,y,co,bas,bo,w=0,objet=None):
+    for m in(1,-1):
+        j=G((m*3,-24),(m*12,-24),(m*11,-52),(m*4,-52)).buffer(.5);d.c(j,BL)
+        for i in range(3):d.dans(box(-30,-34-i*8,30,-30-i*8),bas,j,1.1)
+        d.c(S((m*2,-50),(m*12,-50),(m*20,-54),(m*28,-48),(m*30,-54),(m*22,-61),(m*2,-61)),bo).c(el(m*29.5,-48.5,2.6),OR,1.2)
+    b=S((-12,8),(12,8),(18,-14),(21,-28),(0,-31),(-21,-28),(-18,-14));d.c(b,co)
+    z=[(-22,-26),(22,-26),(22,-29),(16,-37),(10,-29),(5,-38),(0,-30),(-5,-38),(-10,-29),(-16,-37),(-22,-29)];d.c(G(*z).buffer(.6),bas)
+    d.dans(box(-30,-19,30,-13),NO,b,1.4).c(arr(-4.5,-20.5,4.5,-11.5,1.5).difference(arr(-2,-18,2,-14,.8)),OR,1.2)
+    for m in(1,-1):
+        haut=m==1 and objet!='cadeau'
+        if haut:d.c(S((10,7),(17,6),(31,17),(35,24),(28,27),(19,17),(11,-2)),co).c(F.rotate(arr(25,18,36,23,2.2),-38),BL,1.2).c(el(33.5,28,4.6),PE)
+        else:d.c(S((m*11,6),(m*18,3),(m*27,-9),(m*23,-16),(m*17,-12),(m*13,-6)),co).c(el(m*25,-18,4.4),PE)
+    if objet=='cadeau':d.c(arr(-14,-32,14,-10,1.5),R).c(box(-3,-32,3,-10),OR,1.2).c(S((0,-10),(8,-3),(12,-8),(5,-11)),OR,1.2).c(S((0,-10),(-8,-3),(-12,-8),(-5,-11)),OR,1.2).c(el(-15,-20,4.2),PE).c(el(15,-20,4.2),PE)
+    if objet=='marteau':d.n(LineString([(33,20),(40,46)]).buffer(1.6)).c(F.rotate(arr(31,42,50,51,2),-15),GR)
+    tete(d,k,q,w,y)
+@th('clinp','Lutin au marteau')
+def _(d):lutin(d,'clin',.62,28,V,R,V,1.5,'marteau')
+@th('lutinp','Lutin au cadeau')
+def _(d):lutin(d,'lutin',.66,29,V,R,R,0,'cadeau')
+@th('lutinep','Lutine qui salue')
+def _(d):lutin(d,'lutine',.52,26,R,V,V)
 def anneaux(g,tol=.06,mini=.12):
     o=[]
     for p in(g.geoms if hasattr(g,'geoms') else[g]):
