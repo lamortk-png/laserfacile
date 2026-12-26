@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>Boules à prénoms</title>
+<html lang="fr"><head><meta charset="utf-8"><title>Boules et œufs à prénoms</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:LFTitre;src:url(../commun/titre.woff2) format('woff2');font-weight:400 800;font-display:swap}#gal button{hyphens:auto;-webkit-hyphens:auto}
@@ -29,6 +29,8 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 44px;gap:8px;margin-bottom:8px}
 .row.on input{border-color:var(--fir);box-shadow:0 0 0 1px var(--fir)}.row button{padding:0;width:44px;font-size:20px;color:var(--red)}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+#th{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#th button{min-height:38px;padding:4px 12px;font-size:14px;border-radius:20px;background:transparent;color:#fff;border-color:#fff}#th button[aria-pressed=true]{background:#fff;color:var(--red)}
+:root.oeufs{--red:#2f6b4c;--fir:#8a4a12}:root.oeufs footer{background:#1b4430}:root.oeufs #firp{fill:#8fbf6a}
 .note{font-size:14px;margin:6px 0 12px;color:#6b4a44}#warn{color:var(--red);font-weight:600}
 @media(max-width:780px){.hero{grid-template-columns:minmax(0,1fr);gap:0}#big{max-height:380px}}
 </style>
@@ -37,13 +39,13 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 <div class="band"><div class="in hero">
 <div><svg id="big" viewBox="-62 -96 124 152" role="img" aria-label="Aperçu de la boule choisie"></svg>
 <div class="view"><button id="vb" type="button" aria-pressed="true">Gravée</button><button id="vp" type="button" aria-pressed="false">Peinte</button></div>
-<h2 id="gt">Choisir un modèle</h2><div id="gal"></div><button id="all" type="button">Même modèle pour tous</button></div>
-<div><div style="margin-top:22px"><h1>Boules à prénoms</h1></div>
+<h2 id="gt">Choisir un modèle</h2><div id="th" class="puces"></div><div id="gal"></div><button id="all" type="button">Même modèle pour tous</button></div>
+<div><div style="margin-top:22px"><h1>Boules et œufs à prénoms</h1></div>
 <div class="panel"><div id="rows"></div>
 <button id="add" type="button">Ajouter un prénom</button>
 <p class="note">Prénoms d'exemple à remplacer. Entrée ajoute une ligne ; vous pouvez aussi coller toute une liste.</p>
 <div class="opts">
-<label>Écriture<select id="font"></select></label>
+<label>Forme<select id="forme"><option value="rond">Boule</option><option value="oeuf">Œuf</option></select></label><label>Écriture<select id="font"></select></label>
 <label>Année ou petit texte<input id="year" maxlength="24"></label>
 <label>Diamètre (mm)<input id="dia" type="number" min="50" max="140" step="5"></label>
 </div><h3 style="font:700 19px/1.2 LFTitre,sans-serif;margin:4px 0 10px">La matière</h3><div class="opts" id="bois">
@@ -72,13 +74,13 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
-const $=i=>document.getElementById(i),GROUPS=[['Personnages',[['noel','Père Noël'],['mere','Mère Noël'],['clin','Lutin clin d\'œil'],['lutin','Lutin souriant'],['lutine','Lutine'],['neige','Bonhomme de neige'],['epice','Pain d\'épices']]],['Animaux',[['renne','Renne'],['ours','Ours polaire'],['pingouin','Pingouin'],['chat','Chat'],['chien','Chien']]],['Décors',[['sapin','Sapin'],['moto','Moto'],['casque','Casque de moto'],['cle','Clé d\'atelier'],['voiture','Voiture'],['avion','Avion'],['montagne','Montagne'],['patte','Patte'],['fleur','Fleur'],['papillon','Papillon'],['laurier','Laurier'],['note','Musique'],['ballon','Ballon de foot'],['tasse','Tasse'],['etoiles','Étoiles ajourées'],['couronne','Couronne']]]],MODELS=GROUPS.flatMap(g=>g[1]);
+const $=i=>document.getElementById(i),GROUPS=[...A.THEMES.map(([k,l,d])=>[l,d.filter(x=>ART[x]).map(x=>[x,A.nomD(x)]),k]),['Boules ajourées',[['etoiles','Étoiles ajourées'],['couronne','Couronne']],'ajour']],MODELS=GROUPS.flatMap(g=>g[1]);
 const F={},K=1000,CL=ClipperLib;
 for(const k in FONTS){const b=Uint8Array.from(atob(FONTS[k]),c=>c.charCodeAt(0));F[k]=opentype.parse(b.buffer);}
 $('firp').setAttribute('d','M0 0H1200V18'+Array.from({length:60},(_,i)=>`L${1190-i*20} ${i%2?40:30}L${1180-i*20} ${i%3?16:20}`).join('')+'Z');
 // ---- état
-const DEF={rows:[{n:'Emma',m:'noel'},{n:'Noah',m:'clin'},{n:'Léa',m:'lutin'},{n:'Hugo',m:'etoiles'},{n:'Mamie',m:'couronne'}],font:'ronde',year:'Noël '+(new Date().getFullYear()+(new Date().getMonth()===11&&new Date().getDate()>25?1:0)),dia:80,sheet:'390x390',gs:6000,gp:40,cs:300,cp:100,cn:2,paint:false,cur:0};
-const DEF0=JSON.stringify(DEF);let S=DEF;const FIELDS=['font','year','dia','gs','gp','cs','cp','cn'];
+const DEF={rows:[{n:'Emma',m:'noel'},{n:'Noah',m:'clin'},{n:'Léa',m:'lutin'},{n:'Hugo',m:'etoiles'},{n:'Mamie',m:'couronne'}],font:'ronde',year:'Noël '+(new Date().getFullYear()+(new Date().getMonth()===11&&new Date().getDate()>25?1:0)),dia:80,forme:'rond',sheet:'390x390',gs:6000,gp:40,cs:300,cp:100,cn:2,paint:false,cur:0};
+const DEF0=JSON.stringify(DEF);let S=DEF;const FIELDS=['forme','font','year','dia','gs','gp','cs','cp','cn'];
 const load=()=>{try{return JSON.parse(localStorage.getItem('boules-v1'))}catch{return null}},keep=()=>{try{const o={},D=JSON.parse(DEF0);for(const k in S)if(!RG.includes(k)&&JSON.stringify(S[k])!==JSON.stringify(D[k]))o[k]=S[k];Object.keys(o).length?localStorage.setItem('boules-v1',JSON.stringify(o)):localStorage.removeItem('boules-v1')}catch{}};
 // ---- géométrie : unités = % du diamètre, y vers le haut
 const toC=r=>r.map(([x,y])=>({X:Math.round(x*K),Y:Math.round(y*K)})),fromC=p=>p.map(q=>[q.X/K,q.Y/K]);
@@ -106,21 +108,23 @@ function word(t,f,cx,cy,mw,mh){t=t.trim();if(!t)return[];const id=f+'|'+t;
  return move(rs,k,cx-k*(b[0]+b[2])/2,cy-k*(b[1]+b[3])/2)}
 function ball(row,D){const u=100/D,m=row.m,cuts=[],head=[],txt=[];let zones=[],nameBox;
  const hr=1.8*u,ro=hr+2.6*u,ry=55.5+ro*.75;
- const body=union([circ(0,0,50,180),[[-9,47],[9,47],[9,56],[-9,56]],circ(0,ry,ro,48)]);cuts.push(circ(0,ry,hr,40));
- for(const x of[-5,0,5])txt.push(bar(x,50.8,x,54.6,1));
+ const oeuf=S.forme==='oeuf',H=oeuf?11:0,bord=k=>oeuf?circ(0,0,1,180).map(([x,y])=>[50*k*x*(1-.1*y),(y>0?61:50)*k*y]):circ(0,0,50*k,180),anneau=()=>[bord(.96),bord(.942).reverse()];
+ const body=union([bord(1),[[-9,46+H],[9,46+H],[9,56+H],[-9,56+H]],circ(0,ry+H,ro,48)]);cuts.push(circ(0,ry+H,hr,40));
+ for(const x of[-5,0,5])txt.push(bar(x,50.8+H,x,54.6+H,1));
  const put=(n,h,x,y)=>{const a=ART[n],k=h/100;head.push(...move(a.e,k,x,y));zones=a.z.map(([c,r])=>[c,move(r,k,x,y)])};
  let name;
- if(ART[m]){const w=ART[m].w,h=w>150?6600/w:w>105?5500/w:54;put(m,h,{noel:-1.6,mere:2,clin:1}[m]||0,h<50?15.5:14.5);name=word(row.n,S.font,0,-25,65,15.5);txt.push(...word(S.year,S.font,0,-39.3,32,5.6),...ring(48,.9))}
+ if(ART[m]){const w=ART[m].w,h=w>150?6600/w:w>105?5500/w:54;put(m,h,{noel:-1.6,mere:2,clin:1}[m]||0,(h<50?15.5:14.5)+H*.35);name=word(row.n,S.font,0,-25,65,15.5);txt.push(...word(S.year,S.font,0,-39.3,32,5.6),...ring(48,.9))}
  else if(m==='etoiles'){cuts.push(star(0,27,14),star(-26,17,7.5),star(26,17,7.5),star(-20.5,37,4.2),star(20.5,37,4.2),star(-14,-36,5),star(14,-36,5),star(0,-40,6));name=word(row.n,S.font,0,-3,82,21);txt.push(...word(S.year,S.font,0,-23,52,7),...ring(48,.9))}
  else{for(let i=0;i<12;i++){const a=i*Math.PI/6+Math.PI/12,c=Math.cos(a),s=Math.sin(a);cuts.push(circ(0,0,1,28).map(([p,q])=>{const X=40.5+p*3.4,Y=q*6.2*(1-.35*p);return[X*c-Y*s,X*s+Y*c]}));const b=i*Math.PI/6;txt.push(circ(41*Math.cos(b),41*Math.sin(b),1.5,20))}
   name=word(row.n,S.font,0,-1,61,19);txt.push(...flake(0,21,10,1.3),...word(S.year,S.font,0,-19,40,6.4))}
  nameBox=name.length?box(name):null;
- return{body,cuts,head,txt:[...name,...txt],zones,h:nameBox?(nameBox[3]-nameBox[1])/u:0,top:ry+ro,D}}
+ return{body,cuts,head,txt:[...name,...txt],zones,h:nameBox?(nameBox[3]-nameBox[1])/u:0,top:ry+ro+H,H,D}}
 // ---- dessin
 const pth=rs=>rs.map(r=>'M'+r.map(p=>p[0].toFixed(2)+' '+(-p[1]).toFixed(2)).join('L')+'Z').join('');
 const COL={noel:'#1f3f6b',clin:'#1c4a33',lutin:'#125d63',etoiles:'#4a2f6b',couronne:'#1c4a33',mere:'#1f3f6b',lutine:'#4a2f6b',neige:'#2b5f93',epice:'#1c4a33',renne:'#1c4a33',ours:'#125d63',pingouin:'#6d3350',chat:'#125d63',chien:'#1f3f6b',sapin:'#1f3f6b',moto:'#587b90',casque:'#1f3f6b',cle:'#125d63',voiture:'#6d3350',avion:'#2b5f93',montagne:'#125d63',patte:'#c98a5a',fleur:'#2b5f93',papillon:'#1c4a33',laurier:'#6d3350',note:'#c98a5a',ballon:'#1c4a33',tasse:'#1f3f6b'};
-function draw(b,m,bg){const holes=pth(b.cuts),P=S.paint,c=P?COL[m]:A.teinte()[0],E=A.teinte()[1];
- return `<path fill="${c}" fill-rule="evenodd" stroke="${P?'#0003':'#7a4a22'}" stroke-width=".5" d="${pth(b.body)}${holes}"/>`+(P?`<path fill="#e0b040" d="M-9 -48.9V-56H9V-48.9A50 50 0 0 0 -9 -48.9Z"/>`+b.zones.map(z=>`<path fill="${z[0]}" d="${pth(z[1])}"/>`).join(''):'')+
+const COLT={noel:'#1f3f6b',paques:'#3f7f8c',halloween:'#d9772b',amour:'#8f2f4a',bebe:'#4f7fa8',fete:'#5a4a8a',famille:'#2f6b4c',animaux:'#3f6f86',nature:'#4f86b5',loisirs:'#1f3f6b'};
+function draw(b,m,bg){const holes=pth(b.cuts),P=S.paint,c=P?COL[m]||COLT[A.themeDe(m)]:A.teinte()[0],E=A.teinte()[1];
+ return `<path fill="${c}" fill-rule="evenodd" stroke="${P?'#0003':'#7a4a22'}" stroke-width=".5" d="${pth(b.body)}${holes}"/>`+(P?`<path transform="translate(0 ${-b.H})" fill="#e0b040" d="M-9 -48.9V-56H9V-48.9A50 50 0 0 0 -9 -48.9Z"/>`+b.zones.map(z=>`<path fill="${z[0]}" d="${pth(z[1])}"/>`).join(''):'')+
  `<path fill="${P?'#33201a':E}" fill-rule="evenodd" d="${pth(b.head)}"/><path fill="${P?'#fbf1dc':E}" fill-rule="evenodd" d="${pth(b.txt)}"/>`}
 const clamp=(v,a,b,d)=>{v=parseFloat(v);return isFinite(v)?Math.min(b,Math.max(a,v)):d};
 function layout(){const D=clamp(S.dia,50,140,80),[W,H]=A.util(),L=S.rows.filter(r=>r.n.trim()).map(r=>({r,b:ball(r,D)}));
@@ -130,25 +134,26 @@ function layout(){const D=clamp(S.dia,50,140,80),[W,H]=A.util(),L=S.rows.filter(
 const RG=['gs','gp','cs','cp','cn'];
 function render(){keep();const y=layout(),cur=S.rows[S.cur]||S.rows[0]||{n:'',m:'noel'},b=ball(cur,y.D);
  $('big').innerHTML=`<path d="M0 -98V${-(b.top-1)}" stroke="#f0d9a0" stroke-width=".9"/><ellipse cx="3" cy="3" rx="50" ry="50" fill="#0003"/>`+draw(b,cur.m);
- const n=y.L.length;$('count').textContent=n?`${n} ${n>1?'boules':'boule'} sur ${y.out.length||'0'} ${y.out.length>1?'plaques':'plaque'}`:'Votre plaque';
+ const n=y.L.length;$('count').textContent=n?`${n} ${S.forme==='oeuf'?n>1?'œufs':'œuf':n>1?'boules':'boule'} sur ${y.out.length||'0'} ${y.out.length>1?'plaques':'plaque'}`:'Votre plaque';
  $('sheets').innerHTML=y.out.map(s=>`<svg viewBox="-5 -5 ${y.W+10} ${y.H+10}" role="img" aria-label="Disposition sur la plaque">${s.map(o=>`<g transform="translate(${o.x} ${y.H-o.y}) scale(${y.D/100})">${draw(o.b,o.r.m)}</g>`).join('')}</svg>`).join('');
  const thin=y.L.filter(o=>o.b.h&&o.b.h<4.2).map(o=>o.r.n.trim());
  $('warn').textContent=!y.per?'Cette plaque est trop petite pour ce diamètre.':thin.length?`Lettres très fines pour : ${thin.join(', ')}. Choisissez un plus grand diamètre ou le modèle Étoiles.`:'';
  $('go').disabled=$('svgb').disabled=!y.out.length;if(!A.coupe())$('warn').textContent+=' Seule la gravure sera faite : le contour sert de repère, sur une boule déjà découpée.';if(A.laser().non)$('warn').textContent+=' Ce laser n’accepte pas LightBurn : prenez le fichier SVG.';for(const k of RG)$(k).parentElement.hidden=A.galvo()||(k[0]==='c'&&!A.coupe());$('vb').setAttribute('aria-pressed',!S.paint);$('vp').setAttribute('aria-pressed',S.paint);
- for(const b of $('gal').children)b.setAttribute('aria-pressed',b.dataset.m===cur.m);$('gt').textContent=cur.n.trim()?`Modèle pour ${cur.n.trim()}`:'Choisir un modèle';
+ document.documentElement.classList.toggle('oeufs',S.forme==='oeuf');for(const b of $('gal').children)b.setAttribute('aria-pressed',b.dataset.m===cur.m);$('gt').textContent=cur.n.trim()?`Modèle pour ${cur.n.trim()}`:'Choisir un modèle';
  [...$('rows').children].forEach((e,i)=>e.classList.toggle('on',i===S.cur))}
-function gallery(){$('gal').innerHTML=MODELS.map(([v,l])=>{const a=ART[v],pic=a?`<svg viewBox="${-Math.max(a.w/2,50)-3} -53 ${Math.max(a.w,100)+6} 106" aria-hidden="true">${a.z.map(z=>`<path fill="${z[0]}" fill-rule="evenodd" d="${pth(z[1])}"/>`).join('')}<path fill="#33201a" fill-rule="evenodd" d="${pth(a.e)}"/></svg>`:`<svg viewBox="-54 -76 108 128" aria-hidden="true">${draw(ball({n:'',m:v},80),v)}</svg>`;return`<button type="button" data-m="${v}">${pic}${l}</button>`}).join('');
+let thm='';function gallery(t){if(!t)t=(GROUPS.find(g=>g[1].some(m=>m[0]===(S.rows[S.cur]||S.rows[0]).m))||GROUPS[0])[2];thm=t;$('th').innerHTML=GROUPS.map(([l,,k])=>`<button type="button" data-t="${k}" aria-pressed="${k===t}">${l}</button>`).join('');$('th').onclick=e=>{const b=e.target.closest('button');if(b){gallery(b.dataset.t);render()}};$('gal').innerHTML=GROUPS.find(g=>g[2]===t)[1].map(([v,l])=>{const a=ART[v],pic=a?`<svg viewBox="${-Math.max(a.w/2,50)-3} -53 ${Math.max(a.w,100)+6} 106" aria-hidden="true">${a.z.map(z=>`<path fill="${z[0]}" fill-rule="evenodd" d="${pth(z[1])}"/>`).join('')}<path fill="#33201a" fill-rule="evenodd" d="${pth(a.e)}"/></svg>`:`<svg viewBox="-54 -76 108 128" aria-hidden="true">${draw(ball({n:'',m:v},80),v)}</svg>`;return`<button type="button" data-m="${v}">${pic}${l}</button>`}).join('');
  $('gal').onclick=e=>{const b=e.target.closest('button');if(!b)return;(S.rows[S.cur]||S.rows[0]).m=b.dataset.m;rows();render()}}
 $('all').onclick=()=>{const m=(S.rows[S.cur]||S.rows[0]).m;S.rows.forEach(r=>r.m=m);rows();render()};
 function rows(focus){$('rows').replaceChildren(...S.rows.map((r,i)=>{const d=document.createElement('div');d.className='row';
  const n=document.createElement('input');n.value=r.n;n.maxLength=30;n.placeholder='Prénom';n.id='n'+i;n.setAttribute('aria-label','Prénom '+(i+1));
- n.oninput=()=>{r.n=n.value;S.cur=i;render()};n.onfocus=()=>{S.cur=i;render()};
+ n.oninput=()=>{r.n=n.value;S.cur=i;render()};n.onfocus=()=>{S.cur=i;suivre();render()};
  n.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();add(i+1,[''])}};
  n.onpaste=e=>{const t=e.clipboardData.getData('text').split(/[\n;,\t]+/).map(s=>s.trim()).filter(Boolean);if(t.length>1){e.preventDefault();const old=r.n.trim();if(!old)r.n=t.shift();add(i+1,t)}};
- const m=document.createElement('select');m.id='m'+i;m.setAttribute('aria-label','Modèle '+(i+1));m.innerHTML=GROUPS.map(([g,a])=>`<optgroup label="${g}">${a.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</optgroup>`).join('');m.value=r.m;m.onchange=()=>{r.m=m.value;S.cur=i;render()};
+ const m=document.createElement('select');m.id='m'+i;m.setAttribute('aria-label','Modèle '+(i+1));m.innerHTML=GROUPS.map(([g,a])=>`<optgroup label="${g}">${a.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</optgroup>`).join('');m.value=r.m;m.onchange=()=>{r.m=m.value;S.cur=i;suivre();render()};
  const x=document.createElement('button');x.type='button';x.textContent='×';x.setAttribute('aria-label','Retirer '+(r.n||'cette ligne'));x.onclick=()=>{S.rows.splice(i,1);if(!S.rows.length)S.rows.push({n:'',m:'noel'});S.cur=Math.min(S.cur,S.rows.length-1);rows();render()};
  d.append(n,m,x);return d}));if(focus!=null)$('n'+focus)?.focus()}
-function add(at,names){const last=MODELS.findIndex(m=>m[0]===(S.rows[at-1]||{m:'noel'}).m);S.rows.splice(at,0,...names.map((n,k)=>({n,m:MODELS[(last+1+k)%MODELS.length][0]})));S.rows=S.rows.slice(0,200);S.cur=Math.min(at+names.length-1,S.rows.length-1);rows(S.cur);render()}
+const suivre=()=>{if(!GROUPS.find(g=>g[2]===thm)[1].some(m=>m[0]===(S.rows[S.cur]||S.rows[0]).m))gallery()};
+function add(at,names){const av=(S.rows[at-1]||{m:'noel'}).m,MODELS=GROUPS.find(g=>g[1].some(m=>m[0]===av))[1],last=MODELS.findIndex(m=>m[0]===av);S.rows.splice(at,0,...names.map((n,k)=>({n,m:MODELS[(last+1+k)%MODELS.length][0]})));S.rows=S.rows.slice(0,200);S.cur=Math.min(at+names.length-1,S.rows.length-1);rows(S.cur);render()}
 // ---- fichier LightBurn
 const f3=v=>String(+v.toFixed(3)),esc=s=>s.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 function lbrn(s,D){const k=D/100,sh=(rs,i)=>rs.map(r=>`<Shape Type="Path" CutIndex="${i}"><XForm>1 0 0 1 0 0</XForm><VertList>${r.map(p=>`V${f3(p[0]*k)} ${f3(p[1]*k)}`).join('')}</VertList><PrimList>${r.map((_,j)=>`L${j} ${(j+1)%r.length}`).join('')}</PrimList></Shape>`).join('\n');
@@ -163,11 +168,15 @@ ${sh([...o.b.cuts,...o.b.body],2)}
 <Notes ShowOnLoad="0" Notes="${esc('Prénoms : '+s.map(o=>o.r.n.trim()).join(', '))}"/>
 </LightBurnProject>`}
 let vers='';$('svgb').onclick=()=>{vers='svg';$('go').onclick().finally(()=>{vers=''})};
-$('go').onclick=async()=>{const y=layout(),sv=vers==='svg',files=y.out.map((s,i)=>[`boules-noel${y.out.length>1?'-planche-'+(i+1):''}.${sv?'svg':'lbrn2'}`,sv?A.svgf(s.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k]));return{x:o.x,y:o.y,p:{eng:z(orient([...o.b.head,...o.b.txt])),cut:z([...o.b.cuts,...o.b.body])}}})):lbrn(s,y.D)]),say=t=>$('msg').textContent=t;
+$('go').onclick=async()=>{const y=layout(),sv=vers==='svg',files=y.out.map((s,i)=>[`${S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel'}${y.out.length>1?'-planche-'+(i+1):''}.${sv?'svg':'lbrn2'}`,sv?A.svgf(s.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k]));return{x:o.x,y:o.y,p:{eng:z(orient([...o.b.head,...o.b.txt])),cut:z([...o.b.cuts,...o.b.body])}}})):lbrn(s,y.D)]),say=t=>$('msg').textContent=t;
  await A.save(files);say('Fichier dans vos Téléchargements.')};
 $('add').onclick=()=>add(S.rows.length,['']);$('vb').onclick=()=>{S.paint=false;render()};$('vp').onclick=()=>{S.paint=true;render()};
 function start(){const o=load()||{};if(o.rows&&!Array.isArray(o.rows))delete o.rows;S={...JSON.parse(DEF0),...o};$('font').innerHTML=A.POL.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');const lit=()=>{for(const k of RG)S[k]=A.mat()[k]};lit();
- for(const f of FIELDS){$(f).value=S[f];$(f).oninput=()=>{S[f]=$(f).value;if(RG.includes(f)&&+S[f]>0){A.mat()[f]=+S[f];A.saveR()}render()}}A.bois($('bois'),()=>{lit();for(const k of RG)$(k).value=S[k];render()});S.rows.forEach(r=>{if(!MODELS.some(m=>m[0]===r.m))r.m='noel'});gallery();rows();render()}
+ for(const f of FIELDS){$(f).value=S[f];$(f).oninput=()=>{S[f]=$(f).value;if(RG.includes(f)&&+S[f]>0){A.mat()[f]=+S[f];A.saveR()}render()}}const an=t=>t+' '+(new Date().getFullYear()+(t==='Noël'?new Date().getMonth()===11&&new Date().getDate()>25:new Date().getMonth()>3?1:0));
+ // passer de la boule à l'œuf change aussi l'année proposée, si elle n'a pas été modifiée
+ const passe=f=>{const N=an('Noël'),P=an('Pâques');S.forme=f;if(f==='oeuf'&&S.year===N)S.year=P;else if(f==='rond'&&S.year===P)S.year=N;$('forme').value=f;$('year').value=S.year};$('forme').oninput=()=>{passe($('forme').value);gallery(thm);render()};
+ const ad=A.adresse(),gr=GROUPS.find(g=>g[2]===ad.th);if(gr){passe(ad.th==='paques'?'oeuf':'rond');S.rows.forEach((r,i)=>{r.m=gr[1][i%gr[1].length][0]});S.cur=0}
+ A.bois($('bois'),()=>{lit();for(const k of RG)$(k).value=S[k];render()});S.rows.forEach(r=>{if(!MODELS.some(m=>m[0]===r.m))r.m='noel'});gallery();rows();render()}
 start();
 }
 </script></body></html>

@@ -551,3 +551,71 @@ Choisissez un modèle, changez le prénom, les mesures et le dessin. Le fichier 
 Régler mon laser|Set up my laser|Meinen Laser einstellen|Mijn laser instellen
 Gratuit, sans inscription. Vos photos restent sur votre ordinateur.|Free, no sign-up. Your photos stay on your computer.|Kostenlos, ohne Anmeldung. Ihre Fotos bleiben auf Ihrem Computer.|Gratis, zonder registratie. Je foto's blijven op je computer.
 Emma\nNoah\nLéa\nHugo|Emma\nNoah\nLily\nOliver|Emma\nNoah\nLea\nHugo|Emma\nNoah\nLotte\nHugo
+Noël et Saint-Nicolas|Christmas and Saint Nicholas|Weihnachten und Nikolaus|Kerst en Sinterklaas
+Pâques|Easter|Ostern|Pasen
+Halloween|Halloween|Halloween|Halloween
+Amour et mariage|Love and weddings|Liebe und Hochzeit|Liefde en huwelijk
+Naissance|New baby|Geburt|Geboorte
+Anniversaires et fêtes|Birthdays and parties|Geburtstage und Feste|Verjaardagen en feesten
+Anniversaire|Birthday|Geburtstag|Verjaardag
+Famille et école|Family and school|Familie und Schule|Familie en school
+Nature|Nature|Natur|Natuur
+Loisirs et moteurs|Hobbies and engines|Hobby und Motoren|Hobby en motoren
+Boules ajourées|Cut-out baubles|Durchbrochene Kugeln|Opengewerkte kerstballen
+Choisir en images|Choose from pictures|Nach Bildern wählen|Kiezen met afbeeldingen
+Choisir un dessin|Choose a picture|Motiv wählen|Kies een tekening
+Fermer|Close|Schließen|Sluiten
+Boules et œufs à prénoms|Name baubles and eggs|Kugeln und Eier mit Namen|Kerstballen en eieren met naam
+Œufs à prénoms|Name eggs|Eier mit Namen|Eieren met naam
+Boule|Bauble|Kugel|Kerstbal
+Œuf|Egg|Ei|Ei
+œufs|eggs|Eier|eieren
+œuf|egg|Ei|ei
+Par thème et par liste|By theme, from a list|Nach Thema, per Liste|Per thema, met een lijst
+Quinze modèles, charnières, tiroirs|Fifteen models, hinges, drawers|Fünfzehn Modelle, Scharniere, Schubladen|Vijftien modellen, scharnieren, laden
+Idées par occasion|Ideas by occasion|Ideen nach Anlass|Ideeën per gelegenheid
+Joyeuses Pâques|Happy Easter|Frohe Ostern|Vrolijk Pasen
+Je t'aime|I love you|Ich liebe dich|Ik hou van jou
+Bienvenue|Welcome|Willkommen|Welkom
+Joyeux anniversaire|Happy birthday|Alles Gute|Gelukkige verjaardag
+Fête des mères, fête des pères|Mother's Day, Father's Day|Muttertag, Vatertag|Moederdag, vaderdag
+Merci|Thank you|Danke|Bedankt
+Moto et loisirs|Motorbikes and hobbies|Motorrad und Hobby|Motor en hobby
+Chat de Noël|Christmas cat|Weihnachtskatze|Kerstkat
+Chien de Noël|Christmas dog|Weihnachtshund|Kersthond
+Lapin|Rabbit|Hase|Paashaas
+Poussin|Chick|Küken|Kuikentje
+Œuf décoré|Decorated egg|Verziertes Ei|Versierd ei
+Panier d'œufs|Egg basket|Eierkorb|Eiermand
+Cloche de Pâques|Easter bell|Osterglocke|Paasklok
+Agneau|Lamb|Lamm|Lammetje
+Citrouille|Pumpkin|Kürbis|Pompoen
+Fantôme|Ghost|Gespenst|Spook
+Chauve-souris|Bat|Fledermaus|Vleermuis
+Chapeau de sorcière|Witch's hat|Hexenhut|Heksenhoed
+Araignée|Spider|Spinne|Spin
+Deux cœurs|Two hearts|Zwei Herzen|Twee harten
+Alliances|Wedding rings|Eheringe|Trouwringen
+Colombe|Dove|Taube|Duif
+Rose|Rose|Rose|Roos
+Ourson au cœur|Teddy with heart|Teddy mit Herz|Teddybeer met hart
+Biberon|Baby bottle|Babyflasche|Zuigfles
+Landau|Pram|Kinderwagen|Kinderwagen
+Lune endormie|Sleepy moon|Schlafender Mond|Slapende maan
+Canard de bain|Rubber duck|Badeente|Badeendje
+Gâteau|Cake|Torte|Taart
+Ballons|Balloons|Luftballons|Ballonnen
+Cadeau|Present|Geschenk|Cadeau
+Verres de fête|Party glasses|Sektgläser|Feestglazen
+Coupe du vainqueur|Winner's cup|Siegerpokal|Winnaarsbeker
+Hibou|Owl|Eule|Uil
+Renard|Fox|Fuchs|Vos
+Poisson|Fish|Fisch|Vis
+Soleil|Sun|Sonne|Zon
+Trèfle porte-bonheur|Lucky clover|Glücksklee|Klavertjevier
+Champignon|Mushroom|Pilz|Paddenstoel
+Bouquet|Bouquet|Blumenstrauß|Boeket
+Moustache et nœud|Moustache and bow tie|Schnurrbart und Fliege|Snor en strik
+Toque de diplômé|Graduation cap|Doktorhut|Afstudeerhoed
+Livre|Book|Buch|Boek
+Saint Nicolas|Saint Nicholas|Nikolaus|Sinterklaas
