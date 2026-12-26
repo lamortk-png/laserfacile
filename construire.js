@@ -56,3 +56,5 @@ fs.writeFileSync(B+'/version.txt',V+'\n');
 const R=Object.keys(reste);console.log('Version',V,'-',R.length,'textes sans traduction');for(const x of R)console.log('  ?',[...reste[x]].join(','),JSON.stringify(x));
 if(process.argv.includes('--tous'))for(const k of D.fr.keys())if(!vus.has(k))console.log('  inutilisé',k.slice(0,80));
 process.exitCode=R.length?1:0;
+// le serveur refuse toute la version s'il trouve un autre type de fichier
+const EXT=/\.(html|js|css|svg|png|woff2|txt|xml)$/;for(const f of fs.readdirSync(B,{recursive:true}))if(fs.statSync(B+'/'+f).isFile()&&!EXT.test(f)){console.log('REFUSÉ PAR LE SERVEUR',f);process.exitCode=1}

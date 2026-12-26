@@ -1,4 +1,4 @@
-# Fabrique les images des résultats (vues/<langue>/<outil>.jpg) et les temps estimés : node construire.js, python3 outils/vues.py, node construire.js
+# Fabrique les images des résultats (vues/<langue>/<outil>.png) et les temps estimés : node construire.js, python3 outils/vues.py, node construire.js
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import json,os,io,sys
@@ -20,6 +20,6 @@ with sync_playwright() as p:
             # recadre sur la pièce, puis format 4/3
             from PIL import ImageChops
             bx=ImageChops.difference(im,Image.new('RGB',im.size,'#ece7dc')).convert('L').point(lambda x:255 if x>10 else 0).getbbox() or (0,0,*im.size)
-            w,h=bx[2]-bx[0],bx[3]-bx[1];s=min(436/w,316/h);im=im.crop(bx).resize((max(1,round(w*s)),max(1,round(h*s))),Image.LANCZOS);o=Image.new('RGB',(480,360),'#ece7dc');o.paste(im,((480-im.width)//2,(360-im.height)//2));o.save(f'{R}/vues/{c}/{k}.jpg',quality=82)
+            w,h=bx[2]-bx[0],bx[3]-bx[1];s=min(436/w,316/h);im=im.crop(bx).resize((max(1,round(w*s)),max(1,round(h*s))),Image.LANCZOS);o=Image.new('RGB',(480,360),'#ece7dc');o.paste(im,((480-im.width)//2,(360-im.height)//2));o.quantize(96,dither=Image.Dither.NONE).save(f'{R}/vues/{c}/{k}.png',optimize=True)
             if c=='fr':DU[k]=round(g.evaluate('window.DUREE_S||0'))
 json.dump(DU,open(f,'w'),indent=0);print(DU)
