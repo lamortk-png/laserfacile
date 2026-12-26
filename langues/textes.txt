@@ -93,7 +93,6 @@ Visserie|Screws|Schrauben|Schroeven
 Outils|Tools|Werkzeug|Gereedschap
 Joyeux Noël|Merry Christmas|Frohe Weihnachten|Vrolijk kerstfeest
 Boîtes sur mesure|Custom boxes|Boxen nach Maß|Dozen op maat
-Partez d'un modèle ou de vos mesures : les doigts d'assemblage se calculent selon l'épaisseur du bois.|Start from a model or your own sizes: the finger joints are worked out from the wood thickness.|Starten Sie mit einem Modell oder eigenen Maßen: Die Fingerzinken werden nach der Holzdicke berechnet.|Vertrek van een model of je eigen maten: de vingerverbindingen worden berekend op de houtdikte.
 Partir d'un modèle|Start from a model|Modell wählen|Kies een model
 Mes mesures|My own sizes|Eigene Maße|Mijn maten
 Boîte à bijoux|Jewellery box|Schmuckkasten|Juwelendoos
@@ -153,6 +152,48 @@ Coffre|Case|Korpus|Kast
 Tiroir|Drawer|Schublade|Lade
 Couvercle|Lid|Deckel|Deksel
 Dessous du couvercle|Lid underside|Deckelunterseite|Onderkant deksel
+Partez d'un modèle ou de vos mesures : les assemblages, les plis et les charnières se calculent selon l'épaisseur du bois.|Start from a model or your own sizes: joints, bends and hinges are worked out from the wood thickness.|Starten Sie mit einem Modell oder eigenen Maßen: Verbindungen, Biegungen und Scharniere werden nach der Holzdicke berechnet.|Vertrek van een model of je eigen maten: verbindingen, plooien en scharnieren worden berekend op de houtdikte.
+Coffret à charnière|Hinged box|Kästchen mit Scharnier|Kistje met scharnier
+Plumier à glissière|Sliding-lid pencil box|Griffelkasten mit Schiebedeckel|Pennendoos met schuifdeksel
+Coffret livre|Book-style box|Kästchen im Buchstil|Kistje in boekvorm
+Boîte à coins arrondis|Rounded-corner box|Box mit runden Ecken|Doos met ronde hoeken
+Boîte cadeau en carton|Cardboard gift box|Geschenkbox aus Karton|Geschenkdoos van karton
+Couvercle à charnière en bois|Lid with wooden hinge|Deckel mit Holzscharnier|Deksel met houten scharnier
+Couvercle souple, d'une pièce avec l'arrière|Flexible lid, one piece with the back|Biegsamer Deckel, ein Teil mit der Rückwand|Buigzame deksel, één stuk met de achterkant
+Couvercle coulissant|Sliding lid|Schiebedeckel|Schuifdeksel
+En carton, à plier|Cardboard, folded|Aus Karton, zum Falten|Van karton, om te plooien
+Coins|Corners|Ecken|Hoeken
+Droits, à doigts|Square, finger joints|Eckig, mit Fingerzinken|Recht, met vingers
+Arrondis, bois à plier|Rounded, bent wood|Rund, gebogenes Holz|Rond, geplooid hout
+Attaché, à rabat|Attached, with tuck flap|Angehängt, mit Einstecklasche|Vast, met insteekflap
+Séparé, emboîtant|Separate, slips over|Getrennt, zum Überstülpen|Los, overschuivend
+Sans couvercle|No lid|Ohne Deckel|Zonder deksel
+Rayon du pli (mm)|Bend radius (mm)|Biegeradius (mm)|Buigstraal (mm)
+Ajouter une pièce d'essai du pli|Add a bend test piece|Biegeprobe hinzufügen|Proefstuk voor de plooi toevoegen
+Bois à plier : découpez d'abord la pièce d'essai. Si elle casse, augmentez le rayon. Pliez doucement, puis collez.|Bent wood: cut the test piece first. If it breaks, use a larger radius. Bend gently, then glue.|Gebogenes Holz: Schneiden Sie zuerst die Biegeprobe. Bricht sie, nehmen Sie einen größeren Radius. Vorsichtig biegen, dann kleben.|Geplooid hout: snij eerst het proefstuk. Breekt het, neem dan een grotere straal. Plooi voorzichtig en lijm daarna.
+Charnière en bois : glissez les deux ergots du couvercle dans les trous avant de coller le second côté. Ne collez pas les ergots.|Wooden hinge: slide the two lid pegs into the holes before gluing the second side. Do not glue the pegs.|Holzscharnier: Stecken Sie die beiden Zapfen des Deckels in die Löcher, bevor Sie die zweite Seite kleben. Die Zapfen nicht kleben.|Houten scharnier: steek de twee pennen van de deksel in de gaten voor je de tweede zijkant lijmt. Lijm de pennen niet.
+Couvercle souple : collez l'arrière jusqu'au début du pli, jamais au-dessus.|Flexible lid: glue the back up to the start of the bend, never above it.|Biegsamer Deckel: Kleben Sie die Rückwand nur bis zum Beginn der Biegung, nie darüber.|Buigzame deksel: lijm de achterkant tot aan het begin van de plooi, nooit erboven.
+Couvercle coulissant : collez les baguettes à l'intérieur des côtés, les longues en haut, les courtes au ras de l'avant.|Sliding lid: glue the strips inside the sides, the long ones at the top, the short ones level with the top of the front.|Schiebedeckel: Kleben Sie die Leisten innen an die Seiten, die langen oben, die kurzen bündig mit der Oberkante der Vorderseite.|Schuifdeksel: lijm de latjes aan de binnenkant van de zijkanten, de lange bovenaan, de korte gelijk met de bovenrand van de voorkant.
+Carton : pliez le long des traits gravés, traits à l'extérieur, puis collez les languettes.|Cardboard: fold along the engraved lines, lines on the outside, then glue the tabs.|Karton: Entlang der gravierten Linien falten, Linien außen, dann die Laschen kleben.|Karton: plooi langs de gegraveerde lijnen, lijnen aan de buitenkant, en lijm dan de lipjes.
+Essai du pli|Bend test|Biegeprobe|Plooiproef
+Rayon serré pour cette épaisseur : le bois risque de casser. Prenez au moins cinq fois l'épaisseur.|Tight radius for this thickness: the wood may break. Use at least five times the thickness.|Enger Radius für diese Dicke: Das Holz kann brechen. Nehmen Sie mindestens das Fünffache der Dicke.|Krappe straal voor deze dikte: het hout kan breken. Neem minstens vijf keer de dikte.
+Paroi basse : le pli sera plus raide.|Low wall: the bend will be stiffer.|Niedrige Wand: Die Biegung wird steifer.|Lage wand: de plooi wordt stijver.
+Cette matière se plie mal : prenez du MDF ou du contreplaqué.|This material does not bend well: use MDF or plywood.|Dieses Material lässt sich schlecht biegen: Nehmen Sie MDF oder Sperrholz.|Dit materiaal plooit slecht: neem mdf of multiplex.
+Boîte trop petite pour des coins arrondis.|Box too small for rounded corners.|Box zu klein für runde Ecken.|Doos te klein voor ronde hoeken.
+Rayon trop grand pour cette boîte : il est réduit à|Radius too large for this box: reduced to|Radius zu groß für diese Box: verringert auf|Straal te groot voor deze doos: verkleind tot
+Pourtour|Wall|Wand|Wand
+Pourtour avant|Front wall|Vordere Wand|Wand vooraan
+Pourtour arrière|Back wall|Hintere Wand|Wand achteraan
+Couvercle dessus|Lid top|Deckel oben|Deksel bovenkant
+Couvercle à ergots|Lid with pegs|Deckel mit Zapfen|Deksel met pennen
+Baguette du haut|Top strip|Obere Leiste|Bovenste latje
+Baguette du bas|Bottom strip|Untere Leiste|Onderste latje
+Arrière et couvercle|Back and lid|Rückwand und Deckel|Achterkant en deksel
+Boîte trop basse pour ce couvercle : augmentez la hauteur.|Box too shallow for this lid: increase the height.|Box zu niedrig für diesen Deckel: Höhe vergrößern.|Doos te laag voor deze deksel: maak ze hoger.
+Cette boîte se plie : choisissez « Carton ondulé » ou « Papier épais » comme matière.|This box is folded: choose “Corrugated cardboard” or “Card stock” as the material.|Diese Box wird gefaltet: Wählen Sie „Wellpappe“ oder „Dickes Papier“ als Material.|Deze doos wordt geplooid: kies “Golfkarton” of “Dik papier” als materiaal.
+Boîte à plier|Folding box|Faltbox|Plooidoos
+Couvercle à plier|Folding lid|Faltdeckel|Plooideksel
+Souvenirs|Memories|Erinnerungen|Herinneringen
 Personnages|Characters|Figuren|Figuren
 Père Noël|Santa|Weihnachtsmann|Kerstman
 Mère Noël|Mrs Claus|Weihnachtsfrau|Kerstvrouw
