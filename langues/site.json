@@ -1,0 +1,17 @@
+{"adresse":"https://laserfacile.com","contact":"",
+"noms":{"fr":"Français","en":"English","de":"Deutsch","nl":"Nederlands"},
+"pages":{
+"index":{"fr":"index","en":"index","de":"index","nl":"index"},
+"boules-noel":{"fr":"boules-a-prenoms","en":"name-baubles","de":"kugeln-mit-namen","nl":"kerstballen-met-naam"},
+"marque-places":{"fr":"marque-places","en":"place-cards","de":"tischkarten","nl":"naamkaartjes"},
+"porte-cles":{"fr":"porte-cles","en":"key-rings","de":"schluesselanhaenger","nl":"sleutelhangers"},
+"prenom-decoupe":{"fr":"prenom-decoupe","en":"cut-out-name","de":"ausgeschnittener-name","nl":"uitgesneden-naam"},
+"plaque-maison":{"fr":"plaque-de-maison","en":"house-sign","de":"hausschild","nl":"naambord"},
+"photo":{"fr":"photo-a-graver","en":"engraved-photo","de":"fotogravur","nl":"foto-graveren"},
+"puzzle":{"fr":"puzzle","en":"jigsaw","de":"puzzle","nl":"puzzel"},
+"boites":{"fr":"boites-sur-mesure","en":"custom-boxes","de":"boxen-nach-mass","nl":"dozen-op-maat"},
+"grille-test":{"fr":"grille-de-test","en":"test-grid","de":"testraster","nl":"testraster"},
+"souvenir-balade":{"fr":"souvenir-de-balade","en":"trip-souvenir","de":"tour-andenken","nl":"aandenken-aan-een-rit"},
+"trace-gpx":{"fr":"trace-gpx","en":"gpx-route","de":"gpx-strecke","nl":"gpx-route"},
+"infos":{"fr":"infos","en":"about","de":"infos","nl":"info"}},
+"fichiers":[["marque-places","place-cards","tischkarten","naamkaartjes"],["ronds-de-serviette","napkin-rings","serviettenringe","servetringen"],["marque-verres","glass-tags","glasmarker","glaskaartjes"],["etiquettes","tags","etiketten","labels"],["porte-cles","key-rings","anhaenger","sleutelhangers"],["prenom-","name-","name-","naam-"],["plaque-","sign-","schild-","bord-"],["photo","photo","foto","foto"],["puzzle-","jigsaw-","puzzle-","puzzel-"],["boite-","box-","box-","doos-"],["grille-gravure","grid-engrave","raster-gravur","raster-graveren"],["grille-traits","grid-lines","raster-linien","raster-lijnen"],["grille-decoupe","grid-cut","raster-schnitt","raster-snijden"],["souvenir-","souvenir-","andenken-","aandenken-"],["trace-","route-","strecke-","route-"],["boules-noel","name-baubles","kugeln","kerstballen"],["reglages-atelier-laser","laser-facile-settings","laser-facile-einstellungen","laser-facile-instellingen"]]}

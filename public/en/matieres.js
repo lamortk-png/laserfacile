@@ -1,0 +1,57 @@
+// Matières par type de laser. d : diode bleue, c : CO2, u : UV, f : fibre.
+// g : gravure par puissance [watts, puissance %, vitesse mm/s] ; c : découpe [watts, %, mm/s, passages] à l'épaisseur t ; sans c, la matière se grave seulement.
+// iv : intervalle entre les lignes (mm) ; fq : fréquence (kHz) ; co : couleurs de l'aperçu [matière, gravure]
+(()=>{const cuir="Natural vegetable-tanned leather. Never faux leather: it often contains PVC.",B=['#dcb27a','#56300f'],MET=['#c3c8cc','#3a4147'],ARD=['#444c53','#dde2e5'],VER=['#cfe6ea','#ffffff'];
+window.MATIERES={
+d:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
+{n:'Bois massif',t:3,bois:1,g:[[10,55,100],[20,36,100],[40,25,130]],c:[[10,100,3,3],[20,100,4,2],[40,100,7,1]]},
+{n:'Bambou',t:3,bois:1,g:[[10,45,100],[20,29,100],[40,20,130]],c:[[10,100,3,3],[20,100,4,2],[40,100,8,1]]},
+{n:'Acrylique opaque',t:3,g:[[10,30,150],[20,20,150],[40,14,195]],c:[[10,100,3,3],[20,100,4,2],[40,100,5,2]],co:['#39424d','#e6ebef'],note:"Dark and opaque only: diode light passes through clear acrylic without marking it."},
+{n:'Cuir végétal',t:2,g:[[10,30,100],[20,20,100],[40,14,130]],c:[[10,100,5,2],[20,85,8,1],[40,80,15,1]],co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Liège',t:3,g:[[10,30,150],[20,20,150],[40,14,195]],c:[[10,80,10,1],[20,70,15,1],[40,60,30,1]],co:['#c99c67','#4d2f16']},
+{n:'Feutre de laine',t:3,g:[[10,15,200],[20,10,200],[40,7,260]],c:[[10,80,10,1],[20,60,15,1],[40,50,30,1]],co:['#8d99a6','#2b3138'],note:"Wool, or polyester if the maker allows it. Watch it: felt catches fire quickly."},
+{n:'Carton ondulé',t:3,g:[[10,20,200],[20,13,200],[40,9,260]],c:[[10,100,10,1],[20,80,15,1],[40,60,30,1]],co:['#c8a273','#5a3a1c'],note:"Catches fire easily: never take your eyes off the machine."},
+{n:'Papier épais',t:.3,g:[[10,10,200],[20,7,200],[40,5,260]],c:[[10,40,30,1],[20,30,40,1],[40,20,80,1]],co:['#f4efe4','#6b4a2a'],note:"Catches fire easily: never take your eyes off the machine."},
+{n:'Ardoise',t:5,g:[[10,60,80],[20,39,80],[40,27,105]],co:ARD},
+{n:'Verre',t:3,g:[[10,100,30],[20,65,30],[40,45,40]],co:VER,note:"Coat the glass with washable matt black paint first: without it, diode light passes straight through."},
+{n:'Aluminium anodisé',t:1,g:[[10,80,60],[20,52,60],[40,36,80]],co:['#343a40','#e3e7ea']},
+{n:'Inox',t:1,g:[[10,100,15],[20,65,15],[40,45,19.5]],co:MET,note:"Surface marking. Avoid mirror-polished surfaces, which reflect the beam."}],
+c:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
+{n:'Bois massif',t:3,bois:1,g:[[55,25,300],[80,18,300]],c:[[55,70,14,1],[80,70,19.5,1]]},
+{n:'Bambou',t:3,bois:1,g:[[55,35,160],[80,25,160]],c:[[55,70,15,1],[80,70,20,1]]},
+{n:'Acrylique',t:3,g:[[55,15,300],[80,11,300]],c:[[55,60,13,1],[80,60,20,1]],co:['#bfe0ee','#ffffff'],note:"All colours, including clear. Cast acrylic engraves whiter than extruded."},
+{n:'Cuir végétal',t:2,g:[[55,15,300],[80,11,300]],c:[[55,45,40,1],[80,45,55,1]],co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Liège',t:3,g:[[55,12,300],[80,8,300]],c:[[55,30,60,1],[80,30,85,1]],co:['#c99c67','#4d2f16']},
+{n:'Feutre de laine',t:3,g:[[55,8,300],[80,6,300]],c:[[55,25,80,1],[80,25,110,1]],co:['#8d99a6','#2b3138'],note:"Wool, or polyester if the maker allows it. Watch it: felt catches fire quickly."},
+{n:'Carton ondulé',t:3,g:[[55,10,300],[80,7,300]],c:[[55,20,120,1],[80,20,170,1]],co:['#c8a273','#5a3a1c'],note:"Catches fire easily: never take your eyes off the machine."},
+{n:'Papier épais',t:.3,g:[[55,6,300],[80,5,300]],c:[[55,10,150,1],[80,10,210,1]],co:['#f4efe4','#6b4a2a'],note:"Catches fire easily: never take your eyes off the machine."},
+{n:'Caoutchouc à tampon',t:2.3,g:[[55,60,200],[80,42,200]],co:['#b8594a','#4a1712'],note:"Only rubber sold for lasers. For a stamp, mirror the design in LightBurn."},
+{n:'Verre',t:3,g:[[55,20,300],[80,14,300]],co:VER,note:"Surface engraving. A sheet of damp paper on top reduces chipping."},
+{n:'Ardoise',t:5,g:[[55,30,300],[80,21,300]],co:ARD},
+{n:'Aluminium anodisé',t:1,g:[[55,80,150],[80,56,150]],co:['#343a40','#e3e7ea']},
+{n:'Inox',t:1,g:[[55,100,20],[80,70,20]],co:MET,note:"Only with a marking compound: CO2 does not mark bare steel, and shiny metal reflects the beam."}],
+u:[{n:'Verre',t:3,g:[[5,80,500],[10,45,500]],iv:.02,fq:40,co:VER},
+{n:'Acrylique',t:3,g:[[5,50,800],[10,28,800]],iv:.025,fq:40,co:['#bfe0ee','#ffffff'],note:"Clear or coloured."},
+{n:'Plastique PP, PE ou PET',t:2,g:[[5,50,1000],[10,28,1000]],iv:.03,fq:40,co:['#e9ecef','#3a4147'],note:"Check the plastic first: never PVC or vinyl."},
+{n:'Cuir végétal',t:2,g:[[5,40,1000],[10,22,1000]],iv:.033,fq:30,co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Contreplaqué',t:3,bois:1,g:[[5,60,600],[10,33,600]],iv:.033,fq:30},
+{n:'Bois massif',t:3,bois:1,g:[[5,60,600],[10,33,600]],iv:.033,fq:30},
+{n:'Papier épais',t:.3,g:[[5,30,1500],[10,17,1500]],iv:.033,fq:40,co:['#f4efe4','#6b4a2a']},
+{n:'Ardoise',t:5,g:[[5,40,800],[10,22,800]],iv:.033,fq:40,co:ARD},
+{n:'Marbre et granit',t:10,g:[[5,60,600],[10,33,600]],iv:.025,fq:40,co:['#5a5f66','#e8ebee']},
+{n:'Céramique émaillée',t:5,g:[[5,70,500],[10,39,500]],iv:.025,fq:40,co:['#f3f4f2','#3a4147']},
+{n:'Aluminium anodisé',t:1,g:[[5,40,1500],[10,22,1500]],iv:.025,fq:40,co:['#343a40','#e3e7ea']},
+{n:'Métal peint',t:1,g:[[5,60,1000],[10,33,1000]],iv:.033,fq:40,co:['#274b6d','#e3e7ea'],note:"Painted bottles and tumblers: without a rotary, only the small area in focus is sharp."},
+{n:'Inox',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:MET},
+{n:'Laiton et cuivre',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:['#d8b25a','#4d3a12']}],
+f:[{n:'Inox',t:1,g:[[20,80,500],[60,40,450]],iv:.04,fq:30,co:MET},
+{n:'Aluminium anodisé',t:1,g:[[20,45,2000],[60,15,1500]],iv:.04,fq:40,co:['#343a40','#e3e7ea']},
+{n:'Aluminium brut',t:1,g:[[20,75,500],[60,35,600]],iv:.04,fq:35,co:['#d2d6d9','#50575d']},
+{n:'Laiton et cuivre',t:1,g:[[20,80,500],[60,45,300]],iv:.04,fq:30,co:['#d8b25a','#4d3a12'],note:"Highly reflective metals: keep the lid closed or wear the right goggles."},
+{n:'Titane',t:1,g:[[20,60,600],[60,25,600]],iv:.04,fq:40,co:['#9ea6ad','#39424d']},
+{n:'Or et argent',t:1,g:[[20,85,450],[60,35,450]],iv:.025,fq:30,co:['#e4c878','#5a4414'],note:"Light marking. Try it on a worthless piece first."},
+{n:'Métal peint',t:1,g:[[20,60,1500],[60,25,1500]],iv:.04,fq:40,co:['#274b6d','#e3e7ea']}]};
+window.TYPES={d:{n:'diode',l:'Diode',lu:'455 nm'},c:{n:'CO2',l:'CO2',lu:'10 600 nm'},u:{n:'UV',l:'UV',lu:'355 nm',ga:1},f:{n:"fiber",l:"Fiber",lu:'1064 nm',ga:1}};
+window.DANGER=/pvc|vinyl|simili|sk[aä][iï]|polycarbonate|lexan|\babs\b|t[ée]flon|ptfe|n[ée]opr[èe]ne|poly.?ur[ée]thane|\bpu\b|carbone|fibre de verre|[ée]poxy|r[ée]sine|nylon|polystyr/i})();
+
+window.NOMS={"Contreplaqué":"Plywood","Bois massif":"Solid wood","Bambou":"Bamboo","Acrylique opaque":"Opaque acrylic","Cuir végétal":"Veg-tan leather","Liège":"Cork","Feutre de laine":"Wool felt","Carton ondulé":"Corrugated cardboard","Papier épais":"Card stock","Ardoise":"Slate","Verre":"Glass","Aluminium anodisé":"Anodised aluminium","Inox":"Stainless steel","Acrylique":"Acrylic","Caoutchouc à tampon":"Stamp rubber","Plastique PP, PE ou PET":"PP, PE or PET plastic","Marbre et granit":"Marble and granite","Céramique émaillée":"Glazed ceramic","Métal peint":"Painted metal","Laiton et cuivre":"Brass and copper","Aluminium brut":"Bare aluminium","Titane":"Titanium","Or et argent":"Gold and silver"};window.DES={"Père Noël":"Santa","Lutin clin d'œil":"Winking elf","Lutin souriant":"Smiling elf","Mère Noël":"Mrs Claus","Lutine":"Girl elf","Renne":"Reindeer","Bonhomme de neige":"Snowman","Ours polaire":"Polar bear","Pingouin":"Penguin","Pain d'épices":"Gingerbread man","Sapin":"Christmas tree","Chat":"Cat","Chien":"Dog","Moto":"Motorbike","Casque de moto":"Motorbike helmet","Clé d'atelier":"Spanner","Voiture":"Car","Avion":"Plane","Montagne":"Mountain","Patte":"Paw","Fleur":"Flower","Papillon":"Butterfly","Laurier":"Laurel","Musique":"Music","Ballon de foot":"Football","Tasse":"Cup"};window.FICH=[["marque-places","place-cards"],["ronds-de-serviette","napkin-rings"],["marque-verres","glass-tags"],["etiquettes","tags"],["porte-cles","key-rings"],["prenom-","name-"],["plaque-","sign-"],["photo","photo"],["puzzle-","jigsaw-"],["boite-","box-"],["grille-gravure","grid-engrave"],["grille-traits","grid-lines"],["grille-decoupe","grid-cut"],["souvenir-","souvenir-"],["trace-","route-"],["boules-noel","name-baubles"],["reglages-atelier-laser","laser-facile-settings"]];

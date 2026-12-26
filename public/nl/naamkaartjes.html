@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Naamkaartjes - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=f4c5abf4"><meta name="description" content="Plak de gastenlijst en alles komt er in één keer uit.">
+<link rel="canonical" href="https://laserfacile.com/nl/naamkaartjes.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/marque-places.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/place-cards.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/tischkarten.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/naamkaartjes.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/place-cards.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Naamkaartjes - Laser Facile"><meta property="og:description" content="Plak de gastenlijst en alles komt er in één keer uit."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/naamkaartjes.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/marque-places.html"],["en","English","../en/place-cards.html"],["de","Deutsch","../de/tischkarten.html"],["nl","Nederlands","../nl/naamkaartjes.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=f4c5abf4"></script><script src="../commun/clipper.js?v=f4c5abf4"></script><script src="../commun/dessins.js?v=f4c5abf4"></script><script src="../commun/polices.js?v=f4c5abf4"></script><script src="lasers.js?v=f4c5abf4"></script><script src="matieres.js?v=f4c5abf4"></script><script src="atelier.js?v=f4c5abf4"></script>
+<script>
+{
+const{rr,circ,rect,text,dessin,diff,union,bb,draw,svg,forme}=A,deb=v=>v.type==='debout',plat=['rect','arche','cartouche','maison'];
+A.outil({id:'marque-places',titre:"Naamkaartjes en servetringen",intro:"Plak de gastenlijst en alles komt er in één keer uit.",
+champs:[{id:'noms',l:"Gasten, één per regel",t:'area',v:"Emma\nNoah\nLotte\nHugo"},{id:'type',l:'Type',t:'sel',v:'debout',o:[['debout',"Staand naamkaartje"],['rond',"Servetring"],['verre',"Voor op het wijnglas"],['etiq',"Plat label"]]},{id:'forme',l:"Vorm",t:'sel',v:'rect',o:()=>A.FORMES,note:"Staand: alleen vormen met een vlakke onderkant.",si:v=>v.type==='debout'||v.type==='etiq'},{id:'des',l:"Tekening",t:'sel',v:'noel',o:A.DESSINS},{id:'pol',l:"Lettertype",t:'sel',v:'ronde',o:A.POL},{id:'l',l:"Breedte (mm)",t:'num',min:40,max:180,v:85},{id:'sous',l:"Kleine tekst",t:'text',v:''},{id:'trou',l:"Gat voor het servet (mm)",t:'num',min:20,max:60,v:36,si:v=>v.type==='rond'},{id:'pied',l:"Dikte van de glasvoet (mm)",t:'num',min:5,max:16,v:9,si:v=>v.type==='verre'},{id:'bord',l:"Gegraveerde rand",t:'check',v:false,si:v=>v.type==='debout'||v.type==='etiq'}],
+aide:["Staand naamkaartje: elk kaartje schuift op twee voetjes, zonder lijm.","Model voor glas: de gleuf schuift over de steel van het glas.","Schilder voor de montage en hou de gleuven vrij."],
+faire(v,m){const N=A.liste(v.noms),parts=[],f=m.slot,W=v.l,al=[],k=deb(v)&&!plat.includes(v.forme)?'rect':v.forme;
+ for(const n of N){let cut,e=[],hz=99;
+  if(deb(v)||v.type==='etiq'){const h=W*Math.min(.95,A.RATIO[k]),z=A.ZONE[k],dp=deb(v)?8:0,o=A.move(forme(k,W,h),0,h/2),fx=k==='cartouche'?.27:.33;
+   cut=deb(v)?diff(o,[-1,1].map(s=>rect(s*W*fx,dp/2-1,f,dp+2))):o;const H=h*z[1]-dp*.9,c=A.compose(n,v.sous,v.des,v.pol,0,h/2+h*z[2]+dp*.5,W*z[0],H,z[3]&&h>W*.6);e=c.e;hz=c.h;
+   if(v.bord){let q=A.filet(o,1.6,.7);if(deb(v))q=diff(q,[-1,1].map(s=>rect(s*W*fx,dp/2-1,f+2,dp+4)));e.push(...q)}
+   parts.push({n,cut,eng:e});if(deb(v))for(const s of[0,1])parts.push({n:"Voetje",cut:diff(union([rr(0,8,34,16,6)],[rect(0,3,34,6)]),[rect(0,13,f,10)])})}
+  else if(v.type==='rond'){const r=v.trou/2,h=r*2+W*.5,y0=-h/2,zone=h-2*r-12,g=text(n,v.pol,0,y0+zone*(v.sous?.48:.4),W*.82,zone*.36);hz=A.haut(g);cut=diff([rr(0,0,W,h,W*.16)],[circ(0,h/2-r-7,r)]);
+   const lat=(W-2*r)/2-6;parts.push({n,cut,eng:[...g,...(v.sous?text(v.sous,v.pol,0,y0+zone*.17,W*.6,zone*.13):[]),...(v.des!=='aucun'&&lat>8?[-1,1].flatMap(s=>dessin(v.des,s*(r+lat/2+2),h/2-r-7,r*1.2,lat)):[])]})}
+  else{const h=W*.62,p=v.pied/2;cut=diff([rr(0,0,W,h,h*.2)],union([circ(0,h*.22,p)],[rect(0,h*.22+h/2,v.pied*.8,h)]));const c=A.compose(n,v.sous,'aucun',v.pol,0,-h*.2,W*.84,h*.44,0);hz=c.h;const lat=W/2-p-7;e=[...c.e,...(v.des!=='aucun'?[-1,1].flatMap(s=>dessin(v.des,s*(p+3+lat/2),h*.27,h*.36,lat)):[])];parts.push({n,cut,eng:e})}
+  if(hz<4)al.push(n)}
+ const p=parts[0],b=p?bb(p.cut):[0,0,1,1];
+ return{parts,nom:{debout:'marque-places',rond:'ronds-de-serviette',verre:'marque-verres',etiq:'etiquettes'}[v.type],alertes:al.length?["Heel fijne letters bij: "+al.join(', ')+". Maak het breder."]:[],vue:p&&deb(v)?svg([b[0],b[1]-24,b[2],b[3]],draw(p)+`<g transform="translate(-20 24)">${draw(parts[1])}</g><g transform="translate(20 24)">${draw(parts[1])}</g>`):''}}});
+}
+</script></body></html>

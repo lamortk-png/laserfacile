@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Prénom découpé - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=f4c5abf4"><meta name="description" content="Un prénom en grandes lettres, sur socle ou à fixer à une porte.">
+<link rel="canonical" href="https://laserfacile.com/fr/prenom-decoupe.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/prenom-decoupe.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/cut-out-name.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/ausgeschnittener-name.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/uitgesneden-naam.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/cut-out-name.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Prénom découpé - Laser Facile"><meta property="og:description" content="Un prénom en grandes lettres, sur socle ou à fixer à une porte."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/prenom-decoupe.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/prenom-decoupe.html"],["en","English","../en/cut-out-name.html"],["de","Deutsch","../de/ausgeschnittener-name.html"],["nl","Nederlands","../nl/uitgesneden-naam.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"infos.html\">À propos et confidentialité<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=f4c5abf4"></script><script src="../commun/clipper.js?v=f4c5abf4"></script><script src="../commun/dessins.js?v=f4c5abf4"></script><script src="../commun/polices.js?v=f4c5abf4"></script><script src="lasers.js?v=f4c5abf4"></script><script src="matieres.js?v=f4c5abf4"></script><script src="atelier.js?v=f4c5abf4"></script>
+<script>
+{
+const{rr,circ,rect,rect:rc,text,diff,union,offset,bb,move,draw,svg,area}=A;
+A.outil({id:'prenom-decoupe',coupe:true,titre:'Prénom découpé',intro:'Un prénom en grandes lettres, sur socle ou à fixer à une porte.',
+champs:[{id:'nom',l:'Prénom',t:'text',v:'Romain',full:true},{id:'style',l:'Construction',t:'sel',v:'deux',o:[['deux','Deux couches : lettres en relief'],['une','Une couche : prénom gravé']]},{id:'pose',l:'Pose',t:'sel',v:'socle',o:[['socle','Sur un socle'],['porte','À visser, deux trous'],['simple','Sans fixation']]},{id:'pol',l:'Écriture',t:'sel',v:'plume',o:A.POL},{id:'h',l:'Hauteur des lettres (mm)',t:'num',min:20,max:300,v:60},{id:'d',l:'Débord du fond (mm)',t:'num',min:3,max:15,v:5}],
+aide:['Le trait fin gravé sur le fond montre où coller les lettres et les points des i.','Peignez le fond et les lettres de deux couleurs avant de coller.'],
+faire(v,m){let g=text(v.nom,v.pol,0,0,1e6,v.h);if(!g.length)return{parts:[],alertes:['Écrivez un prénom.']};const b=bb(g),w=b[2]-b[0],t=m.t,f=m.slot;
+ let fond=offset(g,v.d).filter(r=>area(r)>0);const yb=b[1]-v.d;
+ const bande=v.pose==='socle'||fond.length>1;if(bande)fond=union(fond,[rr(0,b[1]+v.h*.06,w*.9,v.h*.12+v.d*2,2)]).filter(r=>area(r)>0);
+ // les morceaux isolés (accents) rejoignent le reste
+ for(let i=0;i<8&&fond.length>1;i++){const q=fond.map(r=>bb([r])).map((c,j)=>[c,j]).sort((A,B)=>area(fond[A[1]])-area(fond[B[1]]))[0][0],x=(q[0]+q[2])/2;fond=union(fond,[rc(x,(q[1]+b[1])/2,Math.max(4,v.d),q[1]-b[1]+v.d)]).filter(r=>area(r)>0)}
+ let cut=fond;const parts=[],bas=bb(fond)[1],tl=Math.min(24,w*.2),tx=w*.28;if(v.pose==='socle')cut=union(cut,[-1,1].map(s=>rect(s*tx,bas-t/2+1,tl,t+2)));
+ if(v.pose==='porte'){const c=bb(fond),r=2.2;cut=union(cut,[circ(c[0]-3,0,6.5)],[circ(c[2]+3,0,6.5)],[rc(c[0]+3,0,12,9)],[rc(c[2]-3,0,12,9)]);cut=diff(cut.filter(r=>area(r)>0),[circ(c[0]-3.5,0,r),circ(c[2]+3.5,0,r)])}
+ const F={n:'Fond',cut,...(v.style==='une'?{eng:g}:{line:g.map(r=>[...r,r[0]])})};parts.push(F);
+ if(v.style==='deux')for(const r of g.filter(r=>area(r)>0)){const tr=g.filter(q=>area(q)<0&&A.inter([r],[[...q].reverse()]).length);parts.push({n:'Lettre',cut:[r,...tr]})}
+ let S=null;if(v.pose==='socle'){S={n:'Socle',cut:diff([rr(0,0,Math.max(w*.92,60),Math.max(40,v.h*.6),8)],[-1,1].map(s=>rect(s*tx,0,tl+.2,f)))};parts.push(S)}
+ const c=bb(cut),sb=S?bb(S.cut):[0,0,0,0];
+ return{parts,nom:'prenom-'+A.fichier(v.nom),alertes:A.haut(g)&&w>A.util()[0]?['Le prénom dépasse la plaque : baissez la hauteur.']:[],vue:svg([Math.min(c[0],sb[0]),c[1]-(S?16:0),Math.max(c[2],sb[2]),c[3]],(S?`<g transform="translate(0 ${-bas+6}) scale(1 .32)">${draw(S)}</g>`:'')+draw({...F,line:[]})+(v.style==='deux'?`<path fill="#0003" transform="translate(1.2 1.4)" fill-rule="evenodd" d="${A.pth(g)}"/>`+draw({cut:g},'#f3ddb4'):''))}}});
+}
+</script></body></html>

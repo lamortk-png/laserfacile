@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>House sign - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=f4c5abf4"><meta name="description" content="Number, name, picture and screw holes. Also good for a door, a garage or a letterbox.">
+<link rel="canonical" href="https://laserfacile.com/en/house-sign.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/plaque-de-maison.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/house-sign.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/hausschild.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/naambord.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/house-sign.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="House sign - Laser Facile"><meta property="og:description" content="Number, name, picture and screw holes. Also good for a door, a garage or a letterbox."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/house-sign.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/plaque-de-maison.html"],["en","English","../en/house-sign.html"],["de","Deutsch","../de/hausschild.html"],["nl","Nederlands","../nl/naambord.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=f4c5abf4"></script><script src="../commun/clipper.js?v=f4c5abf4"></script><script src="../commun/dessins.js?v=f4c5abf4"></script><script src="../commun/polices.js?v=f4c5abf4"></script><script src="lasers.js?v=f4c5abf4"></script><script src="matieres.js?v=f4c5abf4"></script><script src="atelier.js?v=f4c5abf4"></script>
+<script>
+{
+const{circ,rect,text,dessin,diff,offset,bb,forme}=A;
+A.outil({id:'plaque-maison',titre:"House sign",intro:"Number, name, picture and screw holes. Also good for a door, a garage or a letterbox.",
+champs:[{id:'num',l:"Number or large text",t:'text',v:'27'},{id:'nom',l:"Name or street",t:'text',v:"The Example Family"},{id:'sous',l:"Third line",t:'text',v:''},{id:'forme',l:"Shape",t:'sel',v:'cartouche',o:A.FORMES},{id:'des',l:"Picture",t:'sel',v:'moto',o:A.DESSINS},{id:'place',l:"Picture position",t:'sel',v:'g',o:[['g',"Left"],['d',"Right"],['2',"Both sides"],['h',"Above"]]},{id:'pol',l:"Lettering",t:'sel',v:'ronde',o:A.POL},{id:'l',l:"Width (mm)",t:'num',min:60,max:900,v:220},{id:'h',l:"Height (mm)",t:'num',min:40,max:900,v:140},{id:'vis',l:"Screw holes",t:'sel',v:'2',o:[['0',"None"],['h',"One, at the top"],['2',"Two, on the sides"],['4',"Four"]]},{id:'dv',l:"Hole diameter (mm)",t:'num',min:2,max:10,v:4,si:v=>v.vis!=='0'},{id:'bord',l:"Border",t:'sel',v:'2',o:[['0',"None"],['1',"Single line"],['2',"Double line"],['3',"Wide band"]]},{id:'relief',l:"Second backing layer",t:'check',v:false,note:''}],
+aide:["Outdoors, MDF swells: use marine plywood and several coats of exterior varnish.","The second layer sticks out 8 mm: painted another colour, it makes a frame.","Do not overtighten the screws: thin wood splits near the edges."],
+faire(v){const W=v.l,H=v.h,f=forme(v.forme,W,H),z=A.ZONE[v.forme],r=v.dv/2,mg=r+4;
+ // trous posés à l'intérieur de la forme, à distance du bord
+ const dedans=offset(f,-mg),bord=(a)=>{const c=Math.cos(a),s=Math.sin(a);let b=0;for(let t=0;t<=1;t+=.01){const x=c*t*W*.75,y=s*t*H*.75;if(A.inter(dedans,[circ(x,y,.3,8)]).length)b=t}return[c*b*W*.75,s*b*H*.75]};
+ const an={0:[],h:[Math.PI/2],2:[0,Math.PI],4:[.25,.75,1.25,1.75].map(q=>q*Math.PI)}[v.vis],trous=an.map(bord);
+ const w=W*z[0]*(v.vis==='2'?.9:1),h=H*z[1]*.95,cy=H*z[2],ic=v.des!=='aucun',L=[v.nom,v.sous].filter(s=>s.trim());let e=[],hh=h*(L.length===2?.54:L.length?.7:1),y=cy+h/2-hh/2;
+ const num=v.num.trim();if(ic&&num){if(v.place==='h'){e.push(...dessin(v.des,0,y+hh*.24,hh*.48,w*.8),...text(num,v.pol,0,y-hh*.28,w,hh*.42))}else{const n=v.place==='2'?2:1,iw=w*(n===2?.27:.44),mw=w-n*iw-w*.05*n,cx=n===2?0:v.place==='g'?w/2-mw/2:-w/2+mw/2;if(v.place!=='d')e.push(...dessin(v.des,-w/2+iw/2,y,hh,iw));if(v.place!=='g')e.push(...dessin(v.des,w/2-iw/2,y,hh,iw));e.push(...text(num,v.pol,cx,y,mw,hh*.85))}}
+ else if(ic)e.push(...dessin(v.des,0,y,hh,w));else e.push(...text(num,v.pol,0,y,w,hh*.95));
+ if(L.length)e.push(...text(L[0],v.pol,0,cy-h/2+(L.length===2?h*.3:h*.1),w,h*.2));if(L[1])e.push(...text(L[1],v.pol,0,cy-h/2+h*.07,w*.85,h*.13));
+ if(v.bord==='1')e.push(...A.filet(f,3,1));if(v.bord==='2')e.push(...A.filet(f,3,1.2),...A.filet(f,5.2,.5));if(v.bord==='3')e.push(...A.filet(f,2.5,Math.min(W,H)*.035));
+ if(trous.length)e=diff(A.eo(e),trous.map(([a,b])=>circ(a,b,r+2)));const tr=trous.map(([a,b])=>circ(a,b,r)),parts=[{n:"Sheet",cut:diff(f,tr),eng:e}];let vue;
+ if(v.relief){const g=offset(f,8);parts.push({n:"Base",cut:diff(g,tr)});vue=A.svg(bb(g),A.draw(parts[1],'#a8773f')+A.draw(parts[0]))}
+ return{parts,vue,nom:'plaque-'+A.fichier(num+' '+v.nom)}}});
+}
+</script></body></html>

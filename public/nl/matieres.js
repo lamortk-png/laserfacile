@@ -1,0 +1,57 @@
+// Matières par type de laser. d : diode bleue, c : CO2, u : UV, f : fibre.
+// g : gravure par puissance [watts, puissance %, vitesse mm/s] ; c : découpe [watts, %, mm/s, passages] à l'épaisseur t ; sans c, la matière se grave seulement.
+// iv : intervalle entre les lignes (mm) ; fq : fréquence (kHz) ; co : couleurs de l'aperçu [matière, gravure]
+(()=>{const cuir="Echt plantaardig gelooid leer. Nooit kunstleer: dat bevat vaak PVC.",B=['#dcb27a','#56300f'],MET=['#c3c8cc','#3a4147'],ARD=['#444c53','#dde2e5'],VER=['#cfe6ea','#ffffff'];
+window.MATIERES={
+d:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
+{n:'Bois massif',t:3,bois:1,g:[[10,55,100],[20,36,100],[40,25,130]],c:[[10,100,3,3],[20,100,4,2],[40,100,7,1]]},
+{n:'Bambou',t:3,bois:1,g:[[10,45,100],[20,29,100],[40,20,130]],c:[[10,100,3,3],[20,100,4,2],[40,100,8,1]]},
+{n:'Acrylique opaque',t:3,g:[[10,30,150],[20,20,150],[40,14,195]],c:[[10,100,3,3],[20,100,4,2],[40,100,5,2]],co:['#39424d','#e6ebef'],note:"Alleen donker en ondoorzichtig: diodelicht gaat door helder acryl zonder het te bewerken."},
+{n:'Cuir végétal',t:2,g:[[10,30,100],[20,20,100],[40,14,130]],c:[[10,100,5,2],[20,85,8,1],[40,80,15,1]],co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Liège',t:3,g:[[10,30,150],[20,20,150],[40,14,195]],c:[[10,80,10,1],[20,70,15,1],[40,60,30,1]],co:['#c99c67','#4d2f16']},
+{n:'Feutre de laine',t:3,g:[[10,15,200],[20,10,200],[40,7,260]],c:[[10,80,10,1],[20,60,15,1],[40,50,30,1]],co:['#8d99a6','#2b3138'],note:"Wol, of polyester als de fabrikant het toelaat. Let op: vilt vat snel vuur."},
+{n:'Carton ondulé',t:3,g:[[10,20,200],[20,13,200],[40,9,260]],c:[[10,100,10,1],[20,80,15,1],[40,60,30,1]],co:['#c8a273','#5a3a1c'],note:"Vat makkelijk vuur: verlies de machine niet uit het oog."},
+{n:'Papier épais',t:.3,g:[[10,10,200],[20,7,200],[40,5,260]],c:[[10,40,30,1],[20,30,40,1],[40,20,80,1]],co:['#f4efe4','#6b4a2a'],note:"Vat makkelijk vuur: verlies de machine niet uit het oog."},
+{n:'Ardoise',t:5,g:[[10,60,80],[20,39,80],[40,27,105]],co:ARD},
+{n:'Verre',t:3,g:[[10,100,30],[20,65,30],[40,45,40]],co:VER,note:"Bedek het glas eerst met afwasbare matzwarte verf: anders gaat het diodelicht erdoor."},
+{n:'Aluminium anodisé',t:1,g:[[10,80,60],[20,52,60],[40,36,80]],co:['#343a40','#e3e7ea']},
+{n:'Inox',t:1,g:[[10,100,15],[20,65,15],[40,45,19.5]],co:MET,note:"Oppervlaktemarkering. Vermijd spiegelgepolijste vlakken: die kaatsen de straal terug."}],
+c:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
+{n:'Bois massif',t:3,bois:1,g:[[55,25,300],[80,18,300]],c:[[55,70,14,1],[80,70,19.5,1]]},
+{n:'Bambou',t:3,bois:1,g:[[55,35,160],[80,25,160]],c:[[55,70,15,1],[80,70,20,1]]},
+{n:'Acrylique',t:3,g:[[55,15,300],[80,11,300]],c:[[55,60,13,1],[80,60,20,1]],co:['#bfe0ee','#ffffff'],note:"Alle kleuren, ook helder. Gegoten acryl geeft een mooiere witte gravure dan geëxtrudeerd."},
+{n:'Cuir végétal',t:2,g:[[55,15,300],[80,11,300]],c:[[55,45,40,1],[80,45,55,1]],co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Liège',t:3,g:[[55,12,300],[80,8,300]],c:[[55,30,60,1],[80,30,85,1]],co:['#c99c67','#4d2f16']},
+{n:'Feutre de laine',t:3,g:[[55,8,300],[80,6,300]],c:[[55,25,80,1],[80,25,110,1]],co:['#8d99a6','#2b3138'],note:"Wol, of polyester als de fabrikant het toelaat. Let op: vilt vat snel vuur."},
+{n:'Carton ondulé',t:3,g:[[55,10,300],[80,7,300]],c:[[55,20,120,1],[80,20,170,1]],co:['#c8a273','#5a3a1c'],note:"Vat makkelijk vuur: verlies de machine niet uit het oog."},
+{n:'Papier épais',t:.3,g:[[55,6,300],[80,5,300]],c:[[55,10,150,1],[80,10,210,1]],co:['#f4efe4','#6b4a2a'],note:"Vat makkelijk vuur: verlies de machine niet uit het oog."},
+{n:'Caoutchouc à tampon',t:2.3,g:[[55,60,200],[80,42,200]],co:['#b8594a','#4a1712'],note:"Alleen rubber dat voor laser verkocht wordt. Spiegel het ontwerp in LightBurn voor een stempel."},
+{n:'Verre',t:3,g:[[55,20,300],[80,14,300]],co:VER,note:"Oppervlaktegravure. Een vochtig papier erop beperkt schilfers."},
+{n:'Ardoise',t:5,g:[[55,30,300],[80,21,300]],co:ARD},
+{n:'Aluminium anodisé',t:1,g:[[55,80,150],[80,56,150]],co:['#343a40','#e3e7ea']},
+{n:'Inox',t:1,g:[[55,100,20],[80,70,20]],co:MET,note:"Alleen met een markeermiddel: CO2 markeert geen blank staal, en glanzend metaal kaatst de straal terug."}],
+u:[{n:'Verre',t:3,g:[[5,80,500],[10,45,500]],iv:.02,fq:40,co:VER},
+{n:'Acrylique',t:3,g:[[5,50,800],[10,28,800]],iv:.025,fq:40,co:['#bfe0ee','#ffffff'],note:"Helder of gekleurd."},
+{n:'Plastique PP, PE ou PET',t:2,g:[[5,50,1000],[10,28,1000]],iv:.03,fq:40,co:['#e9ecef','#3a4147'],note:"Controleer het materiaal eerst: nooit PVC of vinyl."},
+{n:'Cuir végétal',t:2,g:[[5,40,1000],[10,22,1000]],iv:.033,fq:30,co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Contreplaqué',t:3,bois:1,g:[[5,60,600],[10,33,600]],iv:.033,fq:30},
+{n:'Bois massif',t:3,bois:1,g:[[5,60,600],[10,33,600]],iv:.033,fq:30},
+{n:'Papier épais',t:.3,g:[[5,30,1500],[10,17,1500]],iv:.033,fq:40,co:['#f4efe4','#6b4a2a']},
+{n:'Ardoise',t:5,g:[[5,40,800],[10,22,800]],iv:.033,fq:40,co:ARD},
+{n:'Marbre et granit',t:10,g:[[5,60,600],[10,33,600]],iv:.025,fq:40,co:['#5a5f66','#e8ebee']},
+{n:'Céramique émaillée',t:5,g:[[5,70,500],[10,39,500]],iv:.025,fq:40,co:['#f3f4f2','#3a4147']},
+{n:'Aluminium anodisé',t:1,g:[[5,40,1500],[10,22,1500]],iv:.025,fq:40,co:['#343a40','#e3e7ea']},
+{n:'Métal peint',t:1,g:[[5,60,1000],[10,33,1000]],iv:.033,fq:40,co:['#274b6d','#e3e7ea'],note:"Gelakte flessen en bekers: zonder rotatie-as is alleen het kleine stuk in focus scherp."},
+{n:'Inox',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:MET},
+{n:'Laiton et cuivre',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:['#d8b25a','#4d3a12']}],
+f:[{n:'Inox',t:1,g:[[20,80,500],[60,40,450]],iv:.04,fq:30,co:MET},
+{n:'Aluminium anodisé',t:1,g:[[20,45,2000],[60,15,1500]],iv:.04,fq:40,co:['#343a40','#e3e7ea']},
+{n:'Aluminium brut',t:1,g:[[20,75,500],[60,35,600]],iv:.04,fq:35,co:['#d2d6d9','#50575d']},
+{n:'Laiton et cuivre',t:1,g:[[20,80,500],[60,45,300]],iv:.04,fq:30,co:['#d8b25a','#4d3a12'],note:"Sterk weerkaatsende metalen: hou de kap dicht of draag de juiste bril."},
+{n:'Titane',t:1,g:[[20,60,600],[60,25,600]],iv:.04,fq:40,co:['#9ea6ad','#39424d']},
+{n:'Or et argent',t:1,g:[[20,85,450],[60,35,450]],iv:.025,fq:30,co:['#e4c878','#5a4414'],note:"Lichte markering. Probeer eerst op een waardeloos stukje."},
+{n:'Métal peint',t:1,g:[[20,60,1500],[60,25,1500]],iv:.04,fq:40,co:['#274b6d','#e3e7ea']}]};
+window.TYPES={d:{n:'diode',l:'Diode',lu:'455 nm'},c:{n:'CO2',l:'CO2',lu:'10 600 nm'},u:{n:'UV',l:'UV',lu:'355 nm',ga:1},f:{n:"fiber",l:"Fiber",lu:'1064 nm',ga:1}};
+window.DANGER=/pvc|vinyl|simili|sk[aä][iï]|polycarbonate|lexan|\babs\b|t[ée]flon|ptfe|n[ée]opr[èe]ne|poly.?ur[ée]thane|\bpu\b|carbone|fibre de verre|[ée]poxy|r[ée]sine|nylon|polystyr/i})();
+
+window.NOMS={"Contreplaqué":"Multiplex","Bois massif":"Massief hout","Bambou":"Bamboe","Acrylique opaque":"Ondoorzichtig acryl","Cuir végétal":"Plantaardig gelooid leer","Liège":"Kurk","Feutre de laine":"Wolvilt","Carton ondulé":"Golfkarton","Papier épais":"Dik papier","Ardoise":"Leisteen","Verre":"Glas","Aluminium anodisé":"Geanodiseerd aluminium","Inox":"Roestvrij staal","Acrylique":"Acryl","Caoutchouc à tampon":"Stempelrubber","Plastique PP, PE ou PET":"Kunststof PP, PE of PET","Marbre et granit":"Marmer en graniet","Céramique émaillée":"Geglazuurde keramiek","Métal peint":"Gelakt metaal","Laiton et cuivre":"Messing en koper","Aluminium brut":"Blank aluminium","Titane":"Titanium","Or et argent":"Goud en zilver"};window.DES={"Père Noël":"Kerstman","Lutin clin d'œil":"Knipogende elf","Lutin souriant":"Lachende elf","Mère Noël":"Kerstvrouw","Lutine":"Elfenmeisje","Renne":"Rendier","Bonhomme de neige":"Sneeuwman","Ours polaire":"IJsbeer","Pingouin":"Pinguïn","Pain d'épices":"Peperkoekmannetje","Sapin":"Kerstboom","Chat":"Kat","Chien":"Hond","Moto":"Motorfiets","Casque de moto":"Motorhelm","Clé d'atelier":"Moersleutel","Voiture":"Auto","Avion":"Vliegtuig","Montagne":"Bergen","Patte":"Pootje","Fleur":"Bloem","Papillon":"Vlinder","Laurier":"Lauwerkrans","Musique":"Muziek","Ballon de foot":"Voetbal","Tasse":"Kop"};window.FICH=[["marque-places","naamkaartjes"],["ronds-de-serviette","servetringen"],["marque-verres","glaskaartjes"],["etiquettes","labels"],["porte-cles","sleutelhangers"],["prenom-","naam-"],["plaque-","bord-"],["photo","foto"],["puzzle-","puzzel-"],["boite-","doos-"],["grille-gravure","raster-graveren"],["grille-traits","raster-lijnen"],["grille-decoupe","raster-snijden"],["souvenir-","aandenken-"],["trace-","route-"],["boules-noel","kerstballen"],["reglages-atelier-laser","laser-facile-instellingen"]];

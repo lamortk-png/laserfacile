@@ -1,0 +1,503 @@
+Mon laser|My laser|Mein Laser|Mijn laser
+Toute la surface,|Full bed,|Ganze Fläche,|Volledig werkvlak,
+Sur mesure|Custom|Eigenes Maß|Op maat
+Chute|Offcut|Reststück|Reststuk
+A4,|A4,|A4,|A4,
+Matière|Material|Material|Materiaal
+Épaisseur|Thickness|Dicke|Dikte
+Épaisseur mesurée (mm)|Measured thickness (mm)|Gemessene Dicke (mm)|Gemeten dikte (mm)
+Taille de la plaque|Sheet size|Plattengröße|Plaatformaat
+Largeur de la plaque (mm)|Sheet width (mm)|Plattenbreite (mm)|Plaatbreedte (mm)
+Hauteur de la plaque (mm)|Sheet height (mm)|Plattenhöhe (mm)|Plaathoogte (mm)
+Se grave, mais ne se découpe pas avec ce laser.|Can be engraved, but not cut, with this laser.|Lässt sich mit diesem Laser gravieren, aber nicht schneiden.|Kan met deze laser gegraveerd worden, maar niet gesneden.
+Autre mesure|Other size|Anderes Maß|Andere maat
+Rectangle arrondi|Rounded rectangle|Abgerundetes Rechteck|Afgeronde rechthoek
+Rond ou ovale|Round or oval|Rund oder oval|Rond of ovaal
+Cœur|Heart|Herz|Hart
+Étoile|Star|Stern|Ster
+Hexagone|Hexagon|Sechseck|Zeshoek
+Nuage|Cloud|Wolke|Wolk
+Arche|Arch|Bogen|Boog
+Cartouche|Plaque with notched corners|Schild mit Kerben|Bord met ingesneden hoeken
+Os|Bone|Knochen|Bot
+Maison|House|Haus|Huis
+Écusson|Shield|Wappen|Schild
+Roue dentée|Gear|Zahnrad|Tandwiel
+Goutte|Drop|Tropfen|Druppel
+Aucun|None|Keine|Geen
+Aucune|None|Keiner|Geen
+Flocon|Snowflake|Schneeflocke|Sneeuwvlok
+Ronde|Rounded|Rund|Rond
+Noël|Christmas|Weihnachten|Kerst
+Plume|Handwritten|Federschrift|Vulpen
+Élégante|Elegant|Elegant|Sierlijk
+Écrite à la main|Casual script|Handschrift|Handgeschreven
+Classique|Classic|Klassisch|Klassiek
+Affiche, majuscules|Poster, capitals|Plakat, Großbuchstaben|Affiche, hoofdletters
+Gothique|Gothic|Gotisch|Gotisch
+Gravure|Engrave|Gravur|Graveren
+- A TESTER|- TO TEST|- TESTEN|- TE TESTEN
+Traits|Lines|Linien|Lijnen
+Photo|Photo|Foto|Foto
+Découpe|Cut|Schnitt|Snijden
+Contour - repère, ne pas lancer|Outline - guide only, do not run|Umriss - nur Hilfslinie, nicht starten|Omtrek - hulplijn, niet starten
+Aperçu|Preview|Vorschau|Voorbeeld
+Changer de laser|Change laser|Laser wechseln|Andere laser kiezen
+, plaque|, sheet|, Platte|, plaat
+Plaque|Sheet|Platte|Plaat
+Créer le fichier LightBurn|Create the LightBurn file|LightBurn-Datei erstellen|LightBurn-bestand maken
+Fichier SVG|SVG file|SVG-Datei|SVG-bestand
+À savoir|Good to know|Gut zu wissen|Goed om te weten
+Dans LightBurn : Fichier &gt; Ouvrir, puis Cadrer.|In LightBurn: File &gt; Open, then Frame.|In LightBurn: Datei &gt; Öffnen, dann Rahmen.|In LightBurn: Bestand &gt; Openen, daarna Kader.
+Tant qu'un calque porte « A TESTER », essayez-le sur une chute.|While a layer says “TO TEST”, try it on an offcut first.|Solange eine Ebene „TESTEN“ heißt, probieren Sie sie auf einem Reststück.|Zolang een laag “TE TESTEN” heet, probeer ze eerst op een reststuk.
+Lunettes prévues pour|Wear goggles rated for|Schutzbrille für|Draag een bril voor
+, aération, et restez à côté du laser.|, ventilate, and stay next to the laser.| tragen, lüften und beim Laser bleiben.|, verlucht goed en blijf bij de laser.
+Nombre d'exemplaires|Number of copies|Anzahl Exemplare|Aantal exemplaren
+La matière|The material|Das Material|Het materiaal
+Ces valeurs ne donnent pas une pièce réalisable.|These values do not give a part that can be made.|Mit diesen Werten lässt sich kein Teil herstellen.|Met deze waarden kan het stuk niet gemaakt worden.
+Limité à 600 pièces.|Limited to 600 parts.|Auf 600 Teile begrenzt.|Beperkt tot 600 stukken.
+Disposition sur la plaque|Layout on the sheet|Anordnung auf der Platte|Indeling op de plaat
+Pièces|Parts|Teile|Stukken
+pièces|parts|Teile|stukken
+pièce|part|Teil|stuk
+sur|on|auf|op
+plaques|sheets|Platten|platen
+plaque|sheet|Platte|plaat
+Matière épaisse : le laser|Thick material: the|Dickes Material: Der Laser|Dik materiaal: de laser
+peut ne pas traverser. Testez la découpe sur une chute.|may not cut through. Test the cut on an offcut.|kommt eventuell nicht durch. Testen Sie den Schnitt auf einem Reststück.|snijdt er misschien niet door. Test het snijden op een reststuk.
+Trop grand pour cette plaque :|Too big for this sheet:|Zu groß für diese Platte:|Te groot voor deze plaat:
+ne se découpe pas avec ce laser, et cet outil en a besoin. Choisissez une autre matière ou un autre laser.|cannot be cut with this laser, and this tool needs cutting. Choose another material or laser.|lässt sich mit diesem Laser nicht schneiden, das ist hier aber nötig. Wählen Sie ein anderes Material oder einen anderen Laser.|kan met deze laser niet gesneden worden, en dat is hier nodig. Kies een ander materiaal of een andere laser.
+Seule la gravure sera faite : le contour sert de repère, sur une pièce déjà à la bonne taille.|Engraving only: the outline is a guide, for a part already cut to size.|Es wird nur graviert: Der Umriss dient als Hilfslinie auf einem fertig zugeschnittenen Teil.|Er wordt alleen gegraveerd: de omtrek is een hulplijn, op een stuk dat al op maat is.
+Ce laser n’accepte pas LightBurn : prenez le fichier SVG.|This laser does not work with LightBurn: use the SVG file.|Dieser Laser arbeitet nicht mit LightBurn: Nehmen Sie die SVG-Datei.|Deze laser werkt niet met LightBurn: neem het SVG-bestand.
+Fichier dans vos Téléchargements.|File saved to your Downloads.|Datei liegt in Ihren Downloads.|Bestand staat in je downloads.
+Elle reste sur votre ordinateur. À choisir de nouveau à chaque ouverture.|It stays on your computer. Choose it again each time you open the page.|Es bleibt auf Ihrem Computer. Bei jedem Öffnen neu auswählen.|Ze blijft op je computer. Kies ze opnieuw bij elk bezoek.
+Cette image ne peut pas être lue. Essayez un fichier JPG ou PNG.|This image cannot be read. Try a JPG or PNG file.|Dieses Bild kann nicht gelesen werden. Versuchen Sie JPG oder PNG.|Deze afbeelding kan niet gelezen worden. Probeer JPG of PNG.
+Zoom|Zoom|Zoom|Zoom
+Décalage horizontal|Move sideways|Seitlich verschieben|Zijwaarts verschuiven
+Décalage vertical|Move up or down|Senkrecht verschieben|Omhoog of omlaag
+Luminosité|Brightness|Helligkeit|Helderheid
+Contraste|Contrast|Kontrast|Contrast
+Moto|Motorbike|Motorrad|Motorfiets
+Casque|Helmet|Helm|Helm
+Arrière|Back|Rückseite|Achterkant
+Avant|Front|Vorderseite|Voorkant
+Gauche|Left|Links|Links
+Droite|Right|Rechts|Rechts
+Fond|Base|Boden|Bodem
+Dessus|Top|Oberseite|Bovenkant
+Bijoux|Jewellery|Schmuck|Juwelen
+Cartes|Cards|Karten|Kaarten
+Atelier|Workshop|Werkstatt|Atelier
+Thé|Tea|Tee|Thee
+Visserie|Screws|Schrauben|Schroeven
+Outils|Tools|Werkzeug|Gereedschap
+Joyeux Noël|Merry Christmas|Frohe Weihnachten|Vrolijk kerstfeest
+Boîtes sur mesure|Custom boxes|Boxen nach Maß|Dozen op maat
+Partez d'un modèle ou de vos mesures : les doigts d'assemblage se calculent selon l'épaisseur du bois.|Start from a model or your own sizes: the finger joints are worked out from the wood thickness.|Starten Sie mit einem Modell oder eigenen Maßen: Die Fingerzinken werden nach der Holzdicke berechnet.|Vertrek van een model of je eigen maten: de vingerverbindingen worden berekend op de houtdikte.
+Partir d'un modèle|Start from a model|Modell wählen|Kies een model
+Mes mesures|My own sizes|Eigene Maße|Mijn maten
+Boîte à bijoux|Jewellery box|Schmuckkasten|Juwelendoos
+Boîte à cartes|Card box|Kartenbox|Kaartendoos
+Boîte cadeau|Gift box|Geschenkbox|Geschenkdoos
+Boîte à thé|Tea box|Teebox|Theedoos
+Pot à crayons|Pencil pot|Stiftebecher|Pennenbak
+Plateau à poignées|Tray with handles|Tablett mit Griffen|Dienblad met handgrepen
+Casier à visserie|Screw organiser|Schraubenkasten|Schroevenbak
+Caisse à outils|Toolbox|Werkzeugkiste|Gereedschapskist
+Commode à trois tiroirs|Three-drawer chest|Kommode mit drei Schubladen|Ladekastje met drie laden
+Type|Type|Typ|Type
+Ouverte|Open|Offen|Open
+Couvercle posé|Lift-off lid|Aufgelegter Deckel|Losse deksel
+Couvercle emboîtant|Telescoping lid|Stülpdeckel|Overschuivende deksel
+À tiroirs|With drawers|Mit Schubladen|Met laden
+Fermée, six faces collées|Closed, six glued sides|Geschlossen, sechs Seiten verklebt|Gesloten, zes verlijmde zijden
+Les mesures|Sizes|Maße|Maten
+Mesures données|Sizes given are|Maße gelten|Maten gelden
+À l'extérieur|Outside|Außen|Buitenkant
+À l'intérieur|Inside|Innen|Binnenkant
+Largeur (mm)|Width (mm)|Breite (mm)|Breedte (mm)
+Profondeur (mm)|Depth (mm)|Tiefe (mm)|Diepte (mm)
+Hauteur (mm)|Height (mm)|Höhe (mm)|Hoogte (mm)
+Largeur des doigts (mm)|Finger width (mm)|Zinkenbreite (mm)|Vingerbreedte (mm)
+Hauteur du couvercle (mm)|Lid height (mm)|Deckelhöhe (mm)|Hoogte van de deksel (mm)
+Nombre de tiroirs|Number of drawers|Anzahl Schubladen|Aantal laden
+Jeu du couvercle ou des tiroirs (mm)|Lid or drawer clearance (mm)|Spiel für Deckel oder Schubladen (mm)|Speling van deksel of laden (mm)
+Cases en largeur|Compartments across|Fächer in der Breite|Vakken in de breedte
+Cases en profondeur|Compartments deep|Fächer in der Tiefe|Vakken in de diepte
+Le décor|Decoration|Verzierung|Versiering
+Texte gravé|Engraved text|Gravierter Text|Gegraveerde tekst
+Dessin|Picture|Motiv|Tekening
+Écriture|Lettering|Schrift|Lettertype
+Où graver|Where to engrave|Wo gravieren|Waar graveren
+Dessus, ou avant si ouverte|Top, or front if open|Oben, bei offener Box vorn|Bovenaan, of vooraan bij open doos
+Face avant|Front|Vorderseite|Voorkant
+Dessus et avant|Top and front|Oben und vorn|Bovenkant en voorkant
+Les quatre côtés|All four sides|Alle vier Seiten|De vier zijden
+Côtés ajourés|Cut-out sides|Durchbrochene Seiten|Opengewerkte zijden
+Non|No|Nein|Nee
+Cœurs|Hearts|Herzen|Harten
+Étoiles|Stars|Sterne|Sterren
+Ronds|Circles|Kreise|Rondjes
+Fentes|Slots|Schlitze|Gleuven
+Poignées découpées|Cut-out handles|Ausgeschnittene Griffe|Uitgesneden handgrepen
+Mesurez votre bois : une épaisseur juste fait un bon assemblage. Choisissez « Autre mesure » si besoin.|Measure your wood: the right thickness makes a good joint. Choose “Other size” if needed.|Messen Sie Ihr Holz nach: Nur die richtige Dicke ergibt gute Verbindungen. Wählen Sie bei Bedarf „Anderes Maß“.|Meet je hout na: de juiste dikte geeft een goede verbinding. Kies zo nodig “Andere maat”.
+Montez à sec, puis collez avec du ruban de masquage pour tenir les angles.|Fit it dry first, then glue, holding the corners with masking tape.|Erst trocken zusammenstecken, dann kleben und die Ecken mit Malerkrepp halten.|Pas eerst droog, lijm dan en hou de hoeken vast met schilderstape.
+Doigts trop lâches après découpe : le laser enlève un peu de bois. La colle comble ce jeu.|Joints a little loose after cutting? The laser removes some wood. Glue fills the gap.|Zinken etwas locker? Der Laser nimmt etwas Holz weg. Der Leim füllt das Spiel.|Zitten de vingers wat los? De laser neemt wat hout weg. De lijm vult dat op.
+Chaque tiroir a un trou pour le doigt.|Each drawer has a finger hole.|Jede Schublade hat ein Griffloch.|Elke lade heeft een vingergat.
+Matière trop fine pour des doigts d'assemblage : prenez au moins 1,5 mm.|Material too thin for finger joints: use at least 1.5 mm.|Material zu dünn für Fingerzinken: mindestens 1,5 mm nehmen.|Materiaal te dun voor vingerverbindingen: neem minstens 1,5 mm.
+Boîte trop petite pour cette épaisseur de bois.|Box too small for this wood thickness.|Box zu klein für diese Holzdicke.|Doos te klein voor deze houtdikte.
+Tiroirs trop bas : augmentez la hauteur ou réduisez leur nombre.|Drawers too shallow: increase the height or use fewer drawers.|Schubladen zu niedrig: Höhe vergrößern oder weniger Schubladen wählen.|Laden te laag: maak de kast hoger of neem minder laden.
+Cloison|Divider|Trennwand|Tussenschot
+Tablette|Shelf|Einlegeboden|Legplank
+Coffre|Case|Korpus|Kast
+Tiroir|Drawer|Schublade|Lade
+Couvercle|Lid|Deckel|Deksel
+Dessous du couvercle|Lid underside|Deckelunterseite|Onderkant deksel
+Personnages|Characters|Figuren|Figuren
+Père Noël|Santa|Weihnachtsmann|Kerstman
+Mère Noël|Mrs Claus|Weihnachtsfrau|Kerstvrouw
+Lutin clin d'œil|Winking elf|Zwinkernder Wichtel|Knipogende elf
+Lutin souriant|Smiling elf|Lächelnder Wichtel|Lachende elf
+Lutine|Girl elf|Wichtelmädchen|Elfenmeisje
+Bonhomme de neige|Snowman|Schneemann|Sneeuwman
+Pain d'épices|Gingerbread man|Lebkuchenmann|Peperkoekmannetje
+Animaux|Animals|Tiere|Dieren
+Renne|Reindeer|Rentier|Rendier
+Ours polaire|Polar bear|Eisbär|IJsbeer
+Pingouin|Penguin|Pinguin|Pinguïn
+Chat|Cat|Katze|Kat
+Chien|Dog|Hund|Hond
+Décors|Decorations|Motive|Versieringen
+Sapin|Christmas tree|Tannenbaum|Kerstboom
+Casque de moto|Motorbike helmet|Motorradhelm|Motorhelm
+Clé d'atelier|Spanner|Schraubenschlüssel|Moersleutel
+Voiture|Car|Auto|Auto
+Avion|Plane|Flugzeug|Vliegtuig
+Montagne|Mountain|Berge|Bergen
+Patte|Paw|Pfote|Pootje
+Fleur|Flower|Blume|Bloem
+Papillon|Butterfly|Schmetterling|Vlinder
+Laurier|Laurel|Lorbeer|Lauwerkrans
+Musique|Music|Musik|Muziek
+Ballon de foot|Football|Fußball|Voetbal
+Tasse|Cup|Tasse|Kop
+Étoiles ajourées|Cut-out stars|Ausgeschnittene Sterne|Uitgesneden sterren
+Couronne|Wreath|Kranz|Krans
+Léa|Lily|Lea|Lotte
+Hugo|Oliver|Hugo|Hugo
+Mamie|Grandma|Oma|Oma
+boules|baubles|Kugeln|kerstballen
+boule|bauble|Kugel|kerstbal
+Votre plaque|Your sheet|Ihre Platte|Je plaat
+Cette plaque est trop petite pour ce diamètre.|This sheet is too small for this diameter.|Diese Platte ist zu klein für diesen Durchmesser.|Deze plaat is te klein voor deze diameter.
+Lettres très fines pour :|Very thin letters for:|Sehr feine Buchstaben bei:|Heel fijne letters bij:
+. Choisissez un plus grand diamètre ou le modèle Étoiles.|. Choose a larger diameter or the Stars model.|. Wählen Sie einen größeren Durchmesser oder das Modell Sterne.|. Kies een grotere diameter of het model met sterren.
+Seule la gravure sera faite : le contour sert de repère, sur une boule déjà découpée.|Engraving only: the outline is a guide, for a bauble already cut out.|Es wird nur graviert: Der Umriss dient als Hilfslinie auf einer fertig geschnittenen Kugel.|Er wordt alleen gegraveerd: de omtrek is een hulplijn, op een kerstbal die al uitgesneden is.
+Modèle pour|Model for|Modell für|Model voor
+Choisir un modèle|Choose a model|Modell wählen|Kies een model
+Prénom|First name|Vorname|Voornaam
+Modèle|Model|Modell|Model
+Retirer|Remove|Entfernen:|Verwijder
+cette ligne|this line|diese Zeile|deze regel
+Prénoms :|Names:|Namen:|Namen:
+Boules à prénoms|Name baubles|Kugeln mit Namen|Kerstballen met naam
+Gravée|Engraved|Graviert|Gegraveerd
+Peinte|Painted|Bemalt|Beschilderd
+Même modèle pour tous|Same model for all|Gleiches Modell für alle|Zelfde model voor iedereen
+Ajouter un prénom|Add a name|Namen hinzufügen|Naam toevoegen
+Prénoms d'exemple à remplacer. Entrée ajoute une ligne ; vous pouvez aussi coller toute une liste.|Sample names to replace. Enter adds a line; you can also paste a whole list.|Beispielnamen zum Ersetzen. Enter fügt eine Zeile hinzu; Sie können auch eine ganze Liste einfügen.|Voorbeeldnamen om te vervangen. Enter voegt een regel toe; je kunt ook een hele lijst plakken.
+Année ou petit texte|Year or short text|Jahr oder kurzer Text|Jaar of korte tekst
+Diamètre (mm)|Diameter (mm)|Durchmesser (mm)|Diameter (mm)
+Réglages du laser|Laser settings|Lasereinstellungen|Laserinstellingen
+Valeurs de la matière choisie, partagées avec les autres outils. Trouvez les vôtres avec la grille de test.|Values for the chosen material, shared with the other tools. Find yours with the test grid.|Werte des gewählten Materials, gemeinsam mit den anderen Werkzeugen. Ihre eigenen finden Sie mit dem Testraster.|Waarden van het gekozen materiaal, gedeeld met de andere tools. Vind de jouwe met het testraster.
+Gravure, vitesse (mm/min)|Engraving speed (mm/min)|Gravur, Geschwindigkeit (mm/min)|Graveren, snelheid (mm/min)
+Gravure, puissance (%)|Engraving power (%)|Gravur, Leistung (%)|Graveren, vermogen (%)
+Découpe, vitesse (mm/min)|Cutting speed (mm/min)|Schnitt, Geschwindigkeit (mm/min)|Snijden, snelheid (mm/min)
+Découpe, puissance (%)|Cutting power (%)|Schnitt, Leistung (%)|Snijden, vermogen (%)
+Découpe, passages|Cutting passes|Schnitt, Durchgänge|Snijden, aantal keer
+Dans LightBurn|In LightBurn|In LightBurn|In LightBurn
+Passez par Fichier &gt; Ouvrir, pas Importer.|Use File &gt; Open, not Import.|Nehmen Sie Datei &gt; Öffnen, nicht Importieren.|Gebruik Bestand &gt; Openen, niet Importeren.
+Placez la plaque au coin d'origine du laser (en bas à gauche) et utilisez Cadrer.|Place the sheet at the laser's origin corner (bottom left) and use Frame.|Legen Sie die Platte an die Ursprungsecke des Lasers (unten links) und nutzen Sie Rahmen.|Leg de plaat in de nulhoek van de laser (linksonder) en gebruik Kader.
+Gravez une seule boule sur une chute avant toute la plaque.|Try one bauble on an offcut before the whole sheet.|Probieren Sie erst eine Kugel auf einem Reststück.|Probeer eerst één kerstbal op een reststuk.
+Lunettes, aération, et restez à côté du laser.|Goggles, ventilation, and stay next to the laser.|Schutzbrille, Lüftung, und beim Laser bleiben.|Bril, verluchting, en blijf bij de laser.
+Aperçu de la boule choisie|Preview of the chosen bauble|Vorschau der gewählten Kugel|Voorbeeld van de gekozen kerstbal
+Etiquettes|Labels|Beschriftung|Labels
+Grille de test|Test grid|Testraster|Testraster
+Gravez ou découpez cette grille sur une chute, puis cliquez sur le meilleur carré : tous les outils reprendront ces réglages.|Engrave or cut this grid on an offcut, then click the best square: every tool will use those settings.|Gravieren oder schneiden Sie dieses Raster auf einem Reststück und klicken Sie auf das beste Quadrat: Alle Werkzeuge übernehmen die Werte.|Graveer of snij dit raster op een reststuk en klik op het beste vakje: alle tools nemen die instellingen over.
+À tester|What to test|Was testen|Wat testen
+Traits fins gravés|Fine engraved lines|Feine gravierte Linien|Fijne gegraveerde lijnen
+Carrés par côté|Squares per side|Quadrate pro Seite|Vakjes per zijde
+Vitesse la plus lente (mm/min)|Slowest speed (mm/min)|Langsamste Geschwindigkeit (mm/min)|Traagste snelheid (mm/min)
+Vitesse la plus rapide (mm/min)|Fastest speed (mm/min)|Schnellste Geschwindigkeit (mm/min)|Snelste snelheid (mm/min)
+Puissance la plus faible (%)|Lowest power (%)|Niedrigste Leistung (%)|Laagste vermogen (%)
+Puissance la plus forte (%)|Highest power (%)|Höchste Leistung (%)|Hoogste vermogen (%)
+Passages|Passes|Durchgänge|Aantal keer
+Côté des carrés (mm)|Square size (mm)|Quadratgröße (mm)|Grootte van de vakjes (mm)
+Gravure : prenez le carré bien contrasté et net, sans bord brûlé.|Engraving: pick the square that is clear and crisp, with no burnt edge.|Gravur: Nehmen Sie das kontrastreiche, saubere Quadrat ohne verbrannten Rand.|Graveren: kies het vakje met goed contrast en scherpe, niet verbrande randen.
+Découpe : prenez la vitesse la plus rapide dont le carré tombe tout seul, puis gardez une petite marge.|Cutting: pick the fastest speed where the square drops out by itself, then keep a small margin.|Schnitt: Nehmen Sie die schnellste Geschwindigkeit, bei der das Quadrat von selbst herausfällt, mit etwas Reserve.|Snijden: kies de snelste snelheid waarbij het vakje vanzelf loskomt, met een kleine marge.
+Choisissez d'abord votre matière, plus haut.|Choose your material above first.|Wählen Sie zuerst oben Ihr Material.|Kies eerst hierboven je materiaal.
+Un fichier SVG ne garde ni vitesse ni puissance : faites plutôt la grille de test du logiciel de la machine, puis notez le résultat dans le menu principal.|An SVG file holds no speed or power: use the test grid in your machine's own software, then enter the result on the home page.|Eine SVG-Datei speichert weder Geschwindigkeit noch Leistung: Nutzen Sie das Testraster der Maschinensoftware und tragen Sie das Ergebnis auf der Startseite ein.|Een SVG-bestand bewaart geen snelheid of vermogen: gebruik het testraster van de software van je machine en vul het resultaat in op de startpagina.
+ne se découpe pas avec ce laser. Testez la gravure.|cannot be cut with this laser. Test engraving instead.|lässt sich mit diesem Laser nicht schneiden. Testen Sie die Gravur.|kan met deze laser niet gesneden worden. Test het graveren.
+Les valeurs hautes doivent dépasser les valeurs basses.|The high values must be above the low values.|Die hohen Werte müssen über den niedrigen liegen.|De hoge waarden moeten boven de lage liggen.
+Quel carré est le meilleur ?|Which square is best?|Welches Quadrat ist das beste?|Welk vakje is het beste?
+Garder ces réglages|Keep these settings|Diese Werte übernehmen|Deze instellingen bewaren
+Après l'essai sur|After testing on|Nach dem Test auf|Na de test op
+, cliquez sur le carré réussi. Vitesse à gauche, puissance en bas.|, click the best square. Speed on the left, power at the bottom.|klicken Sie auf das gelungene Quadrat. Links die Geschwindigkeit, unten die Leistung.|, klik op het geslaagde vakje. Links de snelheid, onderaan het vermogen.
+Choisi :|Chosen:|Gewählt:|Gekozen:
+à|at|bei|bij
+Enregistré pour|Saved for|Gespeichert für|Bewaard voor
+. Tous les outils utilisent maintenant ces valeurs.|. All tools now use these values.|. Alle Werkzeuge nutzen jetzt diese Werte.|. Alle tools gebruiken nu deze waarden.
+Offrir et décorer|Gifts and decoration|Schenken und dekorieren|Cadeaus en decoratie
+Vingt-huit modèles, par liste|28 models, from a list|28 Modelle, per Liste|28 modellen, per lijst
+Marque-places|Place cards|Tischkarten|Naamkaartjes
+Et ronds de serviette, par liste d'invités|And napkin rings, from a guest list|Und Serviettenringe, per Gästeliste|En servetringen, per gastenlijst
+Porte-clés|Key rings|Schlüsselanhänger|Sleutelhangers
+Treize formes, deux lignes|13 shapes, two lines|13 Formen, zwei Zeilen|13 vormen, twee regels
+Prénom découpé|Cut-out name|Ausgeschnittener Name|Uitgesneden naam
+Lettres en relief, sur socle ou porte|Raised letters, on a stand or door|Erhabene Buchstaben, auf Sockel oder Tür|Letters in reliëf, op voet of deur
+Plaque de maison|House sign|Hausschild|Naambord
+Numéro, nom et trous de vis|Number, name and screw holes|Nummer, Name und Schraublöcher|Nummer, naam en schroefgaten
+Photo à graver|Engraved photo|Fotogravur|Foto graveren
+Recadrage, contraste et texte|Crop, contrast and text|Zuschnitt, Kontrast und Text|Uitsnede, contrast en tekst
+Puzzle|Jigsaw|Puzzle|Puzzel
+Photo ou prénom, avec cadre|Photo or name, with frame|Foto oder Name, mit Rahmen|Foto of naam, met kader
+L'atelier|Workshop|Werkstatt|Het atelier
+Dix modèles, tiroirs, cases|Ten models, drawers, dividers|Zehn Modelle, Schubladen, Fächer|Tien modellen, laden, vakken
+Trouver et garder vos réglages|Find and keep your settings|Ihre Werte finden und speichern|Je instellingen vinden en bewaren
+En balade|Out and about|Unterwegs|Onderweg
+Souvenir de balade|Trip souvenir|Tour-Andenken|Aandenken aan een rit
+Médaille ou trophée de sortie|Medal or trophy|Medaille oder Pokal|Medaille of trofee
+Tracé GPX|GPX route|GPX-Strecke|GPX-route
+La route et ses étapes sur bois|Your route and stops on wood|Strecke und Stopps auf Holz|Je route en stops op hout
+Largeur des encoches (mm)|Slot width (mm)|Schlitzbreite (mm)|Breedte van de gleuven (mm)
+Traits gravés, vitesse (mm/min)|Line speed (mm/min)|Linien, Geschwindigkeit (mm/min)|Lijnen, snelheid (mm/min)
+Traits gravés, puissance (%)|Line power (%)|Linien, Leistung (%)|Lijnen, vermogen (%)
+Photo, vitesse (mm/min)|Photo speed (mm/min)|Foto, Geschwindigkeit (mm/min)|Foto, snelheid (mm/min)
+Photo, puissance (%)|Photo power (%)|Foto, Leistung (%)|Foto, vermogen (%)
+Intervalle de gravure (mm)|Engraving line interval (mm)|Linienabstand Gravur (mm)|Lijnafstand graveren (mm)
+Fréquence (kHz)|Frequency (kHz)|Frequenz (kHz)|Frequentie (kHz)
+Gravure essayée et bonne|Engraving tested and good|Gravur getestet und gut|Graveren getest en goed
+Découpe essayée et bonne|Cutting tested and good|Schnitt getestet und gut|Snijden getest en goed
+Autre laser|Other laser|Anderer Laser|Andere laser
+Creality publie des réglages pour le contreplaqué.|Creality publishes settings for plywood.|Creality veröffentlicht Werte für Sperrholz.|Creality publiceert instellingen voor multiplex.
+xTool publie des réglages pour le contreplaqué.|xTool publishes settings for plywood.|xTool veröffentlicht Werte für Sperrholz.|xTool publiceert instellingen voor multiplex.
+AlgoLaser publie des réglages pour le MDF et le contreplaqué.|AlgoLaser publishes settings for MDF and plywood.|AlgoLaser veröffentlicht Werte für MDF und Sperrholz.|AlgoLaser publiceert instellingen voor MDF en multiplex.
+, surface|, work area|, Arbeitsfläche|, werkvlak
+Réglages estimés d’après la puissance.|Settings estimated from the power.|Werte nach der Leistung geschätzt.|Instellingen geschat op basis van het vermogen.
+Nous partons plus prudemment ; le reste est estimé d’après la puissance.|We start more cautiously; the rest is estimated from the power.|Wir beginnen vorsichtiger; der Rest ist nach der Leistung geschätzt.|Wij beginnen voorzichtiger; de rest is geschat op basis van het vermogen.
+Ce type de laser grave et marque ; la découpe n’est pas proposée. Contrôlez la fréquence dans LightBurn avant de lancer.|This type of laser engraves and marks; cutting is not offered. Check the frequency in LightBurn before you start.|Dieser Lasertyp graviert und markiert; Schneiden wird nicht angeboten. Prüfen Sie vor dem Start die Frequenz in LightBurn.|Dit type laser graveert en markeert; snijden is niet voorzien. Controleer de frequentie in LightBurn voor je start.
+Conseillé jusqu’à|Recommended up to|Empfohlen bis|Aanbevolen tot
+mm d’épaisseur.|mm thick.|mm Dicke.|mm dikte.
+Avec un UV, LightBurn peut griser la puissance : réglez alors la vitesse, la fréquence et la largeur d’impulsion.|With a UV laser, LightBurn may grey out the power: adjust speed, frequency and pulse width instead.|Bei UV-Lasern kann LightBurn die Leistung ausgrauen: Stellen Sie dann Geschwindigkeit, Frequenz und Pulsbreite ein.|Bij een UV-laser kan LightBurn het vermogen uitschakelen: regel dan snelheid, frequentie en pulsbreedte.
+Il n’accepte pas LightBurn : utilisez les fichiers SVG.|It does not work with LightBurn: use the SVG files.|Er arbeitet nicht mit LightBurn: Nutzen Sie die SVG-Dateien.|Hij werkt niet met LightBurn: gebruik de SVG-bestanden.
+Vérifiez que ce modèle accepte LightBurn.|Check that this model works with LightBurn.|Prüfen Sie, ob dieses Modell mit LightBurn arbeitet.|Controleer of dit model met LightBurn werkt.
+Réglages de départ remis pour|Starting settings restored for|Startwerte wiederhergestellt für|Startinstellingen hersteld voor
+Écrivez d'abord le nom de la matière.|Type the name of the material first.|Geben Sie zuerst den Namen des Materials ein.|Typ eerst de naam van het materiaal.
+: à ne pas passer au laser. Cette matière peut dégager des gaz toxiques ou prendre feu.|: never laser this. It can give off toxic gases or catch fire.|: nicht lasern. Dieses Material kann giftige Gase freisetzen oder Feuer fangen.|: niet laseren. Dit materiaal kan giftige gassen afgeven of vuur vatten.
+Matière retirée.|Material removed.|Material entfernt.|Materiaal verwijderd.
+Retirer cette matière|Remove this material|Dieses Material entfernen|Dit materiaal verwijderen
+Confirmer le retrait|Confirm removal|Entfernen bestätigen|Verwijderen bevestigen
+Ce fichier de réglages ne peut pas être lu.|This settings file cannot be read.|Diese Einstellungsdatei kann nicht gelesen werden.|Dit instellingenbestand kan niet gelezen worden.
+Votre laser|Your laser|Ihr Laser|Je laser
+Tous les outils suivent ce choix. Chaque laser garde ses propres réglages.|Every tool follows this choice. Each laser keeps its own settings.|Alle Werkzeuge richten sich danach. Jeder Laser behält seine eigenen Werte.|Alle tools volgen deze keuze. Elke laser houdt zijn eigen instellingen.
+Marque|Brand|Marke|Merk
+Nom|Name|Name|Naam
+Diode|Diode|Diode|Diode
+Fibre|Fiber|Faser|Fiber
+diode|diode|Diode|diode
+fibre|fiber|Faser|fiber
+Puissance optique (W)|Optical power (W)|Optische Leistung (W)|Optisch vermogen (W)
+Largeur de travail (mm)|Bed width (mm)|Arbeitsbreite (mm)|Werkbreedte (mm)
+Profondeur de travail (mm)|Bed depth (mm)|Arbeitstiefe (mm)|Werkdiepte (mm)
+Votre matière et ses réglages|Your material and its settings|Ihr Material und seine Werte|Je materiaal en de instellingen
+Partagés par tous les outils. Ce sont des estimations tant que vous n'avez pas fait la grille de test.|Shared by all tools. They are estimates until you have run the test grid.|Gelten für alle Werkzeuge. Es sind Schätzwerte, bis Sie das Testraster gemacht haben.|Gedeeld door alle tools. Het zijn schattingen tot je het testraster gemaakt hebt.
+Jamais au laser :|Never laser:|Niemals lasern:|Nooit laseren:
+PVC, vinyle, similicuir, polycarbonate, ABS, téflon, néoprène, résine époxy, ou un plastique inconnu. Leurs fumées sont toxiques et peuvent abîmer la machine.|PVC, vinyl, faux leather, polycarbonate, ABS, Teflon, neoprene, epoxy resin or any unknown plastic. Their fumes are toxic and can damage the machine.|PVC, Vinyl, Kunstleder, Polycarbonat, ABS, Teflon, Neopren, Epoxidharz oder unbekannten Kunststoff. Die Dämpfe sind giftig und können die Maschine beschädigen.|PVC, vinyl, kunstleer, polycarbonaat, ABS, teflon, neopreen, epoxyhars of onbekende kunststof. De dampen zijn giftig en kunnen de machine beschadigen.
+Ajouter cette matière|Add this material|Dieses Material hinzufügen|Dit materiaal toevoegen
+Remettre les réglages de départ|Restore starting settings|Startwerte wiederherstellen|Startinstellingen herstellen
+Sauvegarder les réglages|Back up settings|Einstellungen sichern|Instellingen bewaren
+Reprendre une sauvegarde, par exemple dans un autre navigateur|Restore a backup, for example in another browser|Sicherung laden, zum Beispiel in einem anderen Browser|Een back-up terugzetten, bijvoorbeeld in een andere browser
+Peuplier, plaqué...|Poplar, veneer...|Pappel, Furnier...|Populier, fineer...
+Nom de la nouvelle matière|Name of the new material|Name des neuen Materials|Naam van het nieuwe materiaal
+Marque-places et ronds de serviette|Place cards and napkin rings|Tischkarten und Serviettenringe|Naamkaartjes en servetringen
+Collez la liste des invités, tout sort d'un coup.|Paste the guest list and get everything in one go.|Gästeliste einfügen, und alles entsteht auf einmal.|Plak de gastenlijst en alles komt er in één keer uit.
+Invités, un par ligne|Guests, one per line|Gäste, einer pro Zeile|Gasten, één per regel
+Marque-place debout|Standing place card|Stehende Tischkarte|Staand naamkaartje
+Rond de serviette|Napkin ring|Serviettenring|Servetring
+À poser sur le verre|For the glass stem|Für das Weinglas|Voor op het wijnglas
+Étiquette à plat|Flat tag|Flaches Etikett|Plat label
+Forme|Shape|Form|Vorm
+Debout : seules les formes à base plate sont possibles.|Standing: only shapes with a flat base are possible.|Stehend: nur Formen mit flacher Unterseite.|Staand: alleen vormen met een vlakke onderkant.
+Petit texte|Small text|Kleiner Text|Kleine tekst
+Trou pour la serviette (mm)|Napkin hole (mm)|Loch für die Serviette (mm)|Gat voor het servet (mm)
+Épaisseur du pied du verre (mm)|Glass stem thickness (mm)|Dicke des Glasstiels (mm)|Dikte van de glasvoet (mm)
+Filet gravé autour|Engraved border|Gravierter Rand|Gegraveerde rand
+Marque-place debout : chaque plaque se glisse sur ses deux pieds, sans colle.|Standing place card: each card slides onto its two feet, no glue needed.|Stehende Tischkarte: Jede Karte wird ohne Leim auf zwei Füße gesteckt.|Staand naamkaartje: elk kaartje schuift op twee voetjes, zonder lijm.
+Modèle pour verre : la fente se glisse sur le pied du verre.|Glass model: the slot slides onto the glass stem.|Glasmodell: Der Schlitz wird auf den Glasstiel geschoben.|Model voor glas: de gleuf schuift over de steel van het glas.
+Peignez avant de monter, sans couvrir les encoches.|Paint before assembly, keeping the slots clear.|Vor dem Zusammenbau bemalen, die Schlitze frei lassen.|Schilder voor de montage en hou de gleuven vrij.
+. Augmentez la largeur.|. Increase the width.|. Vergrößern Sie die Breite.|. Maak het breder.
+Cuir naturel au tannage végétal. Jamais de similicuir : il contient souvent du PVC.|Natural vegetable-tanned leather. Never faux leather: it often contains PVC.|Echtes, pflanzlich gegerbtes Leder. Niemals Kunstleder: Es enthält oft PVC.|Echt plantaardig gelooid leer. Nooit kunstleer: dat bevat vaak PVC.
+Contreplaqué|Plywood|Sperrholz|Multiplex
+Bois massif|Solid wood|Massivholz|Massief hout
+Bambou|Bamboo|Bambus|Bamboe
+Acrylique opaque|Opaque acrylic|Acryl, undurchsichtig|Ondoorzichtig acryl
+Acrylique|Acrylic|Acryl|Acryl
+Foncé et opaque seulement : la lumière d’une diode traverse l’acrylique transparent sans l’entamer.|Dark and opaque only: diode light passes through clear acrylic without marking it.|Nur dunkel und undurchsichtig: Diodenlicht geht durch klares Acryl, ohne es zu bearbeiten.|Alleen donker en ondoorzichtig: diodelicht gaat door helder acryl zonder het te bewerken.
+Cuir végétal|Veg-tan leather|Pflanzlich gegerbtes Leder|Plantaardig gelooid leer
+Liège|Cork|Kork|Kurk
+Feutre de laine|Wool felt|Wollfilz|Wolvilt
+Laine, ou polyester si le fabricant l’autorise. Surveillez : le feutre prend vite feu.|Wool, or polyester if the maker allows it. Watch it: felt catches fire quickly.|Wolle, oder Polyester, wenn der Hersteller es erlaubt. Aufpassen: Filz fängt schnell Feuer.|Wol, of polyester als de fabrikant het toelaat. Let op: vilt vat snel vuur.
+Carton ondulé|Corrugated cardboard|Wellpappe|Golfkarton
+Prend feu facilement : ne quittez pas la machine des yeux.|Catches fire easily: never take your eyes off the machine.|Fängt leicht Feuer: Lassen Sie die Maschine nicht aus den Augen.|Vat makkelijk vuur: verlies de machine niet uit het oog.
+Papier épais|Card stock|Dickes Papier|Dik papier
+Ardoise|Slate|Schiefer|Leisteen
+Verre|Glass|Glas|Glas
+Couvrez d’abord le verre de peinture noire mate, à laver ensuite : sans elle, la diode le traverse.|Coat the glass with washable matt black paint first: without it, diode light passes straight through.|Das Glas zuerst mit abwaschbarer mattschwarzer Farbe bedecken: Sonst geht das Diodenlicht hindurch.|Bedek het glas eerst met afwasbare matzwarte verf: anders gaat het diodelicht erdoor.
+Aluminium anodisé|Anodised aluminium|Eloxiertes Aluminium|Geanodiseerd aluminium
+Inox|Stainless steel|Edelstahl|Roestvrij staal
+Marquage de surface. Évitez les surfaces polies miroir, qui renvoient le faisceau.|Surface marking. Avoid mirror-polished surfaces, which reflect the beam.|Oberflächenmarkierung. Meiden Sie spiegelpolierte Flächen, sie reflektieren den Strahl.|Oppervlaktemarkering. Vermijd spiegelgepolijste vlakken: die kaatsen de straal terug.
+Toutes les couleurs, transparent compris. L’acrylique coulé donne une gravure blanche plus belle que l’extrudé.|All colours, including clear. Cast acrylic engraves whiter than extruded.|Alle Farben, auch klar. Gegossenes Acryl ergibt eine schönere weiße Gravur als extrudiertes.|Alle kleuren, ook helder. Gegoten acryl geeft een mooiere witte gravure dan geëxtrudeerd.
+Caoutchouc à tampon|Stamp rubber|Stempelgummi|Stempelrubber
+Caoutchouc vendu pour le laser uniquement. Pour un tampon, inversez le dessin dans LightBurn.|Only rubber sold for lasers. For a stamp, mirror the design in LightBurn.|Nur Gummi, das für Laser verkauft wird. Für Stempel das Motiv in LightBurn spiegeln.|Alleen rubber dat voor laser verkocht wordt. Spiegel het ontwerp in LightBurn voor een stempel.
+Gravure de surface. Un papier humide posé dessus limite les éclats.|Surface engraving. A sheet of damp paper on top reduces chipping.|Oberflächengravur. Feuchtes Papier darauf verringert Absplitterungen.|Oppervlaktegravure. Een vochtig papier erop beperkt schilfers.
+Seulement avec un produit de marquage : le CO2 ne marque pas l’inox nu, et le métal brillant renvoie le faisceau.|Only with a marking compound: CO2 does not mark bare steel, and shiny metal reflects the beam.|Nur mit Markiermittel: CO2 markiert blanken Edelstahl nicht, und glänzendes Metall reflektiert den Strahl.|Alleen met een markeermiddel: CO2 markeert geen blank staal, en glanzend metaal kaatst de straal terug.
+Transparent ou coloré.|Clear or coloured.|Klar oder farbig.|Helder of gekleurd.
+Plastique PP, PE ou PET|PP, PE or PET plastic|Kunststoff PP, PE oder PET|Kunststof PP, PE of PET
+Vérifiez la matière avant : jamais de PVC ni de vinyle.|Check the plastic first: never PVC or vinyl.|Material vorher prüfen: niemals PVC oder Vinyl.|Controleer het materiaal eerst: nooit PVC of vinyl.
+Marbre et granit|Marble and granite|Marmor und Granit|Marmer en graniet
+Céramique émaillée|Glazed ceramic|Glasierte Keramik|Geglazuurde keramiek
+Métal peint|Painted metal|Lackiertes Metall|Gelakt metaal
+Gourdes et gobelets peints : à plat, seule la petite zone au point est nette.|Painted bottles and tumblers: without a rotary, only the small area in focus is sharp.|Lackierte Flaschen und Becher: Ohne Drehvorrichtung ist nur der kleine Bereich im Fokus scharf.|Gelakte flessen en bekers: zonder rotatie-as is alleen het kleine stuk in focus scherp.
+Laiton et cuivre|Brass and copper|Messing und Kupfer|Messing en koper
+Aluminium brut|Bare aluminium|Blankes Aluminium|Blank aluminium
+Métaux très réfléchissants : gardez le capot fermé ou les bonnes lunettes.|Highly reflective metals: keep the lid closed or wear the right goggles.|Stark reflektierende Metalle: Haube geschlossen halten oder passende Schutzbrille tragen.|Sterk weerkaatsende metalen: hou de kap dicht of draag de juiste bril.
+Titane|Titanium|Titan|Titanium
+Or et argent|Gold and silver|Gold und Silber|Goud en zilver
+Marquage léger. Essayez sur un morceau sans valeur.|Light marking. Try it on a worthless piece first.|Leichte Markierung. Erst an einem wertlosen Stück testen.|Lichte markering. Probeer eerst op een waardeloos stukje.
+Déposez une photo : la page la passe en gris, la recadre et la prépare pour le bois.|Add a photo: the page turns it grey, crops it and prepares it for wood.|Foto auswählen: Die Seite macht es grau, schneidet es zu und bereitet es für Holz vor.|Kies een foto: de pagina maakt ze grijs, snijdt ze bij en maakt ze klaar voor hout.
+Le support|The panel|Der Träger|De drager
+Largeur de la photo (mm)|Photo width (mm)|Fotobreite (mm)|Fotobreedte (mm)
+Hauteur de la photo (mm)|Photo height (mm)|Fotohöhe (mm)|Fotohoogte (mm)
+Marge autour (mm)|Margin (mm)|Rand (mm)|Marge rondom (mm)
+Texte sous la photo|Text below the photo|Text unter dem Foto|Tekst onder de foto
+Souvenir|Memories|Erinnerung|Herinnering
+Filet autour de la photo|Border around the photo|Rahmenlinie um das Foto|Lijntje rond de foto
+Pose|Display|Aufstellung|Plaatsing
+Sans fixation|No fixing|Ohne Befestigung|Zonder bevestiging
+Trou pour suspendre|Hanging hole|Loch zum Aufhängen|Gat om op te hangen
+Debout sur deux pieds|Standing on two feet|Auf zwei Füßen stehend|Staand op twee voetjes
+Montez le contraste : le bois rend mal les gris trop proches.|Raise the contrast: wood does not show close greys well.|Kontrast erhöhen: Holz gibt ähnliche Grautöne schlecht wieder.|Verhoog het contrast: hout toont gelijkaardige grijstinten slecht.
+Un visage bien éclairé, sur un fond clair, donne le meilleur résultat.|A well-lit face on a light background works best.|Ein gut beleuchtetes Gesicht vor hellem Hintergrund wird am schönsten.|Een goed belicht gezicht op een lichte achtergrond geeft het beste resultaat.
+Gravez d'abord en 40 mm de large pour régler la puissance photo.|Engrave a 40 mm wide test first to set the photo power.|Erst 40 mm breit gravieren, um die Fotoleistung einzustellen.|Graveer eerst een test van 40 mm breed om het fotovermogen te regelen.
+Le contreplaqué clair rend mieux les photos que le MDF brun.|Light plywood shows photos better than brown MDF.|Helles Sperrholz gibt Fotos besser wieder als braunes MDF.|Lichte multiplex toont foto's beter dan bruine MDF.
+Image d'exemple : choisissez votre photo.|Sample picture: choose your photo.|Beispielbild: Wählen Sie Ihr Foto.|Voorbeeldafbeelding: kies je foto.
+Pied|Foot|Fuß|Voetje
+Socle|Stand|Sockel|Voet
+Numéro, nom, dessin et trous de vis. Elle convient aussi pour une porte, un garage ou une boîte aux lettres.|Number, name, picture and screw holes. Also good for a door, a garage or a letterbox.|Nummer, Name, Motiv und Schraublöcher. Auch für Tür, Garage oder Briefkasten.|Nummer, naam, tekening en schroefgaten. Ook voor een deur, garage of brievenbus.
+Numéro ou grand texte|Number or large text|Nummer oder großer Text|Nummer of grote tekst
+Nom ou rue|Name or street|Name oder Straße|Naam of straat
+Famille Exemple|The Example Family|Familie Beispiel|Familie Voorbeeld
+Troisième ligne|Third line|Dritte Zeile|Derde regel
+Place du dessin|Picture position|Position des Motivs|Plaats van de tekening
+À gauche|Left|Links|Links
+À droite|Right|Rechts|Rechts
+Des deux côtés|Both sides|Beide Seiten|Aan beide kanten
+Au-dessus|Above|Darüber|Erboven
+Trous de vis|Screw holes|Schraublöcher|Schroefgaten
+Un, en haut|One, at the top|Eins, oben|Eén, bovenaan
+Deux, sur les côtés|Two, on the sides|Zwei, seitlich|Twee, aan de zijkanten
+Quatre|Four|Vier|Vier
+Diamètre des trous (mm)|Hole diameter (mm)|Lochdurchmesser (mm)|Diameter van de gaten (mm)
+Bordure|Border|Rand|Rand
+Filet simple|Single line|Einfache Linie|Enkele lijn
+Double filet|Double line|Doppelte Linie|Dubbele lijn
+Bande large|Wide band|Breites Band|Brede band
+Fond en deuxième couche|Second backing layer|Rückwand als zweite Lage|Achterplaat als tweede laag
+Dehors, le MDF gonfle : prenez du contreplaqué marine et plusieurs couches de vernis extérieur.|Outdoors, MDF swells: use marine plywood and several coats of exterior varnish.|Draußen quillt MDF auf: Nehmen Sie wasserfestes Sperrholz und mehrere Schichten Außenlack.|Buiten zwelt MDF op: neem watervaste multiplex en meerdere lagen buitenvernis.
+La deuxième couche dépasse de 8 mm : peinte d'une autre couleur, elle fait un cadre.|The second layer sticks out 8 mm: painted another colour, it makes a frame.|Die zweite Lage steht 8 mm über: In anderer Farbe wird sie zum Rahmen.|De tweede laag steekt 8 mm uit: in een andere kleur wordt ze een kader.
+Percez les vis sans forcer : le bois mince fend près des bords.|Do not overtighten the screws: thin wood splits near the edges.|Schrauben nicht zu fest anziehen: Dünnes Holz reißt am Rand.|Draai de schroeven niet te vast: dun hout splijt bij de randen.
+Un porte-clés par ligne. Une barre \| sépare la première ligne de la deuxième.|One key ring per line. A bar \| separates the first line from the second.|Ein Anhänger pro Zeile. Ein Strich \| trennt die erste von der zweiten Zeile.|Eén sleutelhanger per regel. Een streepje \| scheidt de eerste regel van de tweede.
+Textes, un porte-clés par ligne|Texts, one key ring per line|Texte, ein Anhänger pro Zeile|Teksten, één sleutelhanger per regel
+Emma \| Classe 3B\nRex \| 0470 00 00 00|Emma \| Class 3B\nRex \| 0123 456 789|Emma \| Klasse 3b\nRex \| 0123 456789|Emma \| Klas 3B\nRex \| 0470 00 00 00
+Exemples à remplacer, par exemple un prénom et un numéro.|Samples to replace, for example a name and a number.|Beispiele zum Ersetzen, etwa ein Name und eine Nummer.|Voorbeelden om te vervangen, bijvoorbeeld een naam en een nummer.
+Hauteur (% de la forme)|Height (% of the shape)|Höhe (% der Form)|Hoogte (% van de vorm)
+Trou de l'anneau (mm)|Ring hole (mm)|Loch für den Ring (mm)|Gat voor de ring (mm)
+Place de l'anneau|Ring position|Position des Rings|Plaats van de ring
+Automatique|Automatic|Automatisch|Automatisch
+En haut|Top|Oben|Bovenaan
+Sur le côté|On the side|Seitlich|Aan de zijkant
+Sans anneau|No ring|Ohne Ring|Zonder ring
+Un vernis protège la gravure, car un porte-clés se frotte sans arrêt.|Varnish protects the engraving, as key rings rub all day.|Lack schützt die Gravur, denn Schlüsselanhänger reiben ständig.|Vernis beschermt de gravure, want een sleutelhanger schuurt voortdurend.
+Le contreplaqué résiste mieux que le MDF à l'humidité des poches.|Plywood copes better than MDF with damp pockets.|Sperrholz verträgt Feuchtigkeit besser als MDF.|Multiplex kan beter tegen vocht dan MDF.
+Un prénom en grandes lettres, sur socle ou à fixer à une porte.|A name in large letters, on a stand or for a door.|Ein Name in großen Buchstaben, auf Sockel oder für die Tür.|Een naam in grote letters, op een voet of voor een deur.
+Romain|Thomas|Moritz|Lucas
+Construction|Construction|Aufbau|Opbouw
+Deux couches : lettres en relief|Two layers: raised letters|Zwei Lagen: erhabene Buchstaben|Twee lagen: letters in reliëf
+Une couche : prénom gravé|One layer: engraved name|Eine Lage: gravierter Name|Eén laag: gegraveerde naam
+Sur un socle|On a stand|Auf einem Sockel|Op een voet
+À visser, deux trous|Screw-on, two holes|Zum Anschrauben, zwei Löcher|Om te schroeven, twee gaten
+Hauteur des lettres (mm)|Letter height (mm)|Buchstabenhöhe (mm)|Hoogte van de letters (mm)
+Débord du fond (mm)|Backing overhang (mm)|Überstand der Rückwand (mm)|Uitsteek van de achterplaat (mm)
+Le trait fin gravé sur le fond montre où coller les lettres et les points des i.|The fine line on the backing shows where to glue the letters and dots.|Die feine Linie auf der Rückwand zeigt, wo Buchstaben und i-Punkte geklebt werden.|Het fijne lijntje op de achterplaat toont waar je letters en puntjes lijmt.
+Peignez le fond et les lettres de deux couleurs avant de coller.|Paint the backing and the letters in two colours before gluing.|Rückwand und Buchstaben vor dem Kleben in zwei Farben bemalen.|Schilder de achterplaat en de letters in twee kleuren voor je lijmt.
+Écrivez un prénom.|Type a name.|Geben Sie einen Namen ein.|Typ een naam.
+Le prénom dépasse la plaque : baissez la hauteur.|The name is larger than the sheet: reduce the height.|Der Name passt nicht auf die Platte: Höhe verringern.|De naam past niet op de plaat: verklein de hoogte.
+Puzzle personnalisé|Personalised jigsaw|Persönliches Puzzle|Gepersonaliseerde puzzel
+Une photo ou un prénom, et le nombre de pièces que vous voulez.|A photo or a name, and as many pieces as you like.|Ein Foto oder ein Name, und so viele Teile, wie Sie möchten.|Een foto of een naam, en zoveel stukjes als je wilt.
+Image du puzzle|Jigsaw picture|Puzzlebild|Afbeelding van de puzzel
+Prénom et dessin|Name and picture|Name und Motiv|Naam en tekening
+Prénom ou texte|Name or text|Name oder Text|Naam of tekst
+Les pièces|The pieces|Die Teile|De stukjes
+Pièces en largeur|Pieces across|Teile in der Breite|Stukjes in de breedte
+Pièces en hauteur|Pieces down|Teile in der Höhe|Stukjes in de hoogte
+Découpe numéro|Cut pattern number|Schnittmuster Nummer|Snijpatroon nummer
+Changez-le pour obtenir d'autres formes.|Change it to get other shapes.|Ändern Sie sie für andere Formen.|Verander het voor andere vormen.
+Cadre avec fond|Frame with backing|Rahmen mit Rückwand|Kader met achterplaat
+Pour un petit enfant, gardez de grandes pièces (plus de 4 cm) et poncez les bords : les petites pièces peuvent être avalées.|For a small child, keep the pieces large (over 4 cm) and sand the edges: small pieces can be swallowed.|Für kleine Kinder große Teile (über 4 cm) wählen und die Kanten schleifen: Kleine Teile können verschluckt werden.|Hou de stukjes groot (meer dan 4 cm) voor kleine kinderen en schuur de randen: kleine stukjes kunnen ingeslikt worden.
+Le cadre se compose de deux plaques à coller l'une sur l'autre.|The frame is two panels glued together.|Der Rahmen besteht aus zwei aufeinander geklebten Platten.|Het kader bestaat uit twee platen die je op elkaar lijmt.
+Pièces très petites : elles risquent de casser.|Very small pieces: they may break.|Sehr kleine Teile: Sie können brechen.|Heel kleine stukjes: ze kunnen breken.
+Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant.|Medal, trophy or token for a trip, one per participant.|Medaille, Pokal oder Plakette für eine Tour, je Teilnehmer ein Stück.|Medaille, trofee of penning voor een uitstap, één per deelnemer.
+Médaille|Medal|Medaille|Medaille
+Trophée|Trophy|Pokal|Trofee
+Trophée sur socle|Trophy on a stand|Pokal auf Sockel|Trofee op voet
+Jeton, sans attache|Token, no hanger|Plakette ohne Öse|Penning, zonder oog
+Nom de la balade|Name of the trip|Name der Tour|Naam van de rit
+Balade des cols|Mountain pass tour|Pässetour|Rit over de cols
+Date|Date|Datum|Datum
+Juin 2027|June 2027|Juni 2027|Juni 2027
+Kilomètres ou lieu|Distance or place|Kilometer oder Ort|Kilometers of plaats
+Largeur du ruban (mm)|Ribbon width (mm)|Bandbreite (mm)|Lintbreedte (mm)
+Participants, un par ligne (facultatif)|Participants, one per line (optional)|Teilnehmer, einer pro Zeile (optional)|Deelnemers, één per regel (optioneel)
+Sans nom, une seule pièce est créée. Exemples à remplacer.|With no names, a single piece is made. Samples to replace.|Ohne Namen entsteht nur ein Stück. Beispiele zum Ersetzen.|Zonder namen wordt één stuk gemaakt. Voorbeelden om te vervangen.
+Le ruban passe dans la fente de la médaille.|The ribbon goes through the slot in the medal.|Das Band läuft durch den Schlitz der Medaille.|Het lint gaat door de gleuf van de medaille.
+Le trophée se glisse dans la fente du socle ; une goutte de colle suffit.|The trophy slides into the slot in the stand; a drop of glue is enough.|Der Pokal wird in den Schlitz des Sockels gesteckt; ein Tropfen Leim genügt.|De trofee schuift in de gleuf van de voet; een druppel lijm volstaat.
+Titre très fin : raccourcissez-le ou agrandissez la pièce.|Very thin title: shorten it or make the piece larger.|Sehr feiner Titel: kürzen oder das Stück vergrößern.|Heel fijne titel: maak hem korter of het stuk groter.
+Boucle d'exemple|Sample loop|Beispielrunde|Voorbeeldlus
+Départ|Start|Start|Start
+Café|Café|Café|Café
+Panorama|Viewpoint|Aussicht|Uitzicht
+Repas|Lunch|Essen|Lunch
+Ma balade|My trip|Meine Tour|Mijn rit
+Tracé GPX gravé|Engraved GPX route|Gravierte GPX-Strecke|Gegraveerde GPX-route
+Déposez le fichier GPX d'une balade : la route, ses étapes et le profil se gravent sur une plaque.|Add the GPX file of a trip: the route, its stops and the elevation profile are engraved on a panel.|GPX-Datei einer Tour auswählen: Strecke, Stopps und Höhenprofil werden auf eine Platte graviert.|Kies het GPX-bestand van een rit: de route, de stops en het hoogteprofiel worden op een plaat gegraveerd.
+Fichier GPX|GPX file|GPX-Datei|GPX-bestand
+Il reste sur votre ordinateur. À choisir de nouveau à chaque ouverture.|It stays on your computer. Choose it again each time you open the page.|Sie bleibt auf Ihrem Computer. Bei jedem Öffnen neu auswählen.|Het blijft op je computer. Kies het opnieuw bij elk bezoek.
+Ce fichier ne contient pas de tracé GPX lisible.|This file has no readable GPX route.|Diese Datei enthält keine lesbare GPX-Strecke.|Dit bestand bevat geen leesbare GPX-route.
+Titre|Title|Titel|Titel
+Balade des Ardennes|Ardennes tour|Ardennentour|Ardennenrit
+Été 2027|Summer 2027|Sommer 2027|Zomer 2027
+Largeur du tracé (mm)|Route width (mm)|Streckenbreite (mm)|Breedte van de route (mm)
+Numéros et noms des étapes|Stop numbers and names|Nummern und Namen der Stopps|Nummers en namen van de stops
+Profil d'altitude|Elevation profile|Höhenprofil|Hoogteprofiel
+Trous pour l'accrocher|Hanging holes|Löcher zum Aufhängen|Gaten om op te hangen
+Les étapes viennent des points nommés du GPX. Les huit premières sont gravées.|Stops come from the named points in the GPX. The first eight are engraved.|Die Stopps stammen aus den benannten Punkten der GPX-Datei. Die ersten acht werden graviert.|De stops komen uit de benoemde punten in de GPX. De eerste acht worden gegraveerd.
+Distance et dénivelé sont calculés sur la trace : ils peuvent différer un peu de votre GPS.|Distance and climb are worked out from the track: they may differ a little from your GPS.|Distanz und Höhenmeter werden aus der Spur berechnet: Sie können leicht vom GPS abweichen.|Afstand en hoogtemeters worden uit het spoor berekend: ze kunnen wat afwijken van je gps.
+Tracé d'exemple : choisissez votre fichier GPX.|Sample route: choose your GPX file.|Beispielstrecke: Wählen Sie Ihre GPX-Datei.|Voorbeeldroute: kies je GPX-bestand.
+Lettre|Letter|Buchstabe|Letter
+Cadre|Frame|Rahmen|Kader
+Grille|Grid|Raster|Raster
+Vos idées en bois, prêtes à découper|Your ideas in wood, ready to cut|Ihre Ideen aus Holz, bereit zum Schneiden|Je ideeën in hout, klaar om te snijden
+Choisissez un modèle, changez le prénom, les mesures et le dessin. Le fichier pour votre laser se crée tout seul.|Choose a model, then change the name, sizes and picture. The file for your laser is made for you.|Modell wählen, Name, Maße und Motiv ändern. Die Datei für Ihren Laser entsteht von selbst.|Kies een model en pas de naam, maten en tekening aan. Het bestand voor je laser wordt vanzelf gemaakt.
+Régler mon laser|Set up my laser|Meinen Laser einstellen|Mijn laser instellen
+Gratuit, sans inscription. Vos photos restent sur votre ordinateur.|Free, no sign-up. Your photos stay on your computer.|Kostenlos, ohne Anmeldung. Ihre Fotos bleiben auf Ihrem Computer.|Gratis, zonder registratie. Je foto's blijven op je computer.
+Emma\nNoah\nLéa\nHugo|Emma\nNoah\nLily\nOliver|Emma\nNoah\nLea\nHugo|Emma\nNoah\nLotte\nHugo

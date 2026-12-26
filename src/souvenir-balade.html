@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Souvenir de balade</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,rect,text,dessin,diff,union,offset,bb,draw,svg,forme}=A,EFF={rond:1,roue:.84,ecusson:.76,hexagone:.86,etoile:.62,coeur:.5};
+A.outil({id:'souvenir',titre:'Souvenir de balade',intro:'Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant.',
+champs:[{id:'type',l:'Type',t:'sel',v:'medaille',o:[['medaille','Médaille'],['trophee','Trophée sur socle'],['jeton','Jeton, sans attache']]},{id:'forme',l:'Forme',t:'sel',v:'rond',o:A.FORMES.filter(f=>EFF[f[0]]),si:v=>v.type!=='trophee'},{id:'des',l:'Dessin',t:'sel',v:'moto',o:A.DESSINS},{id:'titre',l:'Nom de la balade',t:'text',v:'Balade des cols'},{id:'date',l:'Date',t:'text',v:'Juin 2027'},{id:'km',l:'Kilomètres ou lieu',t:'text',v:'320 km'},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'d',l:'Largeur (mm)',t:'num',min:50,max:220,v:90},{id:'ruban',l:'Largeur du ruban (mm)',t:'num',min:8,max:40,v:15,si:v=>v.type==='medaille'},{id:'noms',l:'Participants, un par ligne (facultatif)',t:'area',v:'Emma\nNoah',note:'Sans nom, une seule pièce est créée. Exemples à remplacer.'}],
+aide:['Le ruban passe dans la fente de la médaille.','Le trophée se glisse dans la fente du socle ; une goutte de colle suffit.'],
+faire(v,m){const N=A.liste(v.noms),L=N.length?N:[''],parts=[],D=v.d,al=[],inf=[v.date,v.km].filter(s=>s.trim()).join(' - ');
+ for(const n of L){if(v.type!=='trophee'){const f=forme(v.forme,D,D*A.RATIO[v.forme]),k=EFF[v.forme],r=D/2*k,cy=v.forme==='ecusson'?D*.05:v.forme==='coeur'?-D*.01:v.forme==='etoile'?-D*.02:0,y=A.sommet(f)+4,rb=v.ruban,cut=v.type==='jeton'?f:diff(union(f,[rr(0,y-2,rb+14,14,5)]),[rr(0,y,rb+3,3.6,1.7)]);let e=[...A.filet(f,2.2,.9),...A.filet(f,4.2,.4)];
+   const t=text(v.titre,v.pol,0,cy-r*.2,r*1.58,r*.22);e.push(...dessin(v.des,0,cy+r*.36,r*.8,r*1.12),...t,...text(inf,v.pol,0,cy-r*.44,r*1.36,r*.13),...(n?text(n,v.pol,0,cy-r*.67,r*.92,r*.2):[]));if(A.haut(t)<3)al.push('Titre très fin : raccourcissez-le ou agrandissez la pièce.');if(v.type==='medaille')e=diff(A.eo(e),[rr(0,y,rb+5,6,3)]);parts.push({n:n||'Médaille',cut,eng:e})}
+  else{const W=D,H=D*1.25,c=[[-W/2,H*.1],[-W/2,H*.95],[-W*.25,H*.9],[0,H],[W*.25,H*.9],[W/2,H*.95],[W/2,H*.1],[W*.3,0],[-W*.3,0]],f=offset(offset([c.reverse()],-3),3),tl=W*.36,cut=union(f,[rect(0,-m.t/2+1,tl,m.t+2)]),e=[...A.filet(f,2.5,1),...dessin(v.des,0,H*.63,H*.42,W*.76),...text(v.titre,v.pol,0,H*.34,W*.8,H*.1),...text(inf,v.pol,0,H*.235,W*.72,H*.06),...(n?text(n,v.pol,0,H*.125,W*.6,H*.09):[])];parts.push({n:n||'Trophée',cut,eng:e},{n:'Socle',cut:diff([rr(0,0,W*.8,W*.42,6)],[rect(0,0,tl+.2,m.slot)])})}}
+ const p=parts[0],b=bb(p.cut);
+ return{parts,alertes:[...new Set(al)],nom:'souvenir-'+A.fichier(v.titre),vue:v.type==='trophee'?svg([b[0],-D*.14,b[2],b[3]],`<g transform="translate(0 2) scale(1 .4)">${draw(parts[1])}</g>`+draw(p)):''}}});
+}
+</script></body></html>

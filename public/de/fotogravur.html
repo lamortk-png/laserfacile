@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Fotogravur - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=f4c5abf4"><meta name="description" content="Foto auswählen: Die Seite macht es grau, schneidet es zu und bereitet es für Holz vor.">
+<link rel="canonical" href="https://laserfacile.com/de/fotogravur.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/photo-a-graver.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/engraved-photo.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/fotogravur.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/foto-graveren.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/engraved-photo.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Fotogravur - Laser Facile"><meta property="og:description" content="Foto auswählen: Die Seite macht es grau, schneidet es zu und bereitet es für Holz vor."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/fotogravur.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/photo-a-graver.html"],["en","English","../en/engraved-photo.html"],["de","Deutsch","../de/fotogravur.html"],["nl","Nederlands","../nl/foto-graveren.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"infos.html\">Über uns und Datenschutz<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=f4c5abf4"></script><script src="../commun/clipper.js?v=f4c5abf4"></script><script src="../commun/dessins.js?v=f4c5abf4"></script><script src="../commun/polices.js?v=f4c5abf4"></script><script src="lasers.js?v=f4c5abf4"></script><script src="matieres.js?v=f4c5abf4"></script><script src="atelier.js?v=f4c5abf4"></script>
+<script>
+{
+const{rr,circ,text,diff,union,offset,forme}=A,ph=A.photo();
+A.outil({id:'photo',titre:"Fotogravur",intro:"Foto auswählen: Die Seite macht es grau, schneidet es zu und bereitet es für Holz vor.",
+champs:[...ph.champs(),{h:"Der Träger"},{id:'forme',l:"Form",t:'sel',v:'rect',o:A.FORMES.filter(f=>!['os','nuage','roue','goutte'].includes(f[0]))},{id:'l',l:"Fotobreite (mm)",t:'num',min:30,max:900,v:100},{id:'h',l:"Fotohöhe (mm)",t:'num',min:30,max:900,v:120},{id:'m',l:"Rand (mm)",t:'num',min:2,max:40,v:8},{id:'txt',l:"Text unter dem Foto",t:'text',v:"Erinnerung"},{id:'pol',l:"Schrift",t:'sel',v:'plume',o:A.POL},{id:'filet',l:"Rahmenlinie um das Foto",t:'check',v:false},{id:'pose',l:"Aufstellung",t:'sel',v:'non',o:[['non',"Ohne Befestigung"],['trou',"Loch zum Aufhängen"],['pied',"Auf zwei Füßen stehend"]]}],
+aide:["Kontrast erhöhen: Holz gibt ähnliche Grautöne schlecht wieder.","Ein gut beleuchtetes Gesicht vor hellem Hintergrund wird am schönsten.","Erst 40 mm breit gravieren, um die Fotoleistung einzustellen.","Helles Sperrholz gibt Fotos besser wieder als braunes MDF."],
+faire(v,mt){const w=v.l,h=v.h,m=v.m,tx=v.txt.trim()?Math.max(9,w*.13):0,img=ph.rend(v,w,h),F=forme(v.forme,w,h);let e=[],cut=offset(F,m);
+ const bas=-h/2-m,pied=v.pose==='pied';if(tx||pied){const wb=v.forme==='rect'?w+2*m:w*.8,ht=tx+(pied?7:0);cut=union(cut,[rr(0,bas-ht/2+m,wb,ht+2*m,v.forme==='rect'?Math.min(8,m):6)]).filter(r=>A.area(r)>0);if(tx)e=text(v.txt,v.pol,0,-h/2-m*(v.forme==='rect'?.5:.6)-tx/2,wb*.86,tx*.78)}
+ if(v.filet)e=[...e,...diff(offset(F,2),offset(F,1.2))];const parts=[];
+ if(v.pose==='trou'){const y=A.sommet(cut);cut=diff(union(cut,[circ(0,y+1,6)]),[circ(0,y+1.5,2)])}
+ if(pied){const b=A.bb(cut)[1],fx=w*(v.forme==='rect'?.32:.26);cut=diff(cut,[-1,1].map(s=>A.rect(s*fx,b+4-1,mt.slot,10)));for(const s of[0,1])parts.push({n:"Fuß",cut:diff(union([rr(0,9,Math.max(40,h*.4),18,6)],[A.rect(0,3,Math.max(40,h*.4),6)]),[A.rect(0,14,mt.slot,10)])})}
+ // hors de la forme, la photo devient blanche : rien n'est gravé
+ if(v.forme!=='rect'&&img){const i=ph.cv(),c=document.createElement('canvas');c.width=i.width;c.height=i.height;const g=c.getContext('2d'),k=i.width/w;g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.beginPath();F[0].forEach(([x,y],n)=>g[n?'lineTo':'moveTo']((x+w/2)*k,(h/2-y)*k));g.clip();g.drawImage(i,0,0);img.url=c.toDataURL('image/png')}
+ parts.unshift({n:"Foto",cut,eng:e,img});return{parts,nom:'photo',alertes:ph.st.img?[]:["Beispielbild: Wählen Sie Ihr Foto."]}}});
+}
+</script></body></html>

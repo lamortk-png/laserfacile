@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Personalised jigsaw - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=f4c5abf4"><meta name="description" content="A photo or a name, and as many pieces as you like.">
+<link rel="canonical" href="https://laserfacile.com/en/jigsaw.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/puzzle.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/jigsaw.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/puzzle.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/puzzel.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/jigsaw.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Personalised jigsaw - Laser Facile"><meta property="og:description" content="A photo or a name, and as many pieces as you like."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/jigsaw.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/puzzle.html"],["en","English","../en/jigsaw.html"],["de","Deutsch","../de/puzzle.html"],["nl","Nederlands","../nl/puzzel.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=f4c5abf4"></script><script src="../commun/clipper.js?v=f4c5abf4"></script><script src="../commun/dessins.js?v=f4c5abf4"></script><script src="../commun/polices.js?v=f4c5abf4"></script><script src="lasers.js?v=f4c5abf4"></script><script src="matieres.js?v=f4c5abf4"></script><script src="atelier.js?v=f4c5abf4"></script>
+<script>
+{
+const{rr,rect,text,dessin,diff,draw,svg}=A,ph=A.photo(),si=v=>v.sujet==='photo';
+function alea(s){return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function bord(L,R){const t=.1,j=()=>(R()-.5)*.06,s=R()>.5?1:-1,a=j(),b=j(),c=j(),d=j(),e=j(),P=[[0,0],[.2,a],[.5+b+d,-t+c],[.5-t+b,t+c],[.5-2*t+b-d,3*t+c],[.5+2*t+b-d,3*t+c],[.5+t+b,t+c],[.5+b+d,-t+c],[.8,e],[1,0]],o=[];
+ for(const k of[0,3,6]){const[p,q,r,u]=P.slice(k,k+4);for(let i=1;i<=12;i++){const z=i/12,w=1-z;o.push([0,1].map(n=>w**3*p[n]+3*w*w*z*q[n]+3*w*z*z*r[n]+z**3*u[n]))}}return o.map(([x,y])=>[x,y*s])}
+A.outil({id:'puzzle',coupe:true,titre:"Personalised jigsaw",intro:"A photo or a name, and as many pieces as you like.",
+champs:[{id:'sujet',l:"Jigsaw picture",t:'sel',v:'prenom',o:[['prenom',"Name and picture"],['photo','Photo']]},{id:'nom',l:"Name or text",t:'text',v:'Emma',si:v=>v.sujet!=='photo'},{id:'des',l:"Picture",t:'sel',v:'renne',o:A.DESSINS,si:v=>v.sujet!=='photo'},{id:'pol',l:"Lettering",t:'sel',v:'ronde',o:A.POL,si:v=>v.sujet!=='photo'},...ph.champs(si),{h:"The pieces"},{id:'l',l:"Width (mm)",t:'num',min:60,max:360,v:200},{id:'h',l:"Height (mm)",t:'num',min:60,max:360,v:150},{id:'nx',l:"Pieces across",t:'num',min:2,max:20,step:1,v:4},{id:'ny',l:"Pieces down",t:'num',min:2,max:20,step:1,v:3},{id:'g',l:"Cut pattern number",t:'num',min:1,max:999,step:1,v:1,note:"Change it to get other shapes."},{id:'cadre',l:"Frame with backing",t:'check',v:true}],
+aide:["For a small child, keep the pieces large (over 4 cm) and sand the edges: small pieces can be swallowed.","The frame is two panels glued together."],
+faire(v){const W=v.l,H=v.h,nx=Math.round(v.nx),ny=Math.round(v.ny),R=alea(v.g*7919),cw=W/nx,ch=H/ny,open=[],k=Math.min(cw,ch);
+ for(let j=1;j<ny;j++){const y=-H/2+j*ch,l=[[-W/2,y]];for(let i=0;i<nx;i++)for(const[a,b]of bord(cw,R))l.push([-W/2+(i+a)*cw,y+b*k]);open.push(l)}
+ for(let i=1;i<nx;i++){const x=-W/2+i*cw,l=[[x,-H/2]];for(let j=0;j<ny;j++)for(const[a,b]of bord(ch,R))l.push([x+b*k,-H/2+(j+a)*ch]);open.push(l)}
+ const p={n:"Jigsaw",cut:[rr(0,0,W,H,5)],open};if(v.sujet==='photo')p.img=ph.rend(v,W,H);else{const ic=v.des!=='aucun',hi=ic?H*.56:0;p.eng=[...(ic?dessin(v.des,0,H*.43-hi/2,hi,W*.8):[]),...text(v.nom,v.pol,0,ic?-H*.3:0,W*.84,H*(ic?.24:.6))]}
+ const parts=[p];if(v.cadre){const w=W+24,h=H+24;parts.push({n:"Frame",cut:diff([rr(0,0,w,h,8)],[rr(0,0,W+1,H+1,5)])},{n:"Base",cut:[rr(0,0,w,h,8)]})}
+ return{parts,nom:'puzzle-'+(v.sujet==='photo'?'photo':A.fichier(v.nom)),alertes:[...(si(v)&&!ph.st.img?["Sample picture: choose your photo."]:[]),...(k<18?["Very small pieces: they may break."]:[])],vue:v.cadre?svg(A.bb(parts[2].cut),draw(parts[2],'#b98a52')+draw(p)+draw(parts[1],'#c99c62')):''}}});
+}
+</script></body></html>

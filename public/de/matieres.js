@@ -1,0 +1,57 @@
+// Matières par type de laser. d : diode bleue, c : CO2, u : UV, f : fibre.
+// g : gravure par puissance [watts, puissance %, vitesse mm/s] ; c : découpe [watts, %, mm/s, passages] à l'épaisseur t ; sans c, la matière se grave seulement.
+// iv : intervalle entre les lignes (mm) ; fq : fréquence (kHz) ; co : couleurs de l'aperçu [matière, gravure]
+(()=>{const cuir="Echtes, pflanzlich gegerbtes Leder. Niemals Kunstleder: Es enthält oft PVC.",B=['#dcb27a','#56300f'],MET=['#c3c8cc','#3a4147'],ARD=['#444c53','#dde2e5'],VER=['#cfe6ea','#ffffff'];
+window.MATIERES={
+d:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
+{n:'Bois massif',t:3,bois:1,g:[[10,55,100],[20,36,100],[40,25,130]],c:[[10,100,3,3],[20,100,4,2],[40,100,7,1]]},
+{n:'Bambou',t:3,bois:1,g:[[10,45,100],[20,29,100],[40,20,130]],c:[[10,100,3,3],[20,100,4,2],[40,100,8,1]]},
+{n:'Acrylique opaque',t:3,g:[[10,30,150],[20,20,150],[40,14,195]],c:[[10,100,3,3],[20,100,4,2],[40,100,5,2]],co:['#39424d','#e6ebef'],note:"Nur dunkel und undurchsichtig: Diodenlicht geht durch klares Acryl, ohne es zu bearbeiten."},
+{n:'Cuir végétal',t:2,g:[[10,30,100],[20,20,100],[40,14,130]],c:[[10,100,5,2],[20,85,8,1],[40,80,15,1]],co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Liège',t:3,g:[[10,30,150],[20,20,150],[40,14,195]],c:[[10,80,10,1],[20,70,15,1],[40,60,30,1]],co:['#c99c67','#4d2f16']},
+{n:'Feutre de laine',t:3,g:[[10,15,200],[20,10,200],[40,7,260]],c:[[10,80,10,1],[20,60,15,1],[40,50,30,1]],co:['#8d99a6','#2b3138'],note:"Wolle, oder Polyester, wenn der Hersteller es erlaubt. Aufpassen: Filz fängt schnell Feuer."},
+{n:'Carton ondulé',t:3,g:[[10,20,200],[20,13,200],[40,9,260]],c:[[10,100,10,1],[20,80,15,1],[40,60,30,1]],co:['#c8a273','#5a3a1c'],note:"Fängt leicht Feuer: Lassen Sie die Maschine nicht aus den Augen."},
+{n:'Papier épais',t:.3,g:[[10,10,200],[20,7,200],[40,5,260]],c:[[10,40,30,1],[20,30,40,1],[40,20,80,1]],co:['#f4efe4','#6b4a2a'],note:"Fängt leicht Feuer: Lassen Sie die Maschine nicht aus den Augen."},
+{n:'Ardoise',t:5,g:[[10,60,80],[20,39,80],[40,27,105]],co:ARD},
+{n:'Verre',t:3,g:[[10,100,30],[20,65,30],[40,45,40]],co:VER,note:"Das Glas zuerst mit abwaschbarer mattschwarzer Farbe bedecken: Sonst geht das Diodenlicht hindurch."},
+{n:'Aluminium anodisé',t:1,g:[[10,80,60],[20,52,60],[40,36,80]],co:['#343a40','#e3e7ea']},
+{n:'Inox',t:1,g:[[10,100,15],[20,65,15],[40,45,19.5]],co:MET,note:"Oberflächenmarkierung. Meiden Sie spiegelpolierte Flächen, sie reflektieren den Strahl."}],
+c:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
+{n:'Bois massif',t:3,bois:1,g:[[55,25,300],[80,18,300]],c:[[55,70,14,1],[80,70,19.5,1]]},
+{n:'Bambou',t:3,bois:1,g:[[55,35,160],[80,25,160]],c:[[55,70,15,1],[80,70,20,1]]},
+{n:'Acrylique',t:3,g:[[55,15,300],[80,11,300]],c:[[55,60,13,1],[80,60,20,1]],co:['#bfe0ee','#ffffff'],note:"Alle Farben, auch klar. Gegossenes Acryl ergibt eine schönere weiße Gravur als extrudiertes."},
+{n:'Cuir végétal',t:2,g:[[55,15,300],[80,11,300]],c:[[55,45,40,1],[80,45,55,1]],co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Liège',t:3,g:[[55,12,300],[80,8,300]],c:[[55,30,60,1],[80,30,85,1]],co:['#c99c67','#4d2f16']},
+{n:'Feutre de laine',t:3,g:[[55,8,300],[80,6,300]],c:[[55,25,80,1],[80,25,110,1]],co:['#8d99a6','#2b3138'],note:"Wolle, oder Polyester, wenn der Hersteller es erlaubt. Aufpassen: Filz fängt schnell Feuer."},
+{n:'Carton ondulé',t:3,g:[[55,10,300],[80,7,300]],c:[[55,20,120,1],[80,20,170,1]],co:['#c8a273','#5a3a1c'],note:"Fängt leicht Feuer: Lassen Sie die Maschine nicht aus den Augen."},
+{n:'Papier épais',t:.3,g:[[55,6,300],[80,5,300]],c:[[55,10,150,1],[80,10,210,1]],co:['#f4efe4','#6b4a2a'],note:"Fängt leicht Feuer: Lassen Sie die Maschine nicht aus den Augen."},
+{n:'Caoutchouc à tampon',t:2.3,g:[[55,60,200],[80,42,200]],co:['#b8594a','#4a1712'],note:"Nur Gummi, das für Laser verkauft wird. Für Stempel das Motiv in LightBurn spiegeln."},
+{n:'Verre',t:3,g:[[55,20,300],[80,14,300]],co:VER,note:"Oberflächengravur. Feuchtes Papier darauf verringert Absplitterungen."},
+{n:'Ardoise',t:5,g:[[55,30,300],[80,21,300]],co:ARD},
+{n:'Aluminium anodisé',t:1,g:[[55,80,150],[80,56,150]],co:['#343a40','#e3e7ea']},
+{n:'Inox',t:1,g:[[55,100,20],[80,70,20]],co:MET,note:"Nur mit Markiermittel: CO2 markiert blanken Edelstahl nicht, und glänzendes Metall reflektiert den Strahl."}],
+u:[{n:'Verre',t:3,g:[[5,80,500],[10,45,500]],iv:.02,fq:40,co:VER},
+{n:'Acrylique',t:3,g:[[5,50,800],[10,28,800]],iv:.025,fq:40,co:['#bfe0ee','#ffffff'],note:"Klar oder farbig."},
+{n:'Plastique PP, PE ou PET',t:2,g:[[5,50,1000],[10,28,1000]],iv:.03,fq:40,co:['#e9ecef','#3a4147'],note:"Material vorher prüfen: niemals PVC oder Vinyl."},
+{n:'Cuir végétal',t:2,g:[[5,40,1000],[10,22,1000]],iv:.033,fq:30,co:['#c98f5c','#4a2412'],note:cuir},
+{n:'Contreplaqué',t:3,bois:1,g:[[5,60,600],[10,33,600]],iv:.033,fq:30},
+{n:'Bois massif',t:3,bois:1,g:[[5,60,600],[10,33,600]],iv:.033,fq:30},
+{n:'Papier épais',t:.3,g:[[5,30,1500],[10,17,1500]],iv:.033,fq:40,co:['#f4efe4','#6b4a2a']},
+{n:'Ardoise',t:5,g:[[5,40,800],[10,22,800]],iv:.033,fq:40,co:ARD},
+{n:'Marbre et granit',t:10,g:[[5,60,600],[10,33,600]],iv:.025,fq:40,co:['#5a5f66','#e8ebee']},
+{n:'Céramique émaillée',t:5,g:[[5,70,500],[10,39,500]],iv:.025,fq:40,co:['#f3f4f2','#3a4147']},
+{n:'Aluminium anodisé',t:1,g:[[5,40,1500],[10,22,1500]],iv:.025,fq:40,co:['#343a40','#e3e7ea']},
+{n:'Métal peint',t:1,g:[[5,60,1000],[10,33,1000]],iv:.033,fq:40,co:['#274b6d','#e3e7ea'],note:"Lackierte Flaschen und Becher: Ohne Drehvorrichtung ist nur der kleine Bereich im Fokus scharf."},
+{n:'Inox',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:MET},
+{n:'Laiton et cuivre',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:['#d8b25a','#4d3a12']}],
+f:[{n:'Inox',t:1,g:[[20,80,500],[60,40,450]],iv:.04,fq:30,co:MET},
+{n:'Aluminium anodisé',t:1,g:[[20,45,2000],[60,15,1500]],iv:.04,fq:40,co:['#343a40','#e3e7ea']},
+{n:'Aluminium brut',t:1,g:[[20,75,500],[60,35,600]],iv:.04,fq:35,co:['#d2d6d9','#50575d']},
+{n:'Laiton et cuivre',t:1,g:[[20,80,500],[60,45,300]],iv:.04,fq:30,co:['#d8b25a','#4d3a12'],note:"Stark reflektierende Metalle: Haube geschlossen halten oder passende Schutzbrille tragen."},
+{n:'Titane',t:1,g:[[20,60,600],[60,25,600]],iv:.04,fq:40,co:['#9ea6ad','#39424d']},
+{n:'Or et argent',t:1,g:[[20,85,450],[60,35,450]],iv:.025,fq:30,co:['#e4c878','#5a4414'],note:"Leichte Markierung. Erst an einem wertlosen Stück testen."},
+{n:'Métal peint',t:1,g:[[20,60,1500],[60,25,1500]],iv:.04,fq:40,co:['#274b6d','#e3e7ea']}]};
+window.TYPES={d:{n:"Diode",l:'Diode',lu:'455 nm'},c:{n:'CO2',l:'CO2',lu:'10 600 nm'},u:{n:'UV',l:'UV',lu:'355 nm',ga:1},f:{n:"Faser",l:"Faser",lu:'1064 nm',ga:1}};
+window.DANGER=/pvc|vinyl|simili|sk[aä][iï]|polycarbonate|lexan|\babs\b|t[ée]flon|ptfe|n[ée]opr[èe]ne|poly.?ur[ée]thane|\bpu\b|carbone|fibre de verre|[ée]poxy|r[ée]sine|nylon|polystyr/i})();
+
+window.NOMS={"Contreplaqué":"Sperrholz","Bois massif":"Massivholz","Bambou":"Bambus","Acrylique opaque":"Acryl, undurchsichtig","Cuir végétal":"Pflanzlich gegerbtes Leder","Liège":"Kork","Feutre de laine":"Wollfilz","Carton ondulé":"Wellpappe","Papier épais":"Dickes Papier","Ardoise":"Schiefer","Verre":"Glas","Aluminium anodisé":"Eloxiertes Aluminium","Inox":"Edelstahl","Acrylique":"Acryl","Caoutchouc à tampon":"Stempelgummi","Plastique PP, PE ou PET":"Kunststoff PP, PE oder PET","Marbre et granit":"Marmor und Granit","Céramique émaillée":"Glasierte Keramik","Métal peint":"Lackiertes Metall","Laiton et cuivre":"Messing und Kupfer","Aluminium brut":"Blankes Aluminium","Titane":"Titan","Or et argent":"Gold und Silber"};window.DES={"Père Noël":"Weihnachtsmann","Lutin clin d'œil":"Zwinkernder Wichtel","Lutin souriant":"Lächelnder Wichtel","Mère Noël":"Weihnachtsfrau","Lutine":"Wichtelmädchen","Renne":"Rentier","Bonhomme de neige":"Schneemann","Ours polaire":"Eisbär","Pingouin":"Pinguin","Pain d'épices":"Lebkuchenmann","Sapin":"Tannenbaum","Chat":"Katze","Chien":"Hund","Moto":"Motorrad","Casque de moto":"Motorradhelm","Clé d'atelier":"Schraubenschlüssel","Voiture":"Auto","Avion":"Flugzeug","Montagne":"Berge","Patte":"Pfote","Fleur":"Blume","Papillon":"Schmetterling","Laurier":"Lorbeer","Musique":"Musik","Ballon de foot":"Fußball","Tasse":"Tasse"};window.FICH=[["marque-places","tischkarten"],["ronds-de-serviette","serviettenringe"],["marque-verres","glasmarker"],["etiquettes","etiketten"],["porte-cles","anhaenger"],["prenom-","name-"],["plaque-","schild-"],["photo","foto"],["puzzle-","puzzle-"],["boite-","box-"],["grille-gravure","raster-gravur"],["grille-traits","raster-linien"],["grille-decoupe","raster-schnitt"],["souvenir-","andenken-"],["trace-","strecke-"],["boules-noel","kugeln"],["reglages-atelier-laser","laser-facile-einstellungen"]];
