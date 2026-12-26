@@ -672,3 +672,6 @@ Mère Noël en pied|Mrs Claus, full figure|Weihnachtsfrau, ganze Figur|Kerstvrou
 Lutin au marteau|Elf with hammer|Wichtel mit Hammer|Elf met hamer
 Lutin au cadeau|Elf with present|Wichtel mit Geschenk|Elf met cadeau
 Lutine qui salue|Waving elf girl|Winkende Wichtelin|Zwaaiende elf
+Conseils|Tips|Tipps|Tips
+Lumière, bois, colle, peinture, sécurité|Light, wood, glue, paint, safety|Licht, Holz, Leim, Farbe, Sicherheit|Licht, hout, lijm, verf, veiligheid
+Quelle lumière choisir ?|Which light should I use?|Welches Licht nehmen?|Welk licht kiezen?

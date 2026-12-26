@@ -4,6 +4,7 @@ Site de modèles à graver et à découper au laser : https://laserfacile.com (f
 
 - `src/` : les pages et les scripts, en français
 - `langues/textes.txt` : les traductions, une ligne par texte (`français|anglais|allemand|néerlandais`)
+- `langues/conseils.json` : la page de conseils, dans chaque langue
 - `langues/site.json` : adresse, contact, noms des pages dans chaque langue
 - `commun/` : logo, polices, dessins, bibliothèques
 - `public/` : le site fini, fabriqué par `node construire.js`. Ne pas modifier à la main.
