@@ -16,6 +16,7 @@ dire(){ printf '\n== %s\n' "$*"; }
 stop(){ printf '\nARRET : %s\n' "$*" >&2; exit 1; }
 MODE=${1:-}; case $MODE in --installer|--https|--retour|--retirer) ;; *) sed -n '2,8p' "$0"; exit 1;; esac
 [ "$(id -u)" = 0 ] || stop "lancez cette commande avec sudo."
+cd /
 
 if [ $MODE = --retour ]; then
   [ -L $BASE/precedent ] || stop "aucune version precedente."
@@ -122,7 +123,12 @@ if [ $MODE = --https ]; then
   done; rm -f $BASE/acme/.well-known/acme-challenge/$J
   [ -z "${NON:-}" ] || stop "$DOMAINE ne mene pas encore a ce serveur. Attendez un peu apres le reglage chez OVH, puis recommencez."
   dire "Certificat"
-  certbot certonly --webroot -w $BASE/acme --non-interactive --agree-tos -m "$MAIL" --cert-name $NOM --expand "${D[@]}" --deploy-hook "docker exec $PORTE nginx -s reload"
+# Meme methode que les autres certificats de ce serveur : la passerelle s'arrete quelques secondes,
+  # certbot repond a sa place. Elle est relancee dans tous les cas.
+  echo "vos sites s'arretent quelques secondes..."; OK=1
+  certbot certonly --standalone --non-interactive --agree-tos -m "$MAIL" --cert-name $NOM --expand "${D[@]}" --pre-hook "docker stop $PORTE" --post-hook "docker start $PORTE" || OK=0
+  docker start "$PORTE" >/dev/null; sleep 4
+  [ $OK = 1 ] || stop "le certificat a ete refuse. Vos sites sont relances, rien d'autre n'a change. Envoyez ce texte a Claude."
   docker exec "$PORTE" test -r $CERT/fullchain.pem || stop "la passerelle ne voit pas le certificat."
   poser "$(bloc_https "${RED# }")"
   dire "Verification"; curl -s -o /dev/null -w "https://$DOMAINE/fr/ : %{http_code}\n" "https://$DOMAINE/fr/" || true
