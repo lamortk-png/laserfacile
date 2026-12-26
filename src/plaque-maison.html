@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Plaque de maison</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../commun/atelier.css"></head><body>
-<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
 <script>
 {
 const{circ,rect,text,dessin,diff,offset,bb,forme}=A;
 A.outil({id:'plaque-maison',titre:'Plaque de maison',intro:'Numéro, nom, dessin et trous de vis. Elle convient aussi pour une porte, un garage ou une boîte aux lettres.',
 champs:[{id:'num',l:'Numéro ou grand texte',t:'text',v:'27'},{id:'nom',l:'Nom ou rue',t:'text',v:'Famille Exemple'},{id:'sous',l:'Troisième ligne',t:'text',v:''},{id:'forme',l:'Forme',t:'sel',v:'cartouche',o:A.FORMES},{id:'des',l:'Dessin',t:'sel',v:'moto',o:A.DESSINS},{id:'place',l:'Place du dessin',t:'sel',v:'g',o:[['g','À gauche'],['d','À droite'],['2','Des deux côtés'],['h','Au-dessus']]},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'l',l:'Largeur (mm)',t:'num',min:60,max:900,v:220},{id:'h',l:'Hauteur (mm)',t:'num',min:40,max:900,v:140},{id:'vis',l:'Trous de vis',t:'sel',v:'2',o:[['0','Aucun'],['h','Un, en haut'],['2','Deux, sur les côtés'],['4','Quatre']]},{id:'dv',l:'Diamètre des trous (mm)',t:'num',min:2,max:10,v:4,si:v=>v.vis!=='0'},{id:'bord',l:'Bordure',t:'sel',v:'2',o:[['0','Aucune'],['1','Filet simple'],['2','Double filet'],['3','Bande large']]},{id:'relief',l:'Fond en deuxième couche',t:'check',v:false,note:''}],
 aide:['Dehors, le MDF gonfle : prenez du contreplaqué marine et plusieurs couches de vernis extérieur.','La deuxième couche dépasse de 8 mm : peinte d\'une autre couleur, elle fait un cadre.','Percez les vis sans forcer : le bois mince fend près des bords.'],
-faire(v){const W=v.l,H=v.h,f=forme(v.forme,W,H),z=A.ZONE[v.forme],r=v.dv/2,mg=r+4;
+faire(v,m){const W=v.l,H=v.h,f=forme(v.forme,W,H),z=A.ZONE[v.forme],r=v.dv/2,mg=r+4;
  // trous posés à l'intérieur de la forme, à distance du bord
  const dedans=offset(f,-mg),bord=(a)=>{const c=Math.cos(a),s=Math.sin(a);let b=0;for(let t=0;t<=1;t+=.01){const x=c*t*W*.75,y=s*t*H*.75;if(A.inter(dedans,[circ(x,y,.3,8)]).length)b=t}return[c*b*W*.75,s*b*H*.75]};
  const an={0:[],h:[Math.PI/2],2:[0,Math.PI],4:[.25,.75,1.25,1.75].map(q=>q*Math.PI)}[v.vis],trous=an.map(bord);
@@ -19,6 +19,6 @@ faire(v){const W=v.l,H=v.h,f=forme(v.forme,W,H),z=A.ZONE[v.forme],r=v.dv/2,mg=r+
  if(v.bord==='1')e.push(...A.filet(f,3,1));if(v.bord==='2')e.push(...A.filet(f,3,1.2),...A.filet(f,5.2,.5));if(v.bord==='3')e.push(...A.filet(f,2.5,Math.min(W,H)*.035));
  if(trous.length)e=diff(A.eo(e),trous.map(([a,b])=>circ(a,b,r+2)));const tr=trous.map(([a,b])=>circ(a,b,r)),parts=[{n:'Plaque',cut:diff(f,tr),eng:e}];let vue;
  if(v.relief){const g=offset(f,8);parts.push({n:'Fond',cut:diff(g,tr)});vue=A.svg(bb(g),A.draw(parts[1],'#a8773f')+A.draw(parts[0]))}
- return{parts,vue,nom:'plaque-'+A.fichier(num+' '+v.nom)}}});
+ return{parts,vue,trois:v.relief?[{...parts[0],ec:[0,-1,0],fn:VUE3D.plan([0,0,0],[1,0,0],[0,0,1])},{...parts[1],co:'#a8773f',fn:VUE3D.plan([0,m.t,0],[1,0,0],[0,0,1])}]:null,nom:'plaque-'+A.fichier(num+' '+v.nom)}}});
 }
 </script></body></html>

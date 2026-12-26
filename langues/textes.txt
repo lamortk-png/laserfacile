@@ -194,6 +194,15 @@ Cette boîte se plie : choisissez « Carton ondulé » ou « Papier épais » co
 Boîte à plier|Folding box|Faltbox|Plooidoos
 Couvercle à plier|Folding lid|Faltdeckel|Plooideksel
 Souvenirs|Memories|Erinnerungen|Herinneringen
+Ouvrir|Open|Öffnen|Openen
+Écarter les pièces|Pull parts apart|Teile auseinanderziehen|Onderdelen uit elkaar
+Zoom arrière|Zoom out|Verkleinern|Uitzoomen
+Zoom avant|Zoom in|Vergrößern|Inzoomen
+Recentrer|Reset view|Zurücksetzen|Beginstand
+Faites tourner avec la souris ou le doigt. Cliquez sur la pièce, puis zoomez avec la molette.|Drag with the mouse or your finger to turn it. Click the part, then zoom with the wheel.|Mit der Maus oder dem Finger drehen. Auf das Teil klicken, dann mit dem Mausrad zoomen.|Draai met de muis of je vinger. Klik op het onderdeel en zoom dan met het muiswiel.
+Aperçu en 3D|3D preview|3D-Vorschau|3D-voorbeeld
+Voir le dessin|Show drawing|Zeichnung anzeigen|Tekening tonen
+Voir en 3D|Show in 3D|In 3D anzeigen|In 3D tonen
 Personnages|Characters|Figuren|Figuren
 Père Noël|Santa|Weihnachtsmann|Kerstman
 Mère Noël|Mrs Claus|Weihnachtsfrau|Kerstvrouw

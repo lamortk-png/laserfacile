@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Marque-places</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../commun/atelier.css"></head><body>
-<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
 <script>
 {
 const{rr,circ,rect,text,dessin,diff,union,bb,draw,svg,forme}=A,deb=v=>v.type==='debout',plat=['rect','arche','cartouche','maison'];
@@ -19,6 +19,7 @@ faire(v,m){const N=A.liste(v.noms),parts=[],f=m.slot,W=v.l,al=[],k=deb(v)&&!plat
   else{const h=W*.62,p=v.pied/2;cut=diff([rr(0,0,W,h,h*.2)],union([circ(0,h*.22,p)],[rect(0,h*.22+h/2,v.pied*.8,h)]));const c=A.compose(n,v.sous,'aucun',v.pol,0,-h*.2,W*.84,h*.44,0);hz=c.h;const lat=W/2-p-7;e=[...c.e,...(v.des!=='aucun'?[-1,1].flatMap(s=>dessin(v.des,s*(p+3+lat/2),h*.27,h*.36,lat)):[])];parts.push({n,cut,eng:e})}
   if(hz<4)al.push(n)}
  const p=parts[0],b=p?bb(p.cut):[0,0,1,1];
- return{parts,nom:{debout:'marque-places',rond:'ronds-de-serviette',verre:'marque-verres',etiq:'etiquettes'}[v.type],alertes:al.length?['Lettres très fines pour : '+al.join(', ')+'. Augmentez la largeur.']:[],vue:p&&deb(v)?svg([b[0],b[1]-24,b[2],b[3]],draw(p)+`<g transform="translate(-20 24)">${draw(parts[1])}</g><g transform="translate(20 24)">${draw(parts[1])}</g>`):''}}});
+ const D3=p&&deb(v)?[{...p,fn:VUE3D.plan([0,0,0],[1,0,0],[0,0,1])},...[-1,1].map(s=>({...parts[1],fn:VUE3D.plan([s*W*(k==='cartouche'?.27:.33)+m.t/2,m.t/2,0],[0,1,0],[0,0,1])}))]:null;
+ return{parts,trois:D3,nom:{debout:'marque-places',rond:'ronds-de-serviette',verre:'marque-verres',etiq:'etiquettes'}[v.type],alertes:al.length?['Lettres très fines pour : '+al.join(', ')+'. Augmentez la largeur.']:[],vue:p&&deb(v)?svg([b[0],b[1]-24,b[2],b[3]],draw(p)+`<g transform="translate(-20 24)">${draw(parts[1])}</g><g transform="translate(20 24)">${draw(parts[1])}</g>`):''}}});
 }
 </script></body></html>

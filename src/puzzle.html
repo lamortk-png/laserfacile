@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Puzzle personnalisé</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../commun/atelier.css"></head><body>
-<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
 <script>
 {
 const{rr,rect,text,dessin,diff,draw,svg}=A,ph=A.photo(),si=v=>v.sujet==='photo';
@@ -11,11 +11,12 @@ function bord(L,R){const t=.1,j=()=>(R()-.5)*.06,s=R()>.5?1:-1,a=j(),b=j(),c=j()
 A.outil({id:'puzzle',coupe:true,titre:'Puzzle personnalisé',intro:'Une photo ou un prénom, et le nombre de pièces que vous voulez.',
 champs:[{id:'sujet',l:'Image du puzzle',t:'sel',v:'prenom',o:[['prenom','Prénom et dessin'],['photo','Photo']]},{id:'nom',l:'Prénom ou texte',t:'text',v:'Emma',si:v=>v.sujet!=='photo'},{id:'des',l:'Dessin',t:'sel',v:'renne',o:A.DESSINS,si:v=>v.sujet!=='photo'},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL,si:v=>v.sujet!=='photo'},...ph.champs(si),{h:'Les pièces'},{id:'l',l:'Largeur (mm)',t:'num',min:60,max:360,v:200},{id:'h',l:'Hauteur (mm)',t:'num',min:60,max:360,v:150},{id:'nx',l:'Pièces en largeur',t:'num',min:2,max:20,step:1,v:4},{id:'ny',l:'Pièces en hauteur',t:'num',min:2,max:20,step:1,v:3},{id:'g',l:'Découpe numéro',t:'num',min:1,max:999,step:1,v:1,note:'Changez-le pour obtenir d\'autres formes.'},{id:'cadre',l:'Cadre avec fond',t:'check',v:true}],
 aide:['Pour un petit enfant, gardez de grandes pièces (plus de 4 cm) et poncez les bords : les petites pièces peuvent être avalées.','Le cadre se compose de deux plaques à coller l\'une sur l\'autre.'],
-faire(v){const W=v.l,H=v.h,nx=Math.round(v.nx),ny=Math.round(v.ny),R=alea(v.g*7919),cw=W/nx,ch=H/ny,open=[],k=Math.min(cw,ch);
+faire(v,m){const W=v.l,H=v.h,nx=Math.round(v.nx),ny=Math.round(v.ny),R=alea(v.g*7919),cw=W/nx,ch=H/ny,open=[],k=Math.min(cw,ch);
  for(let j=1;j<ny;j++){const y=-H/2+j*ch,l=[[-W/2,y]];for(let i=0;i<nx;i++)for(const[a,b]of bord(cw,R))l.push([-W/2+(i+a)*cw,y+b*k]);open.push(l)}
  for(let i=1;i<nx;i++){const x=-W/2+i*cw,l=[[x,-H/2]];for(let j=0;j<ny;j++)for(const[a,b]of bord(ch,R))l.push([x+b*k,-H/2+(j+a)*ch]);open.push(l)}
  const p={n:'Puzzle',cut:[rr(0,0,W,H,5)],open};if(v.sujet==='photo')p.img=ph.rend(v,W,H);else{const ic=v.des!=='aucun',hi=ic?H*.56:0;p.eng=[...(ic?dessin(v.des,0,H*.43-hi/2,hi,W*.8):[]),...text(v.nom,v.pol,0,ic?-H*.3:0,W*.84,H*(ic?.24:.6))]}
  const parts=[p];if(v.cadre){const w=W+24,h=H+24;parts.push({n:'Cadre',cut:diff([rr(0,0,w,h,8)],[rr(0,0,W+1,H+1,5)])},{n:'Fond',cut:[rr(0,0,w,h,8)]})}
- return{parts,nom:'puzzle-'+(v.sujet==='photo'?'photo':A.fichier(v.nom)),alertes:[...(si(v)&&!ph.st.img?['Image d\'exemple : choisissez votre photo.']:[]),...(k<18?['Pièces très petites : elles risquent de casser.']:[])],vue:v.cadre?svg(A.bb(parts[2].cut),draw(parts[2],'#b98a52')+draw(p)+draw(parts[1],'#c99c62')):''}}});
+ const pl=(y,o)=>({...o,fn:VUE3D.plan([0,y,0],[1,0,0],[0,0,1])});
+ return{parts,trois:v.cadre?[pl(0,{...p,ec:[0,-1,0]}),pl(0,{...parts[1],co:'#c99c62'}),pl(m.t,{...parts[2],co:'#b98a52',ec:[0,1,0]})]:null,nom:'puzzle-'+(v.sujet==='photo'?'photo':A.fichier(v.nom)),alertes:[...(si(v)&&!ph.st.img?['Image d\'exemple : choisissez votre photo.']:[]),...(k<18?['Pièces très petites : elles risquent de casser.']:[])],vue:v.cadre?svg(A.bb(parts[2].cut),draw(parts[2],'#b98a52')+draw(p)+draw(parts[1],'#c99c62')):''}}});
 }
 </script></body></html>

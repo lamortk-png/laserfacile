@@ -27,3 +27,6 @@ nav span a{text-decoration:underline;text-underline-offset:3px;font-weight:600}
 footer{background:#12324f;color:#fff;padding:22px max(3vw,16px);font-size:15px}footer>div{max-width:1220px;margin:auto;display:flex;gap:8px 22px;flex-wrap:wrap}footer a{color:#fff;display:inline-block;padding:8px 0}
 @media(max-width:600px){nav #mat{order:3;margin:0;width:100%;padding-bottom:10px}nav .lg{margin-left:auto}}
 .cartes b,#gal button,label,.act a{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+#v3 canvas{display:block;width:100%;height:min(58vh,520px);touch-action:pan-y;cursor:grab;border-radius:10px}#v3 canvas:active{cursor:grabbing}
+.v3b{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:end;margin-top:6px}.v3b label{flex:1 1 150px}.v3b button{min-width:44px}.hero p.v3n{font-size:15px;margin:8px 0 12px}#v3x{margin-top:4px}
+@media(max-width:780px){#v3 canvas{height:340px}}

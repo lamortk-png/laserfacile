@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Cut-out name - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=ee903479"><meta name="description" content="A name in large letters, on a stand or for a door.">
+<link rel="stylesheet" href="../commun/atelier.css?v=23589a5d"><meta name="description" content="A name in large letters, on a stand or for a door.">
 <link rel="canonical" href="https://laserfacile.com/en/cut-out-name.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/prenom-decoupe.html">
 <link rel="alternate" hreflang="en" href="https://laserfacile.com/en/cut-out-name.html">
@@ -10,7 +10,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Cut-out name - Laser Facile"><meta property="og:description" content="A name in large letters, on a stand or for a door."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/cut-out-name.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/prenom-decoupe.html"],["en","English","../en/cut-out-name.html"],["de","Deutsch","../de/ausgeschnittener-name.html"],["nl","Nederlands","../nl/uitgesneden-naam.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=ee903479"></script><script src="../commun/clipper.js?v=ee903479"></script><script src="../commun/dessins.js?v=ee903479"></script><script src="../commun/polices.js?v=ee903479"></script><script src="lasers.js?v=ee903479"></script><script src="matieres.js?v=ee903479"></script><script src="atelier.js?v=ee903479"></script>
+<script src="../commun/opentype.min.js?v=23589a5d"></script><script src="../commun/clipper.js?v=23589a5d"></script><script src="../commun/dessins.js?v=23589a5d"></script><script src="../commun/polices.js?v=23589a5d"></script><script src="../commun/earcut.js?v=23589a5d"></script><script src="../commun/vue3d.js?v=23589a5d"></script><script src="lasers.js?v=23589a5d"></script><script src="matieres.js?v=23589a5d"></script><script src="atelier.js?v=23589a5d"></script>
 <script>
 {
 const{rr,circ,rect,rect:rc,text,diff,union,offset,bb,move,draw,svg,area}=A;
@@ -28,6 +28,7 @@ faire(v,m){let g=text(v.nom,v.pol,0,0,1e6,v.h);if(!g.length)return{parts:[],aler
  if(v.style==='deux')for(const r of g.filter(r=>area(r)>0)){const tr=g.filter(q=>area(q)<0&&A.inter([r],[[...q].reverse()]).length);parts.push({n:"Letter",cut:[r,...tr]})}
  let S=null;if(v.pose==='socle'){S={n:"Stand",cut:diff([rr(0,0,Math.max(w*.92,60),Math.max(40,v.h*.6),8)],[-1,1].map(s=>rect(s*tx,0,tl+.2,f)))};parts.push(S)}
  const c=bb(cut),sb=S?bb(S.cut):[0,0,0,0];
- return{parts,nom:'prenom-'+A.fichier(v.nom),alertes:A.haut(g)&&w>A.util()[0]?["The name is larger than the sheet: reduce the height."]:[],vue:svg([Math.min(c[0],sb[0]),c[1]-(S?16:0),Math.max(c[2],sb[2]),c[3]],(S?`<g transform="translate(0 ${-bas+6}) scale(1 .32)">${draw(S)}</g>`:'')+draw({...F,line:[]})+(v.style==='deux'?`<path fill="#0003" transform="translate(1.2 1.4)" fill-rule="evenodd" d="${A.pth(g)}"/>`+draw({cut:g},'#f3ddb4'):''))}}});
+ const pl=VUE3D.plan,D3=[{...F,...(v.style==='deux'?{line:[]}:{}),fn:pl([0,0,0],[1,0,0],[0,0,1])},...parts.filter(p=>p.n==="Letter").map(p=>({...p,co:'#f3ddb4',ec:[0,-1,0],fn:pl([0,-t,0],[1,0,0],[0,0,1])})),...(S?[{...S,ec:[0,0,-1],fn:pl([0,t/2,bas],[1,0,0],[0,1,0])}]:[])];
+ return{parts,trois:D3,nom:'prenom-'+A.fichier(v.nom),alertes:A.haut(g)&&w>A.util()[0]?["The name is larger than the sheet: reduce the height."]:[],vue:svg([Math.min(c[0],sb[0]),c[1]-(S?16:0),Math.max(c[2],sb[2]),c[3]],(S?`<g transform="translate(0 ${-bas+6}) scale(1 .32)">${draw(S)}</g>`:'')+draw({...F,line:[]})+(v.style==='deux'?`<path fill="#0003" transform="translate(1.2 1.4)" fill-rule="evenodd" d="${A.pth(g)}"/>`+draw({cut:g},'#f3ddb4'):''))}}});
 }
 </script></body></html>

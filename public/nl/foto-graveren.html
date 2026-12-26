@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Foto graveren - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=ee903479"><meta name="description" content="Kies een foto: de pagina maakt ze grijs, snijdt ze bij en maakt ze klaar voor hout.">
+<link rel="stylesheet" href="../commun/atelier.css?v=23589a5d"><meta name="description" content="Kies een foto: de pagina maakt ze grijs, snijdt ze bij en maakt ze klaar voor hout.">
 <link rel="canonical" href="https://laserfacile.com/nl/foto-graveren.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/photo-a-graver.html">
 <link rel="alternate" hreflang="en" href="https://laserfacile.com/en/engraved-photo.html">
@@ -10,7 +10,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Foto graveren - Laser Facile"><meta property="og:description" content="Kies een foto: de pagina maakt ze grijs, snijdt ze bij en maakt ze klaar voor hout."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/foto-graveren.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/photo-a-graver.html"],["en","English","../en/engraved-photo.html"],["de","Deutsch","../de/fotogravur.html"],["nl","Nederlands","../nl/foto-graveren.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=ee903479"></script><script src="../commun/clipper.js?v=ee903479"></script><script src="../commun/dessins.js?v=ee903479"></script><script src="../commun/polices.js?v=ee903479"></script><script src="lasers.js?v=ee903479"></script><script src="matieres.js?v=ee903479"></script><script src="atelier.js?v=ee903479"></script>
+<script src="../commun/opentype.min.js?v=23589a5d"></script><script src="../commun/clipper.js?v=23589a5d"></script><script src="../commun/dessins.js?v=23589a5d"></script><script src="../commun/polices.js?v=23589a5d"></script><script src="../commun/earcut.js?v=23589a5d"></script><script src="../commun/vue3d.js?v=23589a5d"></script><script src="lasers.js?v=23589a5d"></script><script src="matieres.js?v=23589a5d"></script><script src="atelier.js?v=23589a5d"></script>
 <script>
 {
 const{rr,circ,text,diff,union,offset,forme}=A,ph=A.photo();
@@ -24,6 +24,6 @@ faire(v,mt){const w=v.l,h=v.h,m=v.m,tx=v.txt.trim()?Math.max(9,w*.13):0,img=ph.r
  if(pied){const b=A.bb(cut)[1],fx=w*(v.forme==='rect'?.32:.26);cut=diff(cut,[-1,1].map(s=>A.rect(s*fx,b+4-1,mt.slot,10)));for(const s of[0,1])parts.push({n:"Voetje",cut:diff(union([rr(0,9,Math.max(40,h*.4),18,6)],[A.rect(0,3,Math.max(40,h*.4),6)]),[A.rect(0,14,mt.slot,10)])})}
  // hors de la forme, la photo devient blanche : rien n'est gravé
  if(v.forme!=='rect'&&img){const i=ph.cv(),c=document.createElement('canvas');c.width=i.width;c.height=i.height;const g=c.getContext('2d'),k=i.width/w;g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.beginPath();F[0].forEach(([x,y],n)=>g[n?'lineTo':'moveTo']((x+w/2)*k,(h/2-y)*k));g.clip();g.drawImage(i,0,0);img.url=c.toDataURL('image/png')}
- parts.unshift({n:"Foto",cut,eng:e,img});return{parts,nom:'photo',alertes:ph.st.img?[]:["Voorbeeldafbeelding: kies je foto."]}}});
+ parts.unshift({n:"Foto",cut,eng:e,img});const b3=A.bb(cut)[1],pl=VUE3D.plan;return{parts,trois:pied?[{...parts[0],fn:pl([0,0,0],[1,0,0],[0,0,1])},...[-1,1].map(s=>({...parts[1],fn:pl([s*w*(v.forme==='rect'?.32:.26)+mt.t/2,mt.t/2,b3-1],[0,1,0],[0,0,1])}))]:null,nom:'photo',alertes:ph.st.img?[]:["Voorbeeldafbeelding: kies je foto."]}}});
 }
 </script></body></html>

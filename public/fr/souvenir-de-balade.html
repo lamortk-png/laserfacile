@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Souvenir de balade - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=ee903479"><meta name="description" content="Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant.">
+<link rel="stylesheet" href="../commun/atelier.css?v=23589a5d"><meta name="description" content="Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant.">
 <link rel="canonical" href="https://laserfacile.com/fr/souvenir-de-balade.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/souvenir-de-balade.html">
 <link rel="alternate" hreflang="en" href="https://laserfacile.com/en/trip-souvenir.html">
@@ -10,7 +10,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Souvenir de balade - Laser Facile"><meta property="og:description" content="Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/souvenir-de-balade.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/souvenir-de-balade.html"],["en","English","../en/trip-souvenir.html"],["de","Deutsch","../de/tour-andenken.html"],["nl","Nederlands","../nl/aandenken-aan-een-rit.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"infos.html\">À propos et confidentialité<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=ee903479"></script><script src="../commun/clipper.js?v=ee903479"></script><script src="../commun/dessins.js?v=ee903479"></script><script src="../commun/polices.js?v=ee903479"></script><script src="lasers.js?v=ee903479"></script><script src="matieres.js?v=ee903479"></script><script src="atelier.js?v=ee903479"></script>
+<script src="../commun/opentype.min.js?v=23589a5d"></script><script src="../commun/clipper.js?v=23589a5d"></script><script src="../commun/dessins.js?v=23589a5d"></script><script src="../commun/polices.js?v=23589a5d"></script><script src="../commun/earcut.js?v=23589a5d"></script><script src="../commun/vue3d.js?v=23589a5d"></script><script src="lasers.js?v=23589a5d"></script><script src="matieres.js?v=23589a5d"></script><script src="atelier.js?v=23589a5d"></script>
 <script>
 {
 const{rr,circ,rect,text,dessin,diff,union,offset,bb,draw,svg,forme}=A,EFF={rond:1,roue:.84,ecusson:.76,hexagone:.86,etoile:.62,coeur:.5};
@@ -22,6 +22,6 @@ faire(v,m){const N=A.liste(v.noms),L=N.length?N:[''],parts=[],D=v.d,al=[],inf=[v
    const t=text(v.titre,v.pol,0,cy-r*.2,r*1.58,r*.22);e.push(...dessin(v.des,0,cy+r*.36,r*.8,r*1.12),...t,...text(inf,v.pol,0,cy-r*.44,r*1.36,r*.13),...(n?text(n,v.pol,0,cy-r*.67,r*.92,r*.2):[]));if(A.haut(t)<3)al.push('Titre très fin : raccourcissez-le ou agrandissez la pièce.');if(v.type==='medaille')e=diff(A.eo(e),[rr(0,y,rb+5,6,3)]);parts.push({n:n||'Médaille',cut,eng:e})}
   else{const W=D,H=D*1.25,c=[[-W/2,H*.1],[-W/2,H*.95],[-W*.25,H*.9],[0,H],[W*.25,H*.9],[W/2,H*.95],[W/2,H*.1],[W*.3,0],[-W*.3,0]],f=offset(offset([c.reverse()],-3),3),tl=W*.36,cut=union(f,[rect(0,-m.t/2+1,tl,m.t+2)]),e=[...A.filet(f,2.5,1),...dessin(v.des,0,H*.63,H*.42,W*.76),...text(v.titre,v.pol,0,H*.34,W*.8,H*.1),...text(inf,v.pol,0,H*.235,W*.72,H*.06),...(n?text(n,v.pol,0,H*.125,W*.6,H*.09):[])];parts.push({n:n||'Trophée',cut,eng:e},{n:'Socle',cut:diff([rr(0,0,W*.8,W*.42,6)],[rect(0,0,tl+.2,m.slot)])})}}
  const p=parts[0],b=bb(p.cut);
- return{parts,alertes:[...new Set(al)],nom:'souvenir-'+A.fichier(v.titre),vue:v.type==='trophee'?svg([b[0],-D*.14,b[2],b[3]],`<g transform="translate(0 2) scale(1 .4)">${draw(parts[1])}</g>`+draw(p)):''}}});
+ return{parts,trois:v.type==='trophee'?[{...p,fn:VUE3D.plan([0,0,0],[1,0,0],[0,0,1])},{...parts[1],ec:[0,0,-1],fn:VUE3D.plan([0,m.t/2,0],[1,0,0],[0,1,0])}]:null,alertes:[...new Set(al)],nom:'souvenir-'+A.fichier(v.titre),vue:v.type==='trophee'?svg([b[0],-D*.14,b[2],b[3]],`<g transform="translate(0 2) scale(1 .4)">${draw(parts[1])}</g>`+draw(p)):''}}});
 }
 </script></body></html>
