@@ -1047,3 +1047,10 @@ Une photo ressort mieux sur du bois clair que sur du liège. Un logo ou un dessi
 Choisissez une photo ou une image.|Choose a photo or an image.|Wählen Sie ein Foto oder Bild.|Kies een foto of een afbeelding.
 Route GPX, photo, logo ou dessin|GPX route, photo, logo or picture|GPX-Strecke, Foto, Logo oder Motiv|GPX-route, foto, logo of tekening
 Moto, vélo, table, boisson, trace GPX, photo, image, logo, cadeau rapide|Motorbike, motorcycle, bike, table, drink, GPX track, photo, image, logo, quick gift|Motorrad, Fahrrad, Tisch, Getränk, GPX-Track, Foto, Bild, Logo, schnelles Geschenk|Motor, fiets, tafel, drank, GPX-track, foto, afbeelding, logo, snel cadeau
+Votre image|Your image|Ihr Bild|Je afbeelding
+Remplir la place|Fill the space|Fläche ausfüllen|De ruimte vullen
+Image au centre|Image in the centre|Bild in der Mitte|Afbeelding in het midden
+Décor|Decoration|Verzierung|Versiering
+Mon image, au centre|My image, in the centre|Mein Bild, in der Mitte|Mijn afbeelding, in het midden
+Mon image, sur tout le cadran|My image, across the whole dial|Mein Bild, auf dem ganzen Zifferblatt|Mijn afbeelding, op de hele wijzerplaat
+Sans image|No image|Ohne Bild|Zonder afbeelding
