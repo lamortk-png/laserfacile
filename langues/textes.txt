@@ -791,3 +791,80 @@ Plaque de devant|Front plate|Vordere Platte|Voorste plaat
 Plaque du milieu|Middle plate|Mittlere Platte|Middelste plaat
 Plaque du fond|Back scene plate|Hintere Platte|Achterste plaat
 Tablette tactile|Tablet|Tablet|Tablet
+Fichiers GPX, un ou plusieurs|GPX files, one or more|GPX-Dateien, eine oder mehrere|GPX-bestanden, een of meer
+Il reste sur votre ordinateur, et sert aussi aux autres outils de balade tant que cet onglet est ouvert.|It stays on your computer, and the other ride tools use it too while this tab is open.|Sie bleibt auf Ihrem Computer und gilt auch für die anderen Tour-Werkzeuge, solange dieser Tab offen ist.|Het blijft op je computer en werkt ook in de andere rittools zolang dit tabblad open is.
+Veilleuse de col|Mountain pass night light|Passstraßen-Nachtlicht|Bergpas-nachtlampje
+Col de l'Iseran|Col de l'Iseran|Col de l'Iseran|Col de l'Iseran
+Cime de la Bonette|Cime de la Bonette|Cime de la Bonette|Cime de la Bonette
+Col du Galibier|Col du Galibier|Col du Galibier|Col du Galibier
+Col du Tourmalet|Col du Tourmalet|Col du Tourmalet|Col du Tourmalet
+Col de la Schlucht|Col de la Schlucht|Col de la Schlucht|Col de la Schlucht
+Une route de montagne en quatre plaques, éclairée par l'arrière. Les lacets sont découpés à jour : c'est la route qui brille.|A mountain road in four plates, lit from behind. The hairpins are cut right through: the road itself glows.|Eine Bergstraße aus vier Platten, von hinten beleuchtet. Die Kehren sind ausgeschnitten: Die Straße selbst leuchtet.|Een bergweg in vier platen, langs achteren verlicht. De haarspeldbochten zijn uitgesneden: de weg zelf licht op.
+Partir d'un col connu|Start from a famous pass|Mit einem bekannten Pass beginnen|Vertrek van een bekende pas
+Mon col à moi|My own pass|Mein eigener Pass|Mijn eigen pas
+Nom du col|Name of the pass|Name des Passes|Naam van de pas
+Altitude (m)|Altitude (m)|Höhe (m)|Hoogte (m)
+Selon les panneaux et les cartes, elle varie de quelques mètres.|It varies by a few metres between signs and maps.|Je nach Schild und Karte weicht sie um einige Meter ab.|Ze verschilt enkele meters naargelang het bord of de kaart.
+Le paysage|The landscape|Die Landschaft|Het landschap
+Sur la route, devant|On the road, in front|Vorne auf der Straße|Vooraan op de weg
+Nombre de lacets|Number of hairpins|Anzahl der Kehren|Aantal haarspeldbochten
+Lune|Moon|Mond|Maan
+Rien|Nothing|Nichts|Niets
+Ambiance de la peinture|Paint mood|Farbstimmung|Sfeer van de verf
+Coucher de soleil|Sunset|Sonnenuntergang|Zonsondergang
+Journée|Daytime|Tag|Overdag
+Nuit|Night|Nacht|Nacht
+Utiliser le profil de ma balade|Use the profile of my ride|Höhenprofil meiner Tour verwenden|Het profiel van mijn rit gebruiken
+Le paysage est imaginé : seuls le nom et l'altitude sont ceux du col.|The landscape is imagined: only the name and altitude belong to the real pass.|Die Landschaft ist erfunden: Nur Name und Höhe gehören zum echten Pass.|Het landschap is verzonnen: alleen de naam en de hoogte horen bij de echte pas.
+Collez du papier calque derrière la plaque de la route : les lacets brilleront sans montrer la LED.|Glue tracing paper behind the road plate: the hairpins glow without showing the LED.|Kleben Sie Transparentpapier hinter die Straßenplatte: Die Kehren leuchten, ohne dass man die LED sieht.|Lijm kalkpapier achter de plaat met de weg: de bochten lichten op zonder dat je de led ziet.
+Les plaques des sommets et du ciel ont une ouverture cachée, qui laisse passer la lumière jusqu'à la route. Ne la bouchez pas.|The peak and sky plates have a hidden opening that lets light reach the road. Do not block it.|Die Gipfel- und die Himmelsplatte haben eine verdeckte Öffnung, durch die das Licht zur Straße gelangt. Nicht verschließen.|De platen met de toppen en de lucht hebben een verborgen opening die het licht tot bij de weg laat. Maak ze niet dicht.
+Plantez les plaques dans le socle, ajoutez les côtés, puis posez le dessus sans le coller.|Plug the plates into the base, add the sides, then fit the top without gluing it.|Stecken Sie die Platten in den Sockel, dann die Seiten, und legen Sie den Deckel ohne Leim auf.|Steek de platen in de voet, voeg de zijkanten toe en leg de bovenkant erop zonder lijm.
+Plaque du nom|Name plate|Namensplatte|Naamplaat
+Plaque de la route|Road plate|Straßenplatte|Plaat met de weg
+Plaque des sommets|Peak plate|Gipfelplatte|Plaat met de toppen
+Plaque du ciel|Sky plate|Himmelsplatte|Plaat met de lucht
+Choisissez un fichier GPX avec des altitudes pour utiliser votre profil.|Choose a GPX file with altitudes to use your own profile.|Wählen Sie eine GPX-Datei mit Höhenangaben, um Ihr Profil zu nutzen.|Kies een GPX-bestand met hoogtes om je eigen profiel te gebruiken.
+Moins de lacets que demandé : agrandissez la veilleuse pour en avoir plus.|Fewer hairpins than requested: make the light larger to fit more.|Weniger Kehren als gewünscht: Vergrößern Sie das Nachtlicht für mehr.|Minder bochten dan gevraagd: maak het lampje groter voor meer.
+Dessous de verre|Coasters|Untersetzer|Onderzetters
+La route de vos balades gravée sur des dessous de verre, en liège ou en bois. Un tracé pour tous, ou un par balade.|The route of your rides engraved on coasters, in cork or wood. One route for all, or one per ride.|Die Strecke Ihrer Touren auf Untersetzern aus Kork oder Holz. Eine Strecke für alle oder eine pro Tour.|De route van je ritten op onderzetters, in kurk of hout. Eén route voor allemaal, of één per rit.
+Titres, un par ligne|Titles, one per line|Titel, einer pro Zeile|Titels, één per regel
+Un seul titre sert pour tous les dessous de verre.|A single title is used for every coaster.|Ein einzelner Titel gilt für alle Untersetzer.|Eén titel geldt voor alle onderzetters.
+Date ou petit texte|Date or short text|Datum oder kurzer Text|Datum of korte tekst
+La route|The route|Die Strecke|De route
+Le profil d'altitude|The elevation profile|Das Höhenprofil|Het hoogteprofiel
+La route et le profil|The route and the profile|Strecke und Profil|De route en het profiel
+Un dessin|A picture|Ein Motiv|Een tekening
+Nombre de dessous de verre|Number of coasters|Anzahl der Untersetzer|Aantal onderzetters
+Kilomètres et dénivelé|Kilometres and climb|Kilometer und Höhenmeter|Kilometers en hoogtemeters
+Le liège de 3 à 5 mm convient bien : il absorbe les gouttes et ne raye pas la table.|Cork of 3 to 5 mm works well: it absorbs drips and does not scratch the table.|Kork von 3 bis 5 mm eignet sich gut: Er nimmt Tropfen auf und zerkratzt den Tisch nicht.|Kurk van 3 tot 5 mm werkt goed: het neemt druppels op en krast de tafel niet.
+Le liège brûle vite : commencez avec peu de puissance et gardez l'œil dessus.|Cork burns quickly: start with low power and keep watching it.|Kork verbrennt schnell: Beginnen Sie mit wenig Leistung und bleiben Sie dabei.|Kurk brandt snel: begin met weinig vermogen en blijf kijken.
+Si vous prenez du MDF, vernissez-le des deux côtés, sinon il gonfle avec l'eau.|If you use MDF, varnish both sides, or it will swell with water.|Lackieren Sie MDF auf beiden Seiten, sonst quillt es durch Wasser auf.|Neem je mdf, vernis dan beide kanten, anders zwelt het op door water.
+Vous pouvez choisir plusieurs fichiers GPX en même temps : un dessous de verre par balade.|You can choose several GPX files at once: one coaster per ride.|Sie können mehrere GPX-Dateien zugleich wählen: ein Untersetzer pro Tour.|Je kunt meerdere GPX-bestanden tegelijk kiezen: één onderzetter per rit.
+Pour des dessous de verre qui absorbent l'eau, choisissez le liège dans « La matière ».|For coasters that absorb water, choose cork under “Material”.|Für saugfähige Untersetzer wählen Sie Kork unter „Material“.|Kies kurk bij “Materiaal” voor onderzetters die water opnemen.
+Moto et balades|Motorbikes and rides|Motorrad und Touren|Motor en ritten
+Trophée de balade en relief|Relief ride trophy|Tour-Pokal im Relief|Rittrofee in reliëf
+Votre GPX en couches, jusqu'au col|Your GPX in layers, up to the pass|Ihre GPX-Datei in Schichten, bis zum Pass|Je GPX in lagen, tot op de pas
+Une route qui brille, nom et altitude|A glowing road, name and altitude|Eine leuchtende Straße, Name und Höhe|Een weg die oplicht, naam en hoogte
+Vos balades gravées sur du liège|Your rides engraved on cork|Ihre Touren auf Kork graviert|Je ritten gegraveerd op kurk
+Trophée en relief|Relief trophy|Relief-Pokal|Trofee in reliëf
+Votre trace GPX en couches de bois superposées : plus la route monte, plus le relief grandit, jusqu'au col.|Your GPX route in stacked layers of wood: the higher the road climbs, the taller the relief, right up to the pass.|Ihre GPX-Strecke in gestapelten Holzschichten: Je höher die Straße steigt, desto höher das Relief, bis zum Pass.|Je GPX-route in gestapelde lagen hout: hoe hoger de weg klimt, hoe hoger het reliëf, tot op de pas.
+Le socle|The base|Der Sockel|De voet
+Col ou nom de la balade|Pass or name of the ride|Pass oder Name der Tour|Pas of naam van de rit
+Altitude du point le plus haut (m)|Altitude of the highest point (m)|Höhe des höchsten Punkts (m)|Hoogte van het hoogste punt (m)
+Reprise de votre GPX. Corrigez-la si le panneau du col dit autre chose.|Taken from your GPX. Correct it if the sign at the pass says otherwise.|Aus Ihrer GPX-Datei. Korrigieren Sie sie, wenn das Passschild etwas anderes sagt.|Uit je GPX. Pas ze aan als het bord op de pas iets anders zegt.
+Le relief|The relief|Das Relief|Het reliëf
+Couches en relief|Relief layers|Reliefschichten|Reliëflagen
+Deux|Two|Zwei|Twee
+Trois|Three|Drei|Drie
+Largeur des marches (mm)|Step width (mm)|Breite der Stufen (mm)|Breedte van de treden (mm)
+Forme de la plaque|Plate shape|Form der Platte|Vorm van de plaat
+Kilomètres et dénivelé sur la plaque|Kilometres and climb on the plate|Kilometer und Höhenmeter auf der Platte|Kilometers en hoogtemeters op de plaat
+Voir le trophée peint|Show the trophy painted|Pokal bemalt anzeigen|Trofee geverfd tonen
+Chaque couche porte un trait fin qui montre où coller la suivante. Il sera caché.|Each layer has a fine line showing where to glue the next one. It will be hidden.|Jede Schicht hat eine feine Linie, die zeigt, wo die nächste klebt. Sie wird verdeckt.|Elke laag heeft een fijne lijn die toont waar de volgende komt. Die wordt verborgen.
+Peignez les couches avant de les coller : vert en bas, blanc en haut, par exemple.|Paint the layers before gluing: green at the bottom, white at the top, for example.|Bemalen Sie die Schichten vor dem Kleben: zum Beispiel unten grün, oben weiß.|Verf de lagen voor je ze lijmt: bijvoorbeeld groen onderaan, wit bovenaan.
+Le socle est fait de deux épaisseurs : collez celle avec la fente au-dessus de l'autre.|The base has two layers: glue the one with the slot on top of the other.|Der Sockel besteht aus zwei Lagen: Kleben Sie die mit dem Schlitz auf die andere.|De voet bestaat uit twee lagen: lijm die met de gleuf boven op de andere.
+Ce GPX n'a pas d'altitudes : les couches suivent toute la route.|This GPX has no altitudes: the layers follow the whole route.|Diese GPX-Datei hat keine Höhen: Die Schichten folgen der ganzen Strecke.|Deze GPX heeft geen hoogtes: de lagen volgen de hele route.
+Trophée trop petit pour ce nombre de couches.|Trophy too small for this number of layers.|Pokal zu klein für so viele Schichten.|Trofee te klein voor zoveel lagen.
+Couche|Layer|Schicht|Laag
+Socle, dessus|Base, top|Sockel, oben|Voet, boven
+Socle, dessous|Base, bottom|Sockel, unten|Voet, onder
