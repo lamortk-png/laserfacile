@@ -675,3 +675,7 @@ Lutine qui salue|Waving elf girl|Winkende Wichtelin|Zwaaiende elf
 Conseils|Tips|Tipps|Tips
 Lumière, bois, colle, peinture, sécurité|Light, wood, glue, paint, safety|Licht, Holz, Leim, Farbe, Sicherheit|Licht, hout, lijm, verf, veiligheid
 Quelle lumière choisir ?|Which light should I use?|Welches Licht nehmen?|Welk licht kiezen?
+Adapter à ma plaque|Fit to my sheet|An meine Platte anpassen|Aanpassen aan mijn plaat
+Maximum avec votre plaque :|Maximum with your sheet:|Maximum mit Ihrer Platte:|Maximum met je plaat:
+Le sol est plus grand que la plaque : il est fait de|The base is larger than the sheet: it is made of|Der Boden ist größer als die Platte: Er besteht aus|De bodem is groter dan de plaat: hij bestaat uit
+morceaux à emboîter et à coller.|parts that slot together and are glued.|Teilen zum Zusammenstecken und Kleben.|delen die je in elkaar past en lijmt.

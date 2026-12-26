@@ -5,7 +5,7 @@
 <script>
 {
 const{rr,circ,rect,text,dessin,diff,union,offset,bb,draw,svg,forme}=A,EFF={rond:1,roue:.84,ecusson:.76,hexagone:.86,etoile:.62,coeur:.5};
-A.outil({id:'souvenir',titre:'Souvenir de balade',intro:'Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant.',
+A.outil({id:'souvenir',dims:['d'],titre:'Souvenir de balade',intro:'Médaille, trophée ou plaquette pour une sortie, avec un exemplaire par participant.',
 champs:[{id:'type',l:'Type',t:'sel',v:'medaille',o:[['medaille','Médaille'],['trophee','Trophée sur socle'],['jeton','Jeton, sans attache']]},{id:'forme',l:'Forme',t:'sel',v:'rond',o:A.FORMES.filter(f=>EFF[f[0]]),si:v=>v.type!=='trophee'},{id:'des',l:'Dessin',t:'sel',v:'moto',o:A.DESSINS},{id:'titre',l:'Nom de la balade',t:'text',v:'Balade des cols'},{id:'date',l:'Date',t:'text',v:'Juin 2027'},{id:'km',l:'Kilomètres ou lieu',t:'text',v:'320 km'},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'d',l:'Largeur (mm)',t:'num',min:50,max:220,v:90},{id:'ruban',l:'Largeur du ruban (mm)',t:'num',min:8,max:40,v:15,si:v=>v.type==='medaille'},{id:'noms',l:'Participants, un par ligne (facultatif)',t:'area',v:'Emma\nNoah',note:'Sans nom, une seule pièce est créée. Exemples à remplacer.'}],
 aide:['Le ruban passe dans la fente de la médaille.','Le trophée se glisse dans la fente du socle ; une goutte de colle suffit.'],
 faire(v,m){const N=A.liste(v.noms),L=N.length?N:[''],parts=[],D=v.d,al=[],inf=[v.date,v.km].filter(s=>s.trim()).join(' - ');
