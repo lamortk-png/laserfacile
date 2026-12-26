@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Photo frame - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=03309e16"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Three glued layers, a photo that slides in from the top, and engraved decoration of your choice.">
+<link rel="canonical" href="https://laserfacile.com/en/photo-frame.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/cadre-photo.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/photo-frame.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/bilderrahmen.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/fotokader.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/photo-frame.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Photo frame - Laser Facile"><meta property="og:description" content="Three glued layers, a photo that slides in from the top, and engraved decoration of your choice."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/photo-frame.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/cadre-photo.html"],["en","English","../en/photo-frame.html"],["de","Deutsch","../de/bilderrahmen.html"],["nl","Nederlands","../nl/fotokader.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=03309e16"></script><script src="../commun/clipper.js?v=03309e16"></script><script src="../commun/dessins.js?v=03309e16"></script><script src="../commun/polices.js?v=03309e16"></script><script src="../commun/earcut.js?v=03309e16"></script><script src="../commun/vue3d.js?v=03309e16"></script><script src="lasers.js?v=03309e16"></script><script src="matieres.js?v=03309e16"></script><script src="atelier.js?v=03309e16"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,area,bb,move,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const FT={'10x15':[100,150],'9x13':[90,130],'13x18':[130,180],'15x20':[150,200],'20x30':[200,300],carre:[100,100]};
+A.outil({id:'cadre',coupe:true,titre:"Photo frame",intro:"Three glued layers, a photo that slides in from the top, and engraved decoration of your choice.",
+champs:[{id:'ft',l:"Photo size",t:'sel',v:'10x15',o:[['9x13','9 × 13 cm'],['10x15','10 × 15 cm'],['13x18','13 × 18 cm'],['15x20','15 × 20 cm'],['20x30','20 × 30 cm'],['carre','10 × 10 cm'],['x',"Other size"]]},{id:'sens',l:"Photo orientation",t:'sel',v:'h',o:[['h',"Landscape"],['v',"Portrait"]],si:v=>v.ft!=='carre'&&v.ft!=='x'},{id:'l',l:"Photo width (mm)",t:'num',min:40,max:360,v:120,si:v=>v.ft==='x'},{id:'h',l:"Photo height (mm)",t:'num',min:40,max:360,v:90,si:v=>v.ft==='x'},{id:'ouv',l:"Opening",t:'sel',v:'rect',o:[['rect',"Rounded rectangle"],['ovale',"Oval"],['coeur',"Heart"]]},{id:'b',l:"Border width (mm)",t:'num',min:14,max:80,v:26},
+{h:"Decoration"},{id:'txt',l:"Engraved text",t:'text',v:"Memories"},{id:'pol',l:"Lettering",t:'sel',v:'ronde',o:A.POL},{id:'des',l:"Picture",t:'sel',v:'coeur',o:A.DESSINS},{id:'coin',l:"Picture position",t:'sel',v:'2',o:[['2',"Two corners"],['4',"Four corners"],['bas',"At the bottom, with the text"]]},{id:'filet',l:"Engraved border",t:'check',v:true},{id:'pose',l:"Display",t:'sel',v:'pieds',o:[['pieds',"Standing, on two feet"],['mur',"On the wall, with a hole"]]}],
+aide:["Glue the three layers well aligned, under a weight, with no glue in the photo pocket.","The photo slides in from the top, with a clear plastic sheet in front if you like.","The small notch at the top of the back helps you push the photo out."],
+faire(v,m){const t=m.t,s=m.slot;let[a,b]=v.ft==='x'?[v.l,v.h]:FT[v.ft];if(v.ft!=='x'&&v.ft!=='carre'&&v.sens==='h')[a,b]=[b,a];const B=v.b,bas=v.txt.trim()||v.coin==='bas'?Math.max(B,24):B,W=a+2*B,H=b+B+bas,cy=bas+b/2,f=[rr(W/2,H/2,W,H,Math.min(8,B*.4))],al=[],parts=[],V=[];
+ const fen=v.ouv==='ovale'?[ell(W/2,cy,a/2-3,b/2-3,140)]:v.ouv==='coeur'?[heart(W/2,cy,Math.min(a,b/.92)-6,Math.min(a*.92,b)-6)]:[rr(W/2,cy,a-6,b-6,5)],cb=Math.min(B*.78,34);let e=[...diff(offset(fen,2.6),offset(fen,1.7))];if(v.filet)e.push(...A.filet(f,3,.8));
+ const md=v.coin!=='bas'&&v.des!=='aucun',ds=(x,y)=>A.dessin(v.des,x,y,cb*.78,cb*.95);if(md){e.push(...ds(B*.56+1,H-B*.54),...ds(W-B*.56-1,H-B*.54));if(v.coin==='4')e.push(...ds(B*.56+1,bas*.5),...ds(W-B*.56-1,bas*.5))}
+ e.push(...A.compose(v.txt,'',v.coin==='bas'?v.des:'aucun',v.pol,W/2,bas*.52,(v.coin==='4'?W-2*B-12:W*.8),bas*.56).e);e=diff(A.eo(e),offset(fen,.5));
+ const an=10*Math.PI/180,mv=v.pose==='pieds'?p=>{const y=p[1]-3*t,c=Math.cos(an),q=Math.sin(an);return[p[0],3*t+y*c+p[2]*q,-y*q+p[2]*c]}:null,met=(p,fn,x)=>{parts.push(p);V.push({...p,fn,...x})};
+ met({n:"Front layer",cut:diff(f,fen),eng:e},PL([0,0,0],EX,EZ,mv),{ec:[0,-1.2,0]});met({n:"Middle, photo pocket",cut:diff(f,[box2(W/2-a/2-1,cy-b/2-1,W/2+a/2+1,H+5)])},PL([0,t,0],EX,EZ,mv),{ec:[0,.01,0],co:'#c99c62'});
+ let dos=diff(f,[circ(W/2,H,Math.min(11,B*.6))]);if(v.pose==='mur')dos=diff(dos,[circ(W/2,H-B*.5-(B*.6>10?12:B*.6),2.6)]);else{const hp=Math.min(H*.6,170),d=hp*.5,xs=[W*.24,W*.76],zz=[hp*.18,hp*.62],lt=Math.min(18,hp*.2);dos=diff(dos,xs.flatMap(x=>zz.map(z=>rect(x,z,s,lt+.2))));
+  const pied=union([[[0,0],[d,d*Math.tan(an)],[d*.92,d*Math.tan(an)+9],[9,hp],[0,hp]]],zz.map(z=>box2(-t,z-lt/2,.02,z+lt/2)));for(const x of xs)met({n:"Foot",cut:pied},PL([x+t/2,3*t,0],EY,EZ,mv),{ec:[0,2,0]})}
+ met({n:"Back",cut:dos},PL([0,2*t,0],EX,EZ,mv),{ec:[0,1,0]});
+ if(v.pose==='mur')parts[2].eng=[];return{parts,trois:V,alertes:al,nom:'cadre-'+Math.round(a)+'x'+Math.round(b)}}});
+}
+</script></body></html>

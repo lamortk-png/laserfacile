@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Horloge - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=03309e16"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Un cadran en bois avec vos chiffres, votre dessin et votre texte. Il ne manque que le mécanisme à pile.">
+<link rel="canonical" href="https://laserfacile.com/fr/horloge-murale.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/horloge-murale.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/wall-clock.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/wanduhr.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/wandklok.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/wall-clock.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Horloge - Laser Facile"><meta property="og:description" content="Un cadran en bois avec vos chiffres, votre dessin et votre texte. Il ne manque que le mécanisme à pile."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/horloge-murale.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/horloge-murale.html"],["en","English","../en/wall-clock.html"],["de","Deutsch","../de/wanduhr.html"],["nl","Nederlands","../nl/wandklok.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=03309e16"></script><script src="../commun/clipper.js?v=03309e16"></script><script src="../commun/dessins.js?v=03309e16"></script><script src="../commun/polices.js?v=03309e16"></script><script src="../commun/earcut.js?v=03309e16"></script><script src="../commun/vue3d.js?v=03309e16"></script><script src="lasers.js?v=03309e16"></script><script src="matieres.js?v=03309e16"></script><script src="atelier.js?v=03309e16"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,area,bb,move,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'horloge',coupe:true,titre:'Horloge murale',intro:'Un cadran en bois avec vos chiffres, votre dessin et votre texte. Il ne manque que le mécanisme à pile.',
+champs:[{id:'forme',l:'Forme',t:'sel',v:'rond',o:[['rond','Rond ou ovale'],['rect','Rectangle arrondi'],['hexagone','Hexagone'],['ecusson','Écusson'],['coeur','Cœur'],['roue','Roue dentée']]},{id:'d',l:'Diamètre (mm)',t:'num',min:100,max:600,v:250},{id:'ch',l:'Chiffres',t:'sel',v:'tous',o:[['tous','De 1 à 12'],['quatre','3, 6, 9 et 12'],['romain','Romains'],['points','Points']]},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'min',l:'Traits des minutes',t:'check',v:true},
+{h:'Le décor'},{id:'des',l:'Dessin',t:'sel',v:'moto',o:A.DESSINS},{id:'txt',l:'Texte gravé',t:'text',v:'Atelier'},{id:'jour',l:'Chiffres découpés à jour',t:'check',v:false,note:'L\'intérieur des 0, 6, 8 et 9 tombe à la découpe.'},{id:'trou',l:'Trou du mécanisme (mm)',t:'num',min:4,max:14,v:8.5}],
+dims:['d'],
+aide:['Achetez un mécanisme d\'horloge à pile avec ses aiguilles, et mesurez son axe avant de découper.','Vérifiez que l\'axe est assez long pour l\'épaisseur du bois.','La plupart des mécanismes ont un crochet pour les accrocher au mur.'],
+faire(v){const D=v.d,al=[],f=A.forme(v.forme,D,D),k={rond:1,rect:1,hexagone:.86,ecusson:.8,coeur:.58,roue:.84}[v.forme],cy=v.forme==='coeur'?D*.05:v.forme==='ecusson'?D*.06:0,R=D/2*k,rc=R*.8,e=[],nb=[],ROM=['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'];
+ for(let i=0;i<12;i++){const a=Math.PI/2-i*Math.PI/6,x=rc*Math.cos(a),y=cy+rc*Math.sin(a);if(v.ch==='points'||v.ch==='quatre'&&i%3)nb.push(circ(x,y,i%3?R*.022:R*.04));else nb.push(...text(v.ch==='romain'?ROM[i]:String(i||12),v.pol,x,y,R*.24,R*.16))}
+ if(v.min)for(let i=0;i<60;i++){const a=i*Math.PI/30,l=i%5?R*.03:R*.06,w=i%5?.5:1.1,c=Math.cos(a),q=Math.sin(a),r=R*.955,p=(u,b)=>[u*c-b*q,cy+u*q+b*c];e.push([p(r-l,-w/2),p(r,-w/2),p(r,w/2),p(r-l,w/2)])}
+ e.push(...A.dessin(v.des,0,cy+R*.32,R*.4,R*.75),...text(v.txt,v.pol,0,cy-R*.36,R*.8,R*.17));let cut=diff(f,[circ(0,cy,v.trou/2)]);const cad={n:'Cadran',cut,eng:e,line:[]};if(v.jour)cad.cut=diff(cut,nb).filter(r=>area(r)<0||area(r)>D*D*.2);else cad.eng.push(...nb);cad.eng=inter(diff(A.eo(cad.eng),[circ(0,cy,v.trou/2+1)]),offset(f,-1.2));
+ const pl=y=>PL([0,y,0],EX,EZ),ai=(l,w,an)=>A.move(A.rot([[[-w/2,-l*.16],[w/2,-l*.16],[w*.22,l],[-w*.22,l]]],an),0,cy);return{parts:[cad],trois:[{...cad,fn:pl(0)},{cut:ai(R*.5,R*.055,-Math.PI*2*(10+10/60)/12),co:'#26282b',t:1,fn:pl(-3)},{cut:ai(R*.74,R*.04,-Math.PI*2*10/60),co:'#26282b',t:1,fn:pl(-5)},{cut:[circ(0,cy,R*.04)],co:'#c0282a',t:1.5,fn:pl(-6)}],alertes:al,nom:'horloge-'+Math.round(D)}}});
+}
+</script></body></html>

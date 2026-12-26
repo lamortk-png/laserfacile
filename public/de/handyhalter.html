@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Handyhalter - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=03309e16"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Für Handy, Tablet oder Kochbuch. Vier Teile, ein gravierter Name und ein Durchgang für das Kabel.">
+<link rel="canonical" href="https://laserfacile.com/de/handyhalter.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/support-de-telephone.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/phone-stand.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/handyhalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/telefoonhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/phone-stand.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Handyhalter - Laser Facile"><meta property="og:description" content="Für Handy, Tablet oder Kochbuch. Vier Teile, ein gravierter Name und ein Durchgang für das Kabel."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/handyhalter.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/support-de-telephone.html"],["en","English","../en/phone-stand.html"],["de","Deutsch","../de/handyhalter.html"],["nl","Nederlands","../nl/telefoonhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=03309e16"></script><script src="../commun/clipper.js?v=03309e16"></script><script src="../commun/dessins.js?v=03309e16"></script><script src="../commun/polices.js?v=03309e16"></script><script src="../commun/earcut.js?v=03309e16"></script><script src="../commun/vue3d.js?v=03309e16"></script><script src="lasers.js?v=03309e16"></script><script src="matieres.js?v=03309e16"></script><script src="atelier.js?v=03309e16"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,area,bb,move,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const TA={tel:[70,120,14],tab:[150,170,16],liv:[190,190,30]};
+A.outil({id:'support',coupe:true,titre:"Handyhalter",intro:"Für Handy, Tablet oder Kochbuch. Vier Teile, ein gravierter Name und ein Durchgang für das Kabel.",
+champs:[{id:'app',l:"Wofür?",t:'sel',v:'tel',o:[['tel',"Handy"],['tab',"Tablet"],['liv',"Kochbuch"],['x',"Eigene Maße"]]},{id:'l',l:"Breite des Halters (mm)",t:'num',min:45,max:350,v:80,si:v=>v.app==='x'},{id:'h',l:"Höhe der Rückenlehne (mm)",t:'num',min:70,max:300,v:120,si:v=>v.app==='x'},{id:'p',l:"Dicke des Geräts mit Hülle (mm)",t:'num',min:6,max:60,v:14,si:v=>v.app==='x'},{id:'an',l:"Neigung (Grad)",t:'num',min:55,max:80,v:68},{h:"Verzierung"},{id:'txt',l:"Gravierter Text",t:'text',v:'Emma'},{id:'des',l:"Motiv",t:'sel',v:'chaton',o:A.DESSINS},{id:'pol',l:"Schrift",t:'sel',v:'ronde',o:A.POL}],
+aide:["Erst trocken zusammenstecken, dann kleben und die Ecken mit Malerkrepp halten.","Durch das runde Loch passt das Kabel.","Messen Sie das Gerät mit Hülle."],
+faire(v,m){const t=m.t,s=m.slot,[W,H,E]=v.app==='x'?[v.l,v.h,v.p]:TA[v.app],an=v.an*Math.PI/180,u=[Math.cos(an),Math.sin(an)],n=[-u[1],u[0]],g=E+3,R=4,w=Math.max(15,t*2+11),al=[],P0=[g*u[1]+20,Math.max(14,-(g*n[1])+16+t)],at=(a,b)=>[P0[0]+u[0]*a+n[0]*b,P0[1]+u[1]*a+n[1]*b],B=at(H*.72,0)[0]+H*.3;
+ // profil d'un côté : dossier, tablette, crochet devant et jambe arrière
+ const mi=-R-t/2,prof=union(A.trait([at(mi,g+5),at(mi,mi),at(H,mi)],w),A.trait([at(mi,g+5),at(10,g+5)],10),A.trait([at(H*.72,mi),[B-6,6]],w*.85),A.trait([[at(mi,g+5)[0],6],[B-6,6]],12),[[at(mi,g+5),at(mi,mi),[at(mi,mi)[0]+6,3],[at(mi,g+5)[0],3]]].map(r=>area(r)<0?[...r].reverse():r)),poche=[at(0,0),at(H+30,0),at(H+30,g),at(0,g)],pp=area(poche)<0?[...poche].reverse():poche;
+ let cote=diff(inter(offset(offset(prof,7),-7),[box2(-200,0,900,900)]),[pp]);cote=offset(offset(cote,-1),1).filter(r=>area(r)<0||area(r)>300);const ten=Math.min(22,H*.2),za=[H*.2,H*.78],inc=(a,b,l,e)=>{const r=[at(a-l/2,b-e/2),at(a+l/2,b-e/2),at(a+l/2,b+e/2),at(a-l/2,b+e/2)];return area(r)<0?r.reverse():r},ts=Math.min(12,g*.6),bs=g*.45;cote=diff(cote,[...za.map(a=>inc(a,mi,ten+.2,s)),inc(mi,bs,s,ts+.2)]);
+ const Li=W,dos=union([box2(0,0,Li,H-2)],za.flatMap(a=>[box2(-t,a-ten/2,.02,a+ten/2),box2(Li-.02,a-ten/2,Li+t,a+ten/2)])),cab=Math.min(9,W*.12),tb=union([box2(0,0,Li,g-1)],[box2(-t,bs-ts/2,.02,bs+ts/2),box2(Li-.02,bs-ts/2,Li+t,bs+ts/2)]);
+ const d1={n:"Rückenlehne",cut:diff(dos,[circ(Li/2,cab+6,cab)]),eng:A.compose(v.txt,'',v.des,v.pol,Li/2,H*.58,Li*.8,H*.5,Li<H*1.6).e},d2={n:"Auflage",cut:diff(tb,[rr(Li/2,g/2,Math.min(26,Li*.3),Math.min(11,g*.45),3)])},c={n:"Seite",cut:cote},pt=(a,b,x)=>{const q=at(a,b);return[x,q[0],q[1]]},U=[0,u[0],u[1]],N=[0,n[0],n[1]];
+ return{parts:[d1,d2,c,c],trois:[{...d1,fn:PL(pt(0,-R,0),EX,U)},{...d2,fn:PL(pt(-R-t,0,0),EX,N)},{...c,fn:PL([0,0,0],EY,EZ)},{...c,fn:PL([Li+t,0,0],EY,EZ)}],alertes:al,nom:'support-'+A.fichier(v.txt||'telephone')}}});
+}
+</script></body></html>

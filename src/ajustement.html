@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Essai d'emboîtement</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,area,bb,move,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+let O;O=A.outil({id:'ajustement',coupe:true,titre:'Essai d\'emboîtement',intro:'Une petite réglette avec des fentes de plus en plus larges. Trouvez celle qui tient bien, et le site s\'en souvient.',
+champs:[{id:'pas',l:'Écart entre deux fentes (mm)',t:'num',min:.02,max:.3,step:.01,v:.1},{id:'nb',l:'Nombre de fentes',t:'num',min:3,max:15,step:1,v:9}],
+aide:['Découpez la réglette dans la même plaque que votre projet.','Essayez le bord de la languette dans chaque fente : elle doit entrer à la main, sans forcer et sans bouger.','Choisissez la bonne fente ci-contre, puis « Garder cette largeur ». Tous les outils à fentes l\'utiliseront pour ce bois.','Recommencez à chaque nouvelle plaque : l\'épaisseur change souvent un peu.'],
+faire(v,m){const t=m.t,n=Math.round(v.nb),h=30,px=Math.max(15,t+11),L=n*px+8,tr=[],e=[],W=[];for(let i=0;i<n;i++){const w=+(t+(i-Math.floor(n*.6))*v.pas).toFixed(2);if(w<=.1)continue;W.push(w);const x=8+px*(i+.5)-4;tr.push(box2(x-w/2,h-13,x+w/2,h+1));e.push(...text(nb(w),'classique',x,8,px*.8,4.2))}largeurs=W;
+ const p={n:'Réglette',cut:diff([rr(L/2,h/2,L,h,3)],tr),eng:e},q={n:'Languette',cut:[rr(20,15,40,30,3)],eng:text(A.nm(m),'classique',20,15,30,5)};return{parts:[p,q],trois:[{...p,fn:PL([0,0,0],EX,EZ)},{cut:q.cut,ec:[0,0,1],fn:PL([8+px*(Math.floor(n*.6)+.5)-4+t/2,-18,h-13],EY,EZ)}],alertes:t<1?['Matière trop fine pour des fentes.']:[],nom:'essai-fentes-'+A.fichier(A.nm(m))}}});
+var largeurs;function nb(w){return document.documentElement.lang==='en'?String(w):String(w).replace('.',',')}
+const boite=document.createElement('div');boite.className='garde';boite.innerHTML='<h3>Après l\'essai</h3><label>La fente qui tient bien<select id="bon"></select></label><button id="gar" type="button">Garder cette largeur</button><p id="gdit" role="status"></p>';A.$('go').parentElement.append(boite);
+const maj=()=>{const m=A.mat(),b=A.$('bon');b.innerHTML=(largeurs||[]).map(w=>`<option value="${w}">${nb(w)} mm</option>`).join('');const p=(largeurs||[]).reduce((a,w)=>Math.abs(w-m.slot)<Math.abs(a-m.slot)?w:a,1e9);b.value=p;A.$('gdit').textContent=`Largeur gardée pour ${A.nm(m)} : ${nb(+m.slot.toFixed(2))} mm`};
+A.$('gar').onclick=()=>{A.mat().slot=+A.$('bon').value;A.saveR();maj()};A.$('form').addEventListener('input',()=>setTimeout(maj,0));A.$('form').addEventListener('change',()=>setTimeout(maj,0));maj();
+}
+</script></body></html>

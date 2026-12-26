@@ -679,3 +679,115 @@ Adapter à ma plaque|Fit to my sheet|An meine Platte anpassen|Aanpassen aan mijn
 Maximum avec votre plaque :|Maximum with your sheet:|Maximum mit Ihrer Platte:|Maximum met je plaat:
 Le sol est plus grand que la plaque : il est fait de|The base is larger than the sheet: it is made of|Der Boden ist größer als die Platte: Er besteht aus|De bodem is groter dan de plaat: hij bestaat uit
 morceaux à emboîter et à coller.|parts that slot together and are glued.|Teilen zum Zusammenstecken und Kleben.|delen die je in elkaar past en lijmt.
+Essai d'emboîtement|Fit test|Passungstest|Pastest
+Une petite réglette avec des fentes de plus en plus larges. Trouvez celle qui tient bien, et le site s'en souvient.|A small strip with wider and wider slots. Find the one that holds well, and the site remembers it.|Eine kleine Leiste mit immer breiteren Schlitzen. Finden Sie den passenden, und die Seite merkt ihn sich.|Een latje met steeds bredere gleuven. Vind de gleuf die goed past, en de site onthoudt ze.
+Écart entre deux fentes (mm)|Step between two slots (mm)|Abstufung der Schlitze (mm)|Verschil tussen twee gleuven (mm)
+Nombre de fentes|Number of slots|Anzahl der Schlitze|Aantal gleuven
+Découpez la réglette dans la même plaque que votre projet.|Cut the strip from the same sheet as your project.|Schneiden Sie die Leiste aus derselben Platte wie Ihr Projekt.|Snij het latje uit dezelfde plaat als je project.
+Essayez le bord de la languette dans chaque fente : elle doit entrer à la main, sans forcer et sans bouger.|Try the edge of the tab in each slot: it should go in by hand, without force and without wobbling.|Stecken Sie die Kante des Prüfstücks in jeden Schlitz: Es soll von Hand hineingehen, ohne Druck und ohne zu wackeln.|Probeer de rand van het proefstukje in elke gleuf: het moet er met de hand in gaan, zonder forceren en zonder te bewegen.
+Choisissez la bonne fente ci-contre, puis « Garder cette largeur ». Tous les outils à fentes l'utiliseront pour ce bois.|Select the right slot, then “Keep this width”. Every tool with slots will use it for this wood.|Wählen Sie den passenden Schlitz und dann „Breite behalten“. Alle Werkzeuge mit Schlitzen nutzen ihn für dieses Holz.|Kies de juiste gleuf en dan “Breedte bewaren”. Alle tools met gleuven gebruiken ze voor dit hout.
+Recommencez à chaque nouvelle plaque : l'épaisseur change souvent un peu.|Repeat for each new sheet: the thickness often varies a little.|Bei jeder neuen Platte wiederholen: Die Dicke ändert sich oft ein wenig.|Herhaal dit bij elke nieuwe plaat: de dikte verschilt vaak een beetje.
+Réglette|Test strip|Prüfleiste|Proeflatje
+Languette|Test tab|Prüfstück|Proefstukje
+Matière trop fine pour des fentes.|Material too thin for slots.|Material zu dünn für Schlitze.|Materiaal te dun voor gleuven.
+Après l'essai|After the test|Nach dem Test|Na de test
+La fente qui tient bien|The slot that holds well|Der passende Schlitz|De gleuf die goed past
+Garder cette largeur|Keep this width|Breite behalten|Breedte bewaren
+Largeur gardée pour|Width kept for|Gespeicherte Breite für|Bewaarde breedte voor
+Tirelire|Money box|Spardose|Spaarpot
+Vacances|Holidays|Urlaub|Vakantie
+Tirelire : fente et trappe|Money box: slot and hatch|Spardose: Schlitz und Klappe|Spaarpot: gleuf en luikje
+Tirelire : collez le verrou au centre du disque, croisé avec la fente. Entrez la trappe par-dessous, puis tournez d'un quart de tour avec une pièce.|Money box: glue the lock to the centre of the disc, across its slot. Insert the hatch from below, then give it a quarter turn with a coin.|Spardose: Kleben Sie den Riegel mittig auf die Scheibe, quer zu ihrem Schlitz. Die Klappe von unten einsetzen und mit einer Münze eine Vierteldrehung machen.|Spaarpot: lijm de grendel in het midden van de schijf, dwars op de gleuf. Steek het luikje er onderaan in en geef het met een munt een kwartslag.
+Boîte trop petite pour une trappe de tirelire.|Box too small for a money box hatch.|Box zu klein für eine Spardosenklappe.|Doos te klein voor een luikje.
+Trappe, disque|Hatch, disc|Klappe, Scheibe|Luikje, schijf
+Trappe, verrou|Hatch, lock|Klappe, Riegel|Luikje, grendel
+Cadre photo|Photo frame|Bilderrahmen|Fotokader
+Trois couches collées, une photo qui se glisse par le haut, et un décor gravé à votre goût.|Three glued layers, a photo that slides in from the top, and engraved decoration of your choice.|Drei verklebte Schichten, ein Foto, das von oben hineingleitet, und eine Gravur nach Ihrem Geschmack.|Drie gelijmde lagen, een foto die er bovenaan in schuift en een gravure naar jouw smaak.
+Format de la photo|Photo size|Fotoformat|Fotoformaat
+Sens de la photo|Photo orientation|Ausrichtung|Richting van de foto
+Horizontale|Landscape|Querformat|Liggend
+Verticale|Portrait|Hochformat|Staand
+Ouverture|Opening|Ausschnitt|Opening
+Ovale|Oval|Oval|Ovaal
+Largeur du bord (mm)|Border width (mm)|Randbreite (mm)|Breedte van de rand (mm)
+Deux coins|Two corners|Zwei Ecken|Twee hoeken
+Quatre coins|Four corners|Vier Ecken|Vier hoeken
+En bas, avec le texte|At the bottom, with the text|Unten, beim Text|Onderaan, bij de tekst
+Debout, sur deux pieds|Standing, on two feet|Stehend, auf zwei Füßen|Staand, op twee voetjes
+Au mur, avec un trou|On the wall, with a hole|An der Wand, mit Loch|Aan de muur, met een gat
+Collez les trois couches bien alignées, sous un poids, sans colle dans la poche de la photo.|Glue the three layers well aligned, under a weight, with no glue in the photo pocket.|Kleben Sie die drei Schichten genau übereinander, unter einem Gewicht, ohne Leim in der Fototasche.|Lijm de drie lagen mooi op elkaar, onder een gewicht, zonder lijm in het vak van de foto.
+La photo se glisse par le haut, avec si vous voulez une feuille de plastique transparent devant.|The photo slides in from the top, with a clear plastic sheet in front if you like.|Das Foto gleitet von oben hinein, auf Wunsch mit einer klaren Folie davor.|De foto schuift er bovenaan in, eventueel met een doorzichtig plastic velletje ervoor.
+Le petit creux en haut de l'arrière aide à pousser la photo dehors.|The small notch at the top of the back helps you push the photo out.|Die kleine Mulde oben hinten hilft, das Foto herauszuschieben.|De kleine uitsparing bovenaan achteraan helpt om de foto eruit te duwen.
+Milieu, poche de la photo|Middle, photo pocket|Mitte, Fototasche|Midden, vak voor de foto
+Devant|Front layer|Vorderteil|Voorkant
+Accroche-clés|Key holder|Schlüsselbrett|Sleutelrek
+Accroche-clés mural|Wall key holder|Schlüsselbrett für die Wand|Sleutelrek voor aan de muur
+Une plaque gravée avec des crochets en bois, pour les clés, les laisses ou les torchons.|An engraved plate with wooden hooks, for keys, leads or tea towels.|Eine gravierte Platte mit Holzhaken für Schlüssel, Leinen oder Geschirrtücher.|Een gegraveerde plaat met houten haakjes voor sleutels, leibanden of keukendoeken.
+Nombre de crochets|Number of hooks|Anzahl der Haken|Aantal haakjes
+Longueur des crochets (mm)|Hook length (mm)|Länge der Haken (mm)|Lengte van de haakjes (mm)
+Crochet|Hook|Haken|Haakje
+Collez les crochets par l'arrière, la pointe vers le haut, et laissez sécher une nuit.|Glue the hooks from the back, tip pointing up, and leave to dry overnight.|Kleben Sie die Haken von hinten, Spitze nach oben, und lassen Sie sie über Nacht trocknen.|Lijm de haakjes langs achteren, met de punt omhoog, en laat een nacht drogen.
+Prévu pour des objets légers, comme des clés ou une laisse. N'y accrochez rien de lourd.|Made for light items such as keys or a lead. Do not hang anything heavy on it.|Für leichte Dinge wie Schlüssel oder eine Leine gedacht. Hängen Sie nichts Schweres daran.|Bedoeld voor lichte dingen zoals sleutels of een leiband. Hang er niets zwaars aan.
+Vissez dans une cheville adaptée à votre mur.|Screw into a wall plug suited to your wall.|Schrauben Sie in einen passenden Dübel.|Schroef in een plug die bij je muur past.
+Un crochet sort de la forme : agrandissez la plaque ou choisissez une autre forme.|A hook falls outside the shape: enlarge the plate or choose another shape.|Ein Haken liegt außerhalb der Form: Platte vergrößern oder andere Form wählen.|Een haakje valt buiten de vorm: maak de plaat groter of kies een andere vorm.
+Crochets très serrés : mettez-en moins ou élargissez la plaque.|Hooks very close together: use fewer or widen the plate.|Haken sehr eng: weniger nehmen oder Platte verbreitern.|Haakjes heel dicht bij elkaar: neem er minder of maak de plaat breder.
+Horloge|Clock|Uhr|Klok
+Horloge murale|Wall clock|Wanduhr|Wandklok
+Un cadran en bois avec vos chiffres, votre dessin et votre texte. Il ne manque que le mécanisme à pile.|A wooden dial with your numbers, picture and text. All you need to add is a battery movement.|Ein Zifferblatt aus Holz mit Ihren Zahlen, Ihrem Motiv und Ihrem Text. Es fehlt nur noch das Batterieuhrwerk.|Een houten wijzerplaat met jouw cijfers, tekening en tekst. Alleen het uurwerk op batterij ontbreekt nog.
+Chiffres|Numbers|Zahlen|Cijfers
+De 1 à 12|1 to 12|1 bis 12|1 tot 12
+3, 6, 9 et 12|3, 6, 9 and 12|3, 6, 9 und 12|3, 6, 9 en 12
+Romains|Roman|Römisch|Romeins
+Points|Dots|Punkte|Stippen
+Traits des minutes|Minute marks|Minutenstriche|Minuutstreepjes
+Chiffres découpés à jour|Cut-out numbers|Ausgeschnittene Zahlen|Uitgesneden cijfers
+L'intérieur des 0, 6, 8 et 9 tombe à la découpe.|The insides of 0, 6, 8 and 9 fall out when cut.|Das Innere von 0, 6, 8 und 9 fällt beim Schneiden heraus.|De binnenkant van 0, 6, 8 en 9 valt eruit bij het snijden.
+Trou du mécanisme (mm)|Hole for the movement (mm)|Loch für das Uhrwerk (mm)|Gat voor het uurwerk (mm)
+Achetez un mécanisme d'horloge à pile avec ses aiguilles, et mesurez son axe avant de découper.|Buy a battery clock movement with hands, and measure its shaft before cutting.|Kaufen Sie ein Batterieuhrwerk mit Zeigern und messen Sie die Achse vor dem Schneiden.|Koop een uurwerk op batterij met wijzers en meet de as voor je snijdt.
+Vérifiez que l'axe est assez long pour l'épaisseur du bois.|Check that the shaft is long enough for the wood thickness.|Prüfen Sie, ob die Achse für die Holzdicke lang genug ist.|Controleer of de as lang genoeg is voor de dikte van het hout.
+La plupart des mécanismes ont un crochet pour les accrocher au mur.|Most movements have a hook for hanging on the wall.|Die meisten Uhrwerke haben eine Öse zum Aufhängen.|De meeste uurwerken hebben een haakje om ze op te hangen.
+Cadran|Dial|Zifferblatt|Wijzerplaat
+Veilleuse à étages|Layered night light|Ebenen-Nachtlicht|Nachtlampje in lagen
+Une scène éclairée, neuf thèmes|A lit scene, nine themes|Eine beleuchtete Szene, neun Themen|Een verlicht tafereel, negen thema's
+Trois couches, debout ou au mur|Three layers, standing or on the wall|Drei Schichten, stehend oder an der Wand|Drie lagen, staand of aan de muur
+Vos chiffres et votre dessin|Your numbers and picture|Ihre Zahlen und Ihr Motiv|Jouw cijfers en tekening
+Ranger et utiliser|Storing and using|Ordnen und benutzen|Opbergen en gebruiken
+Seize modèles, charnières, tirelire|Sixteen models, hinges, money box|Sechzehn Modelle, Scharniere, Spardose|Zestien modellen, scharnieren, spaarpot
+Support de téléphone|Phone stand|Handyhalter|Telefoonhouder
+Aussi pour tablette et livre|Also for tablets and books|Auch für Tablet und Buch|Ook voor tablet en boek
+Plaque gravée et crochets|Engraved plate and hooks|Gravierte Platte und Haken|Gegraveerde plaat en haakjes
+Trouver la bonne largeur de fente|Find the right slot width|Die richtige Schlitzbreite finden|De juiste gleufbreedte vinden
+Pour un téléphone, une tablette ou un livre de cuisine. Quatre pièces, un nom gravé, et un passage pour le câble.|For a phone, a tablet or a cookbook. Four parts, an engraved name and a gap for the cable.|Für Handy, Tablet oder Kochbuch. Vier Teile, ein gravierter Name und ein Durchgang für das Kabel.|Voor een telefoon, tablet of kookboek. Vier delen, een gegraveerde naam en een doorgang voor de kabel.
+Pour quoi ?|What for?|Wofür?|Waarvoor?
+Téléphone|Phone|Handy|Telefoon
+Livre de cuisine|Cookbook|Kochbuch|Kookboek
+Largeur du support (mm)|Stand width (mm)|Breite des Halters (mm)|Breedte van de houder (mm)
+Hauteur du dossier (mm)|Back height (mm)|Höhe der Rückenlehne (mm)|Hoogte van de rugplaat (mm)
+Épaisseur de l'appareil, coque comprise (mm)|Device thickness, including case (mm)|Dicke des Geräts mit Hülle (mm)|Dikte van het toestel met hoesje (mm)
+Inclinaison (degrés)|Angle (degrees)|Neigung (Grad)|Helling (graden)
+Le trou rond laisse passer le câble.|The round hole lets the cable through.|Durch das runde Loch passt das Kabel.|Door het ronde gat past de kabel.
+Mesurez l'appareil avec sa coque.|Measure the device with its case on.|Messen Sie das Gerät mit Hülle.|Meet het toestel met het hoesje erom.
+Dossier|Back plate|Rückenlehne|Rugplaat
+Tablette du support|Ledge|Auflage|Steunplank
+Côté|Side|Seite|Zijkant
+Une scène en relief, faite de plusieurs plaques et éclairée par l'arrière avec une petite lumière LED.|A scene with depth, made of several plates and lit from behind with a small LED light.|Eine Szene mit Tiefe aus mehreren Platten, von hinten mit einem kleinen LED-Licht beleuchtet.|Een tafereel met diepte, gemaakt van meerdere platen en langs achteren verlicht met een klein ledlampje.
+Voir la veilleuse peinte|Show the night light painted|Nachtlicht bemalt anzeigen|Nachtlampje geverfd tonen
+La scène|The scene|Die Szene|Het tafereel
+Devant, à gauche|Front, left|Vorne links|Vooraan links
+Devant, à droite|Front, right|Vorne rechts|Vooraan rechts
+Au milieu, à gauche|Middle, left|Mitte links|Midden links
+Au milieu, à droite|Middle, right|Mitte rechts|Midden rechts
+Au fond, en petit|Back, small|Hinten, klein|Achteraan, klein
+Dans le ciel|In the sky|Am Himmel|In de lucht
+Espace entre les plaques (mm)|Gap between plates (mm)|Abstand zwischen den Platten (mm)|Ruimte tussen de platen (mm)
+Place pour la lumière (mm)|Space for the light (mm)|Platz für das Licht (mm)|Plaats voor het licht (mm)
+Trou pour un câble USB|Hole for a USB cable|Loch für ein USB-Kabel|Gat voor een usb-kabel
+Uniquement une lumière LED.|LED light only.|Nur LED-Licht.|Alleen ledlicht.
+Peignez chaque plaque avant le montage : foncé devant, clair au fond.|Paint each plate before assembly: dark at the front, light at the back.|Bemalen Sie jede Platte vor dem Zusammenbau: vorne dunkel, hinten hell.|Verf elke plaat voor het monteren: donker vooraan, licht achteraan.
+Plantez les plaques dans le socle, ajoutez les côtés, puis posez le dessus.|Plug the plates into the base, add the sides, then fit the top.|Stecken Sie die Platten in den Sockel, dann die Seiten, zuletzt den Deckel.|Steek de platen in de voet, voeg de zijkanten toe en leg dan de bovenkant erop.
+Ne collez pas le dessus, pour pouvoir changer la pile.|Do not glue the top, so you can change the battery.|Den Deckel nicht kleben, damit Sie die Batterie wechseln können.|Lijm de bovenkant niet, zodat je de batterij kunt vervangen.
+Collez du papier calque derrière la dernière plaque pour adoucir la lumière.|Glue tracing paper behind the last plate to soften the light.|Kleben Sie Transparentpapier hinter die letzte Platte, um das Licht weicher zu machen.|Lijm kalkpapier achter de laatste plaat om het licht te verzachten.
+Plaque de devant|Front plate|Vordere Platte|Voorste plaat
+Plaque du milieu|Middle plate|Mittlere Platte|Middelste plaat
+Plaque du fond|Back scene plate|Hintere Platte|Achterste plaat
+Tablette tactile|Tablet|Tablet|Tablet
