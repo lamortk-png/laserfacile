@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Großes Tangram - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=20002d19"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Sieben Teile im Rahmen und tausend Figuren zum Erfinden. Ein leichtes erstes Projekt mit einem Kind.">
+<link rel="canonical" href="https://laserfacile.com/de/tangram.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/tangram.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/tangram.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/tangram.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/tangram.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/tangram.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Großes Tangram - Laser Facile"><meta property="og:description" content="Sieben Teile im Rahmen und tausend Figuren zum Erfinden. Ein leichtes erstes Projekt mit einem Kind."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/tangram.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/tangram.html"],["en","English","../en/tangram.html"],["de","Deutsch","../de/tangram.html"],["nl","Nederlands","../nl/tangram.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=20002d19"></script><script src="../commun/clipper.js?v=20002d19"></script><script src="../commun/dessins.js?v=20002d19"></script><script src="../commun/polices.js?v=20002d19"></script><script src="../commun/earcut.js?v=20002d19"></script><script src="../commun/vue3d.js?v=20002d19"></script><script src="lasers.js?v=20002d19"></script><script src="matieres.js?v=20002d19"></script><script src="atelier.js?v=20002d19"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const Q=[[[0,0],[4,0],[2,2]],[[0,0],[2,2],[0,4]],[[4,0],[4,2],[3,1]],[[2,2],[3,1],[4,2],[3,3]],[[2,2],[3,3],[1,3]],[[0,4],[1,3],[3,3],[2,4]],[[4,2],[4,4],[2,4]]],LI=[[[0,4],[4,0]],[[0,0],[3,3]],[[4,2],[2,4]],[[3,1],[4,2]],[[1,3],[3,3]]],CO=['#d9574a','#3f7fb5','#e2b33c','#5a9c6a','#d98a3d','#8a68ab','#4ba3a6'];
+A.outil({id:'tangram',coupe:true,titre:"Großes Tangram",intro:"Sieben Teile im Rahmen und tausend Figuren zum Erfinden. Ein leichtes erstes Projekt mit einem Kind.",
+champs:[{id:'txt',l:"Name am Boden des Rahmens",t:'text',v:"Moritz"},{id:'des',l:"Motiv am Boden des Rahmens",t:'sel',v:'renard',o:A.DESSINS},{id:'pol',l:"Schrift",t:'sel',v:'ronde',o:A.POL},{id:'l',l:"Seitenlänge des Quadrats (mm)",t:'num',min:80,max:350,v:180},{id:'peint',l:"Spiel bemalt anzeigen",t:'check',v:true}],
+aide:["Kleben Sie den Rahmen auf den Boden. Die sieben Teile bleiben lose.","Der Name erscheint, wenn man die Teile herausnimmt.","Schleifen Sie die Spitzen der Dreiecke ab, bevor ein Kind damit spielt.","Lassen Sie das Kind die Farben wählen und schützen Sie sie mit Spielzeuglack."],
+faire(v,m){const S=v.l,t=m.t,b=Math.max(10,S*.07),k=S/4,p=([x,y])=>[x*k-S/2,y*k-S/2],ext=[rr(0,0,S+2*b,S+2*b,8)],car=box2(-S/2,-S/2,S/2,S/2),fond={n:"Boden",cut:ext,eng:A.eo(A.compose(v.txt,'',v.des,v.pol,0,0,S*.8,S*.8,true).e)},cad={n:"Rahmen und Teile",cut:ext,open:[[...car,car[0]],...LI.map(l=>l.map(p))]};
+ const V=[{...fond,ec:[0,0,-.8],fn:PL([0,0,t],EX,EY)},{n:"Rahmen",cut:diff(ext,[car]),fn:PL([0,0,2*t],EX,EY)},...Q.map((q,i)=>{const r=q.map(p),c=[r.reduce((s,a)=>s+a[0],0)/r.length,r.reduce((s,a)=>s+a[1],0)/r.length],a=[.22,-.3,.6,-.5,.35,-.2,.5][i];return{cut:offset([r],-.15,false),...(v.peint?{co:CO[i]}:{}),ec:[c[0]/S,c[1]/S,1.2],fn:PL([0,0,2*t],EX,EY,(z,s)=>{const x=z[0]-c[0],y=z[1]-c[1],g=a*s;return[c[0]*(1+s*1.5)+x*Math.cos(g)-y*Math.sin(g),c[1]*(1+s*1.5)+x*Math.sin(g)+y*Math.cos(g),z[2]+s*S*.16]})}})];
+ return{parts:[fond,cad],trois:V,ouvrable:true,nom:'tangram-'+A.fichier(v.txt||'jeu')}},angle:[-.4,.85,1]});
+}
+</script></body></html>

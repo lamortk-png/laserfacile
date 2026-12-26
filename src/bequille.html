@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Puck de béquille</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const IMG=A.images();
+A.outil({id:'bequille',coupe:true,titre:'Puck de béquille',intro:'Un disque épais à glisser sous la béquille, quand le sol est mou. Au prénom de chacun ou au logo du club.',
+champs:[{id:'noms',l:'Prénoms ou textes, un puck par ligne',t:'area',v:'Romain',note:'Exemple à remplacer. Laissez vide pour un puck sans texte.'},{id:'dec',l:'Décor',t:'sel',v:'site',o:[['site','Un dessin du site'],['image','Mon image ou mon logo'],['rien','Sans image']]},{id:'des',l:'Dessin',t:'sel',v:'moto',o:A.DESSINS,si:v=>v.dec==='site'},...IMG.champs(v=>v.dec==='image'),{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{h:'Les mesures'},{id:'forme',l:'Forme',t:'sel',v:'rond',o:[['rond','Rond ou ovale'],['hexagone','Hexagone'],['rect','Carré arrondi']]},{id:'d',l:'Largeur (mm)',t:'num',min:60,max:160,v:90},{id:'n',l:'Épaisseurs collées',t:'num',min:2,max:6,step:1,v:3},{id:'trou',l:'Trou pour une ficelle (mm)',t:'num',min:0,max:12,v:6}],dims:['d'],leger:{dec:'rien'},
+aide:['Collez les épaisseurs à la colle à bois résistante à l\'eau, bien serrées, puis poncez le tour.','Le contreplaqué résiste mieux que le MDF. Vernissez toutes les faces, tranche comprise.','Attachez une ficelle au guidon : vous ne repartirez pas sans le puck.','Essayez-le d\'abord à l\'arrêt, en tenant la moto : un bois fendu ou mouillé peut casser.'],
+faire(v,m){const D=v.d,t=m.t,n=Math.round(v.n),L=A.liste(v.noms),H=v.forme==='hexagone'?D*.9:D,f=A.forme(v.forme,D,v.forme==='rect'?D:H),r=Math.min(D,H)/2*(v.forme==='rect'?1.05:.95),yt=Math.min(D,H)/2-v.trou/2-5,tr=v.trou?[circ(0,yt,v.trou/2)]:[],cut=tr.length?diff(f,tr):f,al=[],parts=[],V=[],im=IMG.lus()[0];if(!L.length)L.push('');if(v.dec==='image'&&!im)al.push('Choisissez une photo ou une image.');
+ L.forEach((x,i)=>{const haut=tr.length?yt-v.trou/2-3:r*.8,bas=x?-r*.3:-r*.72,p={n:'Dessus '+x,cut,eng:A.eo([...A.filet(f,3,1),...(v.dec==='site'?A.dessin(v.des,0,(haut+bas)/2,(haut-bas)*.94,r*1.45):[]),...text(x,v.pol,0,v.dec==='rien'?0:-r*.52,r*(v.dec==='rien'?1.6:1.32),r*(v.dec==='rien'?.5:.3))])};p.eng=inter(p.eng,offset(cut,-1.4));if(v.dec==='image'&&im){const q=IMG.rend(im,v,[rr(0,(haut+bas)/2,r*1.4,haut-bas,4)]);p.img={url:q.url,x:q.x,y:q.y,w:q.w,h:q.h}}
+  const x0=(i%3)*D*1.15,y0=-Math.floor(i/3)*D*1.15;parts.push(p);V.push({...p,ec:[0,0,.5*(n-1)],fn:PL([x0,y0,n*t],EX,EY)});for(let k=1;k<n;k++){const q={n:'Épaisseur',cut};parts.push(q);V.push({...q,ec:[0,0,.5*(n-1-k)],fn:PL([x0,y0,(n-k)*t],EX,EY)})}});
+ return{parts,trois:V,alertes:al,info:`Épaisseur finie : ${+(n*t).toFixed(1)} mm.`,nom:'puck-'+A.fichier(L[0]||'bequille')}},angle:[-.4,.8,1]});
+}
+</script></body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Dominostenen met tekeningen - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=20002d19"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Achtentwintig dominostenen met tekeningen in plaats van stippen, in een doos met schuifdeksel.">
+<link rel="canonical" href="https://laserfacile.com/nl/domino.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/dominos.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/dominoes.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/domino.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/domino.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/dominoes.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Dominostenen met tekeningen - Laser Facile"><meta property="og:description" content="Achtentwintig dominostenen met tekeningen in plaats van stippen, in een doos met schuifdeksel."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/domino.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/dominos.html"],["en","English","../en/dominoes.html"],["de","Deutsch","../de/domino.html"],["nl","Nederlands","../nl/domino.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=20002d19"></script><script src="../commun/clipper.js?v=20002d19"></script><script src="../commun/dessins.js?v=20002d19"></script><script src="../commun/polices.js?v=20002d19"></script><script src="../commun/earcut.js?v=20002d19"></script><script src="../commun/vue3d.js?v=20002d19"></script><script src="lasers.js?v=20002d19"></script><script src="matieres.js?v=20002d19"></script><script src="atelier.js?v=20002d19"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const TH=A.THEMES.filter(x=>x[2].length>=6);
+A.outil({id:'dominos',coupe:true,titre:"Dominostenen met tekeningen",intro:"Achtentwintig dominostenen met tekeningen in plaats van stippen, in een doos met schuifdeksel.",
+champs:[{id:'mo',l:"Op de stenen",t:'sel',v:'animaux',o:[...TH.map(x=>[x[0],x[1]]),['pts',"Stippen"]]},{id:'txt',l:"Tekst op het deksel",t:'text',v:'Emma'},{id:'des',l:"Tekening op het deksel",t:'sel',v:'chaton',o:A.DESSINS},{id:'pol',l:"Lettertype",t:'sel',v:'ronde',o:A.POL},{id:'s',l:"Breedte van de stenen (mm)",t:'num',min:16,max:34,v:22},{id:'bo',l:"Met de doos",t:'check',v:true}],dims:['s'],angle:[-.45,.8,1],
+aide:["Lijm de drie kaders op de bodem, dan de geleider, dan de bovenkant. Het deksel blijft los.","Gebruik heel weinig lijm bij de geleider en schuur het deksel wat als het klemt.","Een van de zeven tekeningen is een leeg vak, zoals in een echt spel.","Kleine stukken: niet voor een kind jonger dan drie jaar."],
+faire(v,m){const s=v.s,t=m.t,L=2*s,parts=[],V=[],lis=(TH.find(x=>x[0]===v.mo)||[0,0,[]])[2].slice(0,6),PT=[[],[[0,0]],[[-1,1],[1,-1]],[[-1,1],[0,0],[1,-1]],[[-1,1],[1,1],[-1,-1],[1,-1]],[[-1,1],[1,1],[0,0],[-1,-1],[1,-1]],[[-1,1],[1,1],[-1,0],[1,0],[-1,-1],[1,-1]]],ca=Array.from({length:7},(_,i)=>!i?[]:v.mo==='pts'?PT[i].map(p=>circ(p[0]*s*.25,p[1]*s*.25,s*.085)):A.eo(A.dessin(lis[i-1],0,0,s*.76,s*.8))),f=[rr(0,0,L,s,Math.min(3,s*.12))],bar=[box2(-.4,-s*.36,.4,s*.36)],D=[];
+ for(let i=0;i<7;i++)for(let j=i;j<7;j++)D.push({n:"Dominosteen",cut:f,eng:[...move(ca[i],-s/2,0),...bar,...move(ca[j],s/2,0)]});parts.push(...D);
+ const px=L+1.2,py=s+1,X=2*px+1,Y=7*py+1,b=10,Wo=X+2*b,Ho=Y+2*b,r4=4;if(!v.bo){D.forEach((p,i)=>V.push({...p,fn:PL([(i%4-1.5)*(L+5),(3-Math.floor(i/4))*(s+5),t],EX,EY)}));return{parts,trois:V,nom:'dominos-'+v.mo}}
+ const ext=[rr(0,0,Wo,Ho,7)],fo={n:"Bodem",cut:ext},cad={n:"Kader",cut:diff(ext,[rr(0,0,X,Y,2)])},gl={n:"Geleider",cut:diff(ext,[box2(-X/2-r4,-Ho,X/2+r4,Y/2+r4)])},de={n:"Bovenkant",cut:diff(ext,[box2(-X/2,-Ho,X/2,Y/2)]),eng:[]},y0=-Ho/2,y1=Y/2+r4-.3,cv={n:"Deksel",cut:[rr(0,(y0+y1)/2,X+2*r4-.6,y1-y0,1.5)],eng:A.eo([...A.compose(v.txt,'',v.des,v.pol,0,Y*.06,X*.8,Y*.7,true).e,...inter(diff([circ(0,y0+4,11)],[circ(0,y0+4,9.6)]),[box2(-X/2,y0+5,X/2,Y)])])};
+ parts.push(fo,cad,cad,cad,gl,de,cv);const z=k=>[0,0,k*t],mv=(p,q)=>[p[0],p[1]-q*Ho*.9,p[2]];V.push({...fo,ec:[0,0,-1.2],fn:PL(z(1),EX,EY)});for(let k=2;k<5;k++)V.push({...cad,ec:[0,0,-1.2+.35*(k-1)],fn:PL(z(k),EX,EY)});V.push({...gl,ec:[0,0,.9],fn:PL(z(5),EX,EY)},{...cv,ec:[0,0,1.2],fn:PL(z(5),EX,EY,mv)},{...de,ec:[0,0,1.6],fn:PL(z(6),EX,EY)});
+ D.forEach((p,i)=>V.push({...p,...(i<14?{eng:[]}:{}),ec:[0,0,.35],fn:PL([(i%2?.5:-.5)*px,(3-Math.floor(i%14/2))*py,(i<14?2:3)*t],EX,EY)}));
+ return{parts,trois:V,ouvrable:true,info:`Doos: ${Math.round(Wo)} × ${Math.round(Ho)} × ${Math.round(6*t)} mm.`,nom:'dominos-'+A.fichier(v.txt||v.mo),vue:svg([-L*2.2,-s*3.2,L*2.2,s*3.2],D.slice(0,20).map((p,i)=>`<g transform="translate(${(i%4-1.5)*(L+4)} ${(Math.floor(i/4)-2)*(s+4)})">${draw(p)}</g>`).join(''))}}});
+}
+</script></body></html>

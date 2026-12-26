@@ -1054,3 +1054,175 @@ Décor|Decoration|Verzierung|Versiering
 Mon image, au centre|My image, in the centre|Mein Bild, in der Mitte|Mijn afbeelding, in het midden
 Mon image, sur tout le cadran|My image, across the whole dial|Mein Bild, auf dem ganzen Zifferblatt|Mijn afbeelding, op de hele wijzerplaat
 Sans image|No image|Ohne Bild|Zonder afbeelding
+Puck de béquille|Kickstand puck|Seitenständer-Puck|Jiffy-puck
+Un disque épais à glisser sous la béquille, quand le sol est mou. Au prénom de chacun ou au logo du club.|A thick disc to slide under the kickstand on soft ground. With each rider's name or the club logo.|Eine dicke Scheibe für unter den Seitenständer, wenn der Boden weich ist. Mit Namen oder Vereinslogo.|Een dikke schijf voor onder de jiffy als de grond zacht is. Met ieders naam of het clublogo.
+Prénoms ou textes, un puck par ligne|Names or texts, one puck per line|Namen oder Texte, ein Puck pro Zeile|Namen of teksten, één puck per regel
+Exemple à remplacer. Laissez vide pour un puck sans texte.|Replace this example. Leave empty for a puck without text.|Beispiel zum Ersetzen. Für einen Puck ohne Text leer lassen.|Vervang het voorbeeld. Laat leeg voor een puck zonder tekst.
+Mon image ou mon logo|My image or logo|Mein Bild oder Logo|Mijn afbeelding of logo
+Carré arrondi|Rounded square|Abgerundetes Quadrat|Afgerond vierkant
+Épaisseurs collées|Glued layers|Verleimte Lagen|Verlijmde lagen
+Trou pour une ficelle (mm)|Hole for a string (mm)|Loch für eine Schnur (mm)|Gat voor een touwtje (mm)
+Collez les épaisseurs à la colle à bois résistante à l'eau, bien serrées, puis poncez le tour.|Glue the layers with water-resistant wood glue, clamp them well, then sand the edge.|Lagen mit wasserfestem Holzleim verkleben, gut pressen, dann den Rand schleifen.|Lijm de lagen met watervaste houtlijm, klem ze goed en schuur daarna de rand.
+Le contreplaqué résiste mieux que le MDF. Vernissez toutes les faces, tranche comprise.|Plywood holds up better than MDF. Varnish every side, including the edge.|Sperrholz hält besser als MDF. Lackieren Sie alle Seiten, auch die Kante.|Multiplex houdt beter stand dan mdf. Vernis alle kanten, ook de zijkant.
+Attachez une ficelle au guidon : vous ne repartirez pas sans le puck.|Tie a string to the handlebar: you won't ride off without the puck.|Binden Sie eine Schnur an den Lenker: So fahren Sie nicht ohne den Puck los.|Bind een touwtje aan het stuur: zo vertrek je niet zonder de puck.
+Essayez-le d'abord à l'arrêt, en tenant la moto : un bois fendu ou mouillé peut casser.|Try it first while holding the bike: split or wet wood can break.|Testen Sie ihn zuerst, während Sie das Motorrad halten: Gerissenes oder nasses Holz kann brechen.|Test hem eerst terwijl je de motor vasthoudt: gebarsten of nat hout kan breken.
+Épaisseur finie :|Finished thickness:|Fertige Dicke:|Totale dikte:
+Carte de col en relief|Mountain pass relief map|Relief-Karte einer Passstraße|Reliëfkaart van een bergpas
+Un vrai col en couches de bois, découpées suivant les courbes de niveau, avec votre route gravée dessus.|A real mountain pass in layers of wood, cut along the contour lines, with your route engraved on top.|Ein echter Pass in Holzschichten, entlang der Höhenlinien geschnitten, mit Ihrer Strecke darauf graviert.|Een echte bergpas in lagen hout, gesneden langs de hoogtelijnen, met je route erop gegraveerd.
+Le lieu|The place|Der Ort|De plaats
+Exemple|Example|Beispiel|Voorbeeld
+Ma balade, avec un fichier GPX|My ride, from a GPX file|Meine Tour, aus einer GPX-Datei|Mijn rit, uit een GPX-bestand
+Relief|Relief|Relief|Reliëf
+Vrai relief, chargé sur internet|Real relief, loaded from the internet|Echtes Relief, aus dem Internet geladen|Echt reliëf, geladen van het internet
+Imaginé d'après ma trace|Imagined from my route|Nach meiner Strecke nachempfunden|Verzonnen op basis van mijn route
+Le vrai relief vient d'un service public de cartes. Il voit la région demandée, pas votre trace.|Real relief comes from a public map service. It sees the area requested, not your route.|Das echte Relief kommt von einem öffentlichen Kartendienst. Er sieht die angefragte Gegend, nicht Ihre Strecke.|Het echte reliëf komt van een openbare kaartendienst. Die ziet het gevraagde gebied, niet je route.
+Distance autour du col (km)|Distance around the pass (km)|Umkreis um den Pass (km)|Afstand rond de pas (km)
+Mon col|My pass|Mein Pass|Mijn pas
+La carte|The map|Die Karte|De kaart
+Couches|Layers|Schichten|Lagen
+Cinq|Five|Fünf|Vijf
+Six|Six|Sechs|Zes
+Sept|Seven|Sieben|Zeven
+Largeur de la carte (mm)|Map width (mm)|Breite der Karte (mm)|Breedte van de kaart (mm)
+Voir la carte peinte|Show the map painted|Karte bemalt anzeigen|Kaart geverfd tonen
+La ligne gravée sur chaque couche montre aussi la place des petits morceaux.|The line engraved on each layer also shows where the small pieces go.|Die gravierte Linie auf jeder Schicht zeigt auch, wohin die kleinen Teile gehören.|De gegraveerde lijn op elke laag toont ook waar de kleine stukjes komen.
+Relief réel : Terrain Tiles, données publiques réunies par Mapzen sur AWS.|Real relief: Terrain Tiles, public data gathered by Mapzen on AWS.|Echtes Relief: Terrain Tiles, öffentliche Daten, zusammengestellt von Mapzen auf AWS.|Echt reliëf: Terrain Tiles, openbare gegevens verzameld door Mapzen op AWS.
+Choisissez votre fichier GPX.|Choose your GPX file.|Wählen Sie Ihre GPX-Datei.|Kies je GPX-bestand.
+Le relief n'a pas pu être chargé. Vérifiez la connexion, ou choisissez un relief imaginé.|The relief could not be loaded. Check your connection, or choose an imagined relief.|Das Relief konnte nicht geladen werden. Prüfen Sie die Verbindung oder wählen Sie ein nachempfundenes Relief.|Het reliëf kon niet worden geladen. Controleer de verbinding of kies een verzonnen reliëf.
+Chargement du relief...|Loading the relief...|Relief wird geladen ...|Reliëf wordt geladen...
+Paysage d'exemple : choisissez un col connu ou votre fichier GPX.|Example landscape: choose a famous pass or your own GPX file.|Beispiellandschaft: Wählen Sie einen bekannten Pass oder Ihre GPX-Datei.|Voorbeeldlandschap: kies een bekende pas of je eigen GPX-bestand.
+Support de casque mural|Wall helmet holder|Helmhalter für die Wand|Helmhouder voor aan de muur
+Une plaque gravée, un arrondi où le casque se pose, et deux crochets pour les gants.|An engraved plate, a rounded rest for the helmet, and two hooks for the gloves.|Eine gravierte Platte, eine runde Auflage für den Helm und zwei Haken für die Handschuhe.|Een gegraveerde plaat, een ronde steun voor de helm en twee haken voor de handschoenen.
+Crochets pour les gants|Hooks for the gloves|Haken für die Handschuhe|Haken voor de handschoenen
+Profondeur du support (mm)|Depth of the holder (mm)|Tiefe des Halters (mm)|Diepte van de houder (mm)
+Prenez du contreplaqué de 5 mm au moins : un casque pèse jusqu'à deux kilos.|Use plywood of at least 5 mm: a helmet weighs up to two kilos.|Nehmen Sie mindestens 5 mm Sperrholz: Ein Helm wiegt bis zu zwei Kilo.|Neem multiplex van minstens 5 mm: een helm weegt tot twee kilo.
+Collez toutes les pièces et laissez sécher une nuit avant d'y poser le casque.|Glue all the parts and let them dry overnight before hanging the helmet.|Alle Teile verleimen und über Nacht trocknen lassen, bevor der Helm darauf kommt.|Lijm alle stukken en laat ze een nacht drogen voor je de helm erop legt.
+Fixez la plaque avec quatre vis et des chevilles adaptées à votre mur.|Fix the plate with four screws and plugs suited to your wall.|Befestigen Sie die Platte mit vier Schrauben und Dübeln, die zu Ihrer Wand passen.|Bevestig de plaat met vier schroeven en pluggen die bij je muur passen.
+Collez un peu de feutrine sur les arrondis pour protéger l'intérieur du casque.|Glue some felt on the curved parts to protect the helmet lining.|Etwas Filz auf den Rundungen schützt das Innenfutter des Helms.|Lijm wat vilt op de rondingen om de binnenkant van de helm te beschermen.
+Trop fin pour porter un casque : choisissez au moins 5 mm d'épaisseur.|Too thin to carry a helmet: choose a thickness of at least 5 mm.|Zu dünn für einen Helm: Wählen Sie mindestens 5 mm Dicke.|Te dun om een helm te dragen: kies minstens 5 mm dikte.
+Plaque trop basse pour la gravure : augmentez la hauteur.|Plate too low for the engraving: increase the height.|Platte zu niedrig für die Gravur: Erhöhen Sie die Höhe.|Plaat te laag voor de gravure: verhoog de hoogte.
+Bras|Arm|Arm|Arm
+Arrondi|Curved rest|Runde Auflage|Ronde steun
+Lampe en bois souple|Living hinge lamp|Lampe aus biegsamem Holz|Lamp van buigzaam hout
+Un panneau plein de fentes fines, qui se roule en cylindre autour d'une lumière LED.|A panel full of fine slits that rolls into a cylinder around an LED light.|Eine Platte voller feiner Schlitze, die sich als Zylinder um ein LED-Licht rollt.|Een paneel vol fijne spleten dat je tot een cilinder rond een ledlamp rolt.
+Dessin des fentes|Slit pattern|Muster der Schlitze|Patroon van de spleten
+Régulières|Regular|Gleichmäßig|Regelmatig
+En vagues|Waves|Wellen|Golven
+En spirale|Spiral|Spirale|Spiraal
+Trou pour la lumière (mm)|Hole for the light (mm)|Loch für das Licht (mm)|Gat voor de lamp (mm)
+Mesurez votre douille ou votre LED.|Measure your socket or your LED.|Messen Sie Ihre Fassung oder LED.|Meet je fitting of je led.
+Texte sur le socle|Text on the base|Text auf dem Sockel|Tekst op de voet
+Coupez d'abord un petit morceau d'essai : si le bois casse en le roulant, prenez une matière plus fine.|Cut a small test piece first: if the wood breaks when rolled, use a thinner material.|Schneiden Sie zuerst ein kleines Teststück: Bricht das Holz beim Rollen, nehmen Sie dünneres Material.|Snijd eerst een klein proefstuk: breekt het hout bij het rollen, neem dan dunner materiaal.
+Roulez le panneau doucement, un peu humide côté extérieur, puis glissez ses languettes dans le socle.|Roll the panel gently, slightly damp on the outside, then slide its tabs into the base.|Platte vorsichtig rollen, außen leicht angefeuchtet, dann die Zapfen in den Sockel stecken.|Rol het paneel voorzichtig, licht vochtig aan de buitenkant, en steek de lippen in de voet.
+Collez les languettes et tenez la couture avec un élastique pendant le séchage.|Glue the tabs and hold the seam with a rubber band while drying.|Zapfen verleimen und die Naht beim Trocknen mit einem Gummiband halten.|Lijm de lippen en houd de naad met een elastiek dicht tijdens het drogen.
+LED uniquement, froide et de faible puissance : jamais d'ampoule qui chauffe ni de bougie.|LED only, cool and low power: never a hot bulb or a candle.|Nur LED, kühl und mit geringer Leistung: niemals eine heiße Glühbirne oder Kerze.|Alleen led, koel en met laag vermogen: nooit een warme lamp of een kaars.
+Bois trop épais pour se rouler : prenez 3 mm au plus.|Wood too thick to roll: use 3 mm at most.|Holz zu dick zum Rollen: höchstens 3 mm.|Hout te dik om te rollen: neem hoogstens 3 mm.
+Cylindre serré pour cette épaisseur : agrandissez le diamètre ou prenez plus fin.|Tight cylinder for this thickness: increase the diameter or use thinner wood.|Enger Zylinder für diese Dicke: größerer Durchmesser oder dünneres Holz.|Krappe cilinder voor deze dikte: vergroot de diameter of neem dunner hout.
+Panneau souple|Flexible panel|Biegsame Platte|Buigzaam paneel
+Trou réduit : le socle est trop petit pour cette lumière.|Hole reduced: the base is too small for this light.|Loch verkleinert: Der Sockel ist zu klein für dieses Licht.|Gat verkleind: de voet is te klein voor deze lamp.
+La plaquette se colle devant le socle.|The name plate is glued in front of the base.|Das Schild wird vorne an den Sockel geklebt.|Het plaatje lijm je vooraan op de voet.
+Cadre paysage en profondeur|Layered landscape frame|Landschaftsrahmen mit Tiefe|Landschapskader met diepte
+Trois couches de paysage devant votre photo : elle devient le ciel d'une petite scène.|Three layers of landscape in front of your photo, which becomes the sky of a small scene.|Drei Landschaftsschichten vor Ihrem Foto: Es wird zum Himmel einer kleinen Szene.|Drie lagen landschap voor je foto: die wordt de lucht van een klein tafereel.
+Paysage|Landscape|Landschaft|Landschap
+Montagnes et sapins|Mountains and fir trees|Berge und Tannen|Bergen en dennen
+Mer et vagues|Sea and waves|Meer und Wellen|Zee en golven
+Ville|City|Stadt|Stad
+Dessin devant|Picture in front|Motiv vorne|Tekening vooraan
+Nos vacances|Our holidays|Unser Urlaub|Onze vakantie
+Voir le cadre peint|Show the frame painted|Rahmen bemalt anzeigen|Kader geverfd tonen
+Peignez chaque couche avant de la coller : foncé devant, clair au fond.|Paint each layer before gluing: dark in front, light at the back.|Bemalen Sie jede Schicht vor dem Kleben: vorne dunkel, hinten hell.|Verf elke laag voor je ze lijmt: donker vooraan, licht achteraan.
+Pour plus de profondeur, collez des petites cales entre les couches du paysage.|For more depth, glue small spacers between the landscape layers.|Für mehr Tiefe kleben Sie kleine Abstandshalter zwischen die Landschaftsschichten.|Voor meer diepte lijm je kleine blokjes tussen de lagen van het landschap.
+La photo se glisse par le haut. Choisissez-en une avec du ciel ou des visages dans la moitié haute.|The photo slides in from the top. Choose one with sky or faces in the upper half.|Das Foto wird von oben eingeschoben. Wählen Sie eines mit Himmel oder Gesichtern in der oberen Hälfte.|De foto schuif je er bovenaan in. Kies er een met lucht of gezichten in de bovenste helft.
+Milieu du paysage|Middle of the landscape|Mitte der Landschaft|Midden van het landschap
+Fond du paysage|Back of the landscape|Hintergrund der Landschaft|Achtergrond van het landschap
+Poche de la photo|Photo pocket|Fotofach|Fotovak
+Vide-poche d'entrée|Hallway organiser|Schlüssel- und Postablage|Sleutel- en postrek
+Le courrier, la monnaie et les clés au même endroit : une plaque murale avec deux casiers et des crochets.|Mail, coins and keys in one place: a wall plate with two trays and hooks.|Post, Kleingeld und Schlüssel an einem Ort: eine Wandplatte mit zwei Fächern und Haken.|Post, kleingeld en sleutels op één plek: een wandplaat met twee vakken en haken.
+Profondeur des casiers (mm)|Tray depth (mm)|Tiefe der Fächer (mm)|Diepte van de vakken (mm)
+Hauteur du casier à courrier (mm)|Height of the mail tray (mm)|Höhe des Postfachs (mm)|Hoogte van het postvak (mm)
+Largeur pour le courrier (%)|Width for the mail (%)|Breite für die Post (%)|Breedte voor de post (%)
+Montez à blanc, sans colle, puis collez les casiers sur la plaque avec les crochets.|Assemble dry first, without glue, then glue the trays and hooks onto the plate.|Zuerst ohne Leim zusammenstecken, dann Fächer und Haken auf die Platte leimen.|Zet alles eerst droog in elkaar en lijm dan de vakken en haken op de plaat.
+Vissez la plaque dans des chevilles adaptées à votre mur.|Screw the plate into plugs suited to your wall.|Schrauben Sie die Platte in Dübel, die zu Ihrer Wand passen.|Schroef de plaat vast in pluggen die bij je muur passen.
+Prévu pour des clés et du courrier, pas pour des objets lourds.|Made for keys and mail, not for heavy objects.|Für Schlüssel und Post gedacht, nicht für schwere Dinge.|Bedoeld voor sleutels en post, niet voor zware dingen.
+Casier réduit pour tenir sur la plaque : augmentez la hauteur.|Tray reduced to fit the plate: increase the height.|Fach verkleinert, damit es auf die Platte passt: Erhöhen Sie die Höhe.|Vak verkleind om op de plaat te passen: verhoog de hoogte.
+Fond des casiers|Tray bottom|Boden der Fächer|Bodem van de vakken
+Séparation|Divider|Trennwand|Tussenschot
+Dominos personnalisés|Custom dominoes|Persönliche Dominosteine|Dominostenen met tekeningen
+Vingt-huit dominos avec des dessins à la place des points, dans une boîte à couvercle coulissant.|Twenty-eight dominoes with pictures instead of dots, in a box with a sliding lid.|Achtundzwanzig Dominosteine mit Motiven statt Punkten, in einer Schachtel mit Schiebedeckel.|Achtentwintig dominostenen met tekeningen in plaats van stippen, in een doos met schuifdeksel.
+Sur les dominos|On the dominoes|Auf den Steinen|Op de stenen
+Des points|Dots|Punkte|Stippen
+Texte sur le couvercle|Text on the lid|Text auf dem Deckel|Tekst op het deksel
+Dessin sur le couvercle|Picture on the lid|Motiv auf dem Deckel|Tekening op het deksel
+Largeur des dominos (mm)|Width of the dominoes (mm)|Breite der Steine (mm)|Breedte van de stenen (mm)
+Avec la boîte|With the box|Mit Schachtel|Met de doos
+Collez les trois cadres sur le fond, puis la glissière, puis le dessus. Le couvercle reste libre.|Glue the three frames onto the bottom, then the slide, then the top. The lid stays loose.|Die drei Rahmen auf den Boden kleben, dann die Führung, dann die Oberseite. Der Deckel bleibt lose.|Lijm de drie kaders op de bodem, dan de geleider, dan de bovenkant. Het deksel blijft los.
+Mettez très peu de colle près de la glissière, et poncez un peu le couvercle s'il force.|Use very little glue near the slide, and sand the lid a little if it is tight.|Nahe der Führung sehr wenig Leim verwenden und den Deckel leicht schleifen, falls er klemmt.|Gebruik heel weinig lijm bij de geleider en schuur het deksel wat als het klemt.
+Un des sept dessins est une case vide, comme dans un vrai jeu.|One of the seven pictures is a blank, as in a real set.|Eines der sieben Motive ist ein leeres Feld, wie im echten Spiel.|Een van de zeven tekeningen is een leeg vak, zoals in een echt spel.
+Petites pièces : pas pour un enfant de moins de trois ans.|Small parts: not for a child under three.|Kleine Teile: nicht für Kinder unter drei Jahren.|Kleine stukken: niet voor een kind jonger dan drie jaar.
+Domino|Domino|Dominostein|Dominosteen
+Glissière|Slide|Führung|Geleider
+Boîte :|Box:|Schachtel:|Doos:
+Tangram géant|Giant tangram|Großes Tangram|Reuzentangram
+Sept pièces dans leur cadre, et mille figures à inventer. Un premier projet facile à faire avec un enfant.|Seven pieces in their frame, and a thousand shapes to invent. An easy first project to make with a child.|Sieben Teile im Rahmen und tausend Figuren zum Erfinden. Ein leichtes erstes Projekt mit einem Kind.|Zeven stukken in hun kader en duizend figuren om te bedenken. Een makkelijk eerste project met een kind.
+Prénom au fond du cadre|Name at the bottom of the frame|Name am Boden des Rahmens|Naam op de bodem van het kader
+Dessin au fond du cadre|Picture at the bottom of the frame|Motiv am Boden des Rahmens|Tekening op de bodem van het kader
+Côté du carré (mm)|Side of the square (mm)|Seitenlänge des Quadrats (mm)|Zijde van het vierkant (mm)
+Collez le cadre sur le fond. Les sept pièces restent libres.|Glue the frame onto the bottom. The seven pieces stay loose.|Kleben Sie den Rahmen auf den Boden. Die sieben Teile bleiben lose.|Lijm het kader op de bodem. De zeven stukken blijven los.
+Le prénom apparaît quand on sort les pièces.|The name appears when the pieces are taken out.|Der Name erscheint, wenn man die Teile herausnimmt.|De naam verschijnt als je de stukken eruit haalt.
+Poncez les pointes des triangles avant de donner le jeu à un enfant.|Sand the tips of the triangles before giving the game to a child.|Schleifen Sie die Spitzen der Dreiecke ab, bevor ein Kind damit spielt.|Schuur de punten van de driehoeken voor je het spel aan een kind geeft.
+Laissez l'enfant choisir les couleurs, puis protégez avec un vernis pour jouets.|Let the child choose the colours, then protect them with toy-safe varnish.|Lassen Sie das Kind die Farben wählen und schützen Sie sie mit Spielzeuglack.|Laat het kind de kleuren kiezen en bescherm ze met speelgoedvernis.
+Cadre et pièces|Frame and pieces|Rahmen und Teile|Kader en stukken
+Étiquettes de chutes|Scrap labels|Etiketten für Reststücke|Labels voor reststukken
+Une petite étiquette par matière, avec l'épaisseur et les réglages qui ont marché. À attacher à chaque chute.|A small label for each material, with its thickness and the settings that worked. Tie one to each scrap.|Ein kleines Etikett je Material, mit Dicke und bewährten Einstellungen. Zum Anbinden an jedes Reststück.|Een klein label per materiaal, met de dikte en de instellingen die werkten. Om aan elk reststuk te hangen.
+Étiquettes pour|Labels for|Etiketten für|Labels voor
+La matière choisie plus bas|The material chosen below|Das unten gewählte Material|Het materiaal dat je hieronder kiest
+Toutes mes matières enregistrées|All my saved materials|Alle meine gespeicherten Materialien|Al mijn bewaarde materialen
+Par exemple le magasin ou la date d'achat.|For example the shop or the purchase date.|Zum Beispiel das Geschäft oder das Kaufdatum.|Bijvoorbeeld de winkel of de aankoopdatum.
+Les réglages viennent de « Réglages avancés », sur l'accueil, ou de la grille de test.|The settings come from “Advanced settings” on the home page, or from the test grid.|Die Einstellungen stammen aus „Erweiterte Einstellungen“ auf der Startseite oder aus dem Testraster.|De instellingen komen uit “Geavanceerde instellingen” op de startpagina, of uit het testraster.
+« essayé » apparaît seulement si vous avez coché la case après un vrai essai.|“tested” only appears if you ticked the box after a real test.|„getestet“ erscheint nur, wenn Sie das Kästchen nach einem echten Test angekreuzt haben.|“getest” verschijnt alleen als je het vakje na een echte test hebt aangevinkt.
+Gravez les étiquettes dans une chute claire : elles resteront lisibles.|Engrave the labels on a light scrap so they stay readable.|Gravieren Sie die Etiketten in ein helles Reststück, dann bleiben sie lesbar.|Graveer de labels in een licht reststuk, zo blijven ze leesbaar.
+, essayé|, tested|, getestet|, getest
+Ces réglages sont encore des estimations : faites d'abord la grille de test.|These settings are still estimates: make the test grid first.|Diese Einstellungen sind noch Schätzwerte: Machen Sie zuerst das Testraster.|Deze instellingen zijn nog schattingen: maak eerst het testraster.
+Pochoir réutilisable|Reusable stencil|Wiederverwendbare Schablone|Herbruikbaar sjabloon
+Un prénom, un mot ou un dessin à jour, pour marquer caisses, boîtes et colis à la peinture.|A cut-out name, word or picture for painting crates, boxes and parcels.|Ein ausgeschnittener Name, ein Wort oder Motiv, um Kisten, Schachteln und Pakete mit Farbe zu markieren.|Een uitgesneden naam, woord of tekening om kisten, dozen en pakjes met verf te merken.
+Texte|Text|Text|Tekst
+Deuxième ligne|Second line|Zweite Zeile|Tweede regel
+Les dessins simples donnent les meilleurs pochoirs : patte, cœur, étoile, trèfle.|Simple pictures make the best stencils: paw, heart, star, clover.|Einfache Motive ergeben die besten Schablonen: Pfote, Herz, Stern, Kleeblatt.|Eenvoudige tekeningen geven de beste sjablonen: pootje, hart, ster, klaver.
+Largeur des ponts (mm)|Bridge width (mm)|Breite der Stege (mm)|Breedte van de bruggetjes (mm)
+Les ponts tiennent l'intérieur des lettres comme le O ou le A.|Bridges hold the inside of letters such as O or A.|Stege halten das Innere von Buchstaben wie O oder A.|Bruggetjes houden de binnenkant van letters zoals O of A vast.
+Trou pour l'accrocher|Hole for hanging|Loch zum Aufhängen|Gat om op te hangen
+Prenez du MDF ou du contreplaqué de 2 à 3 mm, verni des deux côtés pour l'essuyer facilement.|Use MDF or plywood of 2 to 3 mm, varnished on both sides so it wipes clean.|Nehmen Sie MDF oder Sperrholz mit 2 bis 3 mm, beidseitig lackiert, damit es sich leicht abwischen lässt.|Neem mdf of multiplex van 2 tot 3 mm, aan beide kanten gevernist zodat je het makkelijk afveegt.
+Tamponnez avec un rouleau en mousse presque sec : trop de peinture coule sous le bois.|Dab with an almost dry foam roller: too much paint runs under the wood.|Mit einer fast trockenen Schaumstoffrolle tupfen: Zu viel Farbe läuft unter das Holz.|Dep met een bijna droge schuimrol: te veel verf loopt onder het hout.
+Nettoyez le pochoir tout de suite après usage.|Clean the stencil right after use.|Reinigen Sie die Schablone sofort nach dem Gebrauch.|Maak het sjabloon meteen na gebruik schoon.
+Pochoir|Stencil|Schablone|Sjabloon
+Boîte à souvenirs de voyage|Travel memory box|Erinnerungsbox für Reisen|Herinneringsdoos voor reizen
+Votre route sur le couvercle à charnière|Your route on the hinged lid|Ihre Strecke auf dem Klappdeckel|Je route op het scharnierdeksel
+Moto, vélo, trace GPX, coffret, tickets, photos, vacances|Motorbike, motorcycle, bike, GPX track, case, tickets, photos, holidays|Motorrad, Fahrrad, GPX-Track, Kästchen, Tickets, Fotos, Urlaub|Motor, fiets, GPX-track, kistje, tickets, foto's, vakantie
+Les vraies courbes de niveau, en couches|Real contour lines, in layers|Echte Höhenlinien, in Schichten|Echte hoogtelijnen, in lagen
+Moto, vélo, montagne, topographique, trace GPX, relief, randonnée, Stelvio|Motorbike, motorcycle, bike, mountain, topographic, contour, GPX track, hiking, Stelvio|Motorrad, Fahrrad, Berg, topografisch, Höhenlinien, GPX-Track, Wandern, Stelvio|Motor, fiets, berg, topografisch, hoogtelijnen, GPX-track, wandelen, Stelvio
+Avec deux crochets pour les gants|With two hooks for the gloves|Mit zwei Haken für die Handschuhe|Met twee haken voor de handschoenen
+Contreplaqué 5 mm ou plus|Plywood, 5 mm or more|Sperrholz, 5 mm oder mehr|Multiplex, 5 mm of meer
+Moto, garage, rangement, mur, gants|Motorbike, motorcycle, garage, storage, wall, gloves|Motorrad, Garage, Aufbewahrung, Wand, Handschuhe|Motor, garage, opbergen, muur, handschoenen
+Un disque épais, au nom de chacun|A thick disc with each rider's name|Eine dicke Scheibe mit Namen|Een dikke schijf met ieders naam
+Contreplaqué 3 mm verni|Varnished plywood, 3 mm|Lackiertes Sperrholz, 3 mm|Gevernist multiplex, 3 mm
+Moto, club, cadeau, sol mou, camping, herbe|Motorbike, motorcycle, club, gift, soft ground, camping, grass, side stand|Motorrad, Verein, Geschenk, weicher Boden, Camping, Wiese|Motor, club, cadeau, zachte grond, kamperen, gras, zijstandaard
+Un panneau fendu qui se roule|A slotted panel that rolls up|Eine geschlitzte Platte zum Rollen|Een gespleten paneel dat je oprolt
+Lumière, LED, abat-jour, chevet, charnière vivante|Light, LED, lampshade, bedside, flexible wood|Licht, LED, Lampenschirm, Nachttisch, Biegeschnitt|Licht, led, lampenkap, nachtkastje, buigzaam
+La photo devient le ciel d'une scène|The photo becomes the sky of a scene|Das Foto wird zum Himmel einer Szene|De foto wordt de lucht van een tafereel
+Photo, montagne, mer, ville, vacances, cadeau|Photo, mountain, sea, city, holidays, gift|Foto, Berg, Meer, Stadt, Urlaub, Geschenk|Foto, berg, zee, stad, vakantie, cadeau
+Sept pièces, idéal avec un enfant|Seven pieces, ideal with a child|Sieben Teile, ideal mit einem Kind|Zeven stukken, ideaal met een kind
+Jeu, enfant, premier projet, formes, couleurs|Game, puzzle, child, first project, shapes, colours|Spiel, Kind, erstes Projekt, Formen, Farben|Spel, kind, eerste project, vormen, kleuren
+Des dessins, dans leur boîte à glissière|Pictures, in a sliding-lid box|Motive, in einer Schiebeschachtel|Tekeningen, in een doos met schuifdeksel
+Jeu, enfant, famille, boîte, cadeau|Game, child, family, box, gift|Spiel, Kind, Familie, Schachtel, Geschenk|Spel, kind, familie, doos, cadeau
+Courrier, monnaie et clés|Mail, coins and keys|Post, Kleingeld und Schlüssel|Post, kleingeld en sleutels
+Accroche-clés, casier, mur, rangement, cadeau|Key holder, tray, wall, storage, gift|Schlüsselbrett, Fach, Wand, Aufbewahrung, Geschenk|Sleutelrek, vak, muur, opbergen, cadeau
+Matière, épaisseur et réglage qui a marché|Material, thickness and the setting that worked|Material, Dicke und bewährte Einstellung|Materiaal, dikte en de instelling die werkte
+Rangement, vitesse, puissance, panneau, atelier|Storage, speed, power, sheet, workshop|Aufbewahrung, Geschwindigkeit, Leistung, Platte, Werkstatt|Opbergen, snelheid, vermogen, plaat, atelier
+Un mot ou un dessin à peindre|A word or a picture to paint|Ein Wort oder Motiv zum Malen|Een woord of tekening om te schilderen
+MDF 2 à 3 mm|MDF, 2 to 3 mm|MDF, 2 bis 3 mm|Mdf, 2 tot 3 mm
+Logo, prénom, caisse, colis, peinture, marquer|Logo, name, crate, parcel, paint, marking|Logo, Name, Kiste, Paket, Farbe, markieren|Logo, naam, kist, pakje, verf, merken
+Confirmer : tout effacer|Confirm: erase everything|Bestätigen: alles löschen|Bevestigen: alles wissen
+Remettre ce modèle à zéro|Reset this model|Dieses Modell zurücksetzen|Dit model opnieuw instellen
+Repartir de zéro|Start over|Neu anfangen|Opnieuw beginnen
+Tous les textes, mesures et dessins reviennent comme au départ. Votre laser, vos matières et leurs réglages sont gardés.|All texts, sizes and pictures go back to how they were at the start. Your laser, your materials and their settings are kept.|Alle Texte, Maße und Motive werden auf den Anfang zurückgesetzt. Ihr Laser, Ihre Materialien und deren Einstellungen bleiben erhalten.|Alle teksten, maten en tekeningen worden weer zoals in het begin. Je laser, je materialen en hun instellingen blijven bewaard.
+Tout remettre à zéro|Reset everything|Alles zurücksetzen|Alles opnieuw instellen

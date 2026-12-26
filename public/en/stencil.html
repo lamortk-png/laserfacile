@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Reusable stencil - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=20002d19"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="A cut-out name, word or picture for painting crates, boxes and parcels.">
+<link rel="canonical" href="https://laserfacile.com/en/stencil.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/pochoir.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/stencil.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/schablone.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/sjabloon.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/stencil.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Reusable stencil - Laser Facile"><meta property="og:description" content="A cut-out name, word or picture for painting crates, boxes and parcels."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/stencil.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/pochoir.html"],["en","English","../en/stencil.html"],["de","Deutsch","../de/schablone.html"],["nl","Nederlands","../nl/sjabloon.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=20002d19"></script><script src="../commun/clipper.js?v=20002d19"></script><script src="../commun/dessins.js?v=20002d19"></script><script src="../commun/polices.js?v=20002d19"></script><script src="../commun/earcut.js?v=20002d19"></script><script src="../commun/vue3d.js?v=20002d19"></script><script src="lasers.js?v=20002d19"></script><script src="matieres.js?v=20002d19"></script><script src="atelier.js?v=20002d19"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'pochoir',coupe:true,titre:"Reusable stencil",intro:"A cut-out name, word or picture for painting crates, boxes and parcels.",
+champs:[{id:'txt',l:"Text",t:'text',v:"Workshop"},{id:'txt2',l:"Second line",t:'text',v:''},{id:'des',l:"Picture",t:'sel',v:'patte',o:A.DESSINS,note:"Simple pictures make the best stencils: paw, heart, star, clover."},{id:'pol',l:"Lettering",t:'sel',v:'affiche',o:A.POL},{id:'l',l:"Width (mm)",t:'num',min:60,max:390,v:200},{id:'h',l:"Height (mm)",t:'num',min:30,max:390,v:80},{id:'po',l:"Bridge width (mm)",t:'num',min:1.2,max:6,v:2.2,note:"Bridges hold the inside of letters such as O or A."},{id:'tr',l:"Hole for hanging",t:'check',v:true}],
+aide:["Use MDF or plywood of 2 to 3 mm, varnished on both sides so it wipes clean.","Dab with an almost dry foam roller: too much paint runs under the wood.","Clean the stencil right after use."],
+faire(v,m){const W=v.l,H=v.h,al=[],f=[rr(0,0,W,H,7)],po=v.po;let T=A.eo(A.compose(v.txt,v.txt2,v.des,v.pol,0,0,W-2*Math.max(12,W*.07),H-2*Math.max(9,H*.13),H>W*.55).e);T=offset(offset(T,-.25),.25).filter(r=>Math.abs(area(r))>1.5);
+ // chaque île reçoit un pont, vertical puis horizontal si besoin
+ const iles=c=>c.filter(r=>area(r)>0).sort((a,b)=>area(b)-area(a)).slice(1);let cut=diff(f,T),k=0;for(const sens of[1,0,1])for(const r of iles(cut)){if(Math.abs(area(r))<3){T=union(T,[r]);continue}const b=bb([r]),x=(b[0]+b[2])/2,y=(b[1]+b[3])/2,g=T.filter(q=>area(q)>0).map(q=>[q,bb([q])]).filter(([,q])=>q[0]<=b[0]&&q[1]<=b[1]&&q[2]>=b[2]&&q[3]>=b[3]).sort((p,q)=>Math.abs(area(p[0]))-Math.abs(area(q[0])))[0],z=g?g[1]:b;T=diff(T,[sens?box2(x-po/2,z[1]-1,x+po/2,z[3]+1):box2(z[0]-1,y-po/2,z[2]+1,y+po/2)]);cut=diff(f,T);k++}
+ T=T.filter(r=>area(r)>1||area(r)<0);cut=diff(f,T);const g=Math.max(...cut.map(area));cut=cut.filter(r=>area(r)<0||area(r)===g);if(v.tr){const c=[circ(-W/2+7,H/2-7,2.4)];if(!inter(T,offset(c,2)).length)cut=diff(cut,c)}
+ return{parts:[{n:"Stencil",cut}],alertes:al,nom:'pochoir-'+A.fichier(v.txt||'dessin')}}});
+}
+</script></body></html>

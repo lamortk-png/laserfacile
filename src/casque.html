@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Support de casque mural</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'casque',coupe:true,titre:'Support de casque mural',intro:'Une plaque gravée, un arrondi où le casque se pose, et deux crochets pour les gants.',
+champs:[{id:'txt',l:'Prénom',t:'text',v:'Romain'},{id:'sous',l:'Petit texte',t:'text',v:''},{id:'des',l:'Dessin',t:'sel',v:'moto',o:A.DESSINS},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'gants',l:'Crochets pour les gants',t:'check',v:true},{h:'Les mesures'},{id:'l',l:'Largeur (mm)',t:'num',min:170,max:360,v:210},{id:'h',l:'Hauteur (mm)',t:'num',min:210,max:390,v:270},{id:'p',l:'Profondeur du support (mm)',t:'num',min:130,max:220,v:170}],
+aide:['Prenez du contreplaqué de 5 mm au moins : un casque pèse jusqu\'à deux kilos.','Collez toutes les pièces et laissez sécher une nuit avant d\'y poser le casque.','Fixez la plaque avec quatre vis et des chevilles adaptées à votre mur.','Collez un peu de feutrine sur les arrondis pour protéger l\'intérieur du casque.'],
+faire(v,m){const t=m.t,s=m.slot,W=v.l,H=v.h,D=v.p,al=[],parts=[],V=[],ga=v.gants,zr=ga?58:24,hr=74,xr=44,met=(p,fn,ec)=>{parts.push(p);V.push({...p,fn,ec})};if(t<4.5)al.push('Trop fin pour porter un casque : choisissez au moins 5 mm d\'épaisseur.');
+ const f=A.forme('rect',W,H).map(r=>r.map(p=>[p[0],p[1]+H/2])),lt=16,zt=[zr+13,zr+hr-13],u=[D*.3,D*.82],zm=hr-10;
+ const cote=diff(union([[[0,0],[D*.96,hr-24],[D,hr-20],[D,hr],[0,hr]]],zt.map(z=>box2(-t,z-zr-lt/2,.02,z-zr+lt/2))),u.map(x=>box2(x-s/2,zm,x+s/2,hr+2)));
+ const arc=[];for(let i=0;i<=60;i++){const a=i/60*2-1;arc.push([65*a,hr+26*(1-a*a)])}const trav=diff([[[-65,hr-20],[65,hr-20],...arc.reverse()]],[-xr,xr].map(x=>box2(x-s/2,hr-22,x+s/2,zm)));
+ const C=34,lh=16,cro=offset(offset(union([box2(0,-lh/2-3,7,lh/2+3)],[box2(0,-lh/2-3,C,-lh/2+7)],[rr(C-4,-lh/2+7,9,20,4)]),-.8),.8).filter(r=>area(r)>0),crf=union(cro,[box2(-t,-lh/2,1,lh/2)]),xg=[-W*.33,W*.33],zg=24,fe=[...[-xr,xr].flatMap(x=>zt.map(z=>rect(x,z,s,lt+.2))),...(ga?xg.map(x=>rect(x,zg,s,lh+.2)):[])],vis=[[-W/2+12,H-12],[W/2-12,H-12],[-W/2+12,zr+hr*.5],[W/2-12,zr+hr*.5]];
+ const zz=zr+hr+30,hz=H-zz-14,c=hz>22?A.compose(v.txt,v.sous,v.des,v.pol,0,zz+hz/2,W*.78,hz,hz>W*.3).e:[];if(hz<=22)al.push('Plaque trop basse pour la gravure : augmentez la hauteur.');
+ met({n:'Plaque',cut:diff(f,[...fe,...vis.map(p=>circ(...p,2.3))]),eng:diff(A.eo([...c,...A.filet(f,3.2,.9)]),[...offset(fe,1.5),...vis.map(p=>circ(...p,5))])},PL([0,0,0],EX,EZ),[0,.4,0]);
+ for(const x of[-xr,xr])met({n:'Bras',cut:cote},PL([x-t/2,0,zr],[0,-1,0],EZ),[0,-.9,0]);for(const q of u)met({n:'Arrondi',cut:trav},PL([0,-q-t/2,zr],EX,EZ),[0,-.9,1]);if(ga)for(const x of xg)met({n:'Crochet',cut:crf},PL([x-t/2,0,zg],[0,-1,0],EZ),[0,-.8,0]);
+ return{parts,trois:V,alertes:al,nom:'support-casque-'+A.fichier(v.txt||'moto')}}});
+}
+</script></body></html>

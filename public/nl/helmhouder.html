@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Helmhouder voor aan de muur - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=20002d19"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Een gegraveerde plaat, een ronde steun voor de helm en twee haken voor de handschoenen.">
+<link rel="canonical" href="https://laserfacile.com/nl/helmhouder.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/support-de-casque.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/helmet-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/helmhalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/helmhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/helmet-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Helmhouder voor aan de muur - Laser Facile"><meta property="og:description" content="Een gegraveerde plaat, een ronde steun voor de helm en twee haken voor de handschoenen."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/helmhouder.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/support-de-casque.html"],["en","English","../en/helmet-holder.html"],["de","Deutsch","../de/helmhalter.html"],["nl","Nederlands","../nl/helmhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=20002d19"></script><script src="../commun/clipper.js?v=20002d19"></script><script src="../commun/dessins.js?v=20002d19"></script><script src="../commun/polices.js?v=20002d19"></script><script src="../commun/earcut.js?v=20002d19"></script><script src="../commun/vue3d.js?v=20002d19"></script><script src="lasers.js?v=20002d19"></script><script src="matieres.js?v=20002d19"></script><script src="atelier.js?v=20002d19"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'casque',coupe:true,titre:"Helmhouder voor aan de muur",intro:"Een gegraveerde plaat, een ronde steun voor de helm en twee haken voor de handschoenen.",
+champs:[{id:'txt',l:"Voornaam",t:'text',v:"Lucas"},{id:'sous',l:"Kleine tekst",t:'text',v:''},{id:'des',l:"Tekening",t:'sel',v:'moto',o:A.DESSINS},{id:'pol',l:"Lettertype",t:'sel',v:'ronde',o:A.POL},{id:'gants',l:"Haken voor de handschoenen",t:'check',v:true},{h:"Maten"},{id:'l',l:"Breedte (mm)",t:'num',min:170,max:360,v:210},{id:'h',l:"Hoogte (mm)",t:'num',min:210,max:390,v:270},{id:'p',l:"Diepte van de houder (mm)",t:'num',min:130,max:220,v:170}],
+aide:["Neem multiplex van minstens 5 mm: een helm weegt tot twee kilo.","Lijm alle stukken en laat ze een nacht drogen voor je de helm erop legt.","Bevestig de plaat met vier schroeven en pluggen die bij je muur passen.","Lijm wat vilt op de rondingen om de binnenkant van de helm te beschermen."],
+faire(v,m){const t=m.t,s=m.slot,W=v.l,H=v.h,D=v.p,al=[],parts=[],V=[],ga=v.gants,zr=ga?58:24,hr=74,xr=44,met=(p,fn,ec)=>{parts.push(p);V.push({...p,fn,ec})};if(t<4.5)al.push("Te dun om een helm te dragen: kies minstens 5 mm dikte.");
+ const f=A.forme('rect',W,H).map(r=>r.map(p=>[p[0],p[1]+H/2])),lt=16,zt=[zr+13,zr+hr-13],u=[D*.3,D*.82],zm=hr-10;
+ const cote=diff(union([[[0,0],[D*.96,hr-24],[D,hr-20],[D,hr],[0,hr]]],zt.map(z=>box2(-t,z-zr-lt/2,.02,z-zr+lt/2))),u.map(x=>box2(x-s/2,zm,x+s/2,hr+2)));
+ const arc=[];for(let i=0;i<=60;i++){const a=i/60*2-1;arc.push([65*a,hr+26*(1-a*a)])}const trav=diff([[[-65,hr-20],[65,hr-20],...arc.reverse()]],[-xr,xr].map(x=>box2(x-s/2,hr-22,x+s/2,zm)));
+ const C=34,lh=16,cro=offset(offset(union([box2(0,-lh/2-3,7,lh/2+3)],[box2(0,-lh/2-3,C,-lh/2+7)],[rr(C-4,-lh/2+7,9,20,4)]),-.8),.8).filter(r=>area(r)>0),crf=union(cro,[box2(-t,-lh/2,1,lh/2)]),xg=[-W*.33,W*.33],zg=24,fe=[...[-xr,xr].flatMap(x=>zt.map(z=>rect(x,z,s,lt+.2))),...(ga?xg.map(x=>rect(x,zg,s,lh+.2)):[])],vis=[[-W/2+12,H-12],[W/2-12,H-12],[-W/2+12,zr+hr*.5],[W/2-12,zr+hr*.5]];
+ const zz=zr+hr+30,hz=H-zz-14,c=hz>22?A.compose(v.txt,v.sous,v.des,v.pol,0,zz+hz/2,W*.78,hz,hz>W*.3).e:[];if(hz<=22)al.push("Plaat te laag voor de gravure: verhoog de hoogte.");
+ met({n:"Plaat",cut:diff(f,[...fe,...vis.map(p=>circ(...p,2.3))]),eng:diff(A.eo([...c,...A.filet(f,3.2,.9)]),[...offset(fe,1.5),...vis.map(p=>circ(...p,5))])},PL([0,0,0],EX,EZ),[0,.4,0]);
+ for(const x of[-xr,xr])met({n:"Arm",cut:cote},PL([x-t/2,0,zr],[0,-1,0],EZ),[0,-.9,0]);for(const q of u)met({n:"Ronde steun",cut:trav},PL([0,-q-t/2,zr],EX,EZ),[0,-.9,1]);if(ga)for(const x of xg)met({n:"Haakje",cut:crf},PL([x-t/2,0,zg],[0,-1,0],EZ),[0,-.8,0]);
+ return{parts,trois:V,alertes:al,nom:'support-casque-'+A.fichier(v.txt||'moto')}}});
+}
+</script></body></html>

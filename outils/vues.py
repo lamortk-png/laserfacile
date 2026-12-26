@@ -10,10 +10,10 @@ with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
     for c in('fr','en','de','nl'):
         os.makedirs(f'{R}/vues/{c}',exist_ok=True);g=b.new_context(viewport={'width':1500,'height':900},locale=c).new_page()
-        for k,n in C.items():
+        for k,n in[*C.items(),('souvenirs',C['boites'])]:
             if k in SANS or seul and k not in seul:continue
-            g.goto(f'file://{R}/public/{c}/{n[c]}.html');g.add_style_tag(content=':root{--red:#ece7dc!important}.fir{visibility:hidden}body,.hero{background:#ece7dc!important}.v3b,.v3n,nav,.mat,.barre{display:none!important}');g.wait_for_timeout(600)
-            if g.is_visible('#v3o'):g.eval_on_selector('#v3o input','(x,v)=>{x.value=v;x.dispatchEvent(new Event("input"))}',.35 if k in('boites','morpion') else 0)
+            g.goto('about:blank');g.goto(f'file://{R}/public/{c}/{n[c]}.html'+('#souvenir' if k=='souvenirs' else ''));g.add_style_tag(content=':root{--red:#ece7dc!important}.fir{visibility:hidden}body,.hero{background:#ece7dc!important}.v3b,.v3n,nav,.mat,.barre{display:none!important}');g.wait_for_timeout(600)
+            if g.is_visible('#v3o'):g.eval_on_selector('#v3o input','(x,v)=>{x.value=v;x.dispatchEvent(new Event("input"))}',.35 if k in('boites','morpion','dominos','tangram') else 0)
             el=g.query_selector('#v3 canvas')
             if not el or not el.is_visible():el=g.query_selector('#vue svg') or g.query_selector('#big')
             g.wait_for_timeout(300);im=Image.open(io.BytesIO(el.screenshot())).convert('RGB')

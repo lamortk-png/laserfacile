@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Étiquettes de chutes</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'etiquettes',titre:'Étiquettes de chutes',intro:'Une petite étiquette par matière, avec l\'épaisseur et les réglages qui ont marché. À attacher à chaque chute.',
+champs:[{id:'quoi',l:'Étiquettes pour',t:'sel',v:'une',o:[['une','La matière choisie plus bas'],['toutes','Toutes mes matières enregistrées']]},{id:'txt',l:'Petit texte',t:'text',v:'',note:'Par exemple le magasin ou la date d\'achat.'},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'l',l:'Largeur (mm)',t:'num',min:45,max:120,v:70},{id:'trou',l:'Trou pour une ficelle (mm)',t:'num',min:2,max:8,v:4}],
+aide:['Les réglages viennent de « Réglages avancés », sur l\'accueil, ou de la grille de test.','« essayé » apparaît seulement si vous avez coché la case après un vrai essai.','Gravez les étiquettes dans une chute claire : elles resteront lisibles.'],surMat(){},
+faire(v,m){const W=v.l,H=W*.5,r=v.trou/2,ga=A.galvo(),u=ga?60:1,un=ga?'mm/s':'mm/min',nb=x=>String(+(x/u).toFixed(1)).replace('.',document.documentElement.lang==='en'?'.':','),xt=W/2-r-4,lg=W-2*r-14,x0=-W/2+5+lg/2,parts=(v.quoi==='toutes'?A.R.mats:[m]).map(q=>{const dec=A.coupe(),l=[`Gravure ${nb(q.gs)} ${un}, ${q.gp} %${q.okG?', essayé':''}`,dec?`Découpe ${nb(q.cs)} ${un}, ${q.cp} % × ${q.cn}${q.okC?', essayé':''}`:'',v.txt].filter(s=>String(s).trim()),e=text(A.nm(q),v.pol,x0,H*.24,lg,H*.26);l.forEach((s,i)=>e.push(...text(s,v.pol,x0,-H*.04-i*H*.17,lg,H*.105)));return{n:A.nm(q),cut:diff([rr(0,0,W,H,5)],[circ(xt,0,r)]),eng:A.eo(e)}});
+ return{parts,trois:parts.slice(0,12).map((p,i)=>({...p,fn:PL([(i%2)*(W+6),0,-Math.floor(i/2)*(H+6)],EX,EZ)})),alertes:[m].some(q=>!q.okG&&!q.okC)?['Ces réglages sont encore des estimations : faites d\'abord la grille de test.']:[],nom:'etiquettes-matieres'}}});
+}
+</script></body></html>

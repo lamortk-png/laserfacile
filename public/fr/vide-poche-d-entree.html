@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Vide-poche d'entrée - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=20002d19"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Le courrier, la monnaie et les clés au même endroit : une plaque murale avec deux casiers et des crochets.">
+<link rel="canonical" href="https://laserfacile.com/fr/vide-poche-d-entree.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/vide-poche-d-entree.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/hallway-organiser.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/schluessel-und-postablage.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/sleutel-en-postrek.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/hallway-organiser.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Vide-poche d'entrée - Laser Facile"><meta property="og:description" content="Le courrier, la monnaie et les clés au même endroit : une plaque murale avec deux casiers et des crochets."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/vide-poche-d-entree.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/vide-poche-d-entree.html"],["en","English","../en/hallway-organiser.html"],["de","Deutsch","../de/schluessel-und-postablage.html"],["nl","Nederlands","../nl/sleutel-en-postrek.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=20002d19"></script><script src="../commun/clipper.js?v=20002d19"></script><script src="../commun/dessins.js?v=20002d19"></script><script src="../commun/polices.js?v=20002d19"></script><script src="../commun/earcut.js?v=20002d19"></script><script src="../commun/vue3d.js?v=20002d19"></script><script src="lasers.js?v=20002d19"></script><script src="matieres.js?v=20002d19"></script><script src="atelier.js?v=20002d19"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'entree',coupe:true,titre:'Vide-poche d\'entrée',intro:'Le courrier, la monnaie et les clés au même endroit : une plaque murale avec deux casiers et des crochets.',
+champs:[{id:'txt',l:'Texte gravé',t:'text',v:'Famille Exemple'},{id:'des',l:'Dessin',t:'sel',v:'chaton',o:A.DESSINS},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{h:'Les mesures'},{id:'l',l:'Largeur (mm)',t:'num',min:180,max:380,v:280},{id:'h',l:'Hauteur (mm)',t:'num',min:190,max:380,v:230},{id:'p',l:'Profondeur des casiers (mm)',t:'num',min:30,max:90,v:55},{id:'co',l:'Hauteur du casier à courrier (mm)',t:'num',min:60,max:160,v:100},{id:'part',l:'Largeur pour le courrier (%)',t:'num',min:40,max:75,v:58},{id:'n',l:'Nombre de crochets',t:'num',min:2,max:10,step:1,v:5}],
+aide:['Montez à blanc, sans colle, puis collez les casiers sur la plaque avec les crochets.','Vissez la plaque dans des chevilles adaptées à votre mur.','Prévu pour des clés et du courrier, pas pour des objets lourds.'],
+faire(v,m){const t=m.t,s=m.slot,W=v.l,H=v.h,D=v.p,zb=52,wi=W-24,xg=-wi/2,xm=xg+wi*v.part/100,xd=wi/2-t,al=[],parts=[],V=[],met=(p,fn,ec)=>{parts.push(p);V.push({...p,fn,ec})},co=Math.min(v.co,H-zb-14),mo=32,f=[rr(0,H/2,W,H,9)];if(co<v.co)al.push('Casier réduit pour tenir sur la plaque : augmentez la hauteur.');
+ const tw=16,xb=[xg+wi*.2,xm-wi*.12,(xm+xd)/2],lt=[Math.min(26,co*.4),Math.min(26,co*.4),14],hh=[co,co,mo],X=[xg,xm-t/2,xd],zt=hh.map((h,i)=>zb+t+(h-t)*.5),fb=xb.map(x=>rect(x,zb+t/2,tw+.2,s)),fv=X.map((x,i)=>rect(x+t/2,zt[i],s,lt[i]+.2)),C=30,lh=15,n=Math.round(v.n),xs=Array.from({length:n},(_,i)=>-wi/2+16+(wi-32)*i/(n-1)),zg=24,fc=xs.map(x=>rect(x,zg,s,lh+.2)),vis=[[-W/2+11,H-11],[W/2-11,H-11]];
+ const e=A.filet(f,3,.8);
+ met({n:'Plaque',cut:diff(f,[...fb,...fv,...fc,...vis.map(p=>circ(...p,2.3))]),eng:diff(A.eo(e),[...offset(fc,2),...vis.map(p=>circ(...p,5))])},PL([0,0,0],EX,EZ),[0,.5,0]);
+ met({n:'Fond des casiers',cut:union([box2(-wi/2,-D,wi/2,0)],xb.flatMap(x=>[box2(x-tw/2,-.02,x+tw/2,t),box2(x-tw/2,-D-t,x+tw/2,-D+.02)]))},PL([0,0,zb+t],EX,EY),[0,-.5,-.6]);
+ const zc=zb+co,zm=zb+mo,av=union([rr(-wi/2+(xm+t/2+wi/2)/2,(zb-4+zc)/2,xm+t/2+wi/2,zc-zb+4,6)],[rr(0,(zb-4+zm)/2,wi,zm-zb+4,6)]);met({n:'Façade',cut:diff(av,[...fb,...fv]),eng:diff(A.eo(A.compose(v.txt,'',v.des,v.pol,(-wi/2+xm)/2,(zb+t+zc)/2,(xm+wi/2)*.74,(co-t)*.72).e),offset([...fb,...fv],1))},PL([0,-D-t,0],EX,EZ),[0,-1.6,0]);
+ X.forEach((x,i)=>{const z=zt[i]-zb-t,h=hh[i]-t;met({n:i===1?'Séparation':'Côté',cut:union([box2(-D,0,0,h)],[box2(-.02,z-lt[i]/2,t,z+lt[i]/2)],[box2(-D-t,z-lt[i]/2,-D+.02,z+lt[i]/2)])},PL([x+t,0,zb+t],EY,EZ),[0,-.5,.5])});
+ const cro=offset(offset(union([box2(0,-lh/2-3,7,lh/2+3)],[box2(0,-lh/2-3,C,-lh/2+6)],[rr(C-4,-lh/2+6,8,18,3.6)]),-.8),.8).filter(r=>area(r)>0),cr={n:'Crochet',cut:union(cro,[box2(-t,-lh/2,1,lh/2)])};for(const x of xs)met(cr,PL([x-t/2,0,zg],[0,-1,0],EZ),[0,-.9,0]);
+ return{parts,trois:V,alertes:al,nom:'vide-poche-'+A.fichier(v.txt||'entree')}}});
+}
+</script></body></html>

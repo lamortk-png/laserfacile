@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Etiketten für Reststücke - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=20002d19"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Ein kleines Etikett je Material, mit Dicke und bewährten Einstellungen. Zum Anbinden an jedes Reststück.">
+<link rel="canonical" href="https://laserfacile.com/de/reststueck-etiketten.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/etiquettes-de-chutes.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/scrap-labels.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/reststueck-etiketten.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/reststuk-labels.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/scrap-labels.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Etiketten für Reststücke - Laser Facile"><meta property="og:description" content="Ein kleines Etikett je Material, mit Dicke und bewährten Einstellungen. Zum Anbinden an jedes Reststück."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/reststueck-etiketten.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/etiquettes-de-chutes.html"],["en","English","../en/scrap-labels.html"],["de","Deutsch","../de/reststueck-etiketten.html"],["nl","Nederlands","../nl/reststuk-labels.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=20002d19"></script><script src="../commun/clipper.js?v=20002d19"></script><script src="../commun/dessins.js?v=20002d19"></script><script src="../commun/polices.js?v=20002d19"></script><script src="../commun/earcut.js?v=20002d19"></script><script src="../commun/vue3d.js?v=20002d19"></script><script src="lasers.js?v=20002d19"></script><script src="matieres.js?v=20002d19"></script><script src="atelier.js?v=20002d19"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'etiquettes',titre:"Etiketten für Reststücke",intro:"Ein kleines Etikett je Material, mit Dicke und bewährten Einstellungen. Zum Anbinden an jedes Reststück.",
+champs:[{id:'quoi',l:"Etiketten für",t:'sel',v:'une',o:[['une',"Das unten gewählte Material"],['toutes',"Alle meine gespeicherten Materialien"]]},{id:'txt',l:"Kleiner Text",t:'text',v:'',note:"Zum Beispiel das Geschäft oder das Kaufdatum."},{id:'pol',l:"Schrift",t:'sel',v:'ronde',o:A.POL},{id:'l',l:"Breite (mm)",t:'num',min:45,max:120,v:70},{id:'trou',l:"Loch für eine Schnur (mm)",t:'num',min:2,max:8,v:4}],
+aide:["Die Einstellungen stammen aus „Erweiterte Einstellungen“ auf der Startseite oder aus dem Testraster.","„getestet“ erscheint nur, wenn Sie das Kästchen nach einem echten Test angekreuzt haben.","Gravieren Sie die Etiketten in ein helles Reststück, dann bleiben sie lesbar."],surMat(){},
+faire(v,m){const W=v.l,H=W*.5,r=v.trou/2,ga=A.galvo(),u=ga?60:1,un=ga?'mm/s':'mm/min',nb=x=>String(+(x/u).toFixed(1)).replace('.',document.documentElement.lang==='en'?'.':','),xt=W/2-r-4,lg=W-2*r-14,x0=-W/2+5+lg/2,parts=(v.quoi==='toutes'?A.R.mats:[m]).map(q=>{const dec=A.coupe(),l=[`Gravur ${nb(q.gs)} ${un}, ${q.gp} %${q.okG?", getestet":''}`,dec?`Schnitt ${nb(q.cs)} ${un}, ${q.cp} % × ${q.cn}${q.okC?", getestet":''}`:'',v.txt].filter(s=>String(s).trim()),e=text(A.nm(q),v.pol,x0,H*.24,lg,H*.26);l.forEach((s,i)=>e.push(...text(s,v.pol,x0,-H*.04-i*H*.17,lg,H*.105)));return{n:A.nm(q),cut:diff([rr(0,0,W,H,5)],[circ(xt,0,r)]),eng:A.eo(e)}});
+ return{parts,trois:parts.slice(0,12).map((p,i)=>({...p,fn:PL([(i%2)*(W+6),0,-Math.floor(i/2)*(H+6)],EX,EZ)})),alertes:[m].some(q=>!q.okG&&!q.okC)?["Diese Einstellungen sind noch Schätzwerte: Machen Sie zuerst das Testraster."]:[],nom:'etiquettes-matieres'}}});
+}
+</script></body></html>
