@@ -1366,3 +1366,86 @@ Le contour n'est pas dans le fichier : centrez la gravure sur votre plateau.|The
 Style gravure ancienne|Old engraving style|Stil alter Stiche|Stijl oude gravure
 Style dessin simple|Simple drawing style|Einfacher Zeichenstil|Eenvoudige tekenstijl
 Chargement…|Loading…|Wird geladen…|Laden…
+Jeu de solitaire|Peg solitaire|Solitär-Spiel|Solitaire-spel
+Plateau, pions et boîte à tiroir|Board, pegs and drawer box|Brett, Stifte und Schubladenbox|Bord, pionnen en schuifdoos
+Jeu, casse-tête, billes, famille, cadeau|Game, puzzle, marbles, family, gift|Spiel, Knobelspiel, Murmeln, Familie, Geschenk|Spel, puzzel, knikkers, familie, cadeau
+Jeu de lettres croisées|Letter tile game|Buchstabenspiel|Letterspel
+Cent lettres, réglettes et boîte|A hundred letters, racks and box|Hundert Buchstaben, Bänkchen und Box|Honderd letters, plankjes en doos
+Jeu, mots, alphabet, famille, cadeau|Game, words, alphabet, family, gift|Spiel, Wörter, Alphabet, Familie, Geschenk|Spel, woorden, alfabet, familie, cadeau
+Jeu de l'oie|Game of the goose|Gänsespiel|Ganzenbord
+63 cases, pions, toupie et boîte|63 squares, pawns, spinner and box|63 Felder, Figuren, Kreisel und Box|63 vakjes, pionnen, tol en doos
+Jeu, enfant, famille, plateau, dé, cadeau|Game, child, family, board, dice, gift|Spiel, Kind, Familie, Brett, Würfel, Geschenk|Spel, kind, familie, bord, dobbelsteen, cadeau
+Étui,|Sleeve,|Hülle,|Hoes,
+Tiroir,|Drawer,|Schublade,|Lade,
+Dessin sur la boîte|Drawing on the box|Motiv auf der Box|Tekening op de doos
+Modèle de boîte|Box style|Box-Modell|Model doos
+Boîte à tiroir, avec un titre|Drawer box, with a title|Schubladenbox mit Titel|Schuifdoos, met een titel
+Petit titre|Small title|Kleiner Titel|Kleine titel
+Grand titre|Main title|Großer Titel|Grote titel
+Le jeu de|The game of|Das Spiel|Het spel
+Dominos|Dominoes|Domino|Domino
+Montez l'étui et le tiroir à sec, puis collez avec du ruban de masquage. Poncez un peu le tiroir s'il force.|Dry-fit the sleeve and the drawer, then glue them with masking tape to hold them. Sand the drawer a little if it is tight.|Stecken Sie Hülle und Schublade erst trocken zusammen, dann mit Malerkrepp fixieren und kleben. Klemmt die Schublade, schleifen Sie sie etwas ab.|Zet de hoes en de lade eerst droog in elkaar en lijm ze dan met schilderstape. Schuur de lade een beetje als die klemt.
+Un plateau de 15 × 15 cases, cent lettres avec leurs points, quatre réglettes et une boîte à tiroir.|A board of 15 × 15 squares, a hundred letters with their points, four racks and a drawer box.|Ein Brett mit 15 × 15 Feldern, hundert Buchstaben mit Punkten, vier Bänkchen und eine Schubladenbox.|Een bord van 15 × 15 vakjes, honderd letters met punten, vier plankjes en een schuifdoos.
+Lettres pour jouer en|Letters for playing in|Buchstaben zum Spielen auf|Letters om te spelen in het
+Français|French|Französisch|Frans
+Anglais|English|Englisch|Engels
+Allemand|German|Deutsch|Duits
+Néerlandais|Dutch|Niederländisch|Nederlands
+Taille des cases (mm)|Size of the squares (mm)|Größe der Felder (mm)|Grootte van de vakjes (mm)
+Réglettes|Racks|Bänkchen|Plankjes
+Dessin sur la case du centre|Drawing on the centre square|Motiv auf dem mittleren Feld|Tekening op het middelste vakje
+En quatre quarts, pour une petite boîte|In four quarters, for a small box|In vier Vierteln, für eine kleine Box|In vier kwarten, voor een kleine doos
+La boîte|The box|Die Box|De doos
+Avec la boîte à tiroir|With the drawer box|Mit der Schubladenbox|Met de schuifdoos
+Le jeu des|The game of|Das Spiel der|Het spel met
+Lettres|Letters|Buchstaben|Letters
+Écriture du titre|Font of the title|Schrift des Titels|Lettertype van de titel
+Laissez les lettres en place dans la plaque pour les vernir ou les huiler d'un coup.|Leave the letters in the sheet to varnish or oil them all at once.|Lassen Sie die Buchstaben in der Platte, um alle auf einmal zu lackieren oder zu ölen.|Laat de letters in de plaat zitten om ze in één keer te lakken of te oliën.
+Réglette : collez deux fois une bande avant et une bande arrière sur la base. Les lettres tiennent debout dans la rainure.|Rack: glue two layers of front strip and back strip onto the base. The letters stand up in the groove.|Bänkchen: Kleben Sie je zwei Lagen Vorder- und Hinterleiste auf die Basis. Die Buchstaben stehen in der Rille.|Plankje: lijm twee lagen voorlat en achterlat op de basis. De letters staan rechtop in de gleuf.
+L2 et L3 multiplient la lettre par 2 ou 3, M2 et M3 multiplient le mot.|L2 and L3 multiply the letter by 2 or 3, W2 and W3 multiply the word.|B2 und B3 multiplizieren den Buchstaben mit 2 oder 3, W2 und W3 das Wort.|L2 en L3 vermenigvuldigen de letter met 2 of 3, W2 en W3 het woord.
+La disposition des cases est la nôtre : fixez vos règles avant de jouer.|The layout of the squares is our own: agree on your rules before playing.|Die Anordnung der Felder ist unsere eigene: Legen Sie vor dem Spiel Ihre Regeln fest.|De indeling van de vakjes is van onszelf: spreek vooraf de regels af.
+Plateau|Board|Spielbrett|Bord
+Base de réglette|Rack base|Bänkchen-Basis|Basis van plankje
+Bande avant|Front strip|Vorderleiste|Voorlat
+Bande arrière|Back strip|Hinterleiste|Achterlat
+Plateau :|Board:|Spielbrett:|Bord:
+lettres.|letters.|Buchstaben.|letters.
+Un parcours de 63 cases à vos couleurs, avec les pions, la toupie à six chiffres et la boîte à tiroir.|A track of 63 squares in your own style, with the pawns, a six-sided spinner and the drawer box.|Eine Strecke mit 63 Feldern nach Ihrem Geschmack, mit Figuren, sechsseitigem Kreisel und Schubladenbox.|Een parcours van 63 vakjes in uw eigen stijl, met pionnen, een zeszijdige tol en een schuifdoos.
+La ferme|The farm|Der Bauernhof|De boerderij
+La forêt|The forest|Der Wald|Het bos
+La moto|Motorbikes|Motorrad|Motoren
+Dessin des cases qui portent bonheur|Drawing on the lucky squares|Motiv der Glücksfelder|Tekening op de geluksvakjes
+Mot du départ|Word at the start|Wort am Start|Woord bij de start
+Mot de l'arrivée|Word at the finish|Wort am Ziel|Woord bij de finish
+Arrivée|Finish|Ziel|Finish
+Largeur du plateau (mm)|Width of the board (mm)|Breite des Spielbretts (mm)|Breedte van het bord (mm)
+Nombre de pions|Number of pawns|Anzahl der Figuren|Aantal pionnen
+Case avec le dessin porte-bonheur : on avance encore du même nombre.|Square with the lucky drawing: move forward again by the same number.|Feld mit dem Glücksmotiv: Man rückt noch einmal um dieselbe Zahl vor.|Vakje met de gelukstekening: ga nog eens hetzelfde aantal vooruit.
+Le pont en 6 : allez en 12. L'auberge en 19 : passez deux tours. Le puits en 31 et la prison en 52 : attendez qu'un autre joueur arrive.|The bridge on 6: go to 12. The inn on 19: miss two turns. The well on 31 and the prison on 52: wait until another player arrives.|Die Brücke auf 6: weiter zur 12. Das Gasthaus auf 19: zweimal aussetzen. Der Brunnen auf 31 und das Gefängnis auf 52: warten, bis ein anderer Spieler kommt.|De brug op 6: ga naar 12. De herberg op 19: sla twee beurten over. De put op 31 en de gevangenis op 52: wacht tot er een andere speler komt.
+Le labyrinthe en 42 : reculez en 30. La tête de mort en 58 : retournez au départ.|The maze on 42: go back to 30. The skull on 58: go back to the start.|Das Labyrinth auf 42: zurück zur 30. Der Totenkopf auf 58: zurück zum Start.|Het doolhof op 42: ga terug naar 30. De doodskop op 58: ga terug naar de start.
+Il faut tomber juste sur 63, sinon on recule des points en trop.|You must land exactly on 63, otherwise move back by the extra points.|Die 63 muss genau getroffen werden, sonst geht man die überzähligen Punkte zurück.|U moet precies op 63 uitkomen, anders gaat u de extra punten terug.
+Collez la pointe de la toupie bien droite, et poncez-la un peu pour qu'elle tourne longtemps.|Glue the spinner's pin in nice and straight, and sand its tip a little so it spins for longer.|Kleben Sie die Spitze des Kreisels schön gerade ein und schleifen Sie sie etwas, damit er lange dreht.|Lijm de punt van de tol mooi recht en schuur hem een beetje, dan draait hij langer.
+Socle de pion|Pawn base|Figurenfuß|Voetje van pion
+Pion|Pawn|Figur|Pion
+Toupie|Spinner|Kreisel|Tol
+Pointe de la toupie|Spinner pin|Kreiselspitze|Punt van de tol
+Le plateau, ses pions en bois et sa boîte à tiroir, avec le titre de votre choix.|The board, its wooden pegs and its drawer box, with the title of your choice.|Das Brett, seine Holzstifte und die Schubladenbox, mit dem Titel Ihrer Wahl.|Het bord, de houten pionnen en de schuifdoos, met een titel naar keuze.
+Règle du jeu|Game version|Spielvariante|Spelvariant
+Plateau anglais, 33 trous|English board, 33 holes|Englisches Brett, 33 Löcher|Engels bord, 33 gaten
+Plateau français, 37 trous|French board, 37 holes|Französisches Brett, 37 Löcher|Frans bord, 37 gaten
+Pions|Pegs|Stifte|Pionnen
+En bois, deux pièces croisées|Wooden, two crossed pieces|Aus Holz, zwei gekreuzte Teile|Van hout, twee gekruiste stukjes
+Des billes, déjà achetées|Marbles, already bought|Murmeln, schon gekauft|Knikkers, al gekocht
+Dessin aux quatre coins|Drawing in the four corners|Motiv in den vier Ecken|Tekening in de vier hoeken
+Le jeu du|The game of|Das Spiel|Het spel
+Solitaire|Solitaire|Solitär|Solitaire
+Collez chaque dessus sur son fond, bien aligné : les trous deviennent des creux.|Glue each top onto its bottom, well aligned: the holes become hollows.|Kleben Sie jedes Oberteil genau ausgerichtet auf sein Unterteil: Die Löcher werden zu Mulden.|Lijm elk bovendeel netjes op zijn onderdeel: de gaten worden kuiltjes.
+Croisez les deux moitiés de chaque pion avec une goutte de colle. Il y a deux pions de réserve.|Cross the two halves of each peg with a drop of glue. There are two spare pegs.|Stecken Sie die beiden Hälften jedes Stifts mit einem Tropfen Leim über Kreuz. Zwei Stifte sind Reserve.|Steek de twee helften van elke pion kruislings in elkaar met een druppel lijm. Er zijn twee reservepionnen.
+Règle : on saute un pion par-dessus son voisin, et on le retire. Le but est de n'en garder qu'un.|Rule: jump one peg over its neighbour, then remove the neighbour. The aim is to keep only one.|Regel: Ein Stift springt über seinen Nachbarn, der dann entfernt wird. Ziel ist, dass nur einer übrig bleibt.|Regel: spring met een pion over zijn buur en haal die weg. Het doel is er maar één over te houden.
+Tout glisse mieux si vous poncez un peu le tiroir. Petites pièces : pas pour un enfant de moins de trois ans.|Everything slides better if you sand the drawer a little. Small parts: not for children under three.|Alles gleitet besser, wenn Sie die Schublade etwas abschleifen. Kleine Teile: nicht für Kinder unter drei Jahren.|Alles schuift beter als u de lade een beetje schuurt. Kleine onderdelen: niet voor kinderen onder de drie jaar.
+Trous trop grands pour ce plateau : agrandissez le plateau ou réduisez les trous.|Holes too large for this board: enlarge the board or make the holes smaller.|Löcher zu groß für dieses Brett: Vergrößern Sie das Brett oder verkleinern Sie die Löcher.|Gaten te groot voor dit bord: vergroot het bord of verklein de gaten.
+Dessus du plateau|Top of the board|Oberteil des Bretts|Bovendeel van het bord
+Fond du plateau|Bottom of the board|Unterteil des Bretts|Onderdeel van het bord
+Bois trop épais pour ces trous : agrandissez les trous.|Wood too thick for these holes: make the holes larger.|Holz zu dick für diese Löcher: Vergrößern Sie die Löcher.|Hout te dik voor deze gaten: maak de gaten groter.
+Prenez des billes de|Use marbles of about|Nehmen Sie Murmeln von etwa|Neem knikkers van ongeveer
+L'oie|Goose|Gänsespiel|Ganzenbord

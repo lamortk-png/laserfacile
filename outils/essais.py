@@ -3,13 +3,14 @@ from playwright.sync_api import sync_playwright
 import json,re,os,sys,xml.dom.minidom as X
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R+'/langues/site.json'));S='/tmp/s'
 FR=re.compile(r"\b(les|une|des|vous|votre|vos|pour|avec|dans|sur|largeur|hauteur|épaisseur|matière|gravure|découpe|plaque|pièce|choisissez|et|du|de la|le)\b",re.I)
-bad=0
+bad=0;SEUL=set(sys.argv[1:])
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     for c in('fr','en','de','nl'):
         x=b.new_context(viewport={'width':1180,'height':860},accept_downloads=True,locale=c);g=x.new_page()
         g.on('pageerror',lambda e:print('ERREUR',g.url[-40:],str(e)[:200]));g.on('requestfailed',lambda r:print('MANQUE',r.url[-60:]) if 'commun' in r.url or '.js' in r.url else 0)
         for k,n in C['pages'].items():
+            if SEUL and k not in SEUL:continue
             g.set_viewport_size({'width':1180,'height':860});g.goto(f'file://{R}/public/{c}/{n[c]}.html');g.wait_for_timeout(250)
             assert g.evaluate('document.documentElement.lang')==c
             t=g.evaluate("document.body.innerText+' '+[...document.querySelectorAll('option,[placeholder],[aria-label],textarea,input')].map(e=>(e.placeholder||'')+' '+(e.getAttribute('aria-label')||'')+' '+(e.tagName=='OPTION'?e.textContent:e.type=='text'||e.tagName=='TEXTAREA'?e.value:'')).join(' ')")

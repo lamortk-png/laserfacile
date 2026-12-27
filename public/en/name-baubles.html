@@ -82,11 +82,11 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Cutting passes<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>In LightBurn</h2><ol><li>Use File &gt; Open, not Import.</li><li>Place the sheet at the laser's origin corner (bottom left) and use Frame.</li><li>Try one bauble on an offcut before the whole sheet.</li><li>Goggles, ventilation, and stay next to the laser.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=e9e4660f"></script><script src="../commun/clipper.js?v=e9e4660f"></script><script src="../commun/dessins.js?v=e9e4660f"></script><script src="../commun/polices.js?v=e9e4660f"></script><script src="lasers.js?v=e9e4660f"></script><script src="matieres.js?v=e9e4660f"></script><script src="atelier.js?v=e9e4660f"></script>
+<script src="../commun/opentype.min.js?v=5a3a1d42"></script><script src="../commun/clipper.js?v=5a3a1d42"></script><script src="../commun/dessins.js?v=5a3a1d42"></script><script src="../commun/polices.js?v=5a3a1d42"></script><script src="lasers.js?v=5a3a1d42"></script><script src="matieres.js?v=5a3a1d42"></script><script src="atelier.js?v=5a3a1d42"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
-const $=i=>document.getElementById(i),GROUPS=[...A.THEMES.map(([k,l,d])=>[l,d.filter(x=>ART[x]).map(x=>[x,A.nomD(x)]),k]),["Cut-out baubles",[['etoiles',"Cut-out stars"],['couronne',"Wreath"]],'ajour']],MODELS=GROUPS.flatMap(g=>g[1]);
+const $=i=>document.getElementById(i),GROUPS=[...A.THEMES.map(([k,l,d])=>[l,[...d,...(A.GRAV[k]||[])].filter(x=>ART[x]).map(x=>[x,A.nomD(x)]),k]),["Cut-out baubles",[['etoiles',"Cut-out stars"],['couronne',"Wreath"]],'ajour']],MODELS=GROUPS.flatMap(g=>g[1]);
 const F={},K=1000,CL=ClipperLib;
 for(const k in FONTS){const b=Uint8Array.from(atob(FONTS[k]),c=>c.charCodeAt(0));F[k]=opentype.parse(b.buffer);}
 $('firp').setAttribute('d','M0 0H1200V18'+Array.from({length:60},(_,i)=>`L${1190-i*20} ${i%2?40:30}L${1180-i*20} ${i%3?16:20}`).join('')+'Z');
@@ -123,7 +123,7 @@ function ball(row,D){const u=100/D,m=row.m,cuts=[],head=[],txt=[];let zones=[],n
  const oeuf=S.forme==='oeuf',H=oeuf?11:0,bord=k=>oeuf?circ(0,0,1,180).map(([x,y])=>[50*k*x*(1-.1*y),(y>0?61:50)*k*y]):circ(0,0,50*k,180),anneau=()=>[bord(.96),bord(.942).reverse()];
  const body=union([bord(1),[[-9,46+H],[9,46+H],[9,56+H],[-9,56+H]],circ(0,ry+H,ro,48)]);cuts.push(circ(0,ry+H,hr,40));
  for(const x of[-5,0,5])txt.push(bar(x,50.8+H,x,54.6+H,1));
- const put=(n,h,x,y)=>{const a=ART[n],k=h/100;head.push(...move(a.e,k,x,y));zones=a.z.map(([c,r])=>[c,move(r,k,x,y)])};
+ const put=(n,h,x,y)=>{const a=ART[n],k=h/100;if(a.g)A.gravures(a);head.push(...move(a.e,k,x,y));zones=a.z.map(([c,r])=>[c,move(r,k,x,y)])};
  const ar=S.arc==='mien'&&S.year.trim(),an0=ar&&m!=='couronne'?'':S.year,tb=m==='couronne'?null:ar?A.tour.fait({arc:'plus',arcB:S.year,arcT:100,pol:S.font},[bord(1)],7.5,'','',{h:7}):null;if(tb)txt.push(...tb.eng);
  let name;
  if(ART[m]){const w=ART[m].w,h=w>150?6600/w:w>105?5500/w:54;put(m,ar?h*.8:h,{noel:-1.6,mere:2,clin:1}[m]||0,(ar?12.5:h<50?15.5:14.5)+H*.35);name=word(row.n,S.font,0,ar?-17.5:-25,ar?48:65,ar?10.5:15.5);txt.push(...word(an0,S.font,0,-39.3,32,5.6),...ring(48,.9))}
@@ -154,7 +154,7 @@ function render(){keep();const y=layout(),cur=S.rows[S.cur]||S.rows[0]||{n:'',m:
  $('go').disabled=$('svgb').disabled=!y.out.length;if(!A.coupe())$('warn').textContent+=" Engraving only: the outline is a guide, for a bauble already cut out.";if(A.laser().non)$('warn').textContent+=" This laser does not work with LightBurn: use the SVG file.";for(const k of RG)$(k).parentElement.hidden=A.galvo()||(k[0]==='c'&&!A.coupe());$('vb').setAttribute('aria-pressed',!S.paint);$('vp').setAttribute('aria-pressed',S.paint);
  document.documentElement.classList.toggle('oeufs',S.forme==='oeuf');for(const b of $('gal').children)b.setAttribute('aria-pressed',b.dataset.m===cur.m);$('gt').textContent=cur.n.trim()?`Model for ${cur.n.trim()}`:"Choose a model";
  [...$('rows').children].forEach((e,i)=>e.classList.toggle('on',i===S.cur))}
-let thm='';function gallery(t){if(!t)t=(GROUPS.find(g=>g[1].some(m=>m[0]===(S.rows[S.cur]||S.rows[0]).m))||GROUPS[0])[2];thm=t;$('th').innerHTML=GROUPS.map(([l,,k])=>`<button type="button" data-t="${k}" aria-pressed="${k===t}">${l}</button>`).join('');$('th').onclick=e=>{const b=e.target.closest('button');if(b){gallery(b.dataset.t);render()}};$('gal').innerHTML=GROUPS.find(g=>g[2]===t)[1].map(([v,l])=>{const a=ART[v],pic=a?`<svg viewBox="${-Math.max(a.w/2,50)-3} -53 ${Math.max(a.w,100)+6} 106" aria-hidden="true">${a.z.map(z=>`<path fill="${z[0]}" fill-rule="evenodd" d="${pth(z[1])}"/>`).join('')}<path fill="#33201a" fill-rule="evenodd" d="${pth(a.e)}"/></svg>`:`<svg viewBox="-54 -76 108 128" aria-hidden="true">${draw(ball({n:'',m:v},80),v)}</svg>`;return`<button type="button" data-m="${v}">${pic}${l}</button>`}).join('');
+let thm='';function gallery(t){if(!t)t=(GROUPS.find(g=>g[1].some(m=>m[0]===(S.rows[S.cur]||S.rows[0]).m))||GROUPS[0])[2];thm=t;$('th').innerHTML=GROUPS.map(([l,,k])=>`<button type="button" data-t="${k}" aria-pressed="${k===t}">${l}</button>`).join('');$('th').onclick=e=>{const b=e.target.closest('button');if(b){gallery(b.dataset.t);render()}};const at=GROUPS.find(g=>g[2]===t)[1].find(m=>ART[m[0]]&&ART[m[0]].g);if(at)A.gravures(ART[at[0]]);$('gal').innerHTML=GROUPS.find(g=>g[2]===t)[1].map(([v,l])=>{const a=ART[v],pic=a?`<svg viewBox="${-Math.max(a.w/2,50)-3} -53 ${Math.max(a.w,100)+6} 106" aria-hidden="true">${a.z.map(z=>`<path fill="${z[0]}" fill-rule="evenodd" d="${pth(z[1])}"/>`).join('')}<path fill="#33201a" fill-rule="evenodd" d="${pth(a.e)}"/></svg>`:`<svg viewBox="-54 -76 108 128" aria-hidden="true">${draw(ball({n:'',m:v},80),v)}</svg>`;return`<button type="button" data-m="${v}">${pic}${l}</button>`}).join('');
  $('gal').onclick=e=>{const b=e.target.closest('button');if(!b)return;(S.rows[S.cur]||S.rows[0]).m=b.dataset.m;rows();render()}}
 $('all').onclick=()=>{const m=(S.rows[S.cur]||S.rows[0]).m;S.rows.forEach(r=>r.m=m);rows();render()};
 function rows(focus){$('rows').replaceChildren(...S.rows.map((r,i)=>{const d=document.createElement('div');d.className='row';
@@ -190,6 +190,6 @@ function start(){const o=load()||{};if(o.rows&&!Array.isArray(o.rows))delete o.r
  const passe=f=>{const N=an("Christmas"),P=an("Easter");S.forme=f;if(f==='oeuf'&&S.year===N)S.year=P;else if(f==='rond'&&S.year===P)S.year=N;$('forme').value=f;$('year').value=S.year};$('forme').oninput=()=>{passe($('forme').value);gallery(thm);render()};
  const ad=A.adresse(),gr=GROUPS.find(g=>g[2]===ad.th);if(gr){passe(ad.th==='paques'?'oeuf':'rond');S.rows.forEach((r,i)=>{r.m=gr[1][i%gr[1].length][0]});S.cur=0}
  A.bois($('bois'),()=>{lit();for(const k of RG)$(k).value=S[k];render()});S.rows.forEach(r=>{if(!MODELS.some(m=>m[0]===r.m))r.m='noel'});gallery();rows();render()}
-start();
+start();A.refait.push(()=>{gallery(thm);render()});
 }
 </script></body></html>
