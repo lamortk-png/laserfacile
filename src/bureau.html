@@ -15,7 +15,7 @@ faire(v,m){const t=m.t,s=m.slot,L=v.l,Pp=v.p,al=[],parts=[],V=[],c=v.cr,g=6,x0=-
  const a=1.16,ca=Math.cos(a),sa=Math.sin(a),D=Math.min(Pp-2*g,110),hd=118,tw=16,W=v.tel,y1=-Pp/2+g,J0=[14,20],pt=(u,w)=>[J0[0]+u*ca-w*sa,J0[1]+u*sa+w*ca],B=(u0,w0,u1,w1)=>[pt(u0,w0),pt(u1,w0),pt(u1,w1),pt(u0,w1)].map(p=>p),o=q=>area(q)<0?[...q].reverse():q,de=16;
  // joue : profil vu de côté, y vers le fond, z vers le haut
  const prof=offset(offset(union([o([[2,0],[D,0],[D*.86,14],pt(hd*.9,-9),pt(hd*.9,3.4),pt(-6,3.4+t*.2),[2,14]])],[o([...B(-t-6,-6,4,24)])]),-2),2),fentes=[...[.2,.62].map(k=>o(B(hd*k,-s/2-t*.5+t*.5-t/2,hd*k+tw+.2,s/2-t/2))),o(B(-t/2-s/2,de*.35,-t/2+s/2,de*.35+10.2))],joue={n:'Joue',cut:diff(prof,fentes)};
- for(const q of[xt,xt+W-t]){parts.push(joue);V.push({...joue,ec:[q>xt?.8:-.8,0,0],fn:PL([q,y1,t],EY,EZ)})}
+ for(const q of[xt,xt+W-t]){parts.push(joue);V.push({...joue,ec:[q>xt?.8:-.8,0,0],fn:PL([q+t,y1,t],EY,EZ)})}
  const wi=W-2*t,ten=(y,w)=>[box2(-t,y,.02,y+w),box2(wi-.02,y,wi+t,y+w)],dos={n:'Dossier',cut:diff(union([box2(0,0,wi,hd)],ten(hd*.2,tw),ten(hd*.62,tw)),v.cab?[rr(wi/2,16,22,14,7)]:[]),eng:A.dessin(v.d2,wi/2,hd*.62,hd*.4,wi*.7)},ta={n:'Tablette',cut:diff(union([box2(0,0,wi,de+6)],ten(de*.35,10)),v.cab?[rr(wi/2,0,22,20,6)]:[])},le={n:'Rebord',cut:[rr(wi/2,6,wi,12+0,2)]};
  // axes du dossier : u monte le long du dossier, w va vers le téléphone
  const P3=(u,w)=>{const p=pt(u,w);return[xt+t,y1+p[0],t+p[1]]},U=[0,ca,sa],N=[0,-sa,ca];parts.push(dos,ta,le);V.push({...dos,ec:[0,.4,.6],fn:PL(P3(0,0),EX,U)},{...ta,ec:[0,-.4,0],fn:(x,y,z)=>{const p=P3(-z,y);return[p[0]+x,p[1],p[2]]}},{...le,ec:[0,-.8,0],fn:(x,y,z)=>{const p=P3(y-t,de+6+t-z);return[p[0]+x,p[1],p[2]]}});
