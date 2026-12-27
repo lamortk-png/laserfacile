@@ -2891,3 +2891,32 @@ Ce laser n’accepte pas LightBurn : prenez un autre format.|This laser does not
 GRAVURE|ENGRAVE|GRAVUR|GRAVEREN
 TRAITS|LINES|LINIEN|LIJNEN
 DECOUPE|CUT|SCHNITT|SNIJDEN
+La lumière|Lighting|Beleuchtung|Verlichting
+Éclairage|Light|Licht|Licht
+Sans lumière|No light|Ohne Licht|Zonder licht
+Halo sur le mur, avec un ruban LED|Glow on the wall, with an LED strip|Lichtschein an der Wand, mit LED-Streifen|Lichtkrans op de muur, met ledstrip
+Distance du mur (mm)|Distance from the wall (mm)|Abstand zur Wand (mm)|Afstand tot de muur (mm)
+Sans trou|No hole|Ohne Loch|Zonder gat
+Petit trou derrière, pour une guirlande LED à pile|Small hole at the back, for battery LED fairy lights|Kleines Loch hinten, für eine LED-Lichterkette mit Batterie|Klein gat achteraan, voor een ledsnoer op batterijen
+Trou derrière pour une prise USB|Hole at the back for a USB plug|Loch hinten für einen USB-Stecker|Gat achteraan voor een USB-stekker
+Trou sous le socle, pour une bougie ou un spot LED|Hole under the base, for an LED candle or spot|Loch unter dem Sockel, für LED-Kerze oder LED-Spot|Gat onder de voet, voor een ledkaars of ledspot
+Diamètre de la lumière (mm)|Diameter of the light (mm)|Durchmesser der Leuchte (mm)|Diameter van het lampje (mm)
+Une bougie LED fait 38 mm, un spot rond 60 à 80 mm.|An LED candle is 38 mm, a round spot 60 to 80 mm.|Eine LED-Kerze hat 38 mm, ein runder Spot 60 bis 80 mm.|Een ledkaars is 38 mm, een ronde spot 60 tot 80 mm.
+Passez la guirlande LED par le petit trou de derrière avant de fermer le toit. Le boîtier des piles reste dehors, caché derrière.|Feed the LED fairy lights through the small back hole before closing the roof. The battery box stays outside, hidden behind.|Führen Sie die LED-Lichterkette durch das kleine Loch hinten, bevor Sie das Dach schließen. Das Batteriefach bleibt draußen, hinten versteckt.|Steek het ledsnoer door het kleine gat achteraan voor je het dak sluit. Het batterijvakje blijft buiten, verstopt achteraan.
+Le trou de derrière laisse passer une prise USB, pour une guirlande branchée sur un chargeur de téléphone.|The back hole lets a USB plug through, for lights powered by a phone charger.|Durch das Loch hinten passt ein USB-Stecker, für eine Lichterkette am Handy-Ladegerät.|Door het gat achteraan past een USB-stekker, voor een snoer op een telefoonlader.
+Posez la bougie ou le spot LED sur la table, et le modèle par-dessus : la lumière entre par le trou du socle.|Place the LED candle or spot on the table and the model over it: the light enters through the hole in the base.|Stellen Sie LED-Kerze oder Spot auf den Tisch und das Modell darüber: Das Licht kommt durch das Loch im Sockel.|Zet de ledkaars of ledspot op tafel en het model erover: het licht komt door het gat in de voet.
+Du papier calque collé derrière les fenêtres donne une lumière plus douce.|Tracing paper glued behind the windows gives a softer light.|Transparentpapier hinter den Fenstern macht das Licht weicher.|Kalkpapier achter de ramen geeft zachter licht.
+Collez les entretoises en piles, derrière la plaque : elles l'écartent du mur. Prenez des vis plus longues pour l'accrocher.|Glue the spacers in stacks behind the plate: they hold it off the wall. Use longer screws to hang it.|Kleben Sie die Abstandshalter gestapelt hinter die Platte: Sie halten sie von der Wand weg. Nehmen Sie längere Schrauben zum Aufhängen.|Lijm de afstandhouders in stapels achter de plaat: ze houden die van de muur af. Gebruik langere schroeven om hem op te hangen.
+Collez un ruban LED de 5 volts derrière la plaque, à 1 cm du bord. Il éclaire le mur tout autour.|Stick a 5 volt LED strip behind the plate, 1 cm from the edge. It lights the wall all around.|Kleben Sie einen 5-Volt-LED-Streifen hinter die Platte, 1 cm vom Rand. Er beleuchtet die Wand ringsum.|Kleef een ledstrip van 5 volt achter de plaat, op 1 cm van de rand. Hij verlicht de muur rondom.
+Le mécanisme de l'horloge doit tenir dans l'espace laissé derrière : mesurez-le.|The clock movement must fit in the space behind: measure it.|Das Uhrwerk muss in den Raum dahinter passen: Messen Sie es.|Het uurwerk moet in de ruimte erachter passen: meet het op.
+Dehors, prenez un ruban LED étanche (IP65) et gardez l'alimentation à l'abri de la pluie.|Outdoors, use a waterproof LED strip (IP65) and keep the power supply out of the rain.|Draußen nehmen Sie einen wasserdichten LED-Streifen (IP65) und schützen das Netzteil vor Regen.|Gebruik buiten een waterdichte ledstrip (IP65) en houd de voeding uit de regen.
+Uniquement des LED : jamais de vraie bougie, ni d'ampoule qui chauffe.|LEDs only: never a real candle or a bulb that gets hot.|Nur LEDs: niemals eine echte Kerze oder eine heiße Glühlampe.|Alleen leds: nooit een echte kaars of een lamp die warm wordt.
+Plaque trop petite pour des entretoises de halo : agrandissez-la.|Plate too small for glow spacers: make it larger.|Platte zu klein für Abstandshalter: Machen Sie sie größer.|Plaat te klein voor afstandhouders: maak ze groter.
+Entretoise|Spacer|Abstandshalter|Afstandhouder
+Pas assez de place derrière pour le trou de la lumière : agrandissez le modèle ou choisissez le petit trou.|Not enough room at the back for the light hole: enlarge the model or choose the small hole.|Hinten ist nicht genug Platz für das Lichtloch: Vergrößern Sie das Modell oder wählen Sie das kleine Loch.|Achteraan is niet genoeg plaats voor het gat: maak het model groter of kies het kleine gat.
+Pas assez de place sous le modèle pour ce trou.|Not enough room under the model for this hole.|Unter dem Modell ist nicht genug Platz für dieses Loch.|Onder het model is niet genoeg plaats voor dit gat.
+mm pour garder un socle solide.|mm to keep the base strong.|mm, damit der Sockel stabil bleibt.|mm om de voet stevig te houden.
+Trou réduit à|Hole reduced to|Loch verkleinert auf|Gat verkleind tot
+Allumer|Light on|Licht an|Licht aan
+Éteindre|Light off|Licht aus|Licht uit
+Collez les entretoises en piles derrière la plaque, puis le ruban LED à 1 cm du bord.|Glue the spacers in stacks behind the plate, then the LED strip 1 cm from the edge.|Kleben Sie die Abstandshalter gestapelt hinter die Platte, dann den LED-Streifen 1 cm vom Rand.|Lijm de afstandhouders in stapels achter de plaat en kleef dan de ledstrip op 1 cm van de rand.
