@@ -1255,3 +1255,114 @@ Taille de l'image (%)|Picture size (%)|Größe des Bildes (%)|Grootte van de afb
 Descendre ou monter|Lower or raise|Nach unten oder oben|Lager of hoger
 L'image est réduite pour rester dans la plaque.|The picture is reduced to stay inside the plate.|Das Bild wird verkleinert, damit es auf der Platte bleibt.|De afbeelding is verkleind om binnen de plaat te blijven.
 L'image cache une partie du texte : réduisez-la, montez-la, ou choisissez le texte arrondi.|The picture hides part of the text: make it smaller, raise it, or choose curved text.|Das Bild verdeckt einen Teil des Textes: Verkleinern oder erhöhen Sie es, oder wählen Sie den gebogenen Text.|De afbeelding verbergt een deel van de tekst: maak ze kleiner, zet ze hoger of kies de gebogen tekst.
+Plateaux et planches gravés|Engraved trays and boards|Gravierte Tabletts und Bretter|Gegraveerde dienbladen en planken
+Une phrase et un grand dessin de fête|A phrase and a big festive drawing|Ein Spruch und ein großes festliches Motiv|Een spreuk en een grote feestelijke tekening
+Contreplaqué clair 3 mm, ou un plateau en bois|Light plywood 3 mm, or a wooden tray|Helles Sperrholz 3 mm oder ein Holztablett|Licht multiplex 3 mm, of een houten dienblad
+Noël, Pâques, Halloween, gravure, ancien, vintage, table, panneau, lutin, pancarte, planche, mariage|Christmas, Easter, Halloween, engraving, old, vintage, table, sign, elf, plaque, board, wedding|Weihnachten, Ostern, Halloween, Gravur, alt, Vintage, Tisch, Schild, Wichtel, Brett, Hochzeit|Kerst, Pasen, Halloween, gravure, oud, vintage, tafel, bord, elf, kerstelf, plank, bruiloft
+Bougies et oranges|Candles and oranges|Kerzen und Orangen|Kaarsen en sinaasappels
+Cloches au ruban|Bells with ribbon|Glocken mit Schleife|Klokken met strik
+Bonhomme de neige gravé|Engraved snowman|Gravierter Schneemann|Gegraveerde sneeuwpop
+Village sous la neige|Village in the snow|Dorf im Schnee|Dorp in de sneeuw
+Cerf aux boules|Stag with baubles|Hirsch mit Kugeln|Hert met kerstballen
+Casse-noisette|Nutcracker|Nussknacker|Notenkraker
+Traîneau de cadeaux|Sleigh full of gifts|Schlitten voller Geschenke|Slee vol cadeaus
+Chaussettes à la cheminée|Stockings by the fireplace|Strümpfe am Kamin|Sokken bij de haard
+Couronne de Noël|Christmas wreath|Weihnachtskranz|Kerstkrans
+Sapin et cadeaux|Tree and gifts|Baum und Geschenke|Boom en cadeaus
+Bûche et chocolat chaud|Yule log and hot chocolate|Biskuitrolle und heiße Schokolade|Kerststronk en warme chocolademelk
+Mésanges et houx|Tits and holly|Meisen und Stechpalme|Mezen en hulst
+Père Noël gravé|Engraved Santa|Gravierter Weihnachtsmann|Gegraveerde kerstman
+Lutin farceur gravé|Engraved cheeky elf|Gravierter frecher Wichtel|Gegraveerde ondeugende elf
+Maison en pain d'épices|Gingerbread house|Lebkuchenhaus|Peperkoekhuisje
+Renard dans la neige|Fox in the snow|Fuchs im Schnee|Vos in de sneeuw
+Traîneau devant la lune|Sleigh in front of the moon|Schlitten vor dem Mond|Slee voor de maan
+Saint Nicolas gravé|Engraved Saint Nicholas|Gravierter Nikolaus|Gegraveerde Sinterklaas
+Minuit, champagne|Midnight, champagne|Mitternacht, Champagner|Middernacht, champagne
+Lapin et œufs|Bunny and eggs|Hase und Eier|Haas en eieren
+Poussin dans sa coquille|Chick in its shell|Küken im Ei|Kuiken in zijn ei
+Agneau et marguerites|Lamb and daisies|Lamm und Margeriten|Lam en margrieten
+Œufs et tulipes|Eggs and tulips|Eier und Tulpen|Eieren en tulpen
+Citrouille gravée|Engraved pumpkin|Gravierter Kürbis|Gegraveerde pompoen
+Manoir hanté|Haunted manor|Spukschloss|Spookkasteel
+Chaudron de sorcière|Witch's cauldron|Hexenkessel|Heksenketel
+Hibou sur sa branche|Owl on its branch|Eule auf ihrem Ast|Uil op zijn tak
+Cœur de roses|Heart of roses|Herz aus Rosen|Hart van rozen
+Colombes et alliances|Doves and rings|Tauben und Ringe|Duiven en ringen
+Cygnes et cœur|Swans and heart|Schwäne und Herz|Zwanen en hart
+Cigogne et bébé|Stork and baby|Storch und Baby|Ooievaar en baby
+Ourson gravé|Engraved teddy bear|Gravierter Teddy|Gegraveerde teddybeer
+Gâteau d'anniversaire gravé|Engraved birthday cake|Gravierte Geburtstagstorte|Gegraveerde verjaardagstaart
+Bouquet de fleurs|Bunch of flowers|Blumenstrauß|Bos bloemen
+Théière fleurie|Flowery teapot|Teekanne mit Blumen|Theepot met bloemen
+Chope et houblon|Beer mug and hops|Bierkrug und Hopfen|Bierpul en hop
+Muguet du 1er mai|Lily of the valley|Maiglöckchen|Lelietjes-van-dalen
+Masque de carnaval|Carnival mask|Karnevalsmaske|Carnavalsmasker
+Calice et blé|Chalice and wheat|Kelch und Ähren|Kelk en korenaren
+Livres, pomme et crayons|Books, apple and pencils|Bücher, Apfel und Stifte|Boeken, appel en potloden
+Un Noël/À croquer/|A sweet/Christmas/for everyone|Süße/Weihnachten/|Een kerst/Om op te eten/
+Attention/Lutin farceur/en action !|Beware/Cheeky elf/at work!|Achtung/Frecher Wichtel/am Werk!|Pas op/Ondeugende elf/aan het werk!
+La tournée/Du Père Noël/|Santa's/Big night/|Unterwegs mit dem/Weihnachtsmann/|Op pad met/De kerstman/
+La magie de/Noël/se partage|The magic of/Christmas/is for sharing|Der Zauber der/Weihnacht/gehört uns allen|De magie van/Kerst/delen we samen
+Bienvenue/À Noël/|Welcome to/Christmas/|Willkommen/Weihnachten/|Welkom/Kerstmis/
+Douce nuit/De Noël/|A quiet/Christmas night/|Stille/Weihnachtszeit/|Een stille/Kerstnacht/
+Livraison de/Bonheur/pour Noël|Special delivery of/Happiness/for Christmas|Eine Lieferung/Glück/zu Weihnachten|Een levering/Geluk/voor Kerst
+Joyeux/Noël/|Merry/Christmas/|Frohe/Weihnachten/|Vrolijk/Kerstfeest/
+Un goûter/De Noël/en famille|A Christmas/Treat/with the family|Weihnachtlicher/Genuss/mit der Familie|Een kerstige/Lekkernij/met het gezin
+Merci/Saint Nicolas/|Thank you/Saint Nicholas/|Danke/Nikolaus/|Dank u/Sinterklaas/
+Bonne/Année/santé et bonheur|Happy/New Year/health and joy|Frohes/Neues Jahr/Gesundheit und Glück|Gelukkig/Nieuwjaar/gezondheid en geluk
+Joyeux/Anniversaire/|Happy/Birthday/|Alles Gute/Zum Geburtstag/|Gelukkige/Verjaardag/
+Que la fête/Commence/|Let the/Party begin/|Die Party/Kann beginnen/|Het feest/Kan beginnen/
+Joyeuses/Pâques/|Happy/Easter/|Frohe/Ostern/|Vrolijk/Pasen/
+La chasse/Aux œufs/est ouverte|The egg/Hunt/is on|Die große/Eiersuche/beginnt|De grote/Eierjacht/kan beginnen
+Le printemps/Est arrivé/|Spring/Is here/|Der Frühling/Ist da/|De lente/Is er/
+Joyeux/Halloween/|Happy/Halloween/|Fröhliches/Halloween/|Vrolijk/Halloween/
+Des bonbons/Ou un sort/|Trick/Or treat/|Süßes/Oder Saures/|Snoep/Of je leven/
+La maison/Hantée/|The haunted/House/|Das/Spukhaus/|Het/Spookhuis/
+Je t'aime/Pour toujours/|I love you/Forever/|Ich liebe dich/Für immer/|Ik hou van jou/Voor altijd/
+Vive/Les mariés/|Just/Married/|Frisch/Verheiratet/|Net/Getrouwd/
+Toi et moi/Pour la vie/|You and me/For life/|Du und ich/Fürs Leben/|Jij en ik/Voor het leven/
+Bienvenue/Petit trésor/|Welcome/Little one/|Willkommen/Kleiner Schatz/|Welkom/Kleine schat/
+Mon premier/Doudou/|My first/Teddy/|Mein erster/Teddy/|Mijn eerste/Knuffel/
+La meilleure/Des mamans/|The best/Mum ever/|Die beste/Mama der Welt/|De liefste/Mama/
+Le super/Papa/|Super/Dad/|Der beste/Papa der Welt/|De beste/Papa/
+Le thé de/Mamie/|Grandma's/Tea/|Omas/Teestunde/|Thee bij/Oma/
+Merci/Maîtresse/pour cette année|Thank you/Teacher/for this year|Danke/Frau Lehrerin/für dieses Jahr|Bedankt/Juf/voor dit jaar
+Ma première/Communion/|My first/Communion/|Meine erste/Kommunion/|Mijn eerste/Communie/
+Du bonheur/Au 1er mai/|Happy/May Day/|Glück/Zum 1. Mai/|Geluk/Op 1 mei/
+Le bonheur est/À la table/de la famille|Happiness is/At the table/with family|Das Glück sitzt/Am Tisch/der Familie|Geluk zit/Aan tafel/met het gezin
+Une belle phrase et un grand dessin façon gravure ancienne, pour un plateau, une planche ou un panneau de fête.|A fine phrase and a big drawing in the style of an old engraving, for a tray, a board or a festive sign.|Ein schöner Spruch und ein großes Motiv im Stil alter Stiche, für ein Tablett, ein Brett oder ein Festschild.|Een mooie spreuk en een grote tekening in de stijl van oude gravures, voor een dienblad, een plank of een feestbord.
+Phrase toute prête|Ready-made phrase|Fertiger Spruch|Kant-en-klare spreuk
+Elle remplit les lignes et le dessin. Tout reste modifiable.|It fills in the lines and the drawing. You can still change everything.|Er füllt die Zeilen und das Motiv aus. Alles bleibt änderbar.|Die vult de regels en de tekening in. Alles blijft aanpasbaar.
+Première ligne, écriture liée|First line, script|Erste Zeile, Schreibschrift|Eerste regel, schrijfletter
+Grand titre, en majuscules|Main title, in capitals|Großer Titel in Großbuchstaben|Grote titel, in hoofdletters
+Petite ligne dessous|Small line below|Kleine Zeile darunter|Kleine regel eronder
+Écriture liée|Script font|Schreibschrift|Schrijfletter
+Écriture du grand titre|Font of the main title|Schrift des großen Titels|Lettertype van de grote titel
+Grand titre tout en majuscules|Main title all in capitals|Großer Titel nur in Großbuchstaben|Grote titel helemaal in hoofdletters
+La planche|The board|Das Brett|De plank
+Planche|Board|Brett|Plank
+Disposition|Layout|Anordnung|Indeling
+Texte au-dessus du dessin|Text above the drawing|Text über dem Motiv|Tekst boven de tekening
+Texte sous le dessin|Text below the drawing|Text unter dem Motiv|Tekst onder de tekening
+Texte à côté du dessin|Text beside the drawing|Text neben dem Motiv|Tekst naast de tekening
+Bordure|Border|Rand|Rand
+Double filet|Double line|Doppelte Linie|Dubbele lijn
+Un filet|Single line|Einfache Linie|Enkele lijn
+Filet et points|Line and dots|Linie und Punkte|Lijn en stippen
+Sans bordure|No border|Ohne Rand|Zonder rand
+Marge au bord (mm)|Margin at the edge (mm)|Abstand zum Rand (mm)|Marge aan de rand (mm)
+Pour un plateau du commerce, mesurez le fond plat et comptez le rebord.|For a shop-bought tray, measure the flat bottom and allow for the rim.|Bei einem gekauften Tablett messen Sie den flachen Boden und berücksichtigen den Rand.|Meet bij een gekocht dienblad de vlakke bodem en houd rekening met de opstaande rand.
+Le support|The base piece|Das Werkstück|Het werkstuk
+À découper dans la plaque|To be cut from the sheet|Aus der Platte schneiden|Uit de plaat snijden
+Déjà fait, seulement à graver|Already made, engraving only|Schon fertig, nur gravieren|Al gemaakt, alleen graveren
+Pour graver un plateau déjà fait, posez-le bien au centre et vérifiez avec le bouton Cadrer de LightBurn.|To engrave a ready-made tray, place it in the centre and check with the Frame button in LightBurn.|Um ein fertiges Tablett zu gravieren, legen Sie es genau mittig und prüfen Sie mit der Rahmen-Taste in LightBurn.|Leg een kant-en-klaar dienblad goed in het midden en controleer met de knop Kader in LightBurn.
+Ne gravez pas du bois verni ou stratifié sans savoir ce que c'est : certaines colles et certains plastiques donnent des fumées toxiques.|Do not engrave varnished or laminated wood without knowing what it is: some glues and plastics give off toxic fumes.|Gravieren Sie kein lackiertes oder beschichtetes Holz, ohne zu wissen, was es ist: Manche Kleber und Kunststoffe geben giftige Dämpfe ab.|Graveer geen gelakt of gelamineerd hout zonder te weten wat het is: sommige lijmen en kunststoffen geven giftige dampen af.
+Nettoyez les traces de fumée avant d'huiler. Pour poser des aliments, prenez une huile prévue pour cela.|Clean off smoke marks before oiling. If food will touch the wood, use an oil made for that.|Entfernen Sie Rauchspuren vor dem Ölen. Für Lebensmittel nehmen Sie ein dafür geeignetes Öl.|Verwijder rooksporen voor het oliën. Komt er eten op, neem dan olie die daarvoor bedoeld is.
+Les hachures fines demandent une bonne mise au point : essayez d'abord un petit morceau du dessin.|Fine hatching needs good focus: try a small part of the drawing first.|Feine Schraffuren brauchen einen guten Fokus: Probieren Sie zuerst ein kleines Stück des Motivs.|Fijne arcering vraagt een goede scherpstelling: probeer eerst een klein stukje van de tekening.
+Sous 7 cm de haut, prenez plutôt un dessin simple : les hachures se toucheraient.|Below 7 cm in height, choose a simple drawing instead: the hatching would run together.|Unter 7 cm Höhe nehmen Sie besser ein einfaches Motiv: Die Schraffuren würden ineinanderlaufen.|Kies onder 7 cm hoogte liever een eenvoudige tekening: de arcering zou in elkaar lopen.
+Marge trop grande pour cette planche.|Margin too large for this board.|Abstand zu groß für dieses Brett.|Marge te groot voor deze plank.
+Dessin très détaillé pour une petite pièce : essayez-le d'abord sur une chute.|Very detailed drawing for a small piece: try it on a scrap first.|Sehr feines Motiv für ein kleines Stück: Probieren Sie es zuerst auf einem Reststück.|Zeer gedetailleerde tekening voor een klein stuk: probeer eerst op een reststuk.
+Le contour n'est pas dans le fichier : centrez la gravure sur votre plateau.|The outline is not in the file: centre the engraving on your tray.|Der Umriss ist nicht in der Datei: Richten Sie die Gravur mittig auf Ihrem Tablett aus.|De omtrek zit niet in het bestand: centreer de gravure op uw dienblad.
+Style gravure ancienne|Old engraving style|Stil alter Stiche|Stijl oude gravure
+Style dessin simple|Simple drawing style|Einfacher Zeichenstil|Eenvoudige tekenstijl
+Chargement…|Loading…|Wird geladen…|Laden…
