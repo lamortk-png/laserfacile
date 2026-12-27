@@ -3625,3 +3625,39 @@ Projets retrouvés.|Projects restored.|Projekte wiederhergestellt.|Projecten ter
 Ce fichier n'est pas une sauvegarde de projets.|This file is not a project backup.|Diese Datei ist keine Projektsicherung.|Dit bestand is geen back-up van projecten.
 Prendre cette matière|Use this material|Dieses Material nehmen|Neem dit materiaal
 Essayez-le d'abord sur une chute.|Try it on an offcut first.|Testen Sie es zuerst auf einem Reststück.|Probeer het eerst op een restje.
+Réverbère lumineux|Light-up street lamp|Leuchtende Straßenlaterne|Verlichte lantaarnpaal
+Réverbère|Street lamp|Laterne|Lantaarnpaal
+Réverbère,|Street lamp,|Laterne,|Lantaarnpaal,
+Une vraie LED dans la lanterne, les fils dans le mât|A real LED in the lantern, wires in the post|Eine echte LED in der Laterne, Kabel im Mast|Een echte led in de lantaarn, draden in de mast
+Réverbère, lampadaire, lampe, lumière, LED, rue, village, maison, crèche, Noël, maquette, train, décor|Street lamp, lamppost, light, LED, street, village, house, nativity, Christmas, model, train, scenery|Straßenlaterne, Laterne, Lampe, Licht, LED, Straße, Dorf, Haus, Krippe, Weihnachten, Modell, Zug, Deko|Lantaarnpaal, straatlamp, lamp, licht, led, straat, dorp, huis, kerststal, kerst, maquette, trein, decor
+Devant du mât|Post front|Mast vorne|Voorkant van de mast
+Cœur du mât|Post core|Mastkern|Kern van de mast
+Dos du mât|Post back|Mast hinten|Achterkant van de mast
+Collez les trois couches du mât, bien alignées. Pas de colle dans le passage du milieu : les fils y passent.|Glue the three layers of the post, well aligned. No glue in the middle channel: the wires go there.|Kleben Sie die drei Schichten des Mastes genau übereinander. Kein Kleber im mittleren Kanal: Dort laufen die Kabel.|Lijm de drie lagen van de mast, goed uitgelijnd. Geen lijm in de middelste doorgang: daar lopen de draden.
+Fond de la lanterne|Lantern floor|Boden der Laterne|Bodem van de lantaarn
+Posez ce carré sur les deux petits tenons du mât.|Set this square on the two small tabs of the post.|Setzen Sie dieses Quadrat auf die zwei kleinen Zapfen des Mastes.|Leg dit vierkant op de twee kleine pennen van de mast.
+Vitre|Pane|Scheibe|Ruitje
+Vitre de côté|Side pane|Seitliche Scheibe|Zijruitje
+Passez la LED par le haut et tirez ses fils jusqu'au trou du bas, derrière. Collez ensuite les quatre vitres autour d'elle, avec du papier calque à l'intérieur.|Feed the LED in from the top and pull its wires to the hole at the bottom, at the back. Then glue the four panes around it, with tracing paper inside.|Führen Sie die LED von oben ein und ziehen Sie die Kabel bis zum Loch hinten unten. Kleben Sie dann die vier Scheiben darum, innen mit Transparentpapier.|Steek de led langs boven in en trek de draden tot het gat onderaan achter. Lijm dan de vier ruitjes eromheen, met kalkpapier aan de binnenkant.
+Cale du toit|Roof plug|Einsatz des Dachs|Vulstuk van het dak
+Toit de la lanterne|Lantern roof|Dach der Laterne|Dak van de lantaarn
+Petit toit|Small roof|Kleines Dach|Klein dak
+Collez ces quatre pièces ensemble, de la plus grande à la plus petite, avec la cale en dessous. Posez le toit sans le coller : il s'enlève pour changer la LED.|Glue these four pieces together, largest to smallest, with the plug underneath. Set the roof on without glue: it lifts off to change the LED.|Kleben Sie diese vier Teile zusammen, vom größten zum kleinsten, den Einsatz unten. Das Dach nur auflegen: So lässt sich die LED wechseln.|Lijm deze vier stukken aan elkaar, van groot naar klein, met het vulstuk onderaan. Leg het dak er los op: zo kun je de led vervangen.
+Dessous du pied|Lower foot|Untere Fußplatte|Onderkant van de voet
+Plaque de rue|Street sign|Straßenschild|Straatnaambord
+Collez la plaque sur le mât, devant.|Glue the sign to the front of the post.|Kleben Sie das Schild vorne an den Mast.|Lijm het bord vooraan op de mast.
+Papier calque|Tracing paper|Transparentpapier|Kalkpapier
+Un petit réverbère avec une vraie LED dans sa lanterne. À poser près d'une maison, d'une crèche ou d'un village.|A small street lamp with a real LED in its lantern. Place it near a house, a nativity scene or a village.|Eine kleine Straßenlaterne mit echter LED. Für ein Haus, eine Krippe oder ein Dorf.|Een kleine lantaarnpaal met een echte led. Voor bij een huis, een kerststal of een dorp.
+Nombre de réverbères|Number of street lamps|Anzahl der Laternen|Aantal lantaarnpalen
+Passage des fils (mm)|Wire channel (mm)|Kabelkanal (mm)|Doorgang voor de draden (mm)
+3 mm suffisent pour les deux fils fins d'une LED câblée.|3 mm is enough for the two thin wires of a wired LED.|3 mm reichen für die zwei dünnen Kabel einer verkabelten LED.|3 mm volstaat voor de twee dunne draden van een bedrade led.
+Rue de Noël|Christmas Street|Weihnachtsgasse|Kerststraat
+Prenez une LED de 3 ou 5 mm déjà câblée, avec ses fils et sa résistance, prévue pour la tension de votre boîtier à piles.|Use a pre-wired 3 or 5 mm LED with its wires and resistor, made for the voltage of your battery box.|Nehmen Sie eine fertig verkabelte 3- oder 5-mm-LED mit Vorwiderstand, passend zur Spannung Ihres Batteriefachs.|Neem een bedrade led van 3 of 5 mm met weerstand, voor de spanning van je batterijhouder.
+Une LED toute nue, sans résistance, grille aussitôt : ne la branchez pas sur une pile.|A bare LED without a resistor burns out at once: do not connect it to a battery.|Eine nackte LED ohne Widerstand brennt sofort durch: Nicht an eine Batterie anschließen.|Een losse led zonder weerstand brandt meteen door: sluit hem niet op een batterij aan.
+Essayez la LED avant de coller. Si elle reste éteinte, inversez les deux fils.|Test the LED before gluing. If it stays off, swap the two wires.|Testen Sie die LED vor dem Kleben. Bleibt sie dunkel, tauschen Sie die zwei Kabel.|Test de led voor je lijmt. Blijft hij uit, wissel dan de twee draden.
+Les fils sortent derrière, en bas du mât. Cachez-les sous un peu de mousse ou de neige.|The wires come out at the back, at the bottom of the post. Hide them under a little moss or snow.|Die Kabel kommen hinten unten aus dem Mast. Verstecken Sie sie unter etwas Moos oder Schnee.|De draden komen achteraan onder uit de mast. Verberg ze onder wat mos of sneeuw.
+Le toit se pose sans colle, pour changer la LED.|The roof sits on without glue, so you can change the LED.|Das Dach liegt ohne Kleber auf, damit Sie die LED wechseln können.|Het dak ligt er los op, zodat je de led kunt vervangen.
+Réverbère trop petit pour cette épaisseur de bois : montez sa hauteur.|Street lamp too small for this wood thickness: make it taller.|Laterne zu klein für diese Holzstärke: Machen Sie sie höher.|Lantaarnpaal te klein voor deze houtdikte: maak hem hoger.
+Un arbre, une clôture, un réverbère ou un personnage touche un bâtiment : écartez-le.|A tree, fence, street lamp or character touches a building: move it away.|Ein Baum, Zaun, eine Laterne oder Figur berührt ein Gebäude: Rücken Sie es weg.|Een boom, hek, lantaarnpaal of figuurtje raakt een gebouw: zet het verder weg.
+Pour le réverbère, prenez une LED de 3 ou 5 mm déjà câblée, avec ses fils et sa résistance. Les fils passent dans le mât et sortent derrière, en bas.|For the street lamp, use a pre-wired 3 or 5 mm LED with its resistor. The wires run through the post and come out at the back, at the bottom.|Für die Laterne nehmen Sie eine verkabelte 3- oder 5-mm-LED mit Vorwiderstand. Die Kabel laufen durch den Mast und kommen hinten unten heraus.|Neem voor de lantaarnpaal een bedrade led van 3 of 5 mm met weerstand. De draden lopen door de mast en komen onderaan achter naar buiten.
+Pied de|Foot of|Fuß von|Voet van
