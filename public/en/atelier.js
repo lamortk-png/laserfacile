@@ -153,7 +153,7 @@ function lbrn(items,note='',sets=null){const m=mat(),tg=m.okG?'':" - TO TEST",tc
 <UIPrefs><Optimize_ByLayer Value="0"/><Optimize_ByGroup Value="-1"/><Optimize_ByPriority Value="1"/><Optimize_InnerToOuter Value="1"/><Optimize_ReduceTravel Value="1"/><Optimize_AllowReverse Value="1"/></UIPrefs>
 ${cs.join('\n')}
 ${items.map(({p,x,y})=>`<Shape Type="Group"><XForm>1 0 0 1 ${f3(x+5)} ${f3(y+5)}</XForm><Children>
-${p.img?`<Shape Type="Bitmap" CutIndex="3" W="${f3(p.img.w)}" H="${f3(p.img.h)}" File="photo.png" Data="${p.img.url.split(',')[1]}"><XForm>1 0 0 1 ${f3(p.img.x)} ${f3(p.img.y)}</XForm></Shape>`:''}
+${p.img?`<Shape Type="Bitmap" CutIndex="3" W="${f3(p.img.w)}" H="${f3(p.img.h)}" File="photo.png" Data="${p.img.url.split(',')[1]}"><XForm>1 0 0 -1 ${f3(p.img.x)} ${f3(p.img.y)}</XForm></Shape>`:''}
 ${(p.eng&&p.eng.length?eo(p.eng):[]).map(r=>shp(r,0)).join('\n')}${(p.line||[]).map(r=>shp(r,1,false)).join('\n')}${(p.lay||[]).map(l=>l.r.map(r=>shp(r,l.i)).join('\n')).join('\n')}
 ${(p.open||[]).map(r=>shp(r,2,false)).join('\n')}${p.cut.map(r=>shp(r,2)).join('\n')}
 </Children></Shape>`).join('\n')}
