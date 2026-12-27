@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Vier in einer Reihe - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=23fc951a"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Ein stehendes Gitter und zwei Sätze gravierter Spielsteine: Wer zuerst vier in einer Reihe hat, gewinnt.">
+<link rel="canonical" href="https://laserfacile.com/de/vier-gewinnt-aus-holz.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/quatre-a-la-suite.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/four-in-a-row.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/vier-gewinnt-aus-holz.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/vier-op-een-rij.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/four-in-a-row.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Vier in einer Reihe - Laser Facile"><meta property="og:description" content="Ein stehendes Gitter und zwei Sätze gravierter Spielsteine: Wer zuerst vier in einer Reihe hat, gewinnt."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/vier-gewinnt-aus-holz.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/quatre-a-la-suite.html"],["en","English","../en/four-in-a-row.html"],["de","Deutsch","../de/vier-gewinnt-aus-holz.html"],["nl","Nederlands","../nl/vier-op-een-rij.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=23fc951a"></script><script src="../commun/clipper.js?v=23fc951a"></script><script src="../commun/dessins.js?v=23fc951a"></script><script src="../commun/polices.js?v=23fc951a"></script><script src="../commun/earcut.js?v=23fc951a"></script><script src="../commun/vue3d.js?v=23fc951a"></script><script src="lasers.js?v=23fc951a"></script><script src="matieres.js?v=23fc951a"></script><script src="atelier.js?v=23fc951a"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'quatre',coupe:true,dims:['d'],angle:[-.5,.25,1],titre:"Vier in einer Reihe",intro:"Ein stehendes Gitter und zwei Sätze gravierter Spielsteine: Wer zuerst vier in einer Reihe hat, gewinnt.",
+champs:[{id:'d',l:"Durchmesser der Spielsteine (mm)",t:'num',min:18,max:46,v:30},{id:'d1',l:"Motiv des ersten Spielers",t:'sel',v:'coeur',o:A.DESSINS},{id:'d2',l:"Motiv des zweiten Spielers",t:'sel',v:'etoile',o:A.DESSINS},{id:'txt',l:"Text auf dem Gitter",t:'text',v:"Vier in einer Reihe"},{id:'pol',l:"Schrift",t:'sel',v:'ronde',o:A.POL},{id:'peint',l:"Spiel bemalt anzeigen",t:'check',v:true},{id:'av',l:"Länge der Füße (mm)",t:'num',min:80,max:240,v:140}],
+aide:["Kleben Sie die drei Kämme genau ausgerichtet zwischen die beiden Frontplatten und lassen Sie alles unter einem Gewicht trocknen.","Kleben Sie die Spielsteine paarweise zusammen, Motiv nach außen. Schleifen Sie die Ränder: Sie müssen frei fallen.","Zum Leeren heben Sie das Gitter von den Füßen und drehen es um.","Bemalen oder beizen Sie die Steine eines Spielers, damit man das Spiel gut sieht. Kleine Teile: nicht für Kinder unter drei Jahren."],
+faire(v,m){const t=m.t,d=v.d,P=v.peint,parts=[],V=[],s=Math.max(4,d*.15),p=d+1+s,mb=Math.max(10,d*.4),ba=Math.max(24,d*.8),W=7*p+s+2*mb-2*s*.5,H=ba+6*d+d*.3,x=i=>(i-3)*p,ep=5*t,nq=2*t+.3,xp=W/2-mb*.5-t-4,enc=[-1,1].map(q=>box2(q*xp-nq/2,-1,q*xp+nq/2,12)),f=diff([rr(0,H/2,W,H,Math.min(8,d*.25))],enc),tr=[];
+ for(let i=0;i<7;i++)for(let j=0;j<6;j++)tr.push(circ(x(i),ba+d*(j+.5),d*.39));
+ const dents=diff(f,Array.from({length:7},(_,i)=>box2(x(i)-(d+1)/2,ba,x(i)+(d+1)/2,H+5))),faç={n:"Fassade",cut:diff(f,tr),eng:text(v.txt,v.pol,0,ba*.52,W*.66,ba*.36)},pe={n:"Kamm",cut:dents};
+ const z0=20,co=P?{co:'#4f7fa8'}:{},add=(q,y,ec,x={})=>{parts.push(q);V.push({...q,ec:[0,ec,0],fn:PL([0,y,z0],EX,EZ),...x})};add(faç,-ep/2,-1.4,co);for(let i=0;i<3;i++)add(pe,-ep/2+(i+1)*t,(i-1)*.45);const dos={...faç,eng:[]};parts.push(dos);V.push({...dos,ec:[0,1.4,0],fn:PL([0,-ep/2+4*t,z0],EX,EZ),...co});
+ // pieds croisés à mi-bois avec la grille, en deux épaisseurs
+ const A0=v.av/2,e=ep+.4,pied={n:"Fuß",cut:diff(offset(offset([[[-A0,0],[A0,0],[A0,9],[e/2+13,z0+24],[-e/2-13,z0+24],[-A0,9]]],-2),2),[box2(-e/2,z0+12,e/2,z0+40),...[[rr(0,-9,A0*1.1,18,8)]].flat()])};for(const q of[-1,1])for(const k of[0,1]){parts.push(pied);V.push({...pied,ec:[0,0,-1.2],fn:PL([q*xp+(k?t:0),0,0],EY,EZ),...co})}
+ const jt=k=>({n:k?"Zweiter Spielstein":"Erster Spielstein",cut:[circ(0,0,d/2)],eng:A.eo([...A.dessin(k?v.d2:v.d1,0,0,d*.56,d*.6),...diff([circ(0,0,d*.45)],[circ(0,0,d*.425)])])}),J=[jt(0),jt(1)],cj=['#c0282a','#e8c24a'];for(let i=0;i<84;i++)parts.push(J[Math.floor(i/42)]);
+ const jeu=[[3,0,0],[3,1,1],[2,0,1],[4,0,0],[2,1,0],[4,1,1],[3,2,0],[5,0,1],[1,0,0],[3,3,1],[4,2,0],[5,1,0],[5,2,1],[0,0,1]],pose=(k,X,Y,Z,couche)=>{for(const q of[0,1])V.push({...J[k],...(q?{eng:[]}:{}),...(P?{co:cj[k]}:{}),fn:couche?PL([X,Y,Z+t*(2-q)],EX,EY):PL([X,Y+q*t,Z],EX,EZ),ec:couche?[0,0,0]:[0,0,1.8]})};
+ for(const[a,b,k]of jeu)pose(k,x(a),-t,z0+ba+d*(b+.5),false);for(let i=0;i<8;i++)pose(i%2,(i-3.5)*d*1.3,-A0-d*(.9+.25*(i%3)),0,true);
+ return{parts,trois:V,alertes:[...(d*.39*2>d-2*t?["Spielsteine zu klein für dieses Holz: Wählen Sie einen größeren Durchmesser."]:[])],info:`Gitter: ${Math.round(W)} × ${Math.round(H)} mm. 21 Spielsteine pro Spieler.`,nom:'quatre-a-la-suite',vue:svg(bb(f),draw(faç))}}});
+}
+</script></body></html>

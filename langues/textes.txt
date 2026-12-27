@@ -1449,3 +1449,114 @@ Fond du plateau|Bottom of the board|Unterteil des Bretts|Onderdeel van het bord
 Bois trop épais pour ces trous : agrandissez les trous.|Wood too thick for these holes: make the holes larger.|Holz zu dick für diese Löcher: Vergrößern Sie die Löcher.|Hout te dik voor deze gaten: maak de gaten groter.
 Prenez des billes de|Use marbles of about|Nehmen Sie Murmeln von etwa|Neem knikkers van ongeveer
 L'oie|Goose|Gänsespiel|Ganzenbord
+Animal|Animal|Tier|Dier
+Avec un cadre pour une vitre|With a frame for a cover sheet|Mit Rahmen für eine Scheibe|Met een kader voor een ruitje
+Bijou, bijoux, feuille, fleur, cadeau, marché, femme|Jewellery, leaf, flower, gift, craft fair, woman|Schmuck, Blatt, Blume, Geschenk, Markt, Frau|Sieraad, juwelen, blad, bloem, cadeau, markt, vrouw
+Boucles d'oreilles|Earrings|Ohrringe|Oorbellen
+Boîte à mouchoirs animaux|Animal tissue box|Taschentuchbox mit Tieren|Tissuebox met dieren
+Cadre de la vitre|Cover sheet frame|Scheibenrahmen|Kader van het ruitje
+Cadre du dessus|Top frame|Oberer Rahmen|Bovenste kader
+Changez-le pour un autre parcours.|Change it for a different maze.|Ändern Sie sie für ein anderes Labyrinth.|Verander het voor een ander parcours.
+Cochon|Pig|Schwein|Varken
+Collez dans l'ordre : le fond, la couche des creux, puis les couches de murs, bien alignées.|Glue in this order: the bottom, the layer with the hollows, then the wall layers, well aligned.|Kleben Sie in dieser Reihenfolge: Boden, Schicht mit den Mulden, dann die Wandschichten, genau ausgerichtet.|Lijm in deze volgorde: de bodem, de laag met de kuiltjes en dan de wandlagen, goed uitgelijnd.
+Collez les couches du cadre une à une. La petite encoche en bas laisse passer le fil.|Glue the frame layers one by one. The small notch at the bottom lets the wire through.|Kleben Sie die Rahmenschichten einzeln auf. Durch die kleine Kerbe unten passt das Kabel.|Lijm de kaderlagen één voor één. Door de kleine inkeping onderaan past het snoer.
+Collez les jetons deux par deux, dessin à l'extérieur. Poncez les bords : ils doivent tomber sans accrocher.|Glue the discs in pairs, drawing facing out. Sand the edges: they must drop without catching.|Kleben Sie die Spielsteine paarweise zusammen, Motiv nach außen. Schleifen Sie die Ränder: Sie müssen frei fallen.|Lijm de schijven twee aan twee, tekening naar buiten. Schuur de randen: ze moeten vlot vallen.
+Collez les trois peignes ensemble entre les deux façades, bien alignés, et laissez sécher sous un poids.|Glue the three combs together between the two front plates, well aligned, and let them dry under a weight.|Kleben Sie die drei Kämme genau ausgerichtet zwischen die beiden Frontplatten und lassen Sie alles unter einem Gewicht trocknen.|Lijm de drie kammen goed uitgelijnd tussen de twee voorplaten en laat drogen onder een gewicht.
+Collez une feuille de papier calque derrière la façade : la lumière devient douce et cache les fils.|Glue a sheet of tracing paper behind the front: it softens the light and hides the wires.|Kleben Sie Transparentpapier hinter die Front: Es macht das Licht weich und verdeckt die Kabel.|Lijm een vel kalkpapier achter de voorkant: het licht wordt zacht en de draden zijn verborgen.
+Contreplaqué ou MDF 2 à 3 mm|Plywood or MDF 2 to 3 mm|Sperrholz oder MDF 2 bis 3 mm|Multiplex of MDF 2 tot 3 mm
+Couche des creux|Hollows layer|Muldenschicht|Laag met kuiltjes
+Couches de murs|Wall layers|Wandschichten|Wandlagen
+Couches de profondeur|Depth layers|Tiefenschichten|Dieptelagen
+Couchez la boîte de mouchoirs sur le côté, l'ouverture vers la bouche.|Lay the box of tissues on its side, opening towards the mouth.|Legen Sie die Taschentuchschachtel auf die Seite, Öffnung zum Maul.|Leg de doos tissues op haar zij, met de opening naar de mond.
+Cube :|Cube:|Würfel:|Kubus:
+Côté de votre boîte de mouchoirs (mm)|Side of your box of tissues (mm)|Seite Ihrer Taschentuchschachtel (mm)|Zijde van uw doos tissues (mm)
+Derrière|Bottom|Po|Achterwerk
+Dessin du premier joueur|First player's drawing|Motiv des ersten Spielers|Tekening van de eerste speler
+Dessin du second joueur|Second player's drawing|Motiv des zweiten Spielers|Tekening van de tweede speler
+Diamètre de la bille (mm)|Diameter of the ball (mm)|Durchmesser der Kugel (mm)|Diameter van de kogel (mm)
+Diamètre des jetons (mm)|Diameter of the discs (mm)|Durchmesser der Spielsteine (mm)|Diameter van de schijven (mm)
+Dos|Back|Rückwand|Achterkant
+Du contreplaqué ou du MDF de 2 à 3 mm donne des boucles légères et solides.|Plywood or MDF of 2 to 3 mm makes light, sturdy earrings.|Sperrholz oder MDF mit 2 bis 3 mm ergibt leichte und stabile Ohrringe.|Multiplex of MDF van 2 tot 3 mm geeft lichte en stevige oorbellen.
+Décor à l'arrière, avec la queue|Decorated back, with the tail|Verzierte Rückseite mit Schwanz|Versierde achterkant, met de staart
+Feuille tropicale|Tropical leaf|Tropisches Blatt|Tropisch blad
+Feuille à nervures|Veined leaf|Blatt mit Adern|Blad met nerven
+Fond, dessin au dos|Bottom, drawing on the back|Boden, Motiv auf der Rückseite|Bodem, tekening op de achterkant
+Fougère|Fern|Farn|Varen
+Girafe|Giraffe|Giraffe|Giraf
+Gouttes|Drops|Tropfen|Druppels
+Graver le bon chemin au dos|Engrave the solution on the back|Lösungsweg auf der Rückseite gravieren|De juiste weg op de achterkant graveren
+Grille :|Grid:|Gitter:|Rooster:
+Grille debout et 42 jetons gravés|Upright grid and 42 engraved discs|Stehendes Gitter und 42 gravierte Spielsteine|Staand rooster en 42 gegraveerde schijven
+Hauteur de la boîte de mouchoirs (mm)|Height of the box of tissues (mm)|Höhe der Taschentuchschachtel (mm)|Hoogte van de doos tissues (mm)
+Ici\non rit\non s'aime\net on est\nbien|Here\nwe laugh\nwe love\nand we are\nhome|Hier\nwird gelacht\ngeliebt\nund einfach\ngelebt|Hier\nwordt gelachen\ngeleefd\nen veel\ngeknuffeld
+Ils sortent par la bouche|They come out of the mouth|Sie kommen aus dem Maul|Ze komen uit de mond
+Jeton premier|First disc|Erster Spielstein|Eerste schijf
+Jeton second|Second disc|Zweiter Spielstein|Tweede schijf
+Jetons petits pour ce bois : prenez un plus grand diamètre.|Discs too small for this wood: choose a larger diameter.|Spielsteine zu klein für dieses Holz: Wählen Sie einen größeren Durchmesser.|Schijven te klein voor dit hout: kies een grotere diameter.
+Jeu, enfant, famille, puissance, aligner, jetons, cadeau|Game, child, family, connect, line up, discs, gift|Spiel, Kind, Familie, gewinnt, Reihe, Spielsteine, Geschenk|Spel, kind, familie, rij, schijven, cadeau
+Jeu, enfant, patience, bille, adresse, casse-tête, cadeau|Game, child, patience, marble, skill, puzzle, gift|Spiel, Kind, Geduld, Murmel, Geschick, Knobelspiel, Geschenk|Spel, kind, geduld, knikker, behendigheid, puzzel, cadeau
+La vitre est une feuille de plexiglas à acheter à la bonne mesure.|The cover is a sheet of acrylic to buy cut to size.|Die Scheibe ist eine Acrylplatte, die Sie passend zugeschnitten kaufen.|Het ruitje is een plaatje plexiglas dat u op maat koopt.
+Labyrinthe à bille|Marble maze|Kugellabyrinth|Knikkerdoolhof
+Largeur du cadre (mm)|Width of the frame (mm)|Rahmenbreite (mm)|Breedte van het kader (mm)
+Le cube n'a pas de fond : on le pose simplement sur la boîte en carton.|The cube has no bottom: just place it over the cardboard box.|Der Würfel hat keinen Boden: Man stülpt ihn einfach über die Pappschachtel.|De kubus heeft geen bodem: zet hem gewoon over de kartonnen doos.
+Le dos tient avec quatre petites vis, pour pouvoir changer la pile.|The back is held by four small screws, so you can change the battery.|Die Rückwand hält mit vier kleinen Schrauben, damit Sie die Batterie wechseln können.|De achterkant zit vast met vier schroefjes, zodat u de batterij kunt vervangen.
+Les creux ronds sont des pièges : la bille y tombe, et il faut recommencer.|The round hollows are traps: the ball drops in and you have to start again.|Die runden Mulden sind Fallen: Fällt die Kugel hinein, beginnt man von vorn.|De ronde kuiltjes zijn vallen: valt de kogel erin, dan begint u opnieuw.
+Les crochets et petits anneaux s'achètent en mercerie. Choisissez-les sans nickel pour les peaux sensibles.|You can buy hooks and jump rings at a craft shop. Choose nickel-free ones for sensitive skin.|Haken und kleine Ringe gibt es im Bastelladen. Nehmen Sie bei empfindlicher Haut nickelfreie.|Haakjes en ringetjes koopt u in een hobbywinkel. Kies nikkelvrije voor een gevoelige huid.
+Longueur des pieds (mm)|Length of the feet (mm)|Länge der Füße (mm)|Lengte van de voeten (mm)
+Lumière, LED, guirlande, phrase, citation, prénom, cadeau, décoration|Light, LED, string lights, phrase, quote, name, gift, decoration|Licht, LED, Lichterkette, Spruch, Zitat, Name, Geschenk, Dekoration|Licht, LED, lichtsnoer, spreuk, citaat, naam, cadeau, decoratie
+Lune et étoile|Moon and star|Mond und Stern|Maan en ster
+Maison à message lumineux|Light-up word house|Leuchthaus mit Spruch|Lichthuisje met tekst
+Marguerite|Daisy|Margerite|Margriet
+Message, une ligne par étage|Message, one line per floor|Spruch, eine Zeile pro Etage|Tekst, één regel per verdieping
+Mesurez la boîte en carton : le cube est fait un peu plus grand.|Measure the cardboard box: the cube is made slightly larger.|Messen Sie die Pappschachtel: Der Würfel wird etwas größer gemacht.|Meet de kartonnen doos: de kubus wordt iets groter gemaakt.
+Mettez très peu de colle sous les murs et essuyez tout de suite ce qui déborde.|Use very little glue under the walls and wipe off any excess at once.|Nehmen Sie sehr wenig Leim unter den Wänden und wischen Sie Überschüsse sofort ab.|Gebruik heel weinig lijm onder de wanden en veeg meteen weg wat eruit komt.
+Mouchoir, papier, enfant, chambre, rhume, renard, panda, cochon, monstre, cadeau|Tissue, paper, child, bedroom, cold, fox, panda, pig, monster, gift|Taschentuch, Papier, Kind, Zimmer, Schnupfen, Fuchs, Panda, Schwein, Monster, Geschenk|Zakdoek, tissue, kind, kamer, verkoudheid, vos, panda, varken, monster, cadeau
+Mouton|Sheep|Schaf|Schaap
+Murs trop bas pour cette bille : ajoutez une couche.|Walls too low for this ball: add a layer.|Wände zu niedrig für diese Kugel: Fügen Sie eine Schicht hinzu.|Wanden te laag voor deze kogel: voeg een laag toe.
+Murs|Walls|Wände|Wanden
+Museau|Muzzle|Schnauze|Snuit
+Nez|Nose|Nase|Neus
+Nombre de paires|Number of pairs|Anzahl der Paare|Aantal paren
+Numéro du labyrinthe|Maze number|Labyrinth-Nummer|Nummer van het doolhof
+Onze modèles légers à découper par paires, avec le petit trou pour le crochet.|Eleven light designs to cut in pairs, with the small hole for the hook.|Elf leichte Modelle zum paarweisen Schneiden, mit kleinem Loch für den Haken.|Elf lichte modellen om per paar te snijden, met het gaatje voor het haakje.
+Onze modèles, par paires|Eleven designs, in pairs|Elf Modelle, paarweise|Elf modellen, per paar
+Oreille|Ear|Ohr|Oor
+Panda|Panda|Panda|Panda
+Peigne|Comb|Kamm|Kam
+Peignez les jetons d'un joueur, ou teintez-les, pour bien voir la partie. Petites pièces : pas pour un enfant de moins de trois ans.|Paint or stain one player's discs so the game is easy to read. Small parts: not for children under three.|Bemalen oder beizen Sie die Steine eines Spielers, damit man das Spiel gut sieht. Kleine Teile: nicht für Kinder unter drei Jahren.|Verf of beits de schijven van één speler, dan is het spel goed te zien. Kleine onderdelen: niet voor kinderen onder de drie jaar.
+Peignez les petites pièces avant de les coller. Le museau se colle juste autour de l'ouverture.|Paint the small pieces before gluing them. The muzzle is glued right around the opening.|Bemalen Sie die kleinen Teile vor dem Kleben. Die Schnauze wird genau um die Öffnung geklebt.|Verf de kleine stukjes voor het lijmen. De snuit wordt precies rond de opening gelijmd.
+Petit monstre|Little monster|Kleines Monster|Monstertje
+Pièges|Traps|Fallen|Vallen
+Poncez bien le bord de la bouche, pour ne pas déchirer les mouchoirs.|Sand the edge of the mouth well, so the tissues do not tear.|Schleifen Sie den Rand des Mauls gut, damit die Tücher nicht reißen.|Schuur de rand van de mond goed, zodat de tissues niet scheuren.
+Poncez les bords et passez un vernis : le bois brûlé marque la peau et les vêtements.|Sand the edges and apply varnish: burnt wood leaves marks on skin and clothes.|Schleifen Sie die Ränder und lackieren Sie: Verbranntes Holz färbt auf Haut und Kleidung ab.|Schuur de randen en breng vernis aan: verbrand hout geeft af op huid en kleding.
+Poule|Hen|Huhn|Kip
+Pour vider la grille, retirez-la de ses pieds et retournez-la.|To empty the grid, lift it off its feet and turn it upside down.|Zum Leeren heben Sie das Gitter von den Füßen und drehen es um.|Til het rooster van zijn voeten en keer het om om het leeg te maken.
+Profondeur :|Depth:|Tiefe:|Diepte:
+Prénom gravé sur le côté|Name engraved on the side|Name an der Seite graviert|Naam op de zijkant gegraveerd
+Quatre à la suite|Four in a row|Vier in einer Reihe|Vier op een rij
+Queue|Tail|Schwanz|Staart
+Rectangle|Rectangle|Rechteck|Rechthoek
+Si une branche casse, agrandissez la boucle ou prenez un modèle plus plein.|If a thin part breaks, enlarge the earring or choose a fuller design.|Bricht ein dünner Teil, vergrößern Sie den Ohrring oder nehmen Sie ein volleres Modell.|Breekt er een dun stukje, maak de oorbel dan groter of kies een voller model.
+Six couches de 3 mm laissent 18 mm pour la guirlande.|Six 3 mm layers leave 18 mm for the string lights.|Sechs Schichten zu 3 mm lassen 18 mm für die Lichterkette.|Zes lagen van 3 mm laten 18 mm voor het lichtsnoer.
+Tache|Patch|Fleck|Vlek
+Texte au dos|Text on the back|Text auf der Rückseite|Tekst op de achterkant
+Texte sur la grille|Text on the grid|Text auf dem Gitter|Tekst op het rooster
+Tout en majuscules|All in capitals|Alles in Großbuchstaben|Alles in hoofdletters
+Trop bas pour cette largeur : augmentez la hauteur.|Too low for this width: increase the height.|Zu niedrig für diese Breite: Erhöhen Sie die Höhe.|Te laag voor deze breedte: maak de hoogte groter.
+Trou du crochet (mm)|Hole for the hook (mm)|Loch für den Haken (mm)|Gaatje voor het haakje (mm)
+Tulipes|Tulips|Tulpen|Tulpen
+Un cube à poser sur une boîte de mouchoirs : ils sortent par la bouche de l'animal.|A cube to place over a box of tissues: they come out of the animal's mouth.|Ein Würfel zum Überstülpen über eine Taschentuchschachtel: Die Tücher kommen aus dem Maul des Tiers.|Een kubus om over een doos tissues te zetten: ze komen uit de mond van het dier.
+Un parcours différent à chaque numéro, avec des pièges, pour une bille d'acier.|A different maze for every number, with traps, for a steel ball.|Für jede Nummer ein anderes Labyrinth, mit Fallen, für eine Stahlkugel.|Bij elk nummer een ander parcours, met vallen, voor een stalen kogel.
+Un parcours différent à chaque numéro|A different maze for every number|Für jede Nummer ein anderes Labyrinth|Bij elk nummer een ander parcours
+Une bille est petite : pas pour un enfant de moins de trois ans.|A ball is small: not for children under three.|Eine Kugel ist klein: nicht für Kinder unter drei Jahren.|Een kogel is klein: niet voor kinderen onder de drie jaar.
+Une grille debout, deux familles de jetons gravés : le premier qui en aligne quatre a gagné.|An upright grid and two sets of engraved discs: the first to line up four wins.|Ein stehendes Gitter und zwei Sätze gravierter Spielsteine: Wer zuerst vier in einer Reihe hat, gewinnt.|Een staand rooster en twee sets gegraveerde schijven: wie er het eerst vier op een rij heeft, wint.
+Une lettre ne tient à rien : changez l'écriture ou raccourcissez une ligne.|A letter is not attached to anything: change the font or shorten a line.|Ein Buchstabe hängt an nichts: Ändern Sie die Schrift oder kürzen Sie eine Zeile.|Een letter zit nergens aan vast: kies een ander lettertype of maak een regel korter.
+Une paire de chaque|One pair of each|Je ein Paar|Van elk één paar
+Une partie se détache : agrandissez la boucle.|A part comes loose: enlarge the earring.|Ein Teil löst sich: Vergrößern Sie den Ohrring.|Er komt een stukje los: maak de oorbel groter.
+Uniquement une guirlande LED à pile.|Battery-powered LED string lights only.|Nur eine batteriebetriebene LED-Lichterkette.|Alleen een LED-lichtsnoer op batterijen.
+Vitre :|Cover sheet:|Scheibe:|Ruitje:
+Voir la boîte peinte|Show the box painted|Box bemalt anzeigen|De doos geverfd tonen
+Vos mots découpés à jour dans une petite maison, avec une guirlande LED derrière.|Your words cut out in a little house, with LED string lights behind.|Ihre Worte ausgeschnitten in einem kleinen Haus, mit einer LED-Lichterkette dahinter.|Uw woorden uitgesneden in een huisje, met een LED-lichtsnoer erachter.
+Vos mots à jour devant une guirlande|Cut-out words in front of string lights|Ausgeschnittene Worte vor einer Lichterkette|Uitgesneden woorden voor een lichtsnoer
+cases, passage de|squares, passage of|Felder, Durchgang|vakjes, doorgang van
+mm. 21 jetons par joueur.|mm. 21 discs per player.|mm. 21 Spielsteine pro Spieler.|mm. 21 schijven per speler.
