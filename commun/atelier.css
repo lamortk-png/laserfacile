@@ -48,3 +48,4 @@ nav{position:sticky;top:0;z-index:30;box-shadow:0 1px 0 #ffffff24}nav .in{flex-w
 
 #mtg{background:#fff;color:var(--ink);border-radius:12px;padding:14px 16px;margin-top:8px}#mtg h3{font-size:20px;margin:2px 0 4px}#mtg p{margin:0 0 8px;max-width:none}#mtg .mt-n{font-weight:700;color:var(--rouge);margin:0}.mt-p{display:flex;gap:12px;overflow-x:auto;padding:4px 0 10px}.mt-p figure{margin:0;flex:none;font-size:13px;line-height:1.35}.mt-p svg{display:block;margin-bottom:4px}.mt-p b{color:#b3201c;font-size:16px}.mt-b{display:flex;gap:8px;flex-wrap:wrap}.mt-b .go{font-size:16px;padding:8px 22px}.mt-b button:disabled{opacity:.4}#v3.mt .v3b,#v3.mt .v3n{display:none}#mtb{border-color:#ffd970;background:#ffd970}
 .cartes a,.cartes a *{text-decoration:none!important}
+.fmt{margin:0 0 12px;max-width:420px}.fmt .note{margin:6px 0 0}

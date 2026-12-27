@@ -63,11 +63,12 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 </div><h3 style="font:700 19px/1.2 LFTitre,sans-serif;margin:4px 0 10px">Das Material</h3><div class="opts" id="bois">
 </div>
 <p id="warn" role="status"></p>
-<button id="go" class="go" type="button">LightBurn-Datei erstellen</button> <button id="svgb" type="button">SVG-Datei</button> <span id="msg" role="status"></span>
+<button id="go" class="go" type="button">LightBurn-Datei erstellen</button> <span id="msg" role="status"></span>
 </div></div></div></div>
 <style>
 .white{background:#fff;color:var(--ink);padding-top:36px;padding-bottom:40px}
 .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px}
+.fmt{margin:0 0 12px;max-width:420px}
 #sheets svg{width:100%;height:auto;display:block;background:#e9cda2;border-radius:6px;margin-top:12px}
 .set{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
 ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
@@ -82,7 +83,7 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Schnitt, Durchgänge<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>In LightBurn</h2><ol><li>Nehmen Sie Datei &gt; Öffnen, nicht Importieren.</li><li>Legen Sie die Platte an die Ursprungsecke des Lasers (unten links) und nutzen Sie Rahmen.</li><li>Probieren Sie erst eine Kugel auf einem Reststück.</li><li>Schutzbrille, Lüftung, und beim Laser bleiben.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=e4a73f76"></script><script src="../commun/clipper.js?v=e4a73f76"></script><script src="../commun/dessins.js?v=e4a73f76"></script><script src="../commun/polices.js?v=e4a73f76"></script><script src="lasers.js?v=e4a73f76"></script><script src="matieres.js?v=e4a73f76"></script><script src="atelier.js?v=e4a73f76"></script>
+<script src="../commun/opentype.min.js?v=fb974f64"></script><script src="../commun/clipper.js?v=fb974f64"></script><script src="../commun/dessins.js?v=fb974f64"></script><script src="../commun/polices.js?v=fb974f64"></script><script src="lasers.js?v=fb974f64"></script><script src="matieres.js?v=fb974f64"></script><script src="atelier.js?v=fb974f64"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
@@ -145,13 +146,14 @@ function layout(){const D=clamp(S.dia,50,140,80),[W,H]=A.util(),L=S.rows.filter(
  if(per)for(let i=0;i<L.length;i+=per)out.push(L.slice(i,i+per).map((o,j)=>({...o,x:D/2+(j%nx)*px,y:D/2+Math.floor(j/nx)*py})));
  return{D,W,H,L,per,out}}
 const RG=['gs','gp','cs','cp','cn'];
+const majF=A.choixFormat($('go'));
 function render(){keep();const y=layout(),cur=S.rows[S.cur]||S.rows[0]||{n:'',m:'noel'},b=ball(cur,y.D);
  $('big').innerHTML=`<path d="M0 -98V${-(b.top-1)}" stroke="#f0d9a0" stroke-width=".9"/><ellipse cx="3" cy="3" rx="50" ry="50" fill="#0003"/>`+draw(b,cur.m);
  const n=y.L.length;$('count').textContent=n?`${n} ${S.forme==='oeuf'?n>1?"Eier":"Ei":n>1?"Kugeln":"Kugel"} auf ${y.out.length||'0'} ${y.out.length>1?"Platten":"Platte"}`:"Ihre Platte";
  $('sheets').innerHTML=y.out.map(s=>`<svg viewBox="-5 -5 ${y.W+10} ${y.H+10}" role="img" aria-label="Anordnung auf der Platte">${s.map(o=>`<g transform="translate(${o.x} ${y.H-o.y}) scale(${y.D/100})">${draw(o.b,o.r.m)}</g>`).join('')}</svg>`).join('');
  const thin=y.L.filter(o=>o.b.h&&o.b.h<4.2).map(o=>o.r.n.trim());
  $('warn').textContent=!y.per?"Diese Platte ist zu klein für diesen Durchmesser.":thin.length?`Sehr feine Buchstaben bei: ${thin.join(', ')}. Wählen Sie einen größeren Durchmesser oder das Modell Sterne.`:'';
- $('go').disabled=$('svgb').disabled=!y.out.length;if(!A.coupe())$('warn').textContent+=" Es wird nur graviert: Der Umriss dient als Hilfslinie auf einer fertig geschnittenen Kugel.";if(A.laser().non)$('warn').textContent+=" Dieser Laser arbeitet nicht mit LightBurn: Nehmen Sie die SVG-Datei.";for(const k of RG)$(k).parentElement.hidden=A.galvo()||(k[0]==='c'&&!A.coupe());$('vb').setAttribute('aria-pressed',!S.paint);$('vp').setAttribute('aria-pressed',S.paint);
+ majF();$('go').disabled=!y.out.length;if(!A.coupe())$('warn').textContent+=" Es wird nur graviert: Der Umriss dient als Hilfslinie auf einer fertig geschnittenen Kugel.";if(A.laser().non)$('warn').textContent+=" Dieser Laser arbeitet nicht mit LightBurn: Wählen Sie ein anderes Format.";for(const k of RG)$(k).parentElement.hidden=A.galvo()||(k[0]==='c'&&!A.coupe());$('vb').setAttribute('aria-pressed',!S.paint);$('vp').setAttribute('aria-pressed',S.paint);
  document.documentElement.classList.toggle('oeufs',S.forme==='oeuf');for(const b of $('gal').children)b.setAttribute('aria-pressed',b.dataset.m===cur.m);$('gt').textContent=cur.n.trim()?`Modell für ${cur.n.trim()}`:"Modell wählen";
  [...$('rows').children].forEach((e,i)=>e.classList.toggle('on',i===S.cur))}
 let thm='';function gallery(t){if(!t)t=(GROUPS.find(g=>g[1].some(m=>m[0]===(S.rows[S.cur]||S.rows[0]).m))||GROUPS[0])[2];thm=t;$('th').innerHTML=GROUPS.map(([l,,k])=>`<button type="button" data-t="${k}" aria-pressed="${k===t}">${l}</button>`).join('');$('th').onclick=e=>{const b=e.target.closest('button');if(b){gallery(b.dataset.t);render()}};const at=GROUPS.find(g=>g[2]===t)[1].find(m=>ART[m[0]]&&ART[m[0]].g);if(at)A.gravures(ART[at[0]]);$('gal').innerHTML=GROUPS.find(g=>g[2]===t)[1].map(([v,l])=>{const a=ART[v],pic=a?`<svg viewBox="${-Math.max(a.w/2,50)-3} -53 ${Math.max(a.w,100)+6} 106" aria-hidden="true">${a.z.map(z=>`<path fill="${z[0]}" fill-rule="evenodd" d="${pth(z[1])}"/>`).join('')}<path fill="#33201a" fill-rule="evenodd" d="${pth(a.e)}"/></svg>`:`<svg viewBox="-54 -76 108 128" aria-hidden="true">${draw(ball({n:'',m:v},80),v)}</svg>`;return`<button type="button" data-m="${v}">${pic}${l}</button>`}).join('');
@@ -180,8 +182,7 @@ ${sh([...o.b.cuts,...o.b.body],2)}
 </Children></Shape>`).join('\n')}
 <Notes ShowOnLoad="0" Notes="${esc("Namen: "+s.map(o=>o.r.n.trim()).join(', '))}"/>
 </LightBurnProject>`}
-let vers='';$('svgb').onclick=()=>{vers='svg';$('go').onclick().finally(()=>{vers=''})};
-$('go').onclick=async()=>{const y=layout(),sv=vers==='svg',files=y.out.map((s,i)=>[`${S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel'}${y.out.length>1?'-planche-'+(i+1):''}.${sv?'svg':'lbrn2'}`,sv?A.svgf(s.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k]));return{x:o.x,y:o.y,p:{eng:z(orient([...o.b.head,...o.b.txt])),cut:z([...o.b.cuts,...o.b.body])}}})):lbrn(s,y.D)]),say=t=>$('msg').textContent=t;
+$('go').onclick=async()=>{const y=layout(),fm=A.format(),files=await Promise.all(y.out.map(async(s,i)=>[`${S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel'}${y.out.length>1?'-planche-'+(i+1):''}.${fm}`,fm!=='lbrn2'?await A.exporte(s.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k]));return{x:o.x,y:o.y,p:{eng:z(orient([...o.b.head,...o.b.txt])),cut:z([...o.b.cuts,...o.b.body])}}})):lbrn(s,y.D)])),say=t=>$('msg').textContent=t;
  await A.save(files);say("Datei liegt in Ihren Downloads.")};
 $('add').onclick=()=>add(S.rows.length,['']);$('vb').onclick=()=>{S.paint=false;render()};$('vp').onclick=()=>{S.paint=true;render()};
 function start(){const o=load()||{};if(o.rows&&!Array.isArray(o.rows))delete o.rows;S={...JSON.parse(DEF0),...o};$('font').innerHTML=A.POL.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');const lit=()=>{for(const k of RG)S[k]=A.mat()[k]};lit();
