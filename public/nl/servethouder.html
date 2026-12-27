@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Servethouder - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=43066cdf"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Servetten achteraan, zout en peper vooraan, met een tekening en een woordje.">
+<link rel="canonical" href="https://laserfacile.com/nl/servethouder.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/porte-serviettes.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/napkin-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/serviettenhalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/servethouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/napkin-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Servethouder - Laser Facile"><meta property="og:description" content="Servetten achteraan, zout en peper vooraan, met een tekening en een woordje."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/servethouder.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/porte-serviettes.html"],["en","English","../en/napkin-holder.html"],["de","Deutsch","../de/serviettenhalter.html"],["nl","Nederlands","../nl/servethouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=43066cdf"></script><script src="../commun/clipper.js?v=43066cdf"></script><script src="../commun/dessins.js?v=43066cdf"></script><script src="../commun/polices.js?v=43066cdf"></script><script src="../commun/earcut.js?v=43066cdf"></script><script src="../commun/vue3d.js?v=43066cdf"></script><script src="lasers.js?v=43066cdf"></script><script src="matieres.js?v=43066cdf"></script><script src="atelier.js?v=43066cdf"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'serviettes',coupe:true,neuf:true,dims:['w'],angle:[-.55,.36,1],titre:"Servethouder",intro:"Servetten achteraan, zout en peper vooraan, met een tekening en een woordje.",
+champs:[{id:'w',l:"Breedte van de servetten (mm)",t:'num',min:90,max:260,v:165,note:"Servet van 33 cm in vier gevouwen: 165 mm."},{id:'ep',l:"Plaats voor de servetten (mm)",t:'num',min:15,max:90,v:40},{id:'nt',l:"Gaten vooraan",t:'num',min:0,max:4,step:1,v:3},{id:'dt',l:"Diameter van de gaten (mm)",t:'num',min:20,max:80,v:44,note:"Meet je zoutvaatje en tel er 2 mm bij.",si:v=>v.nt>0},{h:"Versiering"},{id:'txt',l:"Tekst vooraan",t:'text',v:"Smakelijk"},{id:'pol',l:"Lettertype",t:'sel',v:'ronde',o:A.POL},{id:'des',l:"Tekening op het achterpaneel",t:'sel',v:'tasse',o:A.DESSINS},{id:'bo',l:"Bovenkant van het paneel",t:'sel',v:'arche',o:[['arche',"Rond"],['vague',"Golf"],['droit',"Recht"]]},{id:'peint',l:"Toon in twee tinten",t:'check',v:true}],
+aide:["Bescherm het hout met voedselveilige vernis of olie: de tafel wordt met een spons schoongemaakt.","De plaat met gaten houdt de vaatjes vast. Ze staan op de bodem.","Kleef viltjes onderaan."],
+faire(v,m){const t=m.t,s=m.slot,W=v.w+4,al=[],C=v.peint?['#7a5236','#e3c89a']:[0,0];const P=[],add=(n,cut,eng,fn,co,ec)=>{P.push({n,cut,eng:eng&&eng.length?inter(A.eo(eng),offset(cut,-.6)):[],fn,...(co?{co}:{}),ec:ec||[0,0,0]});return P[P.length-1]},vu=(cut,t,co,fn,ec,z)=>P.push({vue:1,cut,t,co,fn,ec:ec||[0,0,0],...(z?{zones:z}:{})});
+ let n=Math.round(v.nt),dt=v.dt;const pl=Math.floor((W-6)/(dt+6));if(n>pl){n=Math.max(0,pl);al.push(`Plaats voor ${n} gaten: maak breder, of verklein de diameter.`)}
+ const z0=6,av=n?dt+12:0,xA=n?av+t:t,zp=z0+t+22,x1=xA+v.ep+t,ha=Math.min(118,W*.62),T=[],tv=(nm,a,b,eng,o={},co=C[1],ec)=>{const q=A.traverse(a,b,W,t,s,o);T.push(...q.enc);const e=add(nm,q.cut,[],q.fn,co,ec);e.eng=eng?inter(A.eo(eng(q.l)),offset(q.cut,-.8)):[];return e};
+ // profil : x vers l'arrière. Les faces gravées regardent devant
+ tv("Bodem",[t+.1,z0],[x1-t-.1,z0],0,{},C[1],[0,0,-.6]);
+ const fr=tv("Voorkant",[0,zp+13],[0,z0-3],l=>text(v.txt,v.pol,0,l*.5,W*.7,l*.42).map(r=>r.map(p=>[-p[0],l-p[1]])),{},C[1],[-.6,0,0]);
+ if(n){const p=tv("Plaat met gaten",[t+.1,zp],[xA-t-.1,zp],0,{},C[1],[0,0,.7]);p.cut=diff(p.cut,Array.from({length:n},(_,i)=>circ((i-(n-1)/2)*(W/n),(av)/2-0,dt/2,80)));const q=tv("Midden",[xA-t,ha*.62],[xA-t,z0+t+.1],0,{},C[1],[0,0,1])}
+ const h=ha-6,b=tv("Achterpaneel",[x1-t,ha*.8],[x1-t,z0-3],0,{q:[.35,.8],te:14},C[1],[.6,0,0]),L=ha*.8-z0+3,hx=v.bo==='droit'?[box2(-W/2,-ha*.2,W/2,.05)]:v.bo==='arche'?[[[-W/2,.05],...Array.from({length:41},(_,i)=>{const a=Math.PI+Math.PI*i/40;return[W/2*Math.cos(a),ha*.32*Math.sin(a)*1]}),[W/2,.05]]]:[[[-W/2,.05],...Array.from({length:61},(_,i)=>{const u=i/60;return[-W/2+W*u,-ha*.16-ha*.09*Math.cos(u*4*Math.PI)]}),[W/2,.05]]],up=hx.map(r=>area(r)<0?[...r].reverse():r);b.cut=union(b.cut,up);b.eng=inter(A.dessin(v.des,0,0,ha*.6,W*.7).map(r=>r.map(p=>[-p[0],ha*.17-p[1]])),offset(b.cut,-1));
+ const pro=offset(offset([[[-5,0],[x1+5,0],[x1+5,ha*.8],[x1-t-6,ha*.8],[xA+6,ha*.62],[xA-t-6,ha*.6],[xA-t-9,zp+t+8],[-5,zp+t+(n?10:14)]]],-5),5),pf=union(pro,[box2(-5,0,16,8)],[box2(x1-14,0,x1+5,8)]),jo=diff(diff(pf,[rr((x1)/2,0,x1-36,6,3)]),T);
+ add("Zijsteun",jo,diff(offset(pro,-2.8),offset(pro,-3.5)),PL([0,-W/2-t,0],EX,EZ),C[0],[0,-.7,0]);add("Andere zijsteun",A.tourne(jo),A.tourne(diff(diff(offset(pro,-2.8),offset(pro,-3.5)),offset(T,1.4))),PL([0,W/2+t,0],[-1,0,0],EZ),C[0],[0,.7,0]);
+ P[P.length-2].eng=diff(P[P.length-2].eng,offset(T,1.4));
+ // devant vers la personne : on tourne tout d'un quart de tour
+ vu([rr(0,ha*.27,v.w-2,ha*.5,3)],v.ep*.7,'#f6f2ea',PL([x1-t-v.ep*.1,0,z0+t],[0,-1,0],EZ),[0,0,1.3]);if(n)for(let i=0;i<n;i++)for(const[z,l,k,c]of[[0,46,.92,i%2?'#4a4a4a':'#fbfbf7'],[46,10,.8,'#b9bfc4']])vu([circ(0,0,dt/2*k,40)],l,c,PL([t+av/2,(i-(n-1)/2)*(W/n),z0+t+z+l],EX,EY),[0,0,1.5]);
+ for(const e of P){const f=e.fn;e.fn=(a,b,c,d)=>{const w=f(a,b,c,d);return[-w[1],w[0]-x1/2,w[2]]};e.ec=[-e.ec[1],e.ec[0],e.ec[2]]}
+ return{...A.monte(P),alertes:al,info:`Afmeting: ${Math.round(W+2*t)} × ${Math.round(x1+6)} mm, hoogte ${Math.round(ha)} mm.`,nom:'porte-serviettes'}}});
+}
+</script></body></html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Ladekastje - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=43066cdf"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Voor schroeven, juwelen of garen: één tot vijf laden, elk met een gegraveerd label.">
+<link rel="canonical" href="https://laserfacile.com/nl/ladekastje.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/meuble-a-tiroirs.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/mini-drawers.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/schubladenschrank.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/ladekastje.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/mini-drawers.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Ladekastje - Laser Facile"><meta property="og:description" content="Voor schroeven, juwelen of garen: één tot vijf laden, elk met een gegraveerd label."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/ladekastje.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/meuble-a-tiroirs.html"],["en","English","../en/mini-drawers.html"],["de","Deutsch","../de/schubladenschrank.html"],["nl","Nederlands","../nl/ladekastje.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=43066cdf"></script><script src="../commun/clipper.js?v=43066cdf"></script><script src="../commun/dessins.js?v=43066cdf"></script><script src="../commun/polices.js?v=43066cdf"></script><script src="../commun/earcut.js?v=43066cdf"></script><script src="../commun/vue3d.js?v=43066cdf"></script><script src="lasers.js?v=43066cdf"></script><script src="matieres.js?v=43066cdf"></script><script src="atelier.js?v=43066cdf"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'tiroirs',coupe:true,neuf:true,dims:['w','p'],angle:[-.6,.3,1],titre:"Ladekastje",intro:"Voor schroeven, juwelen of garen: één tot vijf laden, elk met een gegraveerd label.",
+champs:[{id:'et',l:"Labels van de laden, één per regel",t:'area',v:"Schroeven\nNagels\nAllerlei"},{id:'w',l:"Breedte (mm)",t:'num',min:80,max:380,v:170},{id:'p',l:"Diepte (mm)",t:'num',min:70,max:300,v:130},{id:'ht',l:"Hoogte van een lade (mm)",t:'num',min:28,max:110,v:46},{id:'jeu',l:"Speling rond de laden (mm)",t:'num',min:.3,max:2,step:.1,v:.7},{h:"Versiering"},{id:'pol',l:"Lettertype",t:'sel',v:'ronde',o:A.POL},{id:'des',l:"Tekening op de zijkanten",t:'sel',v:'cle',o:A.DESSINS},{id:'pr',l:"Greep van de laden",t:'sel',v:'lune',o:[['lune',"Halve maan bovenaan"],['rond',"Rond gat"]]},{id:'peint',l:"Toon in twee tinten",t:'check',v:true}],
+aide:["Monteer eerst de laden: daarmee controleer je de speling voor je het kastje lijmt.","Een beetje kaarsvet onder de laden laat ze vlot glijden.","Schuurt een lade, schuur dan haar zijkanten, niet het kastje."],
+faire(v,m){const t=m.t,s=m.slot,E=A.liste(v.et),n=Math.max(1,Math.min(5,E.length||1)),al=[],W=v.w,D=v.p,j=v.jeu,h=v.ht,pas=h+2*j+t,z0=6,H=z0+n*pas+t,C=v.peint?['#5f7f8f','#ead9b4']:[0,0];const P=[],add=(n,cut,eng,fn,co,ec)=>{P.push({n,cut,eng:eng&&eng.length?inter(A.eo(eng),offset(cut,-.6)):[],fn,...(co?{co}:{}),ec:ec||[0,0,0]});return P[P.length-1]},vu=(cut,t,co,fn,ec,z)=>P.push({vue:1,cut,t,co,fn,ec:ec||[0,0,0],...(z?{zones:z}:{})});if(E.length>5)al.push("Hoogstens vijf laden.");
+ // meuble : deux joues en profil (x de l'arrière vers l'avant), étagères et dos entre elles
+ const T=[],tv=(nm,a,b,o,ec)=>{const q=A.traverse(a,b,W,t,s,o||{});T.push(...q.enc);add(nm,q.cut,[],q.fn,C[0],ec)};for(let i=0;i<=n;i++)tv(i===0?"Bodem":i===n?"Bovenkant":"Legplank",[t+.1,z0+i*pas],[D+t,z0+i*pas],{},[0,0,i===n?.9:i===0?-.6:0]);tv("Achterkant",[0,H],[0,z0],n>2?{q:Array.from({length:n},(_,i)=>(i+.5)*pas/(H-z0)),te:Math.min(16,h*.4)}:{},[-.8,0,0]);
+ const x0=-5,x9=D+t+5,pro=[rr((x0+x9)/2,(H+5)/2,x9-x0,H+5,5)],jo=diff(pro,[...T,rr((x0+x9)/2,0,x9-x0-34,7,3)]),ed=diff(A.eo([...A.dessin(v.des,(x0+x9)/2,H/2+3,Math.min(H*.6,D*.7),D*.6),...diff(offset(pro,-2.6),offset(pro,-3.3))]),offset(T,1.4));add("Zijsteun",jo,ed,PL([0,-W/2-t,0],EX,EZ),C[0],[0,-.8,0]);add("Andere zijsteun",A.tourne(jo),A.tourne(ed),PL([0,W/2+t,0],[-1,0,0],EZ),C[0],[0,.8,0]);
+ // on regarde l'avant : le meuble tourne d'un quart de tour
+ for(const e of P){const f=e.fn;e.fn=(a,b,c,d)=>{const w=f(a,b,c,d);return[w[1],-w[0]+D/2,w[2]]};e.ec=[e.ec[1],-e.ec[0],e.ec[2]]}
+ const Xo=W-2*j,Yo=D-j,tr=A.caisse(Xo,Yo,h,t,'gdarb',Math.max(10,h*.26)),r=Math.min(13,h*.3,Xo*.12);tr.a=diff(tr.a,[v.pr==='rond'?circ(Xo/2,h*.68,r*.8,50):ell(Xo/2,h,r*1.25,r,60)]);
+ for(let i=0;i<n;i++){const k=n-1-i,mv=(p,q)=>[p[0],p[1]-q*Yo*(.62-.17*i),p[2]],q=A.pose3(tr,Xo,Yo,h,t,[-Xo/2,-D/2-t+j*.0,z0+k*pas+t+j],mv,{a:[...text(E[i]||'',v.pol,Xo/2,(h-r*(v.pr==='rond'?1.6:1))*.5+t*.3,Xo*.72,(h-r)*.42)]},"Lade, ");for(const e of q.V)P.push({...e,...(C[1]?{co:C[1]}:{}),ec:[0,-1.5-.2*i,0]})}
+ return{...A.monte(P),ouvrable:true,alertes:al,info:`Kastje: ${Math.round(W+2*t)} × ${Math.round(x9-x0)} × ${Math.round(H+5)} mm. Binnenkant van een lade: ${Math.round(Xo-2*t)} × ${Math.round(Yo-2*t)} × ${Math.round(h-t)} mm.`,nom:'meuble-a-tiroirs'}}});
+}
+</script></body></html>

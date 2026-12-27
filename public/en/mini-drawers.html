@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mini drawers - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=43066cdf"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="For screws, jewellery or threads: one to five drawers, each with its engraved label.">
+<link rel="canonical" href="https://laserfacile.com/en/mini-drawers.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/meuble-a-tiroirs.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/mini-drawers.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/schubladenschrank.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/ladekastje.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/mini-drawers.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Mini drawers - Laser Facile"><meta property="og:description" content="For screws, jewellery or threads: one to five drawers, each with its engraved label."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/mini-drawers.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/meuble-a-tiroirs.html"],["en","English","../en/mini-drawers.html"],["de","Deutsch","../de/schubladenschrank.html"],["nl","Nederlands","../nl/ladekastje.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=43066cdf"></script><script src="../commun/clipper.js?v=43066cdf"></script><script src="../commun/dessins.js?v=43066cdf"></script><script src="../commun/polices.js?v=43066cdf"></script><script src="../commun/earcut.js?v=43066cdf"></script><script src="../commun/vue3d.js?v=43066cdf"></script><script src="lasers.js?v=43066cdf"></script><script src="matieres.js?v=43066cdf"></script><script src="atelier.js?v=43066cdf"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'tiroirs',coupe:true,neuf:true,dims:['w','p'],angle:[-.6,.3,1],titre:"Mini drawers",intro:"For screws, jewellery or threads: one to five drawers, each with its engraved label.",
+champs:[{id:'et',l:"Drawer labels, one per line",t:'area',v:"Screws\nNails\nOdds and ends"},{id:'w',l:"Width (mm)",t:'num',min:80,max:380,v:170},{id:'p',l:"Depth (mm)",t:'num',min:70,max:300,v:130},{id:'ht',l:"Drawer height (mm)",t:'num',min:28,max:110,v:46},{id:'jeu',l:"Clearance around the drawers (mm)",t:'num',min:.3,max:2,step:.1,v:.7},{h:"Decoration"},{id:'pol',l:"Lettering",t:'sel',v:'ronde',o:A.POL},{id:'des',l:"Picture on the sides",t:'sel',v:'cle',o:A.DESSINS},{id:'pr',l:"Drawer pull",t:'sel',v:'lune',o:[['lune',"Half-moon at the top"],['rond',"Round hole"]]},{id:'peint',l:"Show in two shades",t:'check',v:true}],
+aide:["Assemble the drawers first: use them to check the fit of the cabinet before gluing it.","A little candle wax under the drawers makes them slide easily.","If a drawer rubs, sand its sides, not the cabinet."],
+faire(v,m){const t=m.t,s=m.slot,E=A.liste(v.et),n=Math.max(1,Math.min(5,E.length||1)),al=[],W=v.w,D=v.p,j=v.jeu,h=v.ht,pas=h+2*j+t,z0=6,H=z0+n*pas+t,C=v.peint?['#5f7f8f','#ead9b4']:[0,0];const P=[],add=(n,cut,eng,fn,co,ec)=>{P.push({n,cut,eng:eng&&eng.length?inter(A.eo(eng),offset(cut,-.6)):[],fn,...(co?{co}:{}),ec:ec||[0,0,0]});return P[P.length-1]},vu=(cut,t,co,fn,ec,z)=>P.push({vue:1,cut,t,co,fn,ec:ec||[0,0,0],...(z?{zones:z}:{})});if(E.length>5)al.push("Five drawers at most.");
+ // meuble : deux joues en profil (x de l'arrière vers l'avant), étagères et dos entre elles
+ const T=[],tv=(nm,a,b,o,ec)=>{const q=A.traverse(a,b,W,t,s,o||{});T.push(...q.enc);add(nm,q.cut,[],q.fn,C[0],ec)};for(let i=0;i<=n;i++)tv(i===0?"Base":i===n?"Top":"Shelf",[t+.1,z0+i*pas],[D+t,z0+i*pas],{},[0,0,i===n?.9:i===0?-.6:0]);tv("Back",[0,H],[0,z0],n>2?{q:Array.from({length:n},(_,i)=>(i+.5)*pas/(H-z0)),te:Math.min(16,h*.4)}:{},[-.8,0,0]);
+ const x0=-5,x9=D+t+5,pro=[rr((x0+x9)/2,(H+5)/2,x9-x0,H+5,5)],jo=diff(pro,[...T,rr((x0+x9)/2,0,x9-x0-34,7,3)]),ed=diff(A.eo([...A.dessin(v.des,(x0+x9)/2,H/2+3,Math.min(H*.6,D*.7),D*.6),...diff(offset(pro,-2.6),offset(pro,-3.3))]),offset(T,1.4));add("Side support",jo,ed,PL([0,-W/2-t,0],EX,EZ),C[0],[0,-.8,0]);add("Other side support",A.tourne(jo),A.tourne(ed),PL([0,W/2+t,0],[-1,0,0],EZ),C[0],[0,.8,0]);
+ // on regarde l'avant : le meuble tourne d'un quart de tour
+ for(const e of P){const f=e.fn;e.fn=(a,b,c,d)=>{const w=f(a,b,c,d);return[w[1],-w[0]+D/2,w[2]]};e.ec=[e.ec[1],-e.ec[0],e.ec[2]]}
+ const Xo=W-2*j,Yo=D-j,tr=A.caisse(Xo,Yo,h,t,'gdarb',Math.max(10,h*.26)),r=Math.min(13,h*.3,Xo*.12);tr.a=diff(tr.a,[v.pr==='rond'?circ(Xo/2,h*.68,r*.8,50):ell(Xo/2,h,r*1.25,r,60)]);
+ for(let i=0;i<n;i++){const k=n-1-i,mv=(p,q)=>[p[0],p[1]-q*Yo*(.62-.17*i),p[2]],q=A.pose3(tr,Xo,Yo,h,t,[-Xo/2,-D/2-t+j*.0,z0+k*pas+t+j],mv,{a:[...text(E[i]||'',v.pol,Xo/2,(h-r*(v.pr==='rond'?1.6:1))*.5+t*.3,Xo*.72,(h-r)*.42)]},"Drawer, ");for(const e of q.V)P.push({...e,...(C[1]?{co:C[1]}:{}),ec:[0,-1.5-.2*i,0]})}
+ return{...A.monte(P),ouvrable:true,alertes:al,info:`Cabinet: ${Math.round(W+2*t)} × ${Math.round(x9-x0)} × ${Math.round(H+5)} mm. Inside of a drawer: ${Math.round(Xo-2*t)} × ${Math.round(Yo-2*t)} × ${Math.round(h-t)} mm.`,nom:'meuble-a-tiroirs'}}});
+}
+</script></body></html>

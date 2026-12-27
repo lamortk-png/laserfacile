@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Tirelire maison</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'tirelire',coupe:true,neuf:true,dims:['w','h'],angle:[-.6,.32,1],titre:'Tirelire maison',intro:'Une petite maison qui garde les économies, avec un prénom et une trappe cachée dessous.',
+champs:[{id:'txt',l:'Prénom',t:'text',v:'Emma'},{id:'t2',l:'Petit texte sous le prénom',t:'text',v:'Mes économies'},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'w',l:'Largeur (mm)',t:'num',min:70,max:200,v:110},{id:'d',l:'Profondeur (mm)',t:'num',min:60,max:200,v:90},{id:'h',l:'Hauteur des murs (mm)',t:'num',min:60,max:200,v:80},{id:'fe',l:'Longueur de la fente (mm)',t:'num',min:28,max:85,v:32,note:'32 mm pour les pièces. 85 mm pour glisser aussi des billets pliés.'},{h:'Le décor'},{id:'des',l:'Dessin en haut de la façade',t:'sel',v:'coeur',o:A.DESSINS},{id:'to',l:'Toit',t:'sel',v:'tuiles',o:A.DECO.toits},{id:'cou',l:'Couleurs de l\'aperçu',t:'sel',v:'bleu',o:A.DECO.teintes},{id:'vit',l:'Fenêtre ronde, pour voir les pièces',t:'check',v:true}],
+aide:['Collez tout, sauf la trappe : elle se visse sous le fond avec deux petites vis à bois.','Pour la fenêtre, collez derrière un morceau de plastique transparent avant de monter les murs.','Les petites pièces de monnaie ne conviennent pas aux enfants de moins de 3 ans.'],
+faire(v,m){const t=m.t,s=m.slot,C=A.DECO.PAL[v.cou],W=v.w,D=v.d,hw=v.h,z0=7+t,al=[],r=Math.min(W,D)*.2,q=Math.min(W*.13,hw*.16),fz=hw-q*.25;let fe=v.fe;if(fe>D-14){fe=D-14;al.push(`Fente réduite à ${Math.floor(fe)} mm : agrandissez la profondeur.`)}
+ const ec=(x,y)=>[[-1,-1],[1,1]].map(([a,b])=>circ(x+a*r*.98,y+b*r*.98,1,14)),av=v.vit?[circ(0,fz,q,60)]:[],eav=[...text(v.txt,v.pol,0,z0+t+(fz-q-z0-t)*.68,W*.78,(fz-q-z0)*.34),...text(v.t2,v.pol,0,z0+t+(fz-q-z0-t)*.24,W*.7,(fz-q-z0)*.17),...A.dessin(v.des,0,hw+W*.2,W*.15,W*.22),...(v.vit?diff([circ(0,fz,q+3.2,60)],[circ(0,fz,q+2.4,60)]):[])];
+ const M=A.maisonnette({W,D,hw,t,s,z0,to:v.to,qt:11,co:C[0],ct:C[1],sol:C[0],ov:9,av,eav,trouSol:[circ(0,0,r,60),...ec(0,0)],mur:(w,h)=>{const n=Math.max(3,Math.round(h/13));return{eng:Array.from({length:n},(_,j)=>j).flatMap(j=>[...(j?[rect(0,j*h/n,w-3,.6)]:[]),...Array.from({length:Math.ceil(w/22)+1},(_,i)=>-w/2+(i+(j%2)*.5)*22).filter(x=>Math.abs(x)<w/2-3).map(x=>rect(x,(j+.5)*h/n,.6,h/n-.6))])}}}),P=M.P,a=P.find(p=>p.n==='Toit droit'),L=M.R[0].L,fr=[rr(L*.62,0,3.6,fe,1.8)];a.cut=diff(a.cut,fr);a.eng=diff(a.eng,offset(fr,2));
+ P.push({n:'Trappe',cut:diff([rr(0,0,r*2+16,r*2+16,5)],ec(0,0)),eng:[],co:C[2],ec:[0,0,-1.1],fn:PL([0,0,z0-.05],EX,EY)});if(v.vit)P.push({vue:1,cut:[circ(0,fz,q+2,50)],t:.5,co:'#bcd3df',ec:[0,-.8,0],fn:PL([0,-D/2+.1,0],EX,EZ)});
+ return{...A.monte(P),alertes:al,info:`Hauteur : ${Math.round(M.za)} mm.`,nom:'tirelire-'+A.fichier(v.txt||'maison')}}});
+}
+</script></body></html>

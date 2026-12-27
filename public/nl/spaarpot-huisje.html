@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Spaarpot huisje - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=43066cdf"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Een huisje dat het spaargeld bewaart, met een naam en een verborgen luikje onderaan.">
+<link rel="canonical" href="https://laserfacile.com/nl/spaarpot-huisje.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/tirelire-maison.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/house-money-box.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/spardose-haus.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/spaarpot-huisje.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/house-money-box.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Spaarpot huisje - Laser Facile"><meta property="og:description" content="Een huisje dat het spaargeld bewaart, met een naam en een verborgen luikje onderaan."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/spaarpot-huisje.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/tirelire-maison.html"],["en","English","../en/house-money-box.html"],["de","Deutsch","../de/spardose-haus.html"],["nl","Nederlands","../nl/spaarpot-huisje.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=43066cdf"></script><script src="../commun/clipper.js?v=43066cdf"></script><script src="../commun/dessins.js?v=43066cdf"></script><script src="../commun/polices.js?v=43066cdf"></script><script src="../commun/earcut.js?v=43066cdf"></script><script src="../commun/vue3d.js?v=43066cdf"></script><script src="lasers.js?v=43066cdf"></script><script src="matieres.js?v=43066cdf"></script><script src="atelier.js?v=43066cdf"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'tirelire',coupe:true,neuf:true,dims:['w','h'],angle:[-.6,.32,1],titre:"Spaarpot huisje",intro:"Een huisje dat het spaargeld bewaart, met een naam en een verborgen luikje onderaan.",
+champs:[{id:'txt',l:"Voornaam",t:'text',v:'Emma'},{id:'t2',l:"Kleine tekst onder de naam",t:'text',v:"Mijn spaarcentjes"},{id:'pol',l:"Lettertype",t:'sel',v:'ronde',o:A.POL},{id:'w',l:"Breedte (mm)",t:'num',min:70,max:200,v:110},{id:'d',l:"Diepte (mm)",t:'num',min:60,max:200,v:90},{id:'h',l:"Hoogte van de muren (mm)",t:'num',min:60,max:200,v:80},{id:'fe',l:"Lengte van de gleuf (mm)",t:'num',min:28,max:85,v:32,note:"32 mm voor munten. 85 mm om ook gevouwen biljetten in te steken."},{h:"Versiering"},{id:'des',l:"Tekening bovenaan de gevel",t:'sel',v:'coeur',o:A.DESSINS},{id:'to',l:"Dak",t:'sel',v:'tuiles',o:A.DECO.toits},{id:'cou',l:"Kleuren van het voorbeeld",t:'sel',v:'bleu',o:A.DECO.teintes},{id:'vit',l:"Rond venster, om de munten te zien",t:'check',v:true}],
+aide:["Lijm alles, behalve het luikje: dat schroef je onder de bodem met twee kleine houtschroeven.","Lijm voor het venster een stukje doorzichtig plastic erachter voor je de muren monteert.","Kleine munten zijn niet geschikt voor kinderen onder 3 jaar."],
+faire(v,m){const t=m.t,s=m.slot,C=A.DECO.PAL[v.cou],W=v.w,D=v.d,hw=v.h,z0=7+t,al=[],r=Math.min(W,D)*.2,q=Math.min(W*.13,hw*.16),fz=hw-q*.25;let fe=v.fe;if(fe>D-14){fe=D-14;al.push(`Gleuf verkleind tot ${Math.floor(fe)} mm: maak de diepte groter.`)}
+ const ec=(x,y)=>[[-1,-1],[1,1]].map(([a,b])=>circ(x+a*r*.98,y+b*r*.98,1,14)),av=v.vit?[circ(0,fz,q,60)]:[],eav=[...text(v.txt,v.pol,0,z0+t+(fz-q-z0-t)*.68,W*.78,(fz-q-z0)*.34),...text(v.t2,v.pol,0,z0+t+(fz-q-z0-t)*.24,W*.7,(fz-q-z0)*.17),...A.dessin(v.des,0,hw+W*.2,W*.15,W*.22),...(v.vit?diff([circ(0,fz,q+3.2,60)],[circ(0,fz,q+2.4,60)]):[])];
+ const M=A.maisonnette({W,D,hw,t,s,z0,to:v.to,qt:11,co:C[0],ct:C[1],sol:C[0],ov:9,av,eav,trouSol:[circ(0,0,r,60),...ec(0,0)],mur:(w,h)=>{const n=Math.max(3,Math.round(h/13));return{eng:Array.from({length:n},(_,j)=>j).flatMap(j=>[...(j?[rect(0,j*h/n,w-3,.6)]:[]),...Array.from({length:Math.ceil(w/22)+1},(_,i)=>-w/2+(i+(j%2)*.5)*22).filter(x=>Math.abs(x)<w/2-3).map(x=>rect(x,(j+.5)*h/n,.6,h/n-.6))])}}}),P=M.P,a=P.find(p=>p.n==="Rechter dakdeel"),L=M.R[0].L,fr=[rr(L*.62,0,3.6,fe,1.8)];a.cut=diff(a.cut,fr);a.eng=diff(a.eng,offset(fr,2));
+ P.push({n:"Luikje",cut:diff([rr(0,0,r*2+16,r*2+16,5)],ec(0,0)),eng:[],co:C[2],ec:[0,0,-1.1],fn:PL([0,0,z0-.05],EX,EY)});if(v.vit)P.push({vue:1,cut:[circ(0,fz,q+2,50)],t:.5,co:'#bcd3df',ec:[0,-.8,0],fn:PL([0,-D/2+.1,0],EX,EZ)});
+ return{...A.monte(P),alertes:al,info:`Hoogte: ${Math.round(M.za)} mm.`,nom:'tirelire-'+A.fichier(v.txt||'maison')}}});
+}
+</script></body></html>

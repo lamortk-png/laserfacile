@@ -2920,3 +2920,325 @@ Trou réduit à|Hole reduced to|Loch verkleinert auf|Gat verkleind tot
 Allumer|Light on|Licht an|Licht aan
 Éteindre|Light off|Licht aus|Licht uit
 Collez les entretoises en piles derrière la plaque, puis le ruban LED à 1 cm du bord.|Glue the spacers in stacks behind the plate, then the LED strip 1 cm from the edge.|Kleben Sie die Abstandshalter gestapelt hinter die Platte, dann den LED-Streifen 1 cm vom Rand.|Lijm de afstandhouders in stapels achter de plaat en kleef dan de ledstrip op 1 cm van de rand.
+Numéros de table et décor de gâteau|Table numbers and cake topper|Tischnummern und Tortendeko|Tafelnummers en taartdecoratie
+Numéros ou noms sur pied, décor à piquer|Numbers or names on a stand, topper to stick in|Nummern oder Namen mit Fuß, Deko zum Stecken|Nummers of namen op voet, prikker voor de taart
+Mariage, communion, baptême, anniversaire, gâteau, table, numéro, fête, restaurant, topper|Wedding, communion, christening, birthday, cake, table, number, party, restaurant, topper|Hochzeit, Kommunion, Taufe, Geburtstag, Torte, Tisch, Nummer, Feier, Restaurant, Topper|Huwelijk, communie, doop, verjaardag, taart, tafel, nummer, feest, restaurant, topper
+Étiquettes de valise et médailles|Luggage and pet tags|Kofferanhänger und Tiermarken|Kofferlabels en penningen
+Valise, cartable, chien ou chat|Suitcase, school bag, dog or cat|Koffer, Schulranzen, Hund oder Katze|Koffer, schooltas, hond of kat
+Contreplaqué 3 mm, ou acrylique|3 mm plywood, or acrylic|Sperrholz 3 mm oder Acryl|Multiplex 3 mm, of acryl
+Valise, voyage, bagage, chien, chat, médaille, collier, téléphone, école, cartable, sac|Suitcase, travel, luggage, dog, cat, tag, collar, phone, school, bag|Koffer, Reise, Gepäck, Hund, Katze, Marke, Halsband, Telefon, Schule, Ranzen, Tasche|Koffer, reis, bagage, hond, kat, penning, halsband, telefoon, school, tas
+Panier et cache-pot|Basket and planter|Korb und Übertopf|Mand en bloempot
+Cœur, rond, nuage ou tulipe, anse en corde|Heart, round, cloud or tulip, rope handle|Herz, rund, Wolke oder Tulpe, Henkel aus Seil|Hart, rond, wolk of tulp, handvat van touw
+Fête des mères, panier, fleurs, plante, pot, Pâques, œufs, cadeau, corde, mariage, cœur|Mother's Day, basket, flowers, plant, pot, Easter, eggs, gift, rope, wedding, heart|Muttertag, Korb, Blumen, Pflanze, Topf, Ostern, Eier, Geschenk, Seil, Hochzeit, Herz|Moederdag, mand, bloemen, plant, pot, Pasen, eieren, cadeau, touw, huwelijk, hart
+Arbre généalogique|Family tree|Stammbaum|Stamboom
+Un cœur ou une feuille par prénom|A heart or a leaf for each name|Ein Herz oder ein Blatt pro Name|Een hart of blad per naam
+Famille, grands-parents, mamie, papy, prénom, fête des mères, cadeau, mur, généalogie, naissance, mariage|Family, grandparents, grandma, grandpa, name, Mother's Day, gift, wall, genealogy, birth, wedding|Familie, Großeltern, Oma, Opa, Name, Muttertag, Geschenk, Wand, Ahnen, Geburt, Hochzeit|Familie, grootouders, oma, opa, naam, moederdag, cadeau, muur, genealogie, geboorte, huwelijk
+Fenêtre lumineuse|Light-up window|Leuchtfenster|Verlicht raam
+Une scène en profondeur derrière des croisillons|A layered scene behind window bars|Eine Szene mit Tiefe hinter Sprossen|Een scène met diepte achter een kruisraam
+Lumière, LED, tableau, relief, Noël, chambre, enfant, couches, village, sapin, lune, veilleuse, ombre|Light, LED, picture, relief, Christmas, bedroom, child, layers, village, tree, moon, night light, shadow box|Licht, LED, Bild, Relief, Weihnachten, Kinderzimmer, Schichten, Dorf, Tanne, Mond, Nachtlicht, Schatten|Licht, led, schilderij, reliëf, kerst, kinderkamer, lagen, dorp, spar, maan, nachtlampje, schaduw
+Maison de poupée|Doll's house|Puppenhaus|Poppenhuis
+Un à trois étages, échelle et meubles|One to three floors, ladder and furniture|Ein bis drei Etagen, Leiter und Möbel|Eén tot drie verdiepingen, ladder en meubels
+Maison, poupée, enfant, jouet, fille, garçon, meubles, cadeau, figurine, chambre|House, doll, child, toy, girl, boy, furniture, gift, figure, bedroom|Haus, Puppe, Kind, Spielzeug, Mädchen, Junge, Möbel, Geschenk, Figur, Zimmer|Huis, pop, kind, speelgoed, meisje, jongen, meubels, cadeau, figuur, kamer
+Animaux à emboîter|Slot-together animals|Steck-Tiere|Insteekdieren
+Huit animaux et un sapin, sans colle|Eight animals and a tree, no glue|Acht Tiere und eine Tanne, ohne Leim|Acht dieren en een spar, zonder lijm
+Animal, animaux, enfant, jouet, débutant, éléphant, girafe, chien, chat, lapin, dinosaure, mouton, cheval, sapin, puzzle 3D, zoo, ferme|Animal, animals, child, toy, beginner, elephant, giraffe, dog, cat, rabbit, dinosaur, sheep, horse, tree, 3D puzzle, zoo, farm|Tier, Tiere, Kind, Spielzeug, Anfänger, Elefant, Giraffe, Hund, Katze, Hase, Dinosaurier, Schaf, Pferd, Tanne, 3D-Puzzle, Zoo, Bauernhof|Dier, dieren, kind, speelgoed, beginner, olifant, giraf, hond, kat, konijn, dinosaurus, schaap, paard, spar, 3D-puzzel, dierentuin, boerderij
+Mangeoire et nichoir|Bird feeder and nest box|Futterhaus und Nistkasten|Voederhuisje en nestkast
+Pour les oiseaux du jardin, toit au choix|For garden birds, choice of roof|Für Gartenvögel, Dach nach Wahl|Voor tuinvogels, dak naar keuze
+Contreplaqué extérieur 5 mm|Exterior plywood 5 mm|Außensperrholz 5 mm|Buitenmultiplex 5 mm
+Oiseau, oiseaux, jardin, mésange, moineau, graines, nid, cabane, nature, hiver, extérieur, balcon|Bird, birds, garden, tit, sparrow, seeds, nest, house, nature, winter, outdoor, balcony|Vogel, Vögel, Garten, Meise, Spatz, Futter, Nest, Haus, Natur, Winter, draußen, Balkon|Vogel, vogels, tuin, mees, mus, zaden, nest, huisje, natuur, winter, buiten, balkon
+Avec un prénom et une trappe dessous|With a name and a hatch underneath|Mit Namen und Klappe unten|Met een naam en een luikje onderaan
+Tirelire, argent, pièces, enfant, cadeau, naissance, économies, maison, prénom|Money box, piggy bank, money, coins, child, gift, birth, savings, house, name|Spardose, Geld, Münzen, Kind, Geschenk, Geburt, Sparen, Haus, Name|Spaarpot, geld, munten, kind, cadeau, geboorte, sparen, huis, naam
+Étiquettes de jardin|Garden markers|Gartenschilder|Plantenlabels
+Une par légume ou par fleur, par liste|One per vegetable or flower, from a list|Eines pro Gemüse oder Blume, per Liste|Eén per groente of bloem, via een lijst
+Contreplaqué extérieur 3 à 5 mm|Exterior plywood 3 to 5 mm|Außensperrholz 3 bis 5 mm|Buitenmultiplex 3 tot 5 mm
+Jardin, potager, plante, légume, fleur, herbe, piquet, serre, tomate, extérieur, balcon|Garden, vegetable garden, plant, vegetable, flower, herb, stake, greenhouse, tomato, outdoor, balcony|Garten, Gemüsegarten, Pflanze, Gemüse, Blume, Kräuter, Stecker, Gewächshaus, Tomate, draußen, Balkon|Tuin, moestuin, plant, groente, bloem, kruiden, steker, serre, tomaat, buiten, balkon
+Petit meuble à tiroirs|Mini drawers|Kleiner Schubladenschrank|Ladekastje
+Un à cinq tiroirs, étiquettes gravées|One to five drawers, engraved labels|Ein bis fünf Schubladen, gravierte Schilder|Eén tot vijf laden, gegraveerde labels
+Coffret pour une bouteille|Bottle gift box|Geschenkbox für eine Flasche|Kistje voor een fles
+Côtés ajourés, couvercle et prénom|Openwork sides, lid and name|Durchbrochene Seiten, Deckel und Name|Opengewerkte zijkanten, deksel en naam
+Vin, champagne, bouteille, cadeau, anniversaire, mariage, fête des pères, coffret, boîte, apéritif|Wine, champagne, bottle, gift, birthday, wedding, Father's Day, case, box, drinks|Wein, Champagner, Flasche, Geschenk, Geburtstag, Hochzeit, Vatertag, Kiste, Box, Aperitif|Wijn, champagne, fles, cadeau, verjaardag, huwelijk, vaderdag, kistje, doos, aperitief
+Porte-serviettes de table|Napkin holder|Serviettenhalter|Servethouder
+Avec le sel, le poivre et un petit mot|With salt, pepper and a few words|Mit Salz, Pfeffer und ein paar Worten|Met zout, peper en een woordje
+Pignon arrière|Back gable|Giebel hinten|Achtergevel
+Pignon avant|Front gable|Giebel vorne|Voorgevel met punt
+Numéros des pièces|Part numbers|Teilenummern|Nummers van de stukken
+Une couleur par étape|One colour per step|Eine Farbe pro Schritt|Eén kleur per stap
+Épaisseur du bois|Wood thickness|Holzdicke|Houtdikte
+Soulever le toit|Lift the roof|Dach anheben|Dak optillen
+Plaque à découper|Cutting sheet|Schneideplatte|Snijplaat
+Agrandir|Enlarge|Vergrößern|Vergroten
+Gravures|Engravings|Gravuren|Gravures
+Un arbre en bois à accrocher au mur, avec une feuille ou un cœur pour chaque prénom.|A wooden tree to hang on the wall, with a leaf or a heart for each name.|Ein Holzbaum für die Wand, mit einem Blatt oder Herz für jeden Namen.|Een houten boom voor aan de muur, met een blad of hart voor elke naam.
+En haut, un prénom par ligne|At the top, one name per line|Oben, ein Name pro Zeile|Bovenaan, één naam per regel
+Au milieu|In the middle|In der Mitte|In het midden
+En bas|At the bottom|Unten|Onderaan
+Nom de famille|Family name|Familienname|Familienaam
+La forme|Shape|Die Form|De vorm
+Largeur de l'arbre (mm)|Tree width (mm)|Breite des Baums (mm)|Breedte van de boom (mm)
+Forme des étiquettes|Shape of the labels|Form der Schilder|Vorm van de labels
+Feuilles|Leaves|Blätter|Bladeren
+Nuages|Clouds|Wolken|Wolken
+Vert et bois|Green and wood|Grün und Holz|Groen en hout
+Automne|Autumn|Herbst|Herfst
+Arbre :|Tree:|Baum:|Boom:
+Arbre|Tree|Baum|Boom
+Les grands-parents en haut, les parents au milieu, les enfants en bas : ou l'inverse, comme vous voulez.|Grandparents at the top, parents in the middle, children at the bottom: or the other way round, as you like.|Großeltern oben, Eltern in der Mitte, Kinder unten: oder umgekehrt, ganz wie Sie möchten.|Grootouders boven, ouders in het midden, kinderen onder: of omgekeerd, zoals je wilt.
+Collez les prénoms sur les repères gravés. Un nouveau bébé ? Refaites une seule étiquette.|Glue the names onto the engraved marks. A new baby? Just make one more label.|Kleben Sie die Namen auf die gravierten Markierungen. Ein neues Baby? Machen Sie nur ein Schild mehr.|Lijm de namen op de gegraveerde merktekens. Een nieuwe baby? Maak gewoon één label bij.
+Peignez l'arbre et les étiquettes avant de coller.|Paint the tree and the labels before gluing.|Bemalen Sie Baum und Schilder vor dem Kleben.|Schilder de boom en de labels voor het lijmen.
+Le trou en haut sert à l'accrocher à un petit clou.|The hole at the top is for hanging it on a small nail.|Das Loch oben dient zum Aufhängen an einem kleinen Nagel.|Het gat bovenaan dient om hem aan een spijkertje te hangen.
+Écrivez au moins un prénom.|Write at least one name.|Schreiben Sie mindestens einen Namen.|Schrijf minstens één naam.
+Beaucoup de prénoms sur une ligne : agrandissez l'arbre.|Many names on one row: make the tree larger.|Viele Namen in einer Reihe: Vergrößern Sie den Baum.|Veel namen op één rij: maak de boom groter.
+prénoms.|names.|Namen.|namen.
+Pour|For|Für|Voor
+Pour retrouver une valise, un cartable, un chien ou un chat : un nom, et le numéro à appeler.|To find a suitcase, a school bag, a dog or a cat again: a name, and the number to call.|Damit Koffer, Ranzen, Hund oder Katze zurückfinden: ein Name und die Telefonnummer.|Om een koffer, schooltas, hond of kat terug te vinden: een naam en het telefoonnummer.
+Une valise|A suitcase|Einen Koffer|Een koffer
+Un cartable|A school bag|Einen Schulranzen|Een schooltas
+Un chien|A dog|Einen Hund|Een hond
+Un chat|A cat|Eine Katze|Een kat
+Une étiquette par ligne|One tag per line|Ein Schild pro Zeile|Eén label per regel
+Emma Exemple;04 00 00 00 00;Bruxelles|Emma Example;04 00 00 00 00;Brussels|Emma Beispiel;04 00 00 00 00;Brüssel|Emma Voorbeeld;04 00 00 00 00;Brussel
+Séparez les lignes du texte par un point-virgule : nom ; téléphone ; ville.|Separate the lines of text with a semicolon: name ; phone ; town.|Trennen Sie die Textzeilen mit einem Strichpunkt: Name ; Telefon ; Ort.|Scheid de tekstregels met een puntkomma: naam ; telefoon ; plaats.
+Valise : 96. Cartable : 60. Chien : 40. Chat : 28.|Suitcase: 96. School bag: 60. Dog: 40. Cat: 28.|Koffer: 96. Ranzen: 60. Hund: 40. Katze: 28.|Koffer: 96. Schooltas: 60. Hond: 40. Kat: 28.
+« Affiche » reste lisible en tout petit.|“Poster” stays readable at very small sizes.|„Plakat“ bleibt auch ganz klein lesbar.|“Affiche” blijft ook heel klein leesbaar.
+Étiquette|Label|Schild|Label
+Vernissez les deux faces : la pluie et la poussière effacent vite un bois brut.|Varnish both sides: rain and dust quickly wear away bare wood.|Lackieren Sie beide Seiten: Regen und Staub setzen rohem Holz schnell zu.|Vernis beide kanten: regen en stof tasten kaal hout snel aan.
+Passez un anneau fendu dans le trou, et vérifiez-le de temps en temps.|Put a split ring through the hole and check it from time to time.|Ziehen Sie einen Schlüsselring durch das Loch und prüfen Sie ihn ab und zu.|Steek een splitring door het gat en controleer hem af en toe.
+Une médaille ne remplace pas la puce électronique.|A tag does not replace a microchip.|Eine Marke ersetzt nicht den Mikrochip.|Een penning vervangt de chip niet.
+Pour un chat, prenez un collier qui s'ouvre tout seul s'il reste accroché.|For a cat, use a collar that opens by itself if it gets caught.|Für eine Katze nehmen Sie ein Halsband, das sich von selbst öffnet, wenn es hängen bleibt.|Neem voor een kat een halsband die vanzelf opengaat als hij blijft haken.
+Passez une lanière ou un collier de serrage dans la fente.|Thread a strap or a cable tie through the slot.|Ziehen Sie einen Riemen oder Kabelbinder durch den Schlitz.|Haal een riempje of kabelbinder door de gleuf.
+N'écrivez pas votre adresse complète : le nom et le téléphone suffisent.|Do not write your full address: name and phone number are enough.|Schreiben Sie nicht Ihre ganze Adresse: Name und Telefon genügen.|Schrijf niet je volledige adres: naam en telefoon volstaan.
+Écrivez au moins un nom.|Write at least one name.|Schreiben Sie mindestens einen Namen.|Schrijf minstens één naam.
+C'est grand pour un collier : 40 mm pour un chien, 28 mm pour un chat.|That is large for a collar: 40 mm for a dog, 28 mm for a cat.|Das ist groß für ein Halsband: 40 mm für einen Hund, 28 mm für eine Katze.|Dat is groot voor een halsband: 40 mm voor een hond, 28 mm voor een kat.
+Texte très petit : agrandissez ou écrivez moins de lignes.|Very small text: enlarge it or write fewer lines.|Sehr kleiner Text: vergrößern oder weniger Zeilen schreiben.|Heel kleine tekst: maak groter of schrijf minder regels.
+Éléphant|Elephant|Elefant|Olifant
+Girafe|Giraffe|Giraffe|Giraf
+Dinosaure|Dinosaur|Dinosaurier|Dinosaurus
+Un corps et deux paires de pattes qui se glissent dedans : sans colle, idéal pour débuter et pour les enfants.|A body and two pairs of legs that slide into it: no glue, ideal for beginners and children.|Ein Körper und zwei Beinpaare zum Einstecken: ohne Leim, ideal für Anfänger und Kinder.|Een lijf en twee paar poten die erin schuiven: zonder lijm, ideaal voor beginners en kinderen.
+Toute la ménagerie|The whole menagerie|Der ganze Zoo|De hele dierentuin
+Longueur du corps (mm)|Body length (mm)|Körperlänge (mm)|Lengte van het lijf (mm)
+Prénom gravé sur le ventre|Name engraved on the belly|Gravierter Name am Bauch|Naam gegraveerd op de buik
+Voir les animaux peints|Show the animals painted|Tiere bemalt zeigen|Toon de dieren geschilderd
+Corps|Body|Körper|Lijf
+Pattes|Legs|Beine|Poten
+Rien à coller : les pattes se glissent sous le corps, encoche contre encoche.|Nothing to glue: the legs slide under the body, slot into slot.|Nichts zu kleben: Die Beine werden von unten in den Körper gesteckt, Schlitz in Schlitz.|Niets lijmen: de poten schuiven onder het lijf, gleuf in gleuf.
+Trop serré ? Poncez un peu l'encoche. Trop lâche ? Mettez un point de colle.|Too tight? Sand the slot a little. Too loose? Add a dot of glue.|Zu eng? Schleifen Sie den Schlitz etwas. Zu locker? Ein Tropfen Leim.|Te strak? Schuur de gleuf wat bij. Te los? Een druppel lijm.
+Poncez et arrondissez bien les bords si un enfant joue avec.|Sand and round the edges well if a child plays with it.|Schleifen und runden Sie die Kanten gut ab, wenn ein Kind damit spielt.|Schuur en rond de randen goed af als een kind ermee speelt.
+Les petits animaux ne conviennent pas aux enfants de moins de 3 ans.|Small animals are not suitable for children under 3.|Kleine Tiere sind nicht für Kinder unter 3 Jahren geeignet.|Kleine dieren zijn niet geschikt voor kinderen onder 3 jaar.
+Animal trop petit pour ce bois : agrandissez-le.|Animal too small for this wood: make it larger.|Tier zu klein für dieses Holz: Vergrößern Sie es.|Dier te klein voor dit hout: maak het groter.
+Une scène en profondeur derrière une fenêtre, éclairée par une guirlande LED.|A layered scene behind a window, lit by LED fairy lights.|Eine Szene mit Tiefe hinter einem Fenster, beleuchtet von einer LED-Lichterkette.|Een scène met diepte achter een raam, verlicht door een ledsnoer.
+Forme de la fenêtre|Window shape|Form des Fensters|Vorm van het raam
+Arrondie en haut|Rounded top|Oben rund|Bovenaan rond
+Arrondie|Rounded|Abgerundet|Afgerond
+Forêt de sapins|Fir forest|Tannenwald|Sparrenbos
+Collines|Hills|Hügel|Heuvels
+Lune et étoiles|Moon and stars|Mond und Sterne|Maan en sterren
+La fenêtre|The window|Das Fenster|Het raam
+Croisillons|Window bars|Sprossen|Kruisroeden
+Rideaux|Curtains|Vorhänge|Gordijnen
+Texte sur le rebord|Text on the sill|Text auf der Fensterbank|Tekst op de vensterbank
+Douce nuit|Sweet dreams|Gute Nacht|Slaap zacht
+Profondeur entre les couches (mm)|Depth between layers (mm)|Tiefe zwischen den Schichten (mm)|Diepte tussen de lagen (mm)
+Plus il y a de profondeur, plus la scène a du relief, et plus il faut de bois.|More depth gives more relief, and needs more wood.|Mehr Tiefe gibt mehr Relief und braucht mehr Holz.|Meer diepte geeft meer reliëf en vraagt meer hout.
+Voir la scène peinte|Show the scene painted|Szene bemalt zeigen|Toon de scène geschilderd
+Peignez chaque couche avant de coller : le fond clair, le devant plus foncé.|Paint each layer before gluing: light at the back, darker at the front.|Bemalen Sie jede Schicht vor dem Kleben: hinten hell, vorne dunkler.|Schilder elke laag voor het lijmen: achteraan licht, vooraan donkerder.
+Une feuille de papier calque, collée devant le dos, adoucit la lumière.|A sheet of tracing paper glued in front of the back softens the light.|Ein Blatt Transparentpapier vor der Rückwand macht das Licht weicher.|Een blad kalkpapier voor de achterkant verzacht het licht.
+La guirlande LED se colle dans la dernière cale. Son fil sort par l'encoche du bas.|The LED fairy lights are glued inside the last spacer. The wire comes out through the bottom notch.|Die LED-Lichterkette wird in den letzten Rahmen geklebt. Das Kabel kommt unten durch die Kerbe.|Het ledsnoer kleef je in het laatste kader. De draad komt onderaan door de inkeping.
+Uniquement des LED : jamais d'ampoule qui chauffe.|LEDs only: never a bulb that gets hot.|Nur LEDs: niemals eine heiße Glühlampe.|Alleen leds: nooit een lamp die warm wordt.
+Fenêtre|Window|Fenster|Raam
+Cale|Spacer frame|Abstandsrahmen|Vulkader
+Ciel|Sky|Himmel|Lucht
+Épaisseur totale :|Total thickness:|Gesamtdicke:|Totale dikte:
+Jardin et animaux|Garden and animals|Garten und Tiere|Tuin en dieren
+Une étiquette à planter par légume, fleur ou herbe : écrivez votre liste, tout se place seul.|One marker to plant per vegetable, flower or herb: write your list, everything is placed for you.|Ein Schild zum Stecken pro Gemüse, Blume oder Kraut: Liste schreiben, alles ordnet sich von selbst an.|Eén label om te steken per groente, bloem of kruid: schrijf je lijst, alles wordt vanzelf geplaatst.
+Noms, un par ligne|Names, one per line|Namen, einer pro Zeile|Namen, één per regel
+Feuille|Leaf|Blatt|Blad
+Largeur de l'étiquette (mm)|Label width (mm)|Breite des Schilds (mm)|Breedte van het label (mm)
+Longueur du piquet (mm)|Stake length (mm)|Länge des Steckers (mm)|Lengte van de steker (mm)
+Dessin au-dessus du nom|Picture above the name|Motiv über dem Namen|Tekening boven de naam
+Pour dehors, prenez du contreplaqué extérieur ou du bois massif, et passez deux couches d'huile de lin ou de vernis.|For outdoors, use exterior plywood or solid wood, with two coats of linseed oil or varnish.|Für draußen nehmen Sie Außensperrholz oder Massivholz und tragen zwei Schichten Leinöl oder Lack auf.|Neem voor buiten buitenmultiplex of massief hout en breng twee lagen lijnolie of vernis aan.
+Repassez les lettres au feutre peinture : elles se lisent de loin.|Go over the letters with a paint marker: they can be read from afar.|Ziehen Sie die Buchstaben mit einem Lackstift nach: So sind sie von weitem lesbar.|Ga over de letters met een verfstift: dan lees je ze van ver.
+Enfoncez le piquet dans une terre humide, sans taper dessus.|Push the stake into damp soil, without hitting it.|Drücken Sie den Stecker in feuchte Erde, ohne darauf zu schlagen.|Duw de steker in vochtige grond, zonder erop te slaan.
+étiquettes de|labels of|Schilder mit|labels van
+mm de haut.|mm high.|mm Höhe.|mm hoog.
+Pour un mariage, une communion ou un anniversaire : des numéros sur pied, des noms de table, ou un décor à piquer dans le gâteau.|For a wedding, communion or birthday: numbers on a stand, table names, or a topper for the cake.|Für Hochzeit, Kommunion oder Geburtstag: Nummern mit Fuß, Tischnamen oder Deko für die Torte.|Voor een huwelijk, communie of verjaardag: nummers op voet, tafelnamen of een prikker voor de taart.
+Numéros de table|Table numbers|Tischnummern|Tafelnummers
+Noms de table|Table names|Tischnamen|Tafelnamen
+Décor de gâteau|Cake topper|Tortendeko|Taartdecoratie
+Du numéro|From number|Von Nummer|Van nummer
+Au numéro|To number|Bis Nummer|Tot nummer
+Première ligne|First line|Erste Zeile|Eerste regel
+Deuxième ligne|Second line|Zweite Zeile|Tweede regel
+Texte sur le pied|Text on the stand|Text auf dem Fuß|Tekst op de voet
+Doré|Gold|Gold|Goud
+Emballez les deux piquets dans du papier alimentaire : le bois brûlé et la peinture ne doivent pas toucher le gâteau.|Wrap both stakes in food-safe paper: burnt wood and paint must not touch the cake.|Wickeln Sie beide Spieße in Lebensmittelpapier: Verbranntes Holz und Farbe dürfen die Torte nicht berühren.|Wikkel beide prikkers in voedselveilig papier: verbrand hout en verf mogen de taart niet raken.
+Une bombe dorée donne un bel effet. Laissez sécher deux jours.|Gold spray paint looks great. Let it dry for two days.|Goldspray sieht sehr schön aus. Zwei Tage trocknen lassen.|Goudkleurige spuitverf staat mooi. Laat twee dagen drogen.
+Le numéro se plante dans la fente du pied, avec un point de colle.|The number fits into the slot in the stand, with a dot of glue.|Die Nummer wird mit etwas Leim in den Schlitz des Fußes gesteckt.|Het nummer steek je met een druppel lijm in de gleuf van de voet.
+Une bombe dorée ou blanche donne un bel effet : peignez avant de coller.|Gold or white spray paint looks great: paint before gluing.|Gold- oder Weißspray sieht schön aus: vor dem Kleben lackieren.|Gouden of witte spuitverf staat mooi: verf voor het lijmen.
+Pour un numéro visible de loin, comptez 10 à 15 cm de haut.|For a number visible from afar, allow 10 to 15 cm in height.|Für eine von weitem sichtbare Nummer rechnen Sie mit 10 bis 15 cm Höhe.|Voor een nummer dat je van ver ziet, reken op 10 tot 15 cm hoogte.
+Sans les piquets :|Without the stakes:|Ohne die Spieße:|Zonder de prikkers:
+Le deuxième numéro doit être plus grand que le premier.|The second number must be larger than the first.|Die zweite Nummer muss größer sein als die erste.|Het tweede nummer moet groter zijn dan het eerste.
+Numéro|Number|Nummer|Nummer
+Nom|Name|Name|Naam
+pièces sur pied, hauteur|pieces on a stand, height|Stück mit Fuß, Höhe|stuks op voet, hoogte
+Une petite maison pour les oiseaux du jardin : ouverte pour les graines, ou fermée pour le nid.|A little house for garden birds: open for seeds, or closed for a nest.|Ein Häuschen für Gartenvögel: offen für Futter oder geschlossen für das Nest.|Een huisje voor tuinvogels: open voor zaden, of gesloten voor een nest.
+Mangeoire ouverte|Open feeder|Offenes Futterhaus|Open voederhuisje
+Nichoir fermé|Closed nest box|Geschlossener Nistkasten|Gesloten nestkast
+Pour quel oiseau ?|For which bird?|Für welchen Vogel?|Voor welke vogel?
+Mésange bleue, trou de 28 mm|Blue tit, 28 mm hole|Blaumeise, Loch 28 mm|Pimpelmees, gat van 28 mm
+Mésange charbonnière, trou de 32 mm|Great tit, 32 mm hole|Kohlmeise, Loch 32 mm|Koolmees, gat van 32 mm
+Moineau, trou de 34 mm|Sparrow, 34 mm hole|Spatz, Loch 34 mm|Mus, gat van 34 mm
+Étourneau, trou de 46 mm|Starling, 46 mm hole|Star, Loch 46 mm|Spreeuw, gat van 46 mm
+Forme de l'ouverture|Shape of the opening|Form der Öffnung|Vorm van de opening
+Chez Piou|Tweet Home|Piep-Haus|Bij Piep
+Dessin en haut de la façade|Picture at the top of the front|Motiv oben an der Front|Tekening bovenaan de gevel
+Trous en haut, pour une corde|Holes at the top, for a rope|Löcher oben, für ein Seil|Gaten bovenaan, voor een touw
+Pour dehors, prenez du contreplaqué extérieur. Le MDF gonfle à la première pluie.|For outdoors, use exterior plywood. MDF swells with the first rain.|Für draußen nehmen Sie Außensperrholz. MDF quillt beim ersten Regen auf.|Neem voor buiten buitenmultiplex. MDF zwelt op bij de eerste regen.
+Collez avec une colle à bois résistante à l'eau, type D3 ou D4.|Use water-resistant wood glue, type D3 or D4.|Verwenden Sie wasserfesten Holzleim, Typ D3 oder D4.|Gebruik watervaste houtlijm, type D3 of D4.
+Peignez ou huilez seulement l'extérieur, avec un produit sans danger pour les animaux. Laissez l'intérieur brut.|Paint or oil the outside only, with a product safe for animals. Leave the inside bare.|Bemalen oder ölen Sie nur die Außenseite, mit einem für Tiere unbedenklichen Mittel. Innen roh lassen.|Schilder of olie alleen de buitenkant, met een product dat veilig is voor dieren. Laat de binnenkant onbehandeld.
+Ne collez pas le pan gauche du toit : il s'enlève pour nettoyer le nichoir en automne.|Do not glue the left roof panel: it comes off to clean the box in autumn.|Kleben Sie die linke Dachseite nicht fest: Sie lässt sich abnehmen, um den Kasten im Herbst zu reinigen.|Lijm de linkerkant van het dak niet vast: die gaat eraf om de kast in de herfst schoon te maken.
+Pas de perchoir devant le trou : il aiderait surtout les chats et les pies.|No perch in front of the hole: it would mostly help cats and magpies.|Keine Sitzstange vor dem Loch: Sie würde vor allem Katzen und Elstern helfen.|Geen zitstok voor het gat: die helpt vooral katten en eksters.
+Accrochez-le à plus de 2 mètres du sol, à l'abri du plein soleil et de la pluie.|Hang it more than 2 metres up, sheltered from full sun and rain.|Hängen Sie ihn über 2 Meter hoch auf, geschützt vor praller Sonne und Regen.|Hang hem meer dan 2 meter hoog, beschut tegen volle zon en regen.
+Nettoyez souvent le plateau : des graines moisies rendent les oiseaux malades.|Clean the tray often: mouldy seeds make birds ill.|Reinigen Sie den Boden oft: Verschimmeltes Futter macht Vögel krank.|Maak de bodem vaak schoon: beschimmelde zaden maken vogels ziek.
+Accrochez-la loin des buissons où un chat peut se cacher.|Hang it away from bushes where a cat can hide.|Hängen Sie es fern von Büschen auf, in denen sich eine Katze verstecken kann.|Hang het ver van struiken waar een kat zich kan verstoppen.
+Pour un nid, gardez au moins 11 cm de large et de profond à l'intérieur.|For a nest, keep at least 11 cm of width and depth inside.|Für ein Nest brauchen Sie innen mindestens 11 cm Breite und Tiefe.|Houd voor een nest binnenin minstens 11 cm breedte en diepte.
+mm. Toit de|mm. Roof of|mm. Dach von|mm. Dak van
+Deux grandes faces décorées, un bac au milieu et une anse en corde : pour des fleurs, des œufs ou un cadeau.|Two large decorated faces, a tray in between and a rope handle: for flowers, eggs or a gift.|Zwei große verzierte Seiten, ein Fach dazwischen und ein Henkel aus Seil: für Blumen, Eier oder ein Geschenk.|Twee grote versierde kanten, een bak ertussen en een handvat van touw: voor bloemen, eieren of een cadeau.
+Tulipe|Tulip|Tulpe|Tulp
+Profondeur du bac (mm)|Tray depth (mm)|Tiefe des Fachs (mm)|Diepte van de bak (mm)
+Pour un pot : son diamètre en haut, plus 5 mm.|For a pot: its diameter at the top, plus 5 mm.|Für einen Topf: Durchmesser oben plus 5 mm.|Voor een pot: de diameter bovenaan, plus 5 mm.
+Merci Maman|Thank you Mum|Danke Mama|Dank je mama
+Dessin au-dessus du texte|Picture above the text|Motiv über dem Text|Tekening boven de tekst
+Côtés ajourés|Openwork sides|Durchbrochene Seiten|Opengewerkte zijkanten
+Trous pour une anse en corde|Holes for a rope handle|Löcher für einen Seilhenkel|Gaten voor een handvat van touw
+Grosseur de la corde (mm)|Rope thickness (mm)|Dicke des Seils (mm)|Dikte van het touw (mm)
+Pour une plante, gardez le pot dans une coupelle : l'eau abîme le bois.|For a plant, keep the pot in a saucer: water damages wood.|Für eine Pflanze stellen Sie den Topf in einen Untersetzer: Wasser schadet dem Holz.|Zet voor een plant de pot in een schoteltje: water beschadigt het hout.
+Passez la corde dans les deux trous d'une face et faites un nœud à l'intérieur. Faites pareil de l'autre côté.|Thread the rope through both holes of one face and knot it inside. Do the same on the other side.|Ziehen Sie das Seil durch beide Löcher einer Seite und verknoten Sie es innen. Auf der anderen Seite genauso.|Haal het touw door de twee gaten van één kant en leg binnenin een knoop. Doe hetzelfde aan de andere kant.
+Collez bien les tenons, puis attendez une nuit avant de porter le panier par son anse.|Glue the tabs well, then wait overnight before carrying the basket by its handle.|Kleben Sie die Zapfen gut fest und warten Sie eine Nacht, bevor Sie den Korb am Henkel tragen.|Lijm de lippen goed vast en wacht een nacht voor je de mand aan het handvat draagt.
+Face avant|Front face|Vorderseite|Voorkant
+Face arrière|Back face|Hintere Seite|Achterkant
+Côté du bac|Side of the tray|Seite des Fachs|Zijkant van de bak
+Panier trop petit pour ce bois : agrandissez-le.|Basket too small for this wood: make it larger.|Korb zu klein für dieses Holz: Vergrößern Sie ihn.|Mand te klein voor dit hout: maak ze groter.
+Bac :|Tray:|Fach:|Bak:
+mm de large en bas,|mm wide at the bottom,|mm breit unten,|mm breed onderaan,
+mm en haut,|mm at the top,|mm oben,|mm bovenaan,
+mm de profondeur.|mm deep.|mm tief.|mm diep.
+Une maison ouverte devant, avec un à trois étages, une échelle et ses petits meubles.|A house open at the front, with one to three floors, a ladder and small furniture.|Ein vorne offenes Haus mit ein bis drei Etagen, Leiter und kleinen Möbeln.|Een huis dat vooraan open is, met één tot drie verdiepingen, een ladder en kleine meubels.
+Étages, sans le grenier|Floors, not counting the attic|Etagen, ohne Dachboden|Verdiepingen, zonder de zolder
+Hauteur d'un étage (mm)|Height of one floor (mm)|Höhe einer Etage (mm)|Hoogte van één verdieping (mm)
+Chez Lina|Lina's house|Linas Haus|Bij Lina
+Nom sur la façade|Name on the front|Name an der Front|Naam op de gevel
+Échelle et trappes|Ladder and hatches|Leiter und Luken|Ladder en luiken
+Meubles : table, chaises, lit, armoire|Furniture: table, chairs, bed, wardrobe|Möbel: Tisch, Stühle, Bett, Schrank|Meubels: tafel, stoelen, bed, kast
+Poncez tous les bords : ce sont des petites mains qui vont jouer.|Sand all the edges: little hands will be playing with it.|Schleifen Sie alle Kanten: Hier spielen kleine Hände.|Schuur alle randen: er gaan kleine handjes mee spelen.
+Montez d'abord les planchers et les murs entre les deux pignons, puis le toit.|First fit the floors and walls between the two gables, then the roof.|Zuerst Böden und Wände zwischen die beiden Giebel setzen, dann das Dach.|Zet eerst de vloeren en muren tussen de twee gevels, dan het dak.
+Du papier cadeau à petits motifs fait un très joli papier peint : collez-le avant le montage.|Gift wrap with small patterns makes lovely wallpaper: glue it on before assembly.|Geschenkpapier mit kleinem Muster ist eine hübsche Tapete: vor dem Zusammenbau aufkleben.|Cadeaupapier met kleine motiefjes is mooi behang: kleef het voor de montage.
+Les petits meubles ne conviennent pas aux enfants de moins de 3 ans.|Small furniture is not suitable for children under 3.|Kleine Möbel sind nicht für Kinder unter 3 Jahren geeignet.|Kleine meubels zijn niet geschikt voor kinderen onder 3 jaar.
+Plancher|Floor|Zwischenboden|Vloer
+Échelle|Ladder|Leiter|Ladder
+Plateau de la table|Table top|Tischplatte|Tafelblad
+Pied de la table|Table leg|Tischbein|Tafelpoot
+Côté de chaise|Chair side|Stuhlseite|Zijkant van de stoel
+Assise|Seat|Sitz|Zitting
+Dossier de chaise|Chair back|Stuhllehne|Rugleuning van de stoel
+Pied de lit|Foot of the bed|Fußteil|Voeteneinde
+Tête de lit|Headboard|Kopfteil|Hoofdeinde
+Sommier|Bed base|Lattenrost|Bedbodem
+Armoire,|Wardrobe,|Schrank,|Kast,
+Porte de l'armoire|Wardrobe door|Schranktür|Kastdeur
+mm. Pièces à vivre de|mm. Rooms|mm. Räume mit|mm. Kamers van
+Les serviettes derrière, le sel et le poivre devant, avec un dessin et un petit mot.|Napkins at the back, salt and pepper at the front, with a picture and a few words.|Servietten hinten, Salz und Pfeffer vorne, mit Motiv und ein paar Worten.|Servetten achteraan, zout en peper vooraan, met een tekening en een woordje.
+Largeur des serviettes (mm)|Napkin width (mm)|Breite der Servietten (mm)|Breedte van de servetten (mm)
+Serviette de 33 cm pliée en quatre : 165 mm.|33 cm napkin folded in four: 165 mm.|33-cm-Serviette, zweimal gefaltet: 165 mm.|Servet van 33 cm in vier gevouwen: 165 mm.
+Place pour les serviettes (mm)|Room for the napkins (mm)|Platz für die Servietten (mm)|Plaats voor de servetten (mm)
+Trous devant|Holes at the front|Löcher vorne|Gaten vooraan
+Diamètre des trous (mm)|Hole diameter (mm)|Durchmesser der Löcher (mm)|Diameter van de gaten (mm)
+Mesurez votre salière et ajoutez 2 mm.|Measure your salt shaker and add 2 mm.|Messen Sie Ihren Salzstreuer und geben Sie 2 mm dazu.|Meet je zoutvaatje en tel er 2 mm bij.
+Bon appétit|Enjoy your meal|Guten Appetit|Smakelijk
+Dessin sur le panneau du fond|Picture on the back panel|Motiv auf der Rückwand|Tekening op het achterpaneel
+Haut du panneau|Top of the panel|Oberkante|Bovenkant van het paneel
+Arrondi|Rounded|Rund|Rond
+Vague|Wave|Welle|Golf
+Droit|Straight|Gerade|Recht
+Voir en deux teintes|Show in two shades|In zwei Farben zeigen|Toon in twee tinten
+Protégez le bois avec un vernis ou une huile pour contact alimentaire : la table se nettoie à l'éponge.|Protect the wood with food-safe varnish or oil: tables get wiped with a sponge.|Schützen Sie das Holz mit lebensmittelechtem Lack oder Öl: Der Tisch wird feucht abgewischt.|Bescherm het hout met voedselveilige vernis of olie: de tafel wordt met een spons schoongemaakt.
+Le plateau percé tient les pots. Ils posent sur le fond.|The plate with holes holds the shakers. They stand on the base.|Die Lochplatte hält die Streuer. Sie stehen auf dem Boden.|De plaat met gaten houdt de vaatjes vast. Ze staan op de bodem.
+Collez des patins en feutre dessous.|Stick felt pads underneath.|Kleben Sie Filzgleiter darunter.|Kleef viltjes onderaan.
+trous : élargissez, ou réduisez leur diamètre.|holes: widen it, or reduce their diameter.|Löcher: verbreitern oder Durchmesser verkleinern.|gaten: maak breder, of verklein de diameter.
+Devant|Front|Vorderteil|Voorkant
+Plateau percé|Plate with holes|Lochplatte|Plaat met gaten
+Milieu|Middle|Mitte|Midden
+Panneau du fond|Back panel|Rückwand|Achterpaneel
+Tirelire maison|House money box|Spardose Haus|Spaarpot huisje
+Une petite maison qui garde les économies, avec un prénom et une trappe cachée dessous.|A little house that keeps savings safe, with a name and a hidden hatch underneath.|Ein Häuschen für das Ersparte, mit Namen und versteckter Klappe unten.|Een huisje dat het spaargeld bewaart, met een naam en een verborgen luikje onderaan.
+Petit texte sous le prénom|Small text under the name|Kleiner Text unter dem Namen|Kleine tekst onder de naam
+Mes économies|My savings|Mein Erspartes|Mijn spaarcentjes
+Longueur de la fente (mm)|Slot length (mm)|Länge des Schlitzes (mm)|Lengte van de gleuf (mm)
+32 mm pour les pièces. 85 mm pour glisser aussi des billets pliés.|32 mm for coins. 85 mm to slip in folded banknotes too.|32 mm für Münzen. 85 mm auch für gefaltete Scheine.|32 mm voor munten. 85 mm om ook gevouwen biljetten in te steken.
+Fenêtre ronde, pour voir les pièces|Round window, to see the coins|Rundes Fenster, um die Münzen zu sehen|Rond venster, om de munten te zien
+Collez tout, sauf la trappe : elle se visse sous le fond avec deux petites vis à bois.|Glue everything except the hatch: it is screwed under the base with two small wood screws.|Kleben Sie alles außer der Klappe: Sie wird mit zwei kleinen Holzschrauben unter den Boden geschraubt.|Lijm alles, behalve het luikje: dat schroef je onder de bodem met twee kleine houtschroeven.
+Pour la fenêtre, collez derrière un morceau de plastique transparent avant de monter les murs.|For the window, glue a piece of clear plastic behind it before fitting the walls.|Für das Fenster kleben Sie ein Stück klare Folie dahinter, bevor Sie die Wände montieren.|Lijm voor het venster een stukje doorzichtig plastic erachter voor je de muren monteert.
+Les petites pièces de monnaie ne conviennent pas aux enfants de moins de 3 ans.|Small coins are not suitable for children under 3.|Kleine Münzen sind nichts für Kinder unter 3 Jahren.|Kleine munten zijn niet geschikt voor kinderen onder 3 jaar.
+Fente réduite à|Slot reduced to|Schlitz verkleinert auf|Gleuf verkleind tot
+mm : agrandissez la profondeur.|mm: increase the depth.|mm: Vergrößern Sie die Tiefe.|mm: maak de diepte groter.
+Trappe|Hatch|Klappe|Luikje
+Pour les vis, les bijoux ou les fils : un à cinq tiroirs, chacun avec son étiquette gravée.|For screws, jewellery or threads: one to five drawers, each with its engraved label.|Für Schrauben, Schmuck oder Garn: ein bis fünf Schubladen, jede mit graviertem Schild.|Voor schroeven, juwelen of garen: één tot vijf laden, elk met een gegraveerd label.
+Étiquettes des tiroirs, une par ligne|Drawer labels, one per line|Schubladenschilder, eines pro Zeile|Labels van de laden, één per regel
+Hauteur d'un tiroir (mm)|Drawer height (mm)|Höhe einer Schublade (mm)|Hoogte van een lade (mm)
+Jeu autour des tiroirs (mm)|Clearance around the drawers (mm)|Spiel um die Schubladen (mm)|Speling rond de laden (mm)
+Prise des tiroirs|Drawer pull|Griff der Schubladen|Greep van de laden
+Demi-lune en haut|Half-moon at the top|Halbmond oben|Halve maan bovenaan
+Trou rond|Round hole|Rundes Loch|Rond gat
+Montez d'abord les tiroirs : ils servent à vérifier le jeu du meuble avant de le coller.|Assemble the drawers first: use them to check the fit of the cabinet before gluing it.|Bauen Sie zuerst die Schubladen: Damit prüfen Sie das Spiel, bevor Sie den Schrank kleben.|Monteer eerst de laden: daarmee controleer je de speling voor je het kastje lijmt.
+Un peu de cire de bougie sous les tiroirs les fait glisser tout seuls.|A little candle wax under the drawers makes them slide easily.|Etwas Kerzenwachs unter den Schubladen lässt sie leicht gleiten.|Een beetje kaarsvet onder de laden laat ze vlot glijden.
+Si un tiroir frotte, poncez ses côtés, pas le meuble.|If a drawer rubs, sand its sides, not the cabinet.|Wenn eine Schublade reibt, schleifen Sie ihre Seiten, nicht den Schrank.|Schuurt een lade, schuur dan haar zijkanten, niet het kastje.
+Étagère|Shelf|Regalboden|Legplank
+Cinq tiroirs au plus.|Five drawers at most.|Höchstens fünf Schubladen.|Hoogstens vijf laden.
+Meuble :|Cabinet:|Schrank:|Kastje:
+mm. Intérieur d'un tiroir :|mm. Inside of a drawer:|mm. Innenmaß einer Schublade:|mm. Binnenkant van een lade:
+Tiroir, rangement, vis, atelier, bijoux, couture, fil, bureau, commode|Drawer, storage, screws, workshop, jewellery, sewing, thread, desk, cabinet|Schublade, Aufbewahrung, Schrauben, Werkstatt, Schmuck, Nähen, Garn, Schreibtisch, Kommode|Lade, opbergen, schroeven, atelier, juwelen, naaien, garen, bureau, commode
+Table, cuisine, serviette, sel, poivre, restaurant, camping, repas, barbecue|Table, kitchen, napkin, salt, pepper, restaurant, camping, meal, barbecue|Tisch, Küche, Serviette, Salz, Pfeffer, Restaurant, Camping, Essen, Grillen|Tafel, keuken, servet, zout, peper, restaurant, camping, maaltijd, barbecue
+Un coffret ajouré avec un couvercle et une corde, pour offrir une bouteille avec un prénom ou une date.|An openwork box with a lid and a rope, to give a bottle with a name or a date.|Eine durchbrochene Box mit Deckel und Seil, um eine Flasche mit Name oder Datum zu verschenken.|Een opengewerkt kistje met deksel en touw, om een fles te geven met een naam of datum.
+Diamètre de la bouteille (mm)|Bottle diameter (mm)|Durchmesser der Flasche (mm)|Diameter van de fles (mm)
+Vin : environ 76 mm. Champagne : environ 90 mm. Mesurez la vôtre.|Wine: about 76 mm. Champagne: about 90 mm. Measure yours.|Wein: etwa 76 mm. Champagner: etwa 90 mm. Messen Sie Ihre Flasche.|Wijn: ongeveer 76 mm. Champagne: ongeveer 90 mm. Meet de jouwe.
+Hauteur de la bouteille (mm)|Bottle height (mm)|Höhe der Flasche (mm)|Hoogte van de fles (mm)
+Texte devant, dans la hauteur|Text on the front, upright|Text vorne, senkrecht|Tekst vooraan, verticaal
+Petit texte en bas|Small text at the bottom|Kleiner Text unten|Kleine tekst onderaan
+Pour Noah, 2027|For Noah, 2027|Für Noah, 2027|Voor Noah, 2027
+Dessin en haut|Picture at the top|Motiv oben|Tekening bovenaan
+Motif découpé sur les côtés|Pattern cut into the sides|Ausgeschnittenes Muster an den Seiten|Uitgesneden motief op de zijkanten
+Bulles|Bubbles|Blasen|Bubbels
+Sans motif|No pattern|Ohne Muster|Zonder motief
+Texte sur le couvercle|Text on the lid|Text auf dem Deckel|Tekst op het deksel
+Santé !|Cheers!|Prost!|Gezondheid!
+Trous pour une corde|Holes for a rope|Löcher für ein Seil|Gaten voor een touw
+Collez les quatre côtés et le fond. Une bouteille pèse plus d'un kilo : attendez une nuit avant de porter.|Glue the four sides and the base. A bottle weighs over a kilo: wait overnight before carrying it.|Kleben Sie die vier Seiten und den Boden. Eine Flasche wiegt über ein Kilo: eine Nacht warten, bevor Sie sie tragen.|Lijm de vier zijkanten en de bodem. Een fles weegt meer dan een kilo: wacht een nacht voor je ze draagt.
+Le couvercle se pose : la plaque collée dessous le tient en place.|The lid just rests on top: the plate glued underneath keeps it in place.|Der Deckel wird aufgelegt: Die Platte darunter hält ihn an seinem Platz.|Het deksel leg je erop: het plaatje eronder houdt het op zijn plaats.
+Portez toujours une main sous le fond.|Always keep one hand under the base when carrying.|Halten Sie beim Tragen immer eine Hand unter den Boden.|Houd bij het dragen altijd een hand onder de bodem.
+Un peu de paille ou de papier froissé cale la bouteille.|A little straw or crumpled paper keeps the bottle steady.|Etwas Stroh oder zerknülltes Papier hält die Flasche fest.|Wat stro of verfrommeld papier houdt de fles op haar plaats.
+Coffret :|Box:|Box:|Kistje:
+Couchez cette pièce à plat, la face gravée en dessous.|Lay this part flat, engraved side down.|Legen Sie dieses Teil flach hin, die gravierte Seite nach unten.|Leg dit stuk plat, met de gegraveerde kant naar onder.
+Plantez ces panneaux debout dans les fentes, avec un filet de colle.|Stand these panels in the slots with a thin line of glue.|Stecken Sie diese Platten senkrecht in die Schlitze, mit etwas Leim.|Steek deze panelen rechtop in de gleuven, met een streepje lijm.
+Posez l'autre face par-dessus et appuyez doucement, fente après fente.|Place the other face on top and press gently, slot by slot.|Legen Sie die andere Seite darauf und drücken Sie sie sanft an, Schlitz für Schlitz.|Leg de andere kant erop en druk zachtjes aan, gleuf per gleuf.
+Redressez la maison et posez les deux pans du toit sur leurs tenons. L'un recouvre l'autre en haut.|Stand the house up and place both roof panels on their tabs. One covers the other at the top.|Stellen Sie das Haus auf und setzen Sie beide Dachseiten auf ihre Zapfen. Eine überdeckt oben die andere.|Zet het huis rechtop en leg beide dakhelften op hun lippen. De ene bedekt bovenaan de andere.
+Vissez la trappe sous le fond, sans colle.|Screw the hatch under the base, without glue.|Schrauben Sie die Klappe unter den Boden, ohne Leim.|Schroef het luikje onder de bodem, zonder lijm.
+Posez les échelles dans les trappes, sans colle.|Place the ladders in the hatches, without glue.|Stellen Sie die Leitern in die Luken, ohne Leim.|Zet de ladders in de luiken, zonder lijm.
+Montez la table : les deux pieds se plantent dans le plateau.|Assemble the table: both legs fit into the top.|Bauen Sie den Tisch: Beide Beine werden in die Platte gesteckt.|Monteer de tafel: beide poten steek je in het blad.
+Montez les chaises : l'assise et le dossier se prennent entre les deux côtés.|Assemble the chairs: seat and back are held between the two sides.|Bauen Sie die Stühle: Sitz und Lehne sitzen zwischen den beiden Seiten.|Monteer de stoelen: zitting en rugleuning zitten tussen de twee zijkanten.
+Montez le lit : le sommier se plante dans la tête et dans le pied.|Assemble the bed: the base fits into the headboard and the foot.|Bauen Sie das Bett: Der Lattenrost wird in Kopf- und Fußteil gesteckt.|Monteer het bed: de bodem steek je in het hoofd- en voeteneinde.
+Montez l'armoire, puis collez ses portes devant.|Assemble the wardrobe, then glue its doors on the front.|Bauen Sie den Schrank und kleben Sie dann die Türen davor.|Monteer de kast en lijm dan de deuren vooraan.
+Montez les tiroirs à part, puis glissez-les dans le meuble une fois la colle sèche.|Assemble the drawers separately, then slide them in once the glue is dry.|Bauen Sie die Schubladen separat und schieben Sie sie ein, wenn der Leim trocken ist.|Monteer de laden apart en schuif ze in het kastje als de lijm droog is.
+Collez la petite plaque bien au milieu, sous le couvercle.|Glue the small plate exactly in the middle, under the lid.|Kleben Sie die kleine Platte genau mittig unter den Deckel.|Lijm het kleine plaatje precies in het midden, onder het deksel.
+Commencez par le dos et empilez vers l'avant.|Start with the back and stack towards the front.|Beginnen Sie mit der Rückwand und stapeln Sie nach vorne.|Begin met de achterkant en stapel naar voor.
+Une ou plusieurs cales séparent chaque couche. Celle qui a une encoche va contre le dos, pour le fil.|One or more spacer frames separate each layer. The one with a notch goes against the back, for the wire.|Ein oder mehrere Rahmen trennen die Schichten. Der mit der Kerbe kommt an die Rückwand, für das Kabel.|Eén of meer kaders scheiden elke laag. Dat met de inkeping komt tegen de achterkant, voor de draad.
+Collez le ciel, puis les paysages, du plus loin au plus proche.|Glue the sky, then the landscapes, from farthest to nearest.|Kleben Sie den Himmel, dann die Landschaften, von hinten nach vorne.|Lijm de lucht, dan de landschappen, van ver naar dichtbij.
+Collez la couche des personnages.|Glue the layer with the figures.|Kleben Sie die Schicht mit den Figuren.|Lijm de laag met de figuren.
+Collez la fenêtre en dernier.|Glue the window last.|Kleben Sie das Fenster zuletzt.|Lijm het raam als laatste.
+Posez l'arbre à plat, une fois peint.|Lay the tree flat once painted.|Legen Sie den bemalten Baum flach hin.|Leg de boom plat, eens hij geschilderd is.
+Collez le nom sur le tronc.|Glue the name onto the trunk.|Kleben Sie den Namen auf den Stamm.|Lijm de naam op de stam.
+Collez chaque prénom sur son repère gravé.|Glue each name onto its engraved mark.|Kleben Sie jeden Namen auf seine gravierte Markierung.|Lijm elke naam op zijn gegraveerde merkteken.
+Tomates\nBasilic\nCourgettes\nRadis\nPersil\nMenthe|Tomatoes\nBasil\nCourgettes\nRadishes\nParsley\nMint|Tomaten\nBasilikum\nZucchini\nRadieschen\nPetersilie\nMinze|Tomaten\nBasilicum\nCourgettes\nRadijzen\nPeterselie\nMunt
+Lavande\nRomarin\nOlivier\nMimosa|Lavender\nRosemary\nOlive\nMimosa|Lavendel\nRosmarin\nOlive\nMimose|Lavendel\nRozemarijn\nOlijf\nMimosa
+Vis\nClous\nDivers|Screws\nNails\nOdds and ends|Schrauben\nNägel\nDiverses|Schroeven\nNagels\nAllerlei
+Jeanne\nPaul\nMarie\nLouis|Jean\nPaul\nMary\nLouis|Johanna\nPaul\nMarie\nLudwig|Jeanne\nPaul\nMarie\nLouis
+Sophie\nMarc|Sophie\nMark|Sophie\nMark|Sofie\nMark
+Emma\nNoah\nLina|Emma\nNoah\nLina|Emma\nNoah\nLina|Emma\nNoah\nLina
