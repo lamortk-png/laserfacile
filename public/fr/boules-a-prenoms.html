@@ -58,7 +58,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 <p class="note">Prénoms d'exemple à remplacer. Entrée ajoute une ligne ; vous pouvez aussi coller toute une liste.</p>
 <div class="opts">
 <label>Forme<select id="forme"><option value="rond">Boule</option><option value="oeuf">Œuf</option></select></label><label>Écriture<select id="font"></select></label>
-<label>Année ou petit texte<input id="year" maxlength="24"></label>
+<label>Année ou petit texte<input id="year" maxlength="60"></label><label>Ce texte<select id="arc"><option value="non">Droit</option><option value="mien">Le long du bord</option></select></label>
 <label>Diamètre (mm)<input id="dia" type="number" min="50" max="140" step="5"></label>
 </div><h3 style="font:700 19px/1.2 LFTitre,sans-serif;margin:4px 0 10px">La matière</h3><div class="opts" id="bois">
 </div>
@@ -82,7 +82,7 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Découpe, passages<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>Dans LightBurn</h2><ol><li>Passez par Fichier &gt; Ouvrir, pas Importer.</li><li>Placez la plaque au coin d'origine du laser (en bas à gauche) et utilisez Cadrer.</li><li>Gravez une seule boule sur une chute avant toute la plaque.</li><li>Lunettes, aération, et restez à côté du laser.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=2527f09c"></script><script src="../commun/clipper.js?v=2527f09c"></script><script src="../commun/dessins.js?v=2527f09c"></script><script src="../commun/polices.js?v=2527f09c"></script><script src="lasers.js?v=2527f09c"></script><script src="matieres.js?v=2527f09c"></script><script src="atelier.js?v=2527f09c"></script>
+<script src="../commun/opentype.min.js?v=48077402"></script><script src="../commun/clipper.js?v=48077402"></script><script src="../commun/dessins.js?v=48077402"></script><script src="../commun/polices.js?v=48077402"></script><script src="lasers.js?v=48077402"></script><script src="matieres.js?v=48077402"></script><script src="atelier.js?v=48077402"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
@@ -91,8 +91,8 @@ const F={},K=1000,CL=ClipperLib;
 for(const k in FONTS){const b=Uint8Array.from(atob(FONTS[k]),c=>c.charCodeAt(0));F[k]=opentype.parse(b.buffer);}
 $('firp').setAttribute('d','M0 0H1200V18'+Array.from({length:60},(_,i)=>`L${1190-i*20} ${i%2?40:30}L${1180-i*20} ${i%3?16:20}`).join('')+'Z');
 // ---- état
-const DEF={rows:[{n:'Emma',m:'noel'},{n:'Noah',m:'clin'},{n:'Léa',m:'lutin'},{n:'Hugo',m:'etoiles'},{n:'Mamie',m:'couronne'}],font:'ronde',year:'Noël '+(new Date().getFullYear()+(new Date().getMonth()===11&&new Date().getDate()>25?1:0)),dia:80,forme:'rond',sheet:'390x390',gs:6000,gp:40,cs:300,cp:100,cn:2,paint:false,cur:0};
-const DEF0=JSON.stringify(DEF);let S=DEF;const FIELDS=['forme','font','year','dia','gs','gp','cs','cp','cn'];
+const DEF={rows:[{n:'Emma',m:'noel'},{n:'Noah',m:'clin'},{n:'Léa',m:'lutin'},{n:'Hugo',m:'etoiles'},{n:'Mamie',m:'couronne'}],font:'ronde',arc:'non',year:'Noël '+(new Date().getFullYear()+(new Date().getMonth()===11&&new Date().getDate()>25?1:0)),dia:80,forme:'rond',sheet:'390x390',gs:6000,gp:40,cs:300,cp:100,cn:2,paint:false,cur:0};
+const DEF0=JSON.stringify(DEF);let S=DEF;const FIELDS=['forme','font','year','arc','dia','gs','gp','cs','cp','cn'];
 const load=()=>{try{return JSON.parse(localStorage.getItem('boules-v1'))}catch{return null}},keep=()=>{try{const o={},D=JSON.parse(DEF0);for(const k in S)if(!RG.includes(k)&&JSON.stringify(S[k])!==JSON.stringify(D[k]))o[k]=S[k];Object.keys(o).length?localStorage.setItem('boules-v1',JSON.stringify(o)):localStorage.removeItem('boules-v1')}catch{}};
 // ---- géométrie : unités = % du diamètre, y vers le haut
 const toC=r=>r.map(([x,y])=>({X:Math.round(x*K),Y:Math.round(y*K)})),fromC=p=>p.map(q=>[q.X/K,q.Y/K]);
@@ -124,9 +124,10 @@ function ball(row,D){const u=100/D,m=row.m,cuts=[],head=[],txt=[];let zones=[],n
  const body=union([bord(1),[[-9,46+H],[9,46+H],[9,56+H],[-9,56+H]],circ(0,ry+H,ro,48)]);cuts.push(circ(0,ry+H,hr,40));
  for(const x of[-5,0,5])txt.push(bar(x,50.8+H,x,54.6+H,1));
  const put=(n,h,x,y)=>{const a=ART[n],k=h/100;head.push(...move(a.e,k,x,y));zones=a.z.map(([c,r])=>[c,move(r,k,x,y)])};
+ const ar=S.arc==='mien'&&S.year.trim(),an0=ar&&m!=='couronne'?'':S.year,tb=m==='couronne'?null:ar?A.tour.fait({arc:'plus',arcB:S.year,arcT:100,pol:S.font},[bord(1)],7.5,'','',{h:7}):null;if(tb)txt.push(...tb.eng);
  let name;
- if(ART[m]){const w=ART[m].w,h=w>150?6600/w:w>105?5500/w:54;put(m,h,{noel:-1.6,mere:2,clin:1}[m]||0,(h<50?15.5:14.5)+H*.35);name=word(row.n,S.font,0,-25,65,15.5);txt.push(...word(S.year,S.font,0,-39.3,32,5.6),...ring(48,.9))}
- else if(m==='etoiles'){cuts.push(star(0,27,14),star(-26,17,7.5),star(26,17,7.5),star(-20.5,37,4.2),star(20.5,37,4.2),star(-14,-36,5),star(14,-36,5),star(0,-40,6));name=word(row.n,S.font,0,-3,82,21);txt.push(...word(S.year,S.font,0,-23,52,7),...ring(48,.9))}
+ if(ART[m]){const w=ART[m].w,h=w>150?6600/w:w>105?5500/w:54;put(m,ar?h*.8:h,{noel:-1.6,mere:2,clin:1}[m]||0,(ar?12.5:h<50?15.5:14.5)+H*.35);name=word(row.n,S.font,0,ar?-17.5:-25,ar?48:65,ar?10.5:15.5);txt.push(...word(an0,S.font,0,-39.3,32,5.6),...ring(48,.9))}
+ else if(m==='etoiles'){cuts.push(star(0,27,14),star(-26,17,7.5),star(26,17,7.5),star(-20.5,37,4.2),star(20.5,37,4.2),...(ar?[]:[star(-14,-36,5),star(14,-36,5),star(0,-40,6)]));name=word(row.n,S.font,0,-3,ar?58:82,21);txt.push(...word(an0,S.font,0,-23,52,7),...ring(48,.9))}
  else{for(let i=0;i<12;i++){const a=i*Math.PI/6+Math.PI/12,c=Math.cos(a),s=Math.sin(a);cuts.push(circ(0,0,1,28).map(([p,q])=>{const X=40.5+p*3.4,Y=q*6.2*(1-.35*p);return[X*c-Y*s,X*s+Y*c]}));const b=i*Math.PI/6;txt.push(circ(41*Math.cos(b),41*Math.sin(b),1.5,20))}
   name=word(row.n,S.font,0,-1,61,19);txt.push(...flake(0,21,10,1.3),...word(S.year,S.font,0,-19,40,6.4))}
  nameBox=name.length?box(name):null;

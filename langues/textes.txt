@@ -1226,3 +1226,32 @@ Remettre ce modèle à zéro|Reset this model|Dieses Modell zurücksetzen|Dit mo
 Repartir de zéro|Start over|Neu anfangen|Opnieuw beginnen
 Tous les textes, mesures et dessins reviennent comme au départ. Votre laser, vos matières et leurs réglages sont gardés.|All texts, sizes and pictures go back to how they were at the start. Your laser, your materials and their settings are kept.|Alle Texte, Maße und Motive werden auf den Anfang zurückgesetzt. Ihr Laser, Ihre Materialien und deren Einstellungen bleiben erhalten.|Alle teksten, maten en tekeningen worden weer zoals in het begin. Je laser, je materialen en hun instellingen blijven bewaard.
 Tout remettre à zéro|Reset everything|Alles zurücksetzen|Alles opnieuw instellen
+Écrire le long du bord|Write along the edge|Am Rand entlang schreiben|Langs de rand schrijven
+Texte qui suit le bord|Text that follows the edge|Text entlang des Randes|Tekst die de rand volgt
+Non, texte droit|No, straight text|Nein, gerader Text|Nee, rechte tekst
+Mon texte, arrondi|My text, curved|Mein Text, gebogen|Mijn tekst, gebogen
+Un autre texte, en plus|Another text, in addition|Ein weiterer Text, zusätzlich|Een andere tekst, extra
+En bas|At the bottom|Unten|Onderaan
+Taille de cette écriture (%)|Size of this lettering (%)|Größe dieser Schrift (%)|Grootte van deze letters (%)
+Lettres très fines le long du bord : raccourcissez ce texte ou agrandissez la pièce.|Very thin letters along the edge: shorten this text or enlarge the piece.|Sehr feine Buchstaben am Rand: Kürzen Sie den Text oder vergrößern Sie das Teil.|Zeer fijne letters langs de rand: verkort de tekst of vergroot het stuk.
+Ce texte|This text|Dieser Text|Deze tekst
+Droit|Straight|Gerade|Recht
+Le long du bord|Along the edge|Am Rand entlang|Langs de rand
+Gravez ou découpez cette grille sur une chute, puis cliquez sur le meilleur essai : tous les outils reprendront ces réglages.|Engrave or cut this grid on an offcut, then click the best result: every tool will use those settings.|Gravieren oder schneiden Sie dieses Raster auf einem Reststück und klicken Sie auf das beste Ergebnis: Alle Werkzeuge übernehmen die Werte.|Graveer of snij dit raster op een reststuk en klik op het beste resultaat: alle tools nemen die instellingen over.
+Gravure et découpe|Engraving and cutting|Gravur und Schnitt|Graveren en snijden
+Essais par côté|Tests per side|Tests pro Seite|Tests per zijde
+Les cercles à découper|The circles to cut|Die Kreise zum Schneiden|De cirkels om te snijden
+Découpe, la plus lente (mm/min)|Cutting, slowest (mm/min)|Schnitt, am langsamsten (mm/min)|Snijden, traagst (mm/min)
+Découpe, la plus rapide (mm/min)|Cutting, fastest (mm/min)|Schnitt, am schnellsten (mm/min)|Snijden, snelst (mm/min)
+Découpe, la plus faible (%)|Cutting, lowest power (%)|Schnitt, schwächste Leistung (%)|Snijden, laagste vermogen (%)
+Découpe, la plus forte (%)|Cutting, highest power (%)|Schnitt, stärkste Leistung (%)|Snijden, hoogste vermogen (%)
+Taille d'un essai (mm)|Size of each test (mm)|Größe eines Tests (mm)|Grootte van een test (mm)
+Découpe : prenez la vitesse la plus rapide dont le cercle tombe tout seul, puis gardez une petite marge.|Cutting: take the fastest speed whose circle falls out by itself, then keep a small margin.|Schneiden: Nehmen Sie die schnellste Geschwindigkeit, bei der der Kreis von selbst herausfällt, und behalten Sie etwas Reserve.|Snijden: neem de hoogste snelheid waarbij de cirkel vanzelf eruit valt en houd een kleine marge.
+ne se découpe pas avec ce laser : seule la gravure est testée.|cannot be cut with this laser: only engraving is tested.|lässt sich mit diesem Laser nicht schneiden: Nur die Gravur wird getestet.|kan niet met deze laser worden gesneden: alleen graveren wordt getest.
+Quel essai est le meilleur ?|Which result is best?|Welches Ergebnis ist das beste?|Welk resultaat is het beste?
+, cliquez sur ce qui est réussi. Vitesse à gauche, puissance sur le bouton.|, click what came out well. Speed on the left, power on the button.|: Klicken Sie auf das, was gelungen ist. Geschwindigkeit links, Leistung auf der Taste.|, klik op wat gelukt is. Snelheid links, vermogen op de knop.
+Image en relief|Raised picture|Bild im Relief|Afbeelding in reliëf
+Taille de l'image (%)|Picture size (%)|Größe des Bildes (%)|Grootte van de afbeelding (%)
+Descendre ou monter|Lower or raise|Nach unten oder oben|Lager of hoger
+L'image est réduite pour rester dans la plaque.|The picture is reduced to stay inside the plate.|Das Bild wird verkleinert, damit es auf der Platte bleibt.|De afbeelding is verkleind om binnen de plaat te blijven.
+L'image cache une partie du texte : réduisez-la, montez-la, ou choisissez le texte arrondi.|The picture hides part of the text: make it smaller, raise it, or choose curved text.|Das Bild verdeckt einen Teil des Textes: Verkleinern oder erhöhen Sie es, oder wählen Sie den gebogenen Text.|De afbeelding verbergt een deel van de tekst: maak ze kleiner, zet ze hoger of kies de gebogen tekst.
