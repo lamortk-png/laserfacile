@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Gegraveerde dienbladen en planken - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=0f37a3a0"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=b4427bf9"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Een mooie spreuk en een grote tekening in de stijl van oude gravures, voor een dienblad, een plank of een feestbord.">
 <link rel="canonical" href="https://laserfacile.com/nl/gegraveerde-dienbladen-en-planken.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/plateaux-et-planches.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Gegraveerde dienbladen en planken - Laser Facile"><meta property="og:description" content="Een mooie spreuk en een grote tekening in de stijl van oude gravures, voor een dienblad, een plank of een feestbord."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/gegraveerde-dienbladen-en-planken.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/plateaux-et-planches.html"],["en","English","../en/engraved-trays-and-boards.html"],["de","Deutsch","../de/gravierte-tabletts-und-bretter.html"],["nl","Nederlands","../nl/gegraveerde-dienbladen-en-planken.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=0f37a3a0"></script><script src="../commun/clipper.js?v=0f37a3a0"></script><script src="../commun/dessins.js?v=0f37a3a0"></script><script src="../commun/polices.js?v=0f37a3a0"></script><script src="../commun/earcut.js?v=0f37a3a0"></script><script src="../commun/vue3d.js?v=0f37a3a0"></script><script src="lasers.js?v=0f37a3a0"></script><script src="matieres.js?v=0f37a3a0"></script><script src="atelier.js?v=0f37a3a0"></script>
+<script src="../commun/opentype.min.js?v=b4427bf9"></script><script src="../commun/clipper.js?v=b4427bf9"></script><script src="../commun/dessins.js?v=b4427bf9"></script><script src="../commun/polices.js?v=b4427bf9"></script><script src="../commun/earcut.js?v=b4427bf9"></script><script src="../commun/vue3d.js?v=b4427bf9"></script><script src="lasers.js?v=b4427bf9"></script><script src="matieres.js?v=b4427bf9"></script><script src="atelier.js?v=b4427bf9"></script>
 <script>
 {
 const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EZ=[0,0,1];
@@ -44,7 +44,7 @@ faire(v,m){const W=v.w,H=v.h,al=[],f=A.forme(v.forme,W,H),min=Math.min(W,H),mg=v
  else if(!ic){const h=Math.min(zh*.7,zw*.6);e.push(...bloc(cx,(b[1]+b[3])/2+h/2,h,(a,c)=>Math.min(large(a),large(c))).o)}
  else{const rond=v.forme==='rond',haut=v.mise==='haut',dy=rond?zh*.05:v.forme==='arche'&&haut?zh*.06:0,h=Zt*som/Math.max(som,.76);if(haut){const B=bloc(cx,b[3]-dy,Zt,(a,c)=>Math.min(large(a),large(c)));e.push(...B.o,...loge(v.des,cx,b[1],B.bas-zh*.012))}else{const B=bloc(cx,b[1]+dy+h,Zt,(a,c)=>Math.min(large(a),large(c)));e.push(...B.o,...loge(v.des,cx,b[1]+dy+h+zh*.012,b[3]))}}
  const deja=v.pcs==='deja',eng=inter(A.eo(e),offset(f,-1)),p={n:"Plank",cut:deja?[]:f,eng,...(deja?{box:f}:{})};if(min<120&&/^g_/.test(v.des))al.push("Zeer gedetailleerde tekening voor een klein stuk: probeer eerst op een reststuk.");
- return{parts:[p],trois:[{...p,cut:f,fn:PL([0,0,0],EX,EZ)}],vue:svg(bb(f),draw({...p,cut:f})),alertes:al,info:deja?"De omtrek zit niet in het bestand: centreer de gravure op uw dienblad.":'',nom:'plateau-'+A.fichier(lib([v.l1,v.l2,v.l3].join('/'))||'gravure')}}});
+ return{parts:[p],trois:[{...p,cut:f,fn:PL([0,0,0],EX,EZ)}],vue:svg(bb(f),draw({...p,cut:f})),alertes:al,info:deja?"De omtrek zit niet in het bestand: centreer de gravure op je dienblad.":'',nom:'plateau-'+A.fichier(lib([v.l1,v.l2,v.l3].join('/'))||'gravure')}}});
 const mets=i=>{const p=PH[i];if(!p)return;const t=p[1].split('/'),q={l1:t[0],l2:t[1],l3:t[2]||'',des:p[2]};for(const k in q){O.S[k]=q[k];A.$(k).value=q[k]}O.rendu()};A.$('phr').addEventListener('change',e=>mets(+e.target.value));
 }
 </script></body></html>

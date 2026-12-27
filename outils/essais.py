@@ -30,7 +30,7 @@ with sync_playwright() as p:
             if c=='de' and k in('index','boites'):g.screenshot(path=f'{S}/m-{c}-{k}.png')
         x.close()
     # changement de langue : réglages gardés, textes d'exemple traduits
-    g=b.new_page(viewport={'width':1180,'height':860});g.goto(f'file://{R}/public/fr/index.html');g.select_option('#l-ma','xTool');g.select_option('#l-mo','xp2s');g.select_option('#b-mat','Verre');g.goto(f'file://{R}/public/fr/plaque-de-maison.html');g.fill('#num','99')
+    g=b.new_page(viewport={'width':1180,'height':860});g.goto(f'file://{R}/public/fr/index.html#laser');g.wait_for_timeout(400);g.select_option('#l-ma','xTool');g.select_option('#l-mo','xp2s');g.select_option('#b-mat','Verre');g.goto(f'file://{R}/public/fr/plaque-de-maison.html');g.fill('#num','99')
     g.select_option('.lg','de');g.wait_for_timeout(400);print(g.url[-22:],g.inner_text('#mat'),g.input_value('#num'),g.input_value('#nom'))
     g.goto(f'file://{R}/public/index.html');g.wait_for_timeout(400);print('racine ->',g.url[-14:])
     b.close()

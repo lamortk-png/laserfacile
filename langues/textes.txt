@@ -1359,7 +1359,7 @@ Les hachures fines demandent une bonne mise au point : essayez d'abord un petit 
 Sous 7 cm de haut, prenez plutôt un dessin simple : les hachures se toucheraient.|Below 7 cm in height, choose a simple drawing instead: the hatching would run together.|Unter 7 cm Höhe nehmen Sie besser ein einfaches Motiv: Die Schraffuren würden ineinanderlaufen.|Kies onder 7 cm hoogte liever een eenvoudige tekening: de arcering zou in elkaar lopen.
 Marge trop grande pour cette planche.|Margin too large for this board.|Abstand zu groß für dieses Brett.|Marge te groot voor deze plank.
 Dessin très détaillé pour une petite pièce : essayez-le d'abord sur une chute.|Very detailed drawing for a small piece: try it on a scrap first.|Sehr feines Motiv für ein kleines Stück: Probieren Sie es zuerst auf einem Reststück.|Zeer gedetailleerde tekening voor een klein stuk: probeer eerst op een reststuk.
-Le contour n'est pas dans le fichier : centrez la gravure sur votre plateau.|The outline is not in the file: centre the engraving on your tray.|Der Umriss ist nicht in der Datei: Richten Sie die Gravur mittig auf Ihrem Tablett aus.|De omtrek zit niet in het bestand: centreer de gravure op uw dienblad.
+Le contour n'est pas dans le fichier : centrez la gravure sur votre plateau.|The outline is not in the file: centre the engraving on your tray.|Der Umriss ist nicht in der Datei: Richten Sie die Gravur mittig auf Ihrem Tablett aus.|De omtrek zit niet in het bestand: centreer de gravure op je dienblad.
 Style gravure ancienne|Old engraving style|Stil alter Stiche|Stijl oude gravure
 Style dessin simple|Simple drawing style|Einfacher Zeichenstil|Eenvoudige tekenstijl
 Chargement…|Loading…|Wird geladen…|Laden…
@@ -1407,7 +1407,7 @@ Bande avant|Front strip|Vorderleiste|Voorlat
 Bande arrière|Back strip|Hinterleiste|Achterlat
 Plateau :|Board:|Spielbrett:|Bord:
 lettres.|letters.|Buchstaben.|letters.
-Un parcours de 63 cases à vos couleurs, avec les pions, la toupie à six chiffres et la boîte à tiroir.|A track of 63 squares in your own style, with the pawns, a six-sided spinner and the drawer box.|Eine Strecke mit 63 Feldern nach Ihrem Geschmack, mit Figuren, sechsseitigem Kreisel und Schubladenbox.|Een parcours van 63 vakjes in uw eigen stijl, met pionnen, een zeszijdige tol en een schuifdoos.
+Un parcours de 63 cases à vos couleurs, avec les pions, la toupie à six chiffres et la boîte à tiroir.|A track of 63 squares in your own style, with the pawns, a six-sided spinner and the drawer box.|Eine Strecke mit 63 Feldern nach Ihrem Geschmack, mit Figuren, sechsseitigem Kreisel und Schubladenbox.|Een parcours van 63 vakjes in je eigen stijl, met pionnen, een zeszijdige tol en een schuifdoos.
 La ferme|The farm|Der Bauernhof|De boerderij
 La forêt|The forest|Der Wald|Het bos
 La moto|Motorbikes|Motorrad|Motoren
@@ -1420,7 +1420,7 @@ Nombre de pions|Number of pawns|Anzahl der Figuren|Aantal pionnen
 Case avec le dessin porte-bonheur : on avance encore du même nombre.|Square with the lucky drawing: move forward again by the same number.|Feld mit dem Glücksmotiv: Man rückt noch einmal um dieselbe Zahl vor.|Vakje met de gelukstekening: ga nog eens hetzelfde aantal vooruit.
 Le pont en 6 : allez en 12. L'auberge en 19 : passez deux tours. Le puits en 31 et la prison en 52 : attendez qu'un autre joueur arrive.|The bridge on 6: go to 12. The inn on 19: miss two turns. The well on 31 and the prison on 52: wait until another player arrives.|Die Brücke auf 6: weiter zur 12. Das Gasthaus auf 19: zweimal aussetzen. Der Brunnen auf 31 und das Gefängnis auf 52: warten, bis ein anderer Spieler kommt.|De brug op 6: ga naar 12. De herberg op 19: sla twee beurten over. De put op 31 en de gevangenis op 52: wacht tot er een andere speler komt.
 Le labyrinthe en 42 : reculez en 30. La tête de mort en 58 : retournez au départ.|The maze on 42: go back to 30. The skull on 58: go back to the start.|Das Labyrinth auf 42: zurück zur 30. Der Totenkopf auf 58: zurück zum Start.|Het doolhof op 42: ga terug naar 30. De doodskop op 58: ga terug naar de start.
-Il faut tomber juste sur 63, sinon on recule des points en trop.|You must land exactly on 63, otherwise move back by the extra points.|Die 63 muss genau getroffen werden, sonst geht man die überzähligen Punkte zurück.|U moet precies op 63 uitkomen, anders gaat u de extra punten terug.
+Il faut tomber juste sur 63, sinon on recule des points en trop.|You must land exactly on 63, otherwise move back by the extra points.|Die 63 muss genau getroffen werden, sonst geht man die überzähligen Punkte zurück.|Je moet precies op 63 uitkomen, anders ga je de extra punten terug.
 Collez la pointe de la toupie bien droite, et poncez-la un peu pour qu'elle tourne longtemps.|Glue the spinner's pin in nice and straight, and sand its tip a little so it spins for longer.|Kleben Sie die Spitze des Kreisels schön gerade ein und schleifen Sie sie etwas, damit er lange dreht.|Lijm de punt van de tol mooi recht en schuur hem een beetje, dan draait hij langer.
 Socle de pion|Pawn base|Figurenfuß|Voetje van pion
 Pion|Pawn|Figur|Pion
@@ -1439,7 +1439,7 @@ Solitaire|Solitaire|Solitär|Solitaire
 Collez chaque dessus sur son fond, bien aligné : les trous deviennent des creux.|Glue each top onto its bottom, well aligned: the holes become hollows.|Kleben Sie jedes Oberteil genau ausgerichtet auf sein Unterteil: Die Löcher werden zu Mulden.|Lijm elk bovendeel netjes op zijn onderdeel: de gaten worden kuiltjes.
 Croisez les deux moitiés de chaque pion avec une goutte de colle. Il y a deux pions de réserve.|Cross the two halves of each peg with a drop of glue. There are two spare pegs.|Stecken Sie die beiden Hälften jedes Stifts mit einem Tropfen Leim über Kreuz. Zwei Stifte sind Reserve.|Steek de twee helften van elke pion kruislings in elkaar met een druppel lijm. Er zijn twee reservepionnen.
 Règle : on saute un pion par-dessus son voisin, et on le retire. Le but est de n'en garder qu'un.|Rule: jump one peg over its neighbour, then remove the neighbour. The aim is to keep only one.|Regel: Ein Stift springt über seinen Nachbarn, der dann entfernt wird. Ziel ist, dass nur einer übrig bleibt.|Regel: spring met een pion over zijn buur en haal die weg. Het doel is er maar één over te houden.
-Tout glisse mieux si vous poncez un peu le tiroir. Petites pièces : pas pour un enfant de moins de trois ans.|Everything slides better if you sand the drawer a little. Small parts: not for children under three.|Alles gleitet besser, wenn Sie die Schublade etwas abschleifen. Kleine Teile: nicht für Kinder unter drei Jahren.|Alles schuift beter als u de lade een beetje schuurt. Kleine onderdelen: niet voor kinderen onder de drie jaar.
+Tout glisse mieux si vous poncez un peu le tiroir. Petites pièces : pas pour un enfant de moins de trois ans.|Everything slides better if you sand the drawer a little. Small parts: not for children under three.|Alles gleitet besser, wenn Sie die Schublade etwas abschleifen. Kleine Teile: nicht für Kinder unter drei Jahren.|Alles schuift beter als je de lade een beetje schuurt. Kleine onderdelen: niet voor kinderen onder de drie jaar.
 Trous trop grands pour ce plateau : agrandissez le plateau ou réduisez les trous.|Holes too large for this board: enlarge the board or make the holes smaller.|Löcher zu groß für dieses Brett: Vergrößern Sie das Brett oder verkleinern Sie die Löcher.|Gaten te groot voor dit bord: vergroot het bord of verklein de gaten.
 Dessus du plateau|Top of the board|Oberteil des Bretts|Bovendeel van het bord
 Fond du plateau|Bottom of the board|Unterteil des Bretts|Onderdeel van het bord
@@ -1466,7 +1466,7 @@ Couches de murs|Wall layers|Wandschichten|Wandlagen
 Couches de profondeur|Depth layers|Tiefenschichten|Dieptelagen
 Couchez la boîte de mouchoirs sur le côté, l'ouverture vers la bouche.|Lay the box of tissues on its side, opening towards the mouth.|Legen Sie die Taschentuchschachtel auf die Seite, Öffnung zum Maul.|Leg de doos tissues op haar zij, met de opening naar de mond.
 Cube :|Cube:|Würfel:|Kubus:
-Côté de votre boîte de mouchoirs (mm)|Side of your box of tissues (mm)|Seite Ihrer Taschentuchschachtel (mm)|Zijde van uw doos tissues (mm)
+Côté de votre boîte de mouchoirs (mm)|Side of your box of tissues (mm)|Seite Ihrer Taschentuchschachtel (mm)|Zijde van je doos tissues (mm)
 Derrière|Bottom|Po|Achterwerk
 Dessin du premier joueur|First player's drawing|Motiv des ersten Spielers|Tekening van de eerste speler
 Dessin du second joueur|Second player's drawing|Motiv des zweiten Spielers|Tekening van de tweede speler
@@ -1492,13 +1492,13 @@ Jeton second|Second disc|Zweiter Spielstein|Tweede schijf
 Jetons petits pour ce bois : prenez un plus grand diamètre.|Discs too small for this wood: choose a larger diameter.|Spielsteine zu klein für dieses Holz: Wählen Sie einen größeren Durchmesser.|Schijven te klein voor dit hout: kies een grotere diameter.
 Jeu, enfant, famille, puissance, aligner, jetons, cadeau|Game, child, family, connect, line up, discs, gift|Spiel, Kind, Familie, gewinnt, Reihe, Spielsteine, Geschenk|Spel, kind, familie, rij, schijven, cadeau
 Jeu, enfant, patience, bille, adresse, casse-tête, cadeau|Game, child, patience, marble, skill, puzzle, gift|Spiel, Kind, Geduld, Murmel, Geschick, Knobelspiel, Geschenk|Spel, kind, geduld, knikker, behendigheid, puzzel, cadeau
-La vitre est une feuille de plexiglas à acheter à la bonne mesure.|The cover is a sheet of acrylic to buy cut to size.|Die Scheibe ist eine Acrylplatte, die Sie passend zugeschnitten kaufen.|Het ruitje is een plaatje plexiglas dat u op maat koopt.
+La vitre est une feuille de plexiglas à acheter à la bonne mesure.|The cover is a sheet of acrylic to buy cut to size.|Die Scheibe ist eine Acrylplatte, die Sie passend zugeschnitten kaufen.|Het ruitje is een plaatje plexiglas dat je op maat koopt.
 Labyrinthe à bille|Marble maze|Kugellabyrinth|Knikkerdoolhof
 Largeur du cadre (mm)|Width of the frame (mm)|Rahmenbreite (mm)|Breedte van het kader (mm)
 Le cube n'a pas de fond : on le pose simplement sur la boîte en carton.|The cube has no bottom: just place it over the cardboard box.|Der Würfel hat keinen Boden: Man stülpt ihn einfach über die Pappschachtel.|De kubus heeft geen bodem: zet hem gewoon over de kartonnen doos.
-Le dos tient avec quatre petites vis, pour pouvoir changer la pile.|The back is held by four small screws, so you can change the battery.|Die Rückwand hält mit vier kleinen Schrauben, damit Sie die Batterie wechseln können.|De achterkant zit vast met vier schroefjes, zodat u de batterij kunt vervangen.
-Les creux ronds sont des pièges : la bille y tombe, et il faut recommencer.|The round hollows are traps: the ball drops in and you have to start again.|Die runden Mulden sind Fallen: Fällt die Kugel hinein, beginnt man von vorn.|De ronde kuiltjes zijn vallen: valt de kogel erin, dan begint u opnieuw.
-Les crochets et petits anneaux s'achètent en mercerie. Choisissez-les sans nickel pour les peaux sensibles.|You can buy hooks and jump rings at a craft shop. Choose nickel-free ones for sensitive skin.|Haken und kleine Ringe gibt es im Bastelladen. Nehmen Sie bei empfindlicher Haut nickelfreie.|Haakjes en ringetjes koopt u in een hobbywinkel. Kies nikkelvrije voor een gevoelige huid.
+Le dos tient avec quatre petites vis, pour pouvoir changer la pile.|The back is held by four small screws, so you can change the battery.|Die Rückwand hält mit vier kleinen Schrauben, damit Sie die Batterie wechseln können.|De achterkant zit vast met vier schroefjes, zodat je de batterij kunt vervangen.
+Les creux ronds sont des pièges : la bille y tombe, et il faut recommencer.|The round hollows are traps: the ball drops in and you have to start again.|Die runden Mulden sind Fallen: Fällt die Kugel hinein, beginnt man von vorn.|De ronde kuiltjes zijn vallen: valt de kogel erin, dan begin je opnieuw.
+Les crochets et petits anneaux s'achètent en mercerie. Choisissez-les sans nickel pour les peaux sensibles.|You can buy hooks and jump rings at a craft shop. Choose nickel-free ones for sensitive skin.|Haken und kleine Ringe gibt es im Bastelladen. Nehmen Sie bei empfindlicher Haut nickelfreie.|Haakjes en ringetjes koop je in een hobbywinkel. Kies nikkelvrije voor een gevoelige huid.
 Longueur des pieds (mm)|Length of the feet (mm)|Länge der Füße (mm)|Lengte van de voeten (mm)
 Lumière, LED, guirlande, phrase, citation, prénom, cadeau, décoration|Light, LED, string lights, phrase, quote, name, gift, decoration|Licht, LED, Lichterkette, Spruch, Zitat, Name, Geschenk, Dekoration|Licht, LED, lichtsnoer, spreuk, citaat, naam, cadeau, decoratie
 Lune et étoile|Moon and star|Mond und Stern|Maan en ster
@@ -1553,7 +1553,7 @@ Une partie se détache : agrandissez la boucle.|A part comes loose: enlarge the 
 Uniquement une guirlande LED à pile.|Battery-powered LED string lights only.|Nur eine batteriebetriebene LED-Lichterkette.|Alleen een LED-lichtsnoer op batterijen.
 Vitre :|Cover sheet:|Scheibe:|Ruitje:
 Voir la boîte peinte|Show the box painted|Box bemalt anzeigen|De doos geverfd tonen
-Vos mots découpés à jour dans une petite maison, avec une guirlande LED derrière.|Your words cut out in a little house, with LED string lights behind.|Ihre Worte ausgeschnitten in einem kleinen Haus, mit einer LED-Lichterkette dahinter.|Uw woorden uitgesneden in een huisje, met een LED-lichtsnoer erachter.
+Vos mots découpés à jour dans une petite maison, avec une guirlande LED derrière.|Your words cut out in a little house, with LED string lights behind.|Ihre Worte ausgeschnitten in einem kleinen Haus, mit einer LED-Lichterkette dahinter.|Je woorden uitgesneden in een huisje, met een LED-lichtsnoer erachter.
 Vos mots à jour devant une guirlande|Cut-out words in front of string lights|Ausgeschnittene Worte vor einer Lichterkette|Uitgesneden woorden voor een lichtsnoer
 cases, passage de|squares, passage of|Felder, Durchgang|vakjes, doorgang van
 mm. 21 jetons par joueur.|mm. 21 discs per player.|mm. 21 Spielsteine pro Spieler.|mm. 21 schijven per speler.
@@ -1636,7 +1636,7 @@ Largeur des maisons (mm)|Width of the houses (mm)|Breite der Häuser (mm)|Breedt
 Largeur du support de téléphone (mm)|Width of the phone stand (mm)|Breite der Telefonhalterung (mm)|Breedte van de telefoonhouder (mm)
 Largeur utile des étages (mm)|Inside width of the shelves (mm)|Innenbreite der Fächer (mm)|Binnenbreedte van de vakken (mm)
 Le contreplaqué clair met bien les traits en valeur.|Light plywood shows the lines well.|Helles Sperrholz bringt die Linien gut zur Geltung.|Op licht multiplex komen de lijnen goed uit.
-Le mécanisme dépasse un peu à l'arrière : vérifiez qu'il laisse l'horloge à plat contre le mur, sinon ajoutez de petites cales.|The movement sticks out a little at the back: check that the clock sits flat on the wall, otherwise add small spacers.|Das Uhrwerk steht hinten etwas vor: Prüfen Sie, ob die Uhr flach an der Wand hängt, sonst kleben Sie kleine Abstandhalter an.|Het uurwerk steekt achteraan iets uit: controleer of de klok vlak tegen de muur hangt, anders voegt u kleine blokjes toe.
+Le mécanisme dépasse un peu à l'arrière : vérifiez qu'il laisse l'horloge à plat contre le mur, sinon ajoutez de petites cales.|The movement sticks out a little at the back: check that the clock sits flat on the wall, otherwise add small spacers.|Das Uhrwerk steht hinten etwas vor: Prüfen Sie, ob die Uhr flach an der Wand hängt, sonst kleben Sie kleine Abstandhalter an.|Het uurwerk steekt achteraan iets uit: controleer of de klok vlak tegen de muur hangt, anders voeg je kleine blokjes toe.
 Le mécanisme se loge derrière le cadran, dans l'ouverture carrée.|The movement sits behind the dial, in the square opening.|Das Uhrwerk sitzt hinter dem Zifferblatt in der quadratischen Öffnung.|Het uurwerk zit achter de wijzerplaat, in de vierkante opening.
 Le visage se plante dans la fente du socle. Un point de colle suffit.|The face slots into the base. A dot of glue is enough.|Das Gesicht wird in den Schlitz des Sockels gesteckt. Ein Tropfen Leim genügt.|Het gezicht past in de gleuf van de voet. Een druppel lijm is genoeg.
 Les deux visages|Both faces|Beide Gesichter|Beide gezichten
@@ -1647,7 +1647,7 @@ Lumière, LED, guirlande, cerf, forêt, Halloween, citrouille, Noël, couches, o
 Lune de naissance|Birth moon|Geburtsmond|Geboortemaan
 Maison,|House,|Haus,|Huisje,
 Maisons, église, sapins et barrière|Houses, church, fir trees and fence|Häuser, Kirche, Tannen und Zaun|Huisjes, kerk, dennen en hekje
-Mesurez votre téléphone avec sa coque : il doit être moins large que le support.|Measure your phone in its case: it should be narrower than the stand.|Messen Sie Ihr Telefon mit Hülle: Es sollte schmaler sein als die Halterung.|Meet uw telefoon met het hoesje: hij moet smaller zijn dan de houder.
+Mesurez votre téléphone avec sa coque : il doit être moins large que le support.|Measure your phone in its case: it should be narrower than the stand.|Messen Sie Ihr Telefon mit Hülle: Es sollte schmaler sein als die Halterung.|Meet je telefoon met het hoesje: hij moet smaller zijn dan de houder.
 Montez et collez d'abord le pot, le bac et le support, chacun à part.|First assemble and glue the pot, the tray and the stand separately.|Bauen und kleben Sie zuerst Becher, Schale und Halterung einzeln.|Zet eerst de pennenbak, het bakje en de houder apart in elkaar en lijm ze.
 Montre, heure, mur, Noël, désert, route, moto, voiture, montagne, enfant, Halloween, Pâques, couches|Clock, time, wall, Christmas, desert, road, motorbike, car, mountain, child, Halloween, Easter, layers|Uhr, Zeit, Wand, Weihnachten, Wüste, Straße, Motorrad, Auto, Berg, Kind, Halloween, Ostern, Schichten|Klok, uur, muur, Kerst, woestijn, weg, motor, auto, berg, kind, Halloween, Pasen, lagen
 Nombre d'étages|Number of shelves|Anzahl der Fächer|Aantal vakken
@@ -1683,7 +1683,7 @@ Pointes de la toile|Points of the web|Zacken des Netzes|Punten van het web
 Poncez les trous avec un cure-dent enroulé de papier de verre fin.|Sand the holes with fine sandpaper wrapped around a toothpick.|Schleifen Sie die Löcher mit feinem Schleifpapier um einen Zahnstocher.|Schuur de gaatjes met fijn schuurpapier om een tandenstoker.
 Pot à crayons, smartphone, support, trombones, école, travail, cadeau|Pencil pot, smartphone, stand, paper clips, school, work, gift|Stiftebecher, Smartphone, Halterung, Büroklammern, Schule, Arbeit, Geschenk|Pennenbak, smartphone, houder, paperclips, school, werk, cadeau
 Pot,|Pot,|Becher,|Pennenbak,
-Pour des feuilles A4 entières à plat, il faut un laser et une plaque d'au moins 31 cm.|For full A4 sheets lying flat, you need a laser and a sheet of at least 31 cm.|Für ganze A4-Blätter liegend brauchen Sie einen Laser und eine Platte von mindestens 31 cm.|Voor hele A4-vellen plat heeft u een laser en een plaat van minstens 31 cm nodig.
+Pour des feuilles A4 entières à plat, il faut un laser et une plaque d'au moins 31 cm.|For full A4 sheets lying flat, you need a laser and a sheet of at least 31 cm.|Für ganze A4-Blätter liegend brauchen Sie einen Laser und eine Platte von mindestens 31 cm.|Voor hele A4-vellen plat heb je een laser en een plaat van minstens 31 cm nodig.
 Pour du gros poids, prenez du contreplaqué de 4 ou 5 mm.|For heavy loads, use 4 or 5 mm plywood.|Für schwere Lasten nehmen Sie Sperrholz mit 4 oder 5 mm.|Neem voor zware spullen multiplex van 4 of 5 mm.
 Profondeur de la base (mm)|Depth of the base (mm)|Tiefe der Basis (mm)|Diepte van de basis (mm)
 Prénom long : il rétrécit pour tenir dans la lune. Vérifiez l'aperçu.|A long name shrinks to fit in the moon. Check the preview.|Ein langer Name wird kleiner, damit er in den Mond passt. Prüfen Sie die Vorschau.|Een lange naam wordt kleiner om in de maan te passen. Bekijk het voorbeeld.
@@ -1715,7 +1715,7 @@ Trou pour les crochets (mm)|Hole for the hooks (mm)|Loch für die Haken (mm)|Gaa
 Tuiles et planches gravées|Engraved tiles and boards|Gravierte Ziegel und Bretter|Gegraveerde dakpannen en planken
 Un paysage en ombres découpées, avec une guirlande LED cachée derrière.|A landscape in cut-out shadows, with LED string lights hidden behind.|Eine Landschaft aus Schattenbildern, dahinter eine versteckte LED-Lichterkette.|Een landschap van uitgesneden schaduwen, met een LED-lichtsnoer erachter.
 Un pot à crayons, un bac pour les petites choses et un support de téléphone, sur la même base.|A pencil pot, a tray for small things and a phone stand, on one base.|Ein Stiftebecher, eine Schale für Kleinkram und eine Telefonhalterung auf einer Basis.|Een pennenbak, een bakje voor kleine spullen en een telefoonhouder op één basis.
-Un visage ou un arbre, debout sur son socle, pour montrer vos boucles d'oreilles et vos colliers.|A face or a tree standing on its base, to display your earrings and necklaces.|Ein Gesicht oder ein Baum auf einem Sockel, um Ihre Ohrringe und Ketten zu zeigen.|Een gezicht of een boom op een voet, om uw oorbellen en kettingen te tonen.
+Un visage ou un arbre, debout sur son socle, pour montrer vos boucles d'oreilles et vos colliers.|A face or a tree standing on its base, to display your earrings and necklaces.|Ein Gesicht oder ein Baum auf einem Sockel, um Ihre Ohrringe und Ketten zu zeigen.|Een gezicht of een boom op een voet, om je oorbellen en kettingen te tonen.
 Un visage ou un arbre pour les boucles|A face or a tree for earrings|Ein Gesicht oder ein Baum für Ohrringe|Een gezicht of een boom voor oorbellen
 Une feuille A4 fait 210 × 297 mm.|An A4 sheet measures 210 × 297 mm.|Ein A4-Blatt misst 210 × 297 mm.|Een A4-vel is 210 × 297 mm.
 Une partie se détache : élargissez les fils.|A part comes loose: make the threads wider.|Ein Teil löst sich: Machen Sie die Fäden breiter.|Er komt een stuk los: maak de draden breder.
@@ -1724,7 +1724,7 @@ Vert tendre|Soft green|Zartgrün|Zachtgroen
 Visage au chignon|Face with a bun|Gesicht mit Dutt|Gezicht met knot
 Visage aux cheveux longs|Face with long hair|Gesicht mit langen Haaren|Gezicht met lang haar
 Visage|Face|Gesicht|Gezicht
-Vissez le dos au lieu de le coller, pour pouvoir changer la pile.|Screw the back on instead of gluing it, so you can change the battery.|Schrauben Sie die Rückwand an, statt sie zu kleben, damit Sie die Batterie wechseln können.|Schroef de achterkant vast in plaats van te lijmen, dan kunt u de batterij vervangen.
+Vissez le dos au lieu de le coller, pour pouvoir changer la pile.|Screw the back on instead of gluing it, so you can change the battery.|Schrauben Sie die Rückwand an, statt sie zu kleben, damit Sie die Batterie wechseln können.|Schroef de achterkant vast in plaats van te lijmen, dan kun je de batterij vervangen.
 Voir le tableau peint|Show it painted|Bemalt anzeigen|Geverfd tonen
 Voir le village peint|Show the village painted|Dorf bemalt anzeigen|Het dorpje geverfd tonen
 Vérifiez l'équerre avec un livre pendant que la colle sèche.|Check it is square with a book while the glue dries.|Prüfen Sie den rechten Winkel mit einem Buch, während der Leim trocknet.|Controleer met een boek of het haaks staat terwijl de lijm droogt.
@@ -1770,7 +1770,7 @@ Chariot élévateur|Forklift|Gabelstapler|Heftruck
 Cheville de poignée|Handle peg|Griffstift|Handgreeppen
 Cheville|Peg|Stift|Pen
 Chevilles plates en bois, roues fixes|Flat wooden pegs, fixed wheels|Flache Holzstifte, feste Räder|Platte houten pennen, vaste wielen
-Classique ou tout-terrain, à votre nom|Classic or off-road, with your name|Klassisch oder Gelände, mit Ihrem Namen|Klassiek of terrein, met uw naam
+Classique ou tout-terrain, à votre nom|Classic or off-road, with your name|Klassisch oder Gelände, mit Ihrem Namen|Klassiek of terrein, met je naam
 Collez d'abord les panneaux sur un seul flanc, avec leurs tenons dans les encoches, puis fermez avec l'autre flanc.|First glue the panels to one side only, tabs in the notches, then close with the other side.|Kleben Sie die Platten zuerst an nur eine Seite, Zapfen in die Kerben, dann schließen Sie mit der anderen Seite.|Lijm de panelen eerst op één zijkant, met de lippen in de inkepingen, en sluit dan met de andere zijkant.
 Collez d'abord les quatre murs du bas, puis le plancher du balcon, puis les quatre murs du haut.|First glue the four lower walls, then the balcony floor, then the four upper walls.|Kleben Sie zuerst die vier unteren Wände, dann den Balkonboden, dann die vier oberen Wände.|Lijm eerst de vier onderste muren, dan de balkonvloer, dan de vier bovenste muren.
 Collez ensuite les flancs, les amortisseurs, les carters ronds et l'échappement.|Then glue on the tank sides, the shock absorbers, the round covers and the exhaust.|Kleben Sie dann Tankseiten, Stoßdämpfer, runde Deckel und Auspuff an.|Lijm daarna de tankzijden, de schokdempers, de ronde deksels en de uitlaat.
@@ -1785,13 +1785,13 @@ Diamètre de la tige (mm)|Rod diameter (mm)|Stabdurchmesser (mm)|Diameter van he
 Dossier du siège|Seat back|Rückenlehne|Rugleuning
 Décor de derrière|Back scenery|Hintere Kulisse|Achterste decor
 Décor de devant|Front scenery|Vordere Kulisse|Voorste decor
-Découpez d'abord le mini fichier d'essai, et montez une fois à sec avant de coller.|Cut the mini test file first, and dry-fit everything once before gluing.|Schneiden Sie zuerst die kleine Testdatei und stecken Sie alles einmal trocken zusammen, bevor Sie kleben.|Snijd eerst het kleine testbestand en zet alles één keer droog in elkaar voor u lijmt.
+Découpez d'abord le mini fichier d'essai, et montez une fois à sec avant de coller.|Cut the mini test file first, and dry-fit everything once before gluing.|Schneiden Sie zuerst die kleine Testdatei und stecken Sie alles einmal trocken zusammen, bevor Sie kleben.|Snijd eerst het kleine testbestand en zet alles één keer droog in elkaar voor je lijmt.
 Empilez les tranches sur les deux chevilles, de la plus courte à la plus longue, avec de la colle entre chaque.|Stack the slices on the two pegs, from shortest to longest, with glue between each.|Stapeln Sie die Scheiben auf die beiden Stifte, von der kürzesten zur längsten, mit Leim dazwischen.|Stapel de lagen op de twee pennen, van kort naar lang, met lijm ertussen.
 Enfilez de chaque côté la fourche, le bras arrière, le moteur, le réservoir et la selle.|On each side, slide on the fork, the swingarm, the engine, the tank and the seat.|Stecken Sie auf jeder Seite Gabel, Schwinge, Motor, Tank und Sitz auf.|Schuif aan elke kant de voorvork, de achterbrug, de motor, de tank en het zadel erop.
 Enfilez sur l'axe, dans l'ordre : un arrêt, un palier, les trois cames sur les repères gravés, un palier, un arrêt. Gardez les chiffres droits, tous du même côté : c'est ce qui décale les mouvements.|Slide onto the shaft in order: a stop disc, a bearing, the three cams on the engraved marks, a bearing, a stop disc. Keep the numbers upright and facing the same way: that is what offsets the movements.|Stecken Sie der Reihe nach auf die Achse: Stoppscheibe, Lager, die drei Nocken auf den gravierten Marken, Lager, Stoppscheibe. Die Ziffern müssen aufrecht und alle auf derselben Seite stehen: Das versetzt die Bewegungen.|Schuif op de as, in deze volgorde: een stopschijf, een lager, de drie nokken op de gegraveerde streepjes, een lager, een stopschijf. Houd de cijfers rechtop en allemaal aan dezelfde kant: zo verschillen de bewegingen.
 Enjoliveur|Hubcap|Radkappe|Wieldop
 Escalier et sapins|Stairs and fir trees|Treppe und Tannen|Trap en dennen
-Essayez tout le mécanisme avant de coller le dessus de la boîte.|Test the whole mechanism before gluing the top of the box.|Testen Sie die ganze Mechanik, bevor Sie den Deckel aufkleben.|Test het hele mechanisme voor u de bovenkant van de doos lijmt.
+Essayez tout le mécanisme avant de coller le dessus de la boîte.|Test the whole mechanism before gluing the top of the box.|Testen Sie die ganze Mechanik, bevor Sie den Deckel aufkleben.|Test het hele mechanisme voor je de bovenkant van de doos lijmt.
 Essieu|Axle|Achse|As
 Essieux|Axles|Achsen|Assen
 Fantôme du cimetière|Graveyard ghost|Friedhofsgespenst|Kerkhofspook
@@ -1858,11 +1858,11 @@ Panneau|Panel|Platte|Paneel
 Pare-chocs|Bumper|Stoßstange|Bumper
 Passage de roue|Wheel arch|Radlauf|Wielkast
 Passerelle|Bridge|Kommandobrücke|Brug
-Passez les essieux avant de coller les roues.|Fit the axles before gluing the wheels.|Stecken Sie die Achsen ein, bevor Sie die Räder kleben.|Steek de assen erdoor voor u de wielen lijmt.
+Passez les essieux avant de coller les roues.|Fit the axles before gluing the wheels.|Stecken Sie die Achsen ein, bevor Sie die Räder kleben.|Steek de assen erdoor voor je de wielen lijmt.
 Patte du garde-boue|Mudguard bracket|Schutzblechhalter|Spatbordsteun
 Pavillon|Cabin|Kuppel|Koepel
-Peigne d'essai dans vos Téléchargements : cherchez le trou où la cheville serre un peu, puis réglez la largeur des encoches sur la page d'accueil.|Test comb in your Downloads: find the hole where the peg is slightly tight, then set the slot width on the home page.|Testkamm in Ihren Downloads: Suchen Sie das Loch, in dem der Stift leicht klemmt, und stellen Sie dann auf der Startseite die Schlitzbreite ein.|Testkam in uw Downloads: zoek het gat waar de pen licht klemt en stel dan op de startpagina de sleufbreedte in.
-Peignez le bas en rouge et le haut en foncé avant de coller les ponts.|Paint the lower hull red and the upper hull dark before gluing the decks.|Malen Sie den Rumpf unten rot und oben dunkel an, bevor Sie die Decks aufkleben.|Verf de romp onderaan rood en bovenaan donker voor u de dekken lijmt.
+Peigne d'essai dans vos Téléchargements : cherchez le trou où la cheville serre un peu, puis réglez la largeur des encoches sur la page d'accueil.|Test comb in your Downloads: find the hole where the peg is slightly tight, then set the slot width on the home page.|Testkamm in Ihren Downloads: Suchen Sie das Loch, in dem der Stift leicht klemmt, und stellen Sie dann auf der Startseite die Schlitzbreite ein.|Testkam in je Downloads: zoek het gat waar de pen licht klemt en stel dan op de startpagina de sleufbreedte in.
+Peignez le bas en rouge et le haut en foncé avant de coller les ponts.|Paint the lower hull red and the upper hull dark before gluing the decks.|Malen Sie den Rumpf unten rot und oben dunkel an, bevor Sie die Decks aufkleben.|Verf de romp onderaan rood en bovenaan donker voor je de dekken lijmt.
 Peignez les pièces avant le montage : c'est plus facile à plat.|Paint the pieces before assembly: it is easier when they are flat.|Bemalen Sie die Teile vor dem Zusammenbau: Flach geht es leichter.|Verf de stukken voor het monteren: plat gaat dat makkelijker.
 Petit carter|Small engine cover|Kleiner Motordeckel|Klein carterdeksel
 Phare|Headlight|Scheinwerfer|Koplamp
@@ -1876,7 +1876,7 @@ Poisson dans les vagues|Fish in the waves|Fisch in den Wellen|Vis in de golven
 Poncez la coque une fois sèche : les marches disparaissent et la forme devient ronde.|Sand the hull once dry: the steps disappear and the shape becomes round.|Schleifen Sie den trockenen Rumpf: Die Stufen verschwinden und die Form wird rund.|Schuur de romp als hij droog is: de trapjes verdwijnen en de vorm wordt rond.
 Pont|Deck|Deck|Dek
 Ponton|Sidepod|Seitenkasten|Zijkast
-Posez le toit sans le coller pour pouvoir glisser une petite lumière LED à l'intérieur.|Leave the roof unglued so you can slip a small LED light inside.|Kleben Sie das Dach nicht fest, dann passt ein kleines LED-Licht hinein.|Lijm het dak niet vast, dan kunt u er een klein ledlampje in zetten.
+Posez le toit sans le coller pour pouvoir glisser une petite lumière LED à l'intérieur.|Leave the roof unglued so you can slip a small LED light inside.|Kleben Sie das Dach nicht fest, dann passt ein kleines LED-Licht hinein.|Lijm het dak niet vast, dan kun je er een klein ledlampje in zetten.
 Poussoir|Follower|Stößel|Stoter
 Rondelle|Washer|Scheibe|Ring
 Roue du milieu|Middle wheel|Mittleres Rad|Middelste wiel
@@ -1900,7 +1900,7 @@ Tige ronde à acheter, roues qui tournent|Round rod to buy, wheels that turn|Run
 Toit|Roof|Dach|Dak
 Tour, Paris, fer, monument, architecture, souvenir|Tower, Paris, iron, monument, architecture, souvenir|Turm, Paris, Eisen, Denkmal, Architektur, Andenken|Toren, Parijs, ijzer, monument, architectuur, souvenir
 Tourner la manivelle|Turn the crank|Kurbel drehen|Aan de zwengel draaien
-Tournez la manivelle : trois cames en bois font monter et descendre votre scène.|Turn the crank: three wooden cams move your scene up and down.|Drehen Sie die Kurbel: Drei Holznocken bewegen Ihre Szene auf und ab.|Draai aan de zwengel: drie houten nokken laten uw tafereel op en neer gaan.
+Tournez la manivelle : trois cames en bois font monter et descendre votre scène.|Turn the crank: three wooden cams move your scene up and down.|Drehen Sie die Kurbel: Drei Holznocken bewegen Ihre Szene auf und ab.|Draai aan de zwengel: drie houten nokken laten je tafereel op en neer gaan.
 Tracteur|Tractor|Traktor|Tractor
 Tranche de coque|Hull slice|Rumpfscheibe|Romplaag
 Tranches de la coque|Hull slices|Rumpfscheiben|Lagen van de romp
@@ -1959,7 +1959,7 @@ Bière, vin, panier, caisse, fête, brasserie, cadeau, papa|Beer, wine, basket, 
 Face|Front|Vorne|Voor
 Animer|Animate|Bewegen|Bewegen
 Arrêter|Stop|Anhalten|Stoppen
-Un panier en bois pour offrir ou transporter vos bouteilles, avec une poignée et vos gravures.|A wooden basket to give or carry your bottles, with a handle and your engravings.|Ein Holzkorb zum Verschenken oder Tragen Ihrer Flaschen, mit Griff und Ihren Gravuren.|Een houten mand om uw flessen te geven of te dragen, met handvat en uw gravures.
+Un panier en bois pour offrir ou transporter vos bouteilles, avec une poignée et vos gravures.|A wooden basket to give or carry your bottles, with a handle and your engravings.|Ein Holzkorb zum Verschenken oder Tragen Ihrer Flaschen, mit Griff und Ihren Gravuren.|Een houten mand om je flessen te geven of te dragen, met handvat en je gravures.
 Bouteilles dans la longueur|Bottles lengthwise|Flaschen in der Länge|Flessen in de lengte
 Rangées|Rows|Reihen|Rijen
 Une|One|Eine|Eén
@@ -1973,7 +1973,7 @@ La cuvée de Noah|Noah's reserve|Noahs Hausmarke|Noahs huisbier
 Dessin sur les bouts|Picture on the ends|Motiv an den Enden|Tekening op de uiteinden
 Dessin devant, de chaque côté du texte|Picture on the front, each side of the text|Motiv vorne, beidseitig vom Text|Tekening vooraan, aan weerszijden van de tekst
 Prenez du contreplaqué de 4 ou 5 mm pour des bouteilles pleines : le MDF est trop fragile pour porter.|Use 4 or 5 mm plywood for full bottles: MDF is too weak to carry them.|Nehmen Sie für volle Flaschen Sperrholz mit 4 oder 5 mm: MDF ist zum Tragen zu schwach.|Neem multiplex van 4 of 5 mm voor volle flessen: MDF is te zwak om te dragen.
-Collez le fond et les côtés avec soin, puis attendez une nuit avant de porter.|Glue the base and sides carefully, then wait overnight before carrying it.|Leimen Sie Boden und Seiten sorgfältig und warten Sie eine Nacht, bevor Sie tragen.|Lijm de bodem en de zijkanten zorgvuldig en wacht een nacht voor u draagt.
+Collez le fond et les côtés avec soin, puis attendez une nuit avant de porter.|Glue the base and sides carefully, then wait overnight before carrying it.|Leimen Sie Boden und Seiten sorgfältig und warten Sie eine Nacht, bevor Sie tragen.|Lijm de bodem en de zijkanten zorgvuldig en wacht een nacht voor je draagt.
 La poignée traverse les deux bouts et se bloque avec les deux petites clavettes.|The handle goes through both ends and is locked by the two small wedges.|Der Griff geht durch beide Enden und wird mit den zwei kleinen Keilen gesichert.|Het handvat gaat door beide uiteinden en wordt vastgezet met de twee kleine spieën.
 Portez toujours une main sous le fond la première fois.|The first time, always keep one hand under the base.|Halten Sie beim ersten Mal immer eine Hand unter den Boden.|Houd de eerste keer altijd een hand onder de bodem.
 Pour porter des bouteilles pleines, prenez du bois de 4 mm ou plus.|To carry full bottles, use wood 4 mm thick or more.|Für volle Flaschen nehmen Sie Holz ab 4 mm.|Neem voor volle flessen hout van 4 mm of dikker.
@@ -1989,10 +1989,10 @@ Scène des panneaux|Panel scene|Szene der Felder|Tafereel van de panelen
 Voir le coffret en deux teintes|Show the box in two shades|Kasten in zwei Farbtönen zeigen|Toon de kist in twee tinten
 Hauteur du bas (mm)|Height of the base (mm)|Höhe des Unterteils (mm)|Hoogte van het onderstuk (mm)
 Largeur des traits (mm)|Line width (mm)|Breite der Stege (mm)|Breedte van de lijnen (mm)
-Découpez la boîte et les panneaux dans deux bois de teintes différentes, ou teintez la boîte avant de coller les panneaux.|Cut the box and the panels from two different shades of wood, or stain the box before gluing the panels.|Schneiden Sie Kasten und Felder aus zwei verschieden getönten Hölzern, oder beizen Sie den Kasten vor dem Aufkleben.|Snij de kist en de panelen uit twee houttinten, of beits de kist voor u de panelen lijmt.
+Découpez la boîte et les panneaux dans deux bois de teintes différentes, ou teintez la boîte avant de coller les panneaux.|Cut the box and the panels from two different shades of wood, or stain the box before gluing the panels.|Schneiden Sie Kasten und Felder aus zwei verschieden getönten Hölzern, oder beizen Sie den Kasten vor dem Aufkleben.|Snij de kist en de panelen uit twee houttinten, of beits de kist voor je de panelen lijmt.
 Collez les panneaux ajourés avec très peu de colle, posée au pinceau.|Glue the fretwork panels with very little glue, applied with a brush.|Kleben Sie die durchbrochenen Felder mit sehr wenig Leim, mit dem Pinsel aufgetragen.|Lijm de opengewerkte panelen met heel weinig lijm, met een penseel.
 Les bandes collées à l'intérieur du bas tiennent le couvercle en place.|The strips glued inside the base keep the lid in place.|Die innen im Unterteil geklebten Streifen halten den Deckel an seinem Platz.|De stroken binnenin het onderstuk houden het deksel op zijn plaats.
-Pour un coffret à charnière, prenez « Boîtes sur mesure », modèle « Coffret à charnière ».|For a hinged box, use “Custom boxes”, model “Hinged box”.|Für einen Kasten mit Scharnier nehmen Sie das Werkzeug für Schachteln nach Maß, Modell mit Scharnier.|Voor een kist met scharnier gebruikt u de dozen op maat, model met scharnier.
+Pour un coffret à charnière, prenez « Boîtes sur mesure », modèle « Coffret à charnière ».|For a hinged box, use “Custom boxes”, model “Hinged box”.|Für einen Kasten mit Scharnier nehmen Sie das Werkzeug für Schachteln nach Maß, Modell mit Scharnier.|Voor een kist met scharnier gebruik je de dozen op maat, model met scharnier.
 Couvercle,|Lid,|Deckel,|Deksel,
 Frise du couvercle,|Lid frieze,|Deckelfries,|Fries van het deksel,
 Panneau,|Panel,|Feld,|Paneel,
@@ -2005,7 +2005,7 @@ Changez-le pour d'autres façades.|Change it for other house fronts.|Ändern Sie
 Avec des sapins|With fir trees|Mit Tannen|Met dennenbomen
 Largeur d'une maison (mm)|Width of a house (mm)|Breite eines Hauses (mm)|Breedte van een huis (mm)
 Voir la ville peinte|Show the town painted|Stadt bemalt zeigen|Toon de stad geschilderd
-Peignez la dentelle en blanc et la plaque de derrière en foncé avant de les coller ensemble.|Paint the lace white and the plate behind it dark before gluing them together.|Streichen Sie die Spitze weiß und die Platte dahinter dunkel, bevor Sie beide verkleben.|Schilder het kant wit en de plaat erachter donker voor u ze samenlijmt.
+Peignez la dentelle en blanc et la plaque de derrière en foncé avant de les coller ensemble.|Paint the lace white and the plate behind it dark before gluing them together.|Streichen Sie die Spitze weiß und die Platte dahinter dunkel, bevor Sie beide verkleben.|Schilder het kant wit en de plaat erachter donker voor je ze samenlijmt.
 Collez du papier calque derrière les fenêtres, puis posez une guirlande ou des bougies LED.|Glue tracing paper behind the windows, then add LED fairy lights or candles.|Kleben Sie Transparentpapier hinter die Fenster und stellen Sie eine LED-Lichterkette oder LED-Kerzen dahinter.|Lijm kalkpapier achter de ramen en plaats dan een ledsnoer of ledkaarsjes.
 Uniquement des lumières LED : le bois prend feu.|LED lights only: wood catches fire.|Nur LED-Lichter: Holz fängt Feuer.|Alleen ledlampjes: hout vat vuur.
 Si un trait casse, élargissez les traits.|If a line breaks, make the lines wider.|Wenn ein Steg bricht, machen Sie die Stege breiter.|Breekt er een lijn, maak de lijnen dan breder.
@@ -2024,8 +2024,8 @@ Hauteur du corps (mm)|Body height (mm)|Höhe des Rumpfs (mm)|Hoogte van de romp 
 Longueur de la fente (mm)|Slot length (mm)|Länge des Schlitzes (mm)|Lengte van de gleuf (mm)
 Une pièce de 2 euros fait 26 mm.|A 2 euro coin is 26 mm wide.|Eine 2-Euro-Münze misst 26 mm.|Een munt van 2 euro is 26 mm breed.
 Collez le corps, puis les quatre pans du nez dans leur plaque, et posez le nez sur le corps.|Glue the body, then the four nose panels into their plate, and place the nose on the body.|Leimen Sie den Rumpf, dann die vier Seiten der Spitze in ihre Platte, und setzen Sie die Spitze auf.|Lijm de romp, dan de vier vlakken van de neus in hun plaat, en zet de neus op de romp.
-La trappe ronde du fond se visse avec deux petites vis : c'est par là qu'on vide la tirelire.|The round hatch in the base is held by two small screws: that is how you empty the money box.|Die runde Klappe im Boden wird mit zwei kleinen Schrauben befestigt: Dort leert man die Spardose.|Het ronde luik onderaan zit vast met twee kleine schroeven: zo maakt u de spaarpot leeg.
-Pour la vitre, prenez un rond de plexiglas un peu plus grand que l'ouverture et collez-le à l'intérieur avant de fermer.|For the window, take a round of acrylic slightly larger than the opening and glue it inside before closing.|Für die Scheibe nehmen Sie einen Kreis aus Plexiglas, etwas größer als die Öffnung, und kleben ihn vor dem Schließen innen ein.|Neem voor het ruitje een rondje plexiglas dat iets groter is dan de opening en lijm het binnenin voor u sluit.
+La trappe ronde du fond se visse avec deux petites vis : c'est par là qu'on vide la tirelire.|The round hatch in the base is held by two small screws: that is how you empty the money box.|Die runde Klappe im Boden wird mit zwei kleinen Schrauben befestigt: Dort leert man die Spardose.|Het ronde luik onderaan zit vast met twee kleine schroeven: zo maak je de spaarpot leeg.
+Pour la vitre, prenez un rond de plexiglas un peu plus grand que l'ouverture et collez-le à l'intérieur avant de fermer.|For the window, take a round of acrylic slightly larger than the opening and glue it inside before closing.|Für die Scheibe nehmen Sie einen Kreis aus Plexiglas, etwas größer als die Öffnung, und kleben ihn vor dem Schließen innen ein.|Neem voor het ruitje een rondje plexiglas dat iets groter is dan de opening en lijm het binnenin voor je sluit.
 Les ailerons entrent dans les fentes des côtés : la fusée tient debout dessus.|The fins fit into the slots in the sides: the rocket stands on them.|Die Flossen stecken in den Schlitzen der Seiten: Die Rakete steht darauf.|De vinnen passen in de gleuven opzij: de raket staat erop.
 Fente trop longue pour ce nez : élargissez la fusée.|Slot too long for this nose: make the rocket wider.|Schlitz zu lang für diese Spitze: Machen Sie die Rakete breiter.|Gleuf te lang voor deze neus: maak de raket breder.
 Corps,|Body,|Rumpf,|Romp,
@@ -2059,8 +2059,8 @@ Briques gravées|Engraved bricks|Gravierte Ziegel|Gegraveerde bakstenen
 Voir le moulin peint|Show the windmill painted|Mühle bemalt zeigen|Toon de molen geschilderd
 Montez un étage à la fois : huit pans plantés dans leur plaque, tenus par du ruban de masquage.|Build one floor at a time: eight panels set into their plate, held with masking tape.|Bauen Sie ein Stockwerk nach dem anderen: acht Wände in ihre Platte gesteckt, mit Kreppband gehalten.|Bouw één verdieping per keer: acht vlakken in hun plaat, vastgehouden met schilderstape.
 Les paliers ronds tournent dans les trous de la tête : frottez-les avec une bougie, sans colle.|The round bearings turn in the holes of the cap: rub them with a candle, no glue.|Die runden Lager drehen sich in den Löchern der Haube: mit einer Kerze einreiben, kein Leim.|De ronde lagers draaien in de gaten van de kap: wrijf ze in met een kaars, geen lijm.
-Passez l'axe et les arrêts avant de fermer le toit, puis collez les ailes et la manivelle.|Fit the shaft and the stops before closing the roof, then glue the sails and the crank.|Setzen Sie Achse und Stopper ein, bevor Sie das Dach schließen, und leimen Sie dann Flügel und Kurbel an.|Plaats de as en de stoppen voor u het dak sluit en lijm dan de wieken en de zwengel.
-Ne collez pas le toit : on peut ainsi graisser l'axe à la bougie.|Do not glue the roof: that way you can wax the shaft.|Kleben Sie das Dach nicht fest: So lässt sich die Achse mit Kerzenwachs schmieren.|Lijm het dak niet vast: zo kunt u de as met kaarsvet smeren.
+Passez l'axe et les arrêts avant de fermer le toit, puis collez les ailes et la manivelle.|Fit the shaft and the stops before closing the roof, then glue the sails and the crank.|Setzen Sie Achse und Stopper ein, bevor Sie das Dach schließen, und leimen Sie dann Flügel und Kurbel an.|Plaats de as en de stoppen voor je het dak sluit en lijm dan de wieken en de zwengel.
+Ne collez pas le toit : on peut ainsi graisser l'axe à la bougie.|Do not glue the roof: that way you can wax the shaft.|Kleben Sie das Dach nicht fest: So lässt sich die Achse mit Kerzenwachs schmieren.|Lijm het dak niet vast: zo kun je de as met kaarsvet smeren.
 Bois trop épais pour cette taille : agrandissez le moulin.|Wood too thick for this size: make the windmill bigger.|Holz zu dick für diese Größe: Machen Sie die Mühle größer.|Hout te dik voor dit formaat: maak de molen groter.
 Pan, étage|Panel, floor|Wand, Stockwerk|Vlak, verdieping
 Galerie|Gallery|Galerie|Galerij
@@ -2128,7 +2128,7 @@ Volutes et étoiles gravées|Engraved scrolls and stars|Gravierte Schnörkel und
 Voir le traîneau peint|Show the sleigh painted|Schlitten bemalt zeigen|Toon de slee geschilderd
 Collez les traverses sur un côté couché à plat, puis posez l'autre côté par-dessus.|Glue the cross pieces to one side lying flat, then place the other side on top.|Leimen Sie die Querteile auf eine flach liegende Seite und legen Sie die andere darauf.|Lijm de dwarsstukken op een plat liggende zijkant en leg de andere erop.
 Les patins font partie des côtés : rien d'autre à aligner.|The runners are part of the sides: nothing else to line up.|Die Kufen gehören zu den Seiten: nichts weiter auszurichten.|De glijders horen bij de zijkanten: verder niets uit te lijnen.
-Peignez les côtés avant le montage, et passez un vernis si vous y mettez de la nourriture emballée.|Paint the sides before assembly, and varnish if you will put wrapped food in it.|Streichen Sie die Seiten vor dem Zusammenbau und lackieren Sie, wenn verpackte Lebensmittel hineinkommen.|Schilder de zijkanten voor de montage en vernis als u er verpakt voedsel in legt.
+Peignez les côtés avant le montage, et passez un vernis si vous y mettez de la nourriture emballée.|Paint the sides before assembly, and varnish if you will put wrapped food in it.|Streichen Sie die Seiten vor dem Zusammenbau und lackieren Sie, wenn verpackte Lebensmittel hineinkommen.|Schilder de zijkanten voor de montage en vernis als je er verpakt voedsel in legt.
 Pour une plante, posez-la dans une soucoupe.|For a plant, stand it in a saucer.|Eine Pflanze stellen Sie in einen Untersetzer.|Zet een plant in een schoteltje.
 Bois trop épais pour cette taille : agrandissez le traîneau.|Wood too thick for this size: make the sleigh bigger.|Holz zu dick für diese Größe: Machen Sie den Schlitten größer.|Hout te dik voor dit formaat: maak de slee groter.
 Devant du siège|Seat front|Sitzfront|Voorkant van de zitting
@@ -2142,7 +2142,7 @@ Sapin à étages|Tiered Christmas tree|Weihnachtsbaum mit Etagen|Kerstboom met v
 Un village enneigé à chaque étage|A snowy village on every floor|Ein verschneites Dorf auf jeder Etage|Een besneeuwd dorp op elke verdieping
 Noël, sapin, arbre, village, maison, neige, lumière, LED, étoile, décoration|Christmas, tree, village, house, snow, light, LED, star, decoration|Weihnachten, Baum, Tanne, Dorf, Haus, Schnee, Licht, LED, Stern, Dekoration|Kerst, kerstboom, dorp, huis, sneeuw, licht, led, ster, decoratie
 Crèche de Noël|Nativity scene|Weihnachtskrippe|Kerststal met figuren
-Pour vos santons, ou avec ses personnages|For your own figures, or with wooden ones|Für Ihre Figuren oder mit Holzfiguren|Voor uw eigen beeldjes, of met houten figuren
+Pour vos santons, ou avec ses personnages|For your own figures, or with wooden ones|Für Ihre Figuren oder mit Holzfiguren|Voor je eigen beeldjes, of met houten figuren
 Noël, crèche, étable, santon, Jésus, Marie, Joseph, rois mages, ange, berger, nativité, palmier, étoile|Christmas, nativity, stable, crib, Jesus, Mary, Joseph, three kings, angel, shepherd, palm, star|Weihnachten, Krippe, Stall, Jesus, Maria, Josef, Heilige Drei Könige, Engel, Hirte, Palme, Stern|Kerst, kerststal, kribbe, Jezus, Maria, Jozef, drie koningen, engel, herder, palmboom, ster
 Atelier du Père Noël|Santa's workshop|Werkstatt des Weihnachtsmanns|Atelier van de Kerstman
 Deux étages, un balcon et les lutins|Two floors, a balcony and the elves|Zwei Etagen, ein Balkon und die Wichtel|Twee verdiepingen, een balkon en de elfen
@@ -2202,22 +2202,22 @@ Glaçons du fond|Back icicles|Eiszapfen hinten|IJspegels achteraan
 Faîtage au traîneau|Ridge with sleigh|First mit Schlitten|Nok met slee
 Barrière de devant|Front fence|Zaun vorne|Hekje vooraan
 Barrière de côté|Side fence|Zaun seitlich|Hekje opzij
-Une étable à colombages, vide pour vos santons ou avec ses personnages en bois.|A timber-framed stable, empty for your own figures or with wooden ones.|Ein Fachwerkstall, leer für Ihre Figuren oder mit Holzfiguren.|Een stal in vakwerk, leeg voor uw beeldjes of met houten figuren.
+Une étable à colombages, vide pour vos santons ou avec ses personnages en bois.|A timber-framed stable, empty for your own figures or with wooden ones.|Ein Fachwerkstall, leer für Ihre Figuren oder mit Holzfiguren.|Een stal in vakwerk, leeg voor je beeldjes of met houten figuren.
 Personnages en bois|Wooden figures|Holzfiguren|Houten figuren
 Aucun, j'ai mes santons|None, I have my own figures|Keine, ich habe eigene Figuren|Geen, ik heb mijn beeldjes
 La Sainte Famille, l'âne et le bœuf|The Holy Family, the donkey and the ox|Die Heilige Familie, Esel und Ochse|De Heilige Familie, de ezel en de os
 Tous, avec l'ange, le berger et les rois mages|All, with the angel, the shepherd and the three kings|Alle, mit Engel, Hirte und den Heiligen Drei Königen|Allemaal, met de engel, de herder en de drie koningen
 Avec des palmiers|With palm trees|Mit Palmen|Met palmbomen
 Murs des côtés|Side walls|Seitenwände|Zijmuren
-Bas, on voit à travers|Low, you can see through|Niedrig, man sieht hindurch|Laag, u kijkt erdoor
+Bas, on voit à travers|Low, you can see through|Niedrig, man sieht hindurch|Laag, je kijkt erdoor
 Hauts|High|Hoch|Hoog
 Voir la crèche peinte|Show the scene painted|Krippe bemalt zeigen|Toon de kerststal geschilderd
 Largeur de l'étable (mm)|Width of the stable (mm)|Breite des Stalls (mm)|Breedte van de stal (mm)
-Mesurez votre plus grand santon : l'ouverture du milieu est indiquée sous l'aperçu.|Measure your tallest figure: the middle opening is shown under the preview.|Messen Sie Ihre größte Figur: Die mittlere Öffnung steht unter der Vorschau.|Meet uw grootste beeldje: de middelste opening staat onder het voorbeeld.
+Mesurez votre plus grand santon : l'ouverture du milieu est indiquée sous l'aperçu.|Measure your tallest figure: the middle opening is shown under the preview.|Messen Sie Ihre größte Figur: Die mittlere Öffnung steht unter der Vorschau.|Meet je grootste beeldje: de middelste opening staat onder het voorbeeld.
 Plantez la façade, le fond et les murs des côtés dans le socle, puis posez les quatre pans du toit sur leurs tenons.|Set the front, the back and the side walls into the base, then place the four roof panels on their tabs.|Stecken Sie Front, Rückwand und Seitenwände in den Sockel und legen Sie die vier Dachflächen auf ihre Zapfen.|Zet de voorgevel, de achterwand en de zijmuren in de sokkel en leg de vier dakvlakken op hun pennen.
 Commencez par les deux pans du bas : ceux du milieu passent au-dessus.|Start with the two lower panels: the middle ones go over them.|Beginnen Sie mit den beiden unteren Flächen: Die mittleren liegen darüber.|Begin met de twee onderste vlakken: de middelste komen erover.
 Une guirlande LED sous le toit fait une belle lumière. Jamais de vraie bougie.|LED fairy lights under the roof give a lovely glow. Never use a real candle.|Eine LED-Lichterkette unter dem Dach macht schönes Licht. Niemals echte Kerzen.|Een ledsnoer onder het dak geeft mooi licht. Nooit een echte kaars.
-Chaque personnage se plante dans son pied ovale : on peut les déplacer.|Each figure stands in its oval foot, so you can move them around.|Jede Figur steckt in ihrem ovalen Fuß und lässt sich versetzen.|Elk figuur staat in zijn ovale voet: u kunt ze verplaatsen.
+Chaque personnage se plante dans son pied ovale : on peut les déplacer.|Each figure stands in its oval foot, so you can move them around.|Jede Figur steckt in ihrem ovalen Fuß und lässt sich versetzen.|Elk figuur staat in zijn ovale voet: je kunt ze verplaatsen.
 Bois trop épais pour cette taille : agrandissez la crèche.|Wood too thick for this size: make the stable bigger.|Holz zu dick für diese Größe: Machen Sie die Krippe größer.|Hout te dik voor dit formaat: maak de kerststal groter.
 Toit, pan du bas|Roof, lower panel|Dach, untere Fläche|Dak, onderste vlak
 Toit, pan du haut|Roof, upper panel|Dach, obere Fläche|Dak, bovenste vlak
@@ -2249,10 +2249,10 @@ Hauteur de la fenêtre (mm)|Window height (mm)|Höhe des Fensters (mm)|Hoogte va
 Épaisseur de la lanterne (mm)|Lantern depth (mm)|Tiefe der Laterne (mm)|Dikte van de lantaarn (mm)
 Voir la lanterne peinte|Show the lantern painted|Laterne bemalt zeigen|Toon de lantaarn geschilderd
 Collez les barrettes dans le premier anneau, posé à plat, puis l'autre anneau par-dessus.|Glue the bars into the first ring lying flat, then the other ring on top.|Leimen Sie die Stäbe in den ersten, flach liegenden Ring, dann den anderen Ring darauf.|Lijm de staafjes in de eerste ring, plat gelegd, en dan de andere ring erop.
-Collez les quatre côtés, puis le toit. Le fond ne se colle pas : la lanterne se soulève pour changer la bougie.|Glue the four sides, then the roof. Do not glue the base: you lift the lantern to change the candle.|Leimen Sie die vier Seiten, dann das Dach. Der Boden wird nicht geleimt: Zum Wechseln der Kerze heben Sie die Laterne ab.|Lijm de vier zijden, dan het dak. De bodem lijmt u niet: til de lantaarn op om de kaars te vervangen.
+Collez les quatre côtés, puis le toit. Le fond ne se colle pas : la lanterne se soulève pour changer la bougie.|Glue the four sides, then the roof. Do not glue the base: you lift the lantern to change the candle.|Leimen Sie die vier Seiten, dann das Dach. Der Boden wird nicht geleimt: Zum Wechseln der Kerze heben Sie die Laterne ab.|Lijm de vier zijden, dan het dak. De bodem lijm je niet: til de lantaarn op om de kaars te vervangen.
 Uniquement une bougie LED : une vraie flamme mettrait le feu au bois.|LED candle only: a real flame would set the wood on fire.|Nur eine LED-Kerze: Eine echte Flamme würde das Holz in Brand setzen.|Alleen een ledkaars: een echte vlam zet het hout in brand.
 Collez du papier calque derrière les fenêtres pour une lumière plus douce.|Glue tracing paper behind the windows for a softer light.|Transparentpapier hinter den Fenstern macht das Licht weicher.|Lijm kalkpapier achter de vensters voor zachter licht.
-Le branchage se colle devant l'anneau, en deux couches.|The foliage is glued in front of the ring, in two layers.|Die Zweige werden in zwei Schichten vor den Ring geklebt.|De takjes lijmt u voor de ring, in twee lagen.
+Le branchage se colle devant l'anneau, en deux couches.|The foliage is glued in front of the ring, in two layers.|Die Zweige werden in zwei Schichten vor den Ring geklebt.|De takjes lijm je voor de ring, in twee lagen.
 L'anneau du haut sert à décorer. Pour porter la lanterne, tenez-la par le dessous.|The top ring is decorative. To carry the lantern, hold it from below.|Der obere Ring ist nur Zierde. Tragen Sie die Laterne von unten.|De ring bovenaan is versiering. Draag de lantaarn langs onder.
 Côté avant|Front side|Seite vorne|Voorkant
 Côté arrière|Back side|Seite hinten|Achterkant
@@ -2300,3 +2300,41 @@ Les étages du haut sont trop petits pour un village : ils restent pleins.|The t
 
 mm. Largeur :|mm. Width:|mm. Breite:|mm. Breedte:
 mm. Hauteur :|mm. Height:|mm. Höhe:|mm. Hoogte:
+Filtrer les modèles|Filter the models|Modelle filtern|Modellen filteren
+Votre laser et votre matière|Your laser and your material|Ihr Laser und Ihr Material|Je laser en je materiaal
+Choisissez un modèle, changez le prénom, les mesures et le dessin. Le fichier pour votre laser se crée tout seul. Gratuit, sans inscription.|Choose a model, change the name, the sizes and the picture. The file for your laser is created for you. Free, no sign-up.|Wählen Sie ein Modell, ändern Sie Name, Maße und Motiv. Die Datei für Ihren Laser entsteht von selbst. Kostenlos, ohne Anmeldung.|Kies een model, wijzig de naam, de maten en de tekening. Het bestand voor je laser wordt vanzelf gemaakt. Gratis, zonder registratie.
+Modifier|Change|Ändern|Wijzigen
+J'ai l'habitude, masquer|I know this, hide it|Kenne ich schon, ausblenden|Ken ik al, verbergen
+Tous les modèles|All models|Alle Modelle|Alle modellen
+Pour quelle occasion ?|For which occasion?|Für welchen Anlass?|Voor welke gelegenheid?
+Prénoms et cadeaux|Names and gifts|Namen und Geschenke|Namen en cadeaus
+porte-cles prenom-decoupe plaque-maison photo cadre pochette naissance message marque-places boucles plateau scene|porte-cles prenom-decoupe plaque-maison photo cadre pochette naissance message marque-places boucles plateau scene|porte-cles prenom-decoupe plaque-maison photo cadre pochette naissance message marque-places boucles plateau scene|porte-cles prenom-decoupe plaque-maison photo cadre pochette naissance message marque-places boucles plateau scene
+Lumière et déco|Light and decor|Licht und Deko|Licht en decoratie
+Maquettes|Scale models|Modellbau|Schaalmodellen
+Jeux|Games|Spiele|Spelletjes
+Ranger|Storage|Ordnung|Opbergen
+Bien régler son laser|Setting up your laser|Laser richtig einstellen|Je laser goed instellen
+Pour le Nouvel An|For New Year|Für Neujahr|Voor Nieuwjaar
+Une table de fête et une année bien commencée.|A festive table and a good start to the year.|Ein festlicher Tisch und ein guter Start ins Jahr.|Een feesttafel en een goed begin van het jaar.
+Pour la Saint-Valentin|For Valentine's Day|Für den Valentinstag|Voor Valentijn
+Un cadeau à son prénom, pour le 14 février.|A gift with their name, for 14 February.|Ein Geschenk mit Namen, zum 14. Februar.|Een cadeau met een naam erop, voor 14 februari.
+Pour Pâques|For Easter|Für Ostern|Voor Pasen
+Des œufs, des lapins et une maison fleurie.|Eggs, bunnies and a house in bloom.|Eier, Hasen und ein Haus voller Blumen.|Eieren, hazen en een huis vol bloemen.
+Pour la fête des mères|For Mother's Day|Für den Muttertag|Voor Moederdag
+Des cadeaux qui restent.|Gifts that last.|Geschenke, die bleiben.|Cadeaus die blijven.
+Pour la fête des pères|For Father's Day|Für den Vatertag|Voor Vaderdag
+Pour son garage ou son bureau.|For his garage or his desk.|Für seine Garage oder sein Büro.|Voor zijn garage of zijn bureau.
+Pour les balades|For days out|Für Ausflüge|Voor uitstapjes
+Gardez une trace de vos plus belles routes.|Keep a memory of your best roads.|Eine Erinnerung an Ihre schönsten Strecken.|Een aandenken aan je mooiste routes.
+Pour Halloween|For Halloween|Für Halloween|Voor Halloween
+Des citrouilles à éclairer.|Pumpkins to light up.|Kürbisse zum Beleuchten.|Pompoenen om te verlichten.
+Pour Noël|For Christmas|Für Weihnachten|Voor Kerst
+À commencer dès maintenant.|Start right away.|Am besten gleich anfangen.|Begin er nu al aan.
+Tous|All|Alle|Alle
+Moins de 30 min|Under 30 min|Unter 30 Min.|Minder dan 30 min
+modèles|models|Modelle|modellen
+Voir les|See all|Alle zeigen:|Toon alle
+Aucun modèle ne correspond. Retirez un filtre.|No model matches. Remove a filter.|Kein Modell passt. Entfernen Sie einen Filter.|Geen model gevonden. Verwijder een filter.
+Quel laser avez-vous ?|Which laser do you have?|Welchen Laser haben Sie?|Welke laser heb je?
+Les vitesses et les tailles se règlent d'après lui.|Speeds and sizes follow from it.|Geschwindigkeiten und Größen richten sich danach.|Snelheden en maten volgen daaruit.
+Choisir mon laser|Choose my laser|Meinen Laser wählen|Mijn laser kiezen
