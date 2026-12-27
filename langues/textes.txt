@@ -3381,3 +3381,221 @@ prénoms,|names,|Namen,|namen,
 Écrivez la date sur une flèche et collez-la à la bonne hauteur.|Write the date on an arrow and stick it at the right height.|Schreiben Sie das Datum auf einen Pfeil und kleben Sie ihn auf die richtige Höhe.|Schrijf de datum op een pijltje en kleef het op de juiste hoogte.
 De|From|Von|Van
 Mon premier sourire\nMa première dent\nMes premiers pas|My first smile\nMy first tooth\nMy first steps|Mein erstes Lächeln\nMein erster Zahn\nMeine ersten Schritte|Mijn eerste lachje\nMijn eerste tand\nMijn eerste stapjes
+Bougeoir de Noël|Christmas candle holder|Weihnachts-Kerzenhalter|Kerstkandelaar
+Trois bougies sur des sapins ou des branches|Three candles on fir trees or branches|Drei Kerzen auf Tannen oder Ästen|Drie kaarsen op dennen of takken
+Noël, bougie, chandelle, photophore, bougeoir, lumignon, sapin, branche, houx, flocon, table, centre de table, lumière, LED|Christmas, candle, tealight, candle holder, candlestick, tree, branch, holly, snowflake, table, centrepiece, light, LED|Weihnachten, Kerze, Teelicht, Kerzenhalter, Leuchter, Tanne, Ast, Stechpalme, Schneeflocke, Tisch, Tischdeko, Licht, LED|Kerst, kaars, theelicht, kandelaar, kaarsenhouder, den, tak, hulst, sneeuwvlok, tafel, tafelstuk, licht, LED
+Maison boîte à dents|Tooth fairy house|Zahnfee-Haus|Tandenfee-huisje
+Un tiroir pour la pièce, une petite boîte pour la dent|A drawer for the coin, a small box for the tooth|Eine Schublade für die Münze, eine kleine Box für den Zahn|Een lade voor het muntje, een doosje voor de tand
+Dent, dents de lait, petite souris, fée, enfant, boîte, tiroir, pièce, prénom, cadeau, naissance, maison|Tooth, milk teeth, tooth fairy, mouse, child, box, drawer, coin, name, gift, birth, house|Zahn, Milchzähne, Zahnfee, Maus, Kind, Box, Schublade, Münze, Name, Geschenk, Geburt, Haus|Tand, melktanden, tandenfee, muis, kind, doos, lade, munt, naam, cadeau, geboorte, huis
+Cadre photo coulissant|Sliding photo frame|Schiebe-Fotorahmen|Schuivende fotolijst
+La photo dans le cœur, un message caché derrière|The photo in the heart, a hidden message behind|Das Foto im Herzen, eine versteckte Botschaft dahinter|De foto in het hart, een verborgen boodschap erachter
+Photo, cadre, amour, Saint-Valentin, mariage, couple, cadeau, message, surprise, secret, coulissant, ruban, anniversaire|Photo, frame, love, Valentine, wedding, couple, gift, message, surprise, secret, sliding, ribbon, anniversary|Foto, Rahmen, Liebe, Valentinstag, Hochzeit, Paar, Geschenk, Botschaft, Überraschung, Geheimnis, schieben, Band, Jahrestag|Foto, kader, lijst, liefde, Valentijn, huwelijk, koppel, cadeau, boodschap, verrassing, geheim, schuiven, lint, verjaardag
+Construire de zéro|Build from scratch|Selbst bauen|Zelf bouwen
+Votre maison ou château, pièce par pièce|Your own house or castle, step by step|Ihr eigenes Haus oder Schloss, Schritt für Schritt|Je eigen huis of kasteel, stap voor stap
+Construire, inventer, plan, dessiner, maison, bâtiment, château, église, garage, ferme, tour, maquette, architecte, architecture, scratch, éditeur, 3D|Build, invent, plan, draw, house, building, castle, church, garage, farm, tower, model, architect, architecture, scratch, editor, 3D|Bauen, erfinden, Plan, zeichnen, Haus, Gebäude, Schloss, Burg, Kirche, Garage, Bauernhof, Turm, Modell, Architekt, Architektur, Editor, 3D|Bouwen, ontwerpen, plan, tekenen, huis, gebouw, kasteel, kerk, garage, boerderij, toren, maquette, architect, architectuur, editor, 3D
+Collez les pieds en piles sous le socle.|Glue the feet in stacks under the base.|Kleben Sie die Füße gestapelt unter den Sockel.|Lijm de voetjes gestapeld onder de sokkel.
+Croisez les deux moitiés de chaque sapin, puis plantez-les dans le socle.|Cross the two halves of each tree, then plug them into the base.|Stecken Sie die zwei Hälften jeder Tanne ineinander und dann in den Sockel.|Kruis de twee helften van elke den en steek ze in de sokkel.
+Branche|Branch|Ast|Tak
+Branches d'arbre|Tree branches|Äste|Boomtakken
+Renfort de coupelle|Cup support|Stütze der Schale|Steun van het schaaltje
+Branche de derrière|Rear branch|Hinterer Ast|Achterste tak
+Glissez les renforts en travers sous les coupelles, puis plantez les branches dans le socle.|Slide the supports crosswise under the cups, then plug the branches into the base.|Schieben Sie die Stützen quer unter die Schalen, dann stecken Sie die Äste in den Sockel.|Schuif de steunen dwars onder de schaaltjes en steek de takken in de sokkel.
+Fond de la coupelle|Cup bottom|Boden der Schale|Bodem van het schaaltje
+Posez chaque fond sur les tenons, puis collez les deux anneaux dessus.|Set each bottom on the tabs, then glue the two rings on top.|Setzen Sie jeden Boden auf die Zapfen und kleben Sie die zwei Ringe darauf.|Leg elke bodem op de pennen en lijm de twee ringen erop.
+Houx|Holly|Stechpalme|Hulst
+Baie|Berry|Beere|Bes
+Houx et baies|Holly and berries|Stechpalme mit Beeren|Hulst en bessen
+Collez les baies sur le houx, puis plantez les décors devant.|Glue the berries onto the holly, then plug the decorations in at the front.|Kleben Sie die Beeren auf die Stechpalme und stecken Sie die Figuren vorne ein.|Lijm de bessen op de hulst en steek de versiering vooraan.
+Collez la photo dans le rectangle gravé, puis plantez le dos dans le socle.|Glue the photo in the engraved rectangle, then plug the back into the base.|Kleben Sie das Foto in das gravierte Rechteck und stecken Sie die Rückwand in den Sockel.|Kleef de foto in de gegraveerde rechthoek en steek de achterkant in de sokkel.
+Cale du haut|Top spacer|Obere Leiste|Bovenste vulstrook
+Cale du bas|Bottom spacer|Untere Leiste|Onderste vulstrook
+Butée|Stop|Anschlag|Aanslag
+Collez les cales et la butée sur le dos, avec une bande de papier dessous.|Glue the spacers and the stop to the back, with a strip of paper underneath.|Kleben Sie die Leisten und den Anschlag mit einem Papierstreifen darunter auf die Rückwand.|Lijm de vulstroken en de aanslag op de achterkant, met een strookje papier eronder.
+Règle du haut|Top rail|Obere Schiene|Bovenste rail
+Règle du bas|Bottom rail|Untere Schiene|Onderste rail
+Collez les règles sur les cales : elles dépassent un peu vers le milieu.|Glue the rails onto the spacers: they overlap a little towards the middle.|Kleben Sie die Schienen auf die Leisten: Sie ragen etwas zur Mitte hinaus.|Lijm de rails op de vulstroken: ze steken een beetje uit naar het midden.
+Glissez le panneau par la gauche, sans colle, et nouez le ruban.|Slide the panel in from the left, without glue, and tie the ribbon.|Schieben Sie die Platte ohne Kleber von links ein und knoten Sie das Band an.|Schuif het paneel langs links in, zonder lijm, en knoop het lint vast.
+Collez le plateau sur l'étui, centré.|Glue the top plate onto the case, centred.|Kleben Sie die Deckplatte mittig auf das Gehäuse.|Lijm het bovenblad op de kast, gecentreerd.
+Collez le toit et la porte sur la façade, puis plantez-la dans le plateau.|Glue the roof and door onto the front, then plug it into the top plate.|Kleben Sie Dach und Tür auf die Fassade und stecken Sie sie in die Deckplatte.|Lijm het dak en de deur op de gevel en steek hem in het bovenblad.
+Petite boîte,|Small box,|Kleine Box,|Doosje,
+Montez la petite boîte et collez-la à droite, devant la maison.|Assemble the small box and glue it on the right, in front of the house.|Bauen Sie die kleine Box und kleben Sie sie rechts vor das Haus.|Monteer het doosje en lijm het rechts voor het huis.
+Couvercle de la petite boîte|Lid of the small box|Deckel der kleinen Box|Deksel van het doosje
+Poignée en forme de dent|Tooth-shaped handle|Griff in Zahnform|Handvat in de vorm van een tand
+Collez les deux plaques du couvercle et plantez la dent dedans.|Glue the two lid plates together and plug the tooth in.|Kleben Sie die zwei Deckelplatten zusammen und stecken Sie den Zahn hinein.|Lijm de twee platen van het deksel en steek de tand erin.
+Trois petites bougies sur des sapins ou sur des branches, avec un personnage devant.|Three small candles on fir trees or branches, with a character in front.|Drei kleine Kerzen auf Tannen oder Ästen, mit einer Figur davor.|Drie kleine kaarsen op dennen of takken, met een figuurtje ervoor.
+Longueur du socle (mm)|Length of the base (mm)|Länge des Sockels (mm)|Lengte van de sokkel (mm)
+Style|Style|Stil|Stijl
+Trois sapins croisés|Three crossed trees|Drei gesteckte Tannen|Drie gekruiste dennen
+Diamètre d'une bougie (mm)|Diameter of a candle (mm)|Durchmesser einer Kerze (mm)|Diameter van een kaars (mm)
+Une bougie plate fait 38 à 39 mm.|A tealight is 38 to 39 mm.|Ein Teelicht hat 38 bis 39 mm.|Een theelichtje is 38 tot 39 mm.
+À côté|Next to it|Daneben|Ernaast
+Deux flocons|Two snowflakes|Zwei Schneeflocken|Twee sneeuwvlokken
+Sapins verts|Green trees|Grüne Tannen|Groene dennen
+Bleu d'hiver|Winter blue|Winterblau|Winterblauw
+Blanc et or|White and gold|Weiß und Gold|Wit en goud
+Prenez des bougies LED : une vraie flamme près du bois peut mettre le feu.|Use LED candles: a real flame near wood can start a fire.|Nehmen Sie LED-Kerzen: Eine echte Flamme am Holz kann einen Brand auslösen.|Neem ledkaarsen: een echte vlam bij hout kan brand veroorzaken.
+Croisez les deux moitiés à sec d'abord : elles doivent glisser sans forcer.|Cross the two halves dry first: they should slide without force.|Stecken Sie die zwei Hälften zuerst trocken zusammen: Sie müssen leicht gleiten.|Kruis de twee helften eerst droog: ze moeten vlot schuiven.
+Collez les anneaux de chaque coupelle bien centrés : ils tiennent la bougie.|Glue the rings of each cup well centred: they hold the candle.|Kleben Sie die Ringe jeder Schale genau mittig: Sie halten die Kerze.|Lijm de ringen van elk schaaltje goed gecentreerd: ze houden de kaars vast.
+Peignez les pièces avant le montage.|Paint the pieces before assembly.|Bemalen Sie die Teile vor dem Zusammenbau.|Schilder de stukken voor de montage.
+Bougies trop larges pour ce socle : allongez-le.|Candles too wide for this base: make it longer.|Kerzen zu breit für diesen Sockel: Verlängern Sie ihn.|Kaarsen te breed voor deze sokkel: maak hem langer.
+Bougie LED|LED candle|LED-Kerze|Ledkaars
+Fenêtre en arc|Arched window|Bogenfenster|Boogvenster
+Œil-de-bœuf|Round window|Rundfenster|Rond venster
+Grande baie|Large window|Großes Fenster|Groot raam
+Meurtrière|Arrow slit|Schießscharte|Schietgat
+Porte fermée|Closed door|Geschlossene Tür|Gesloten deur
+Porte ouverte|Open door|Offene Tür|Open deur
+Passage en arc|Archway|Torbogen|Poort
+Porte de garage|Garage door|Garagentor|Garagepoort
+Deux pans|Gable|Satteldach|Zadeldak
+Un seul pan|Single slope|Pultdach|Lessenaarsdak
+Pointu, quatre pans|Pointed, four sides|Spitz, vier Seiten|Puntig, vier zijden
+Plat|Flat|Flach|Plat
+Créneaux de château|Castle battlements|Burgzinnen|Kantelen
+Lisses|Smooth|Glatt|Glad
+Planches couchées|Horizontal boards|Bretter waagerecht|Liggende planken
+Planches debout|Vertical boards|Bretter senkrecht|Staande planken
+Briques|Bricks|Ziegel|Bakstenen
+Pierres|Stones|Steine|Stenen
+Rondins|Logs|Rundholz|Boomstammen
+Colombages|Timber frame|Fachwerk|Vakwerk
+Deux bâtiments se croisent (en rouge sur le plan) : écartez-les, ou posez le petit sur un toit plat.|Two buildings overlap (red on the plan): move them apart, or put the small one on a flat roof.|Zwei Gebäude überschneiden sich (rot im Plan): Rücken Sie sie auseinander oder setzen Sie das kleine auf ein Flachdach.|Twee gebouwen overlappen (rood op het plan): zet ze uit elkaar, of plaats het kleine op een plat dak.
+Bâtiment trop petit pour cette épaisseur de bois : agrandissez les carreaux.|Building too small for this wood thickness: make the squares larger.|Gebäude zu klein für diese Holzstärke: Vergrößern Sie die Kästchen.|Gebouw te klein voor deze houtdikte: maak de vakjes groter.
+Mur avant|Front wall|Vordere Wand|Voormuur
+Mur droit|Right wall|Rechte Wand|Rechtermuur
+Mur arrière|Back wall|Rückwand des Hauses|Achtermuur
+Mur gauche|Left wall|Linke Wand|Linkermuur
+Deux éléments se touchent sur un mur : un seul est gardé. Écartez-les.|Two items touch on a wall: only one is kept. Move them apart.|Zwei Elemente berühren sich an einer Wand: Nur eines bleibt. Rücken Sie sie auseinander.|Twee elementen raken elkaar op een muur: er blijft er maar één. Zet ze uit elkaar.
+Un élément dépasse du mur ou touche un coin : déplacez-le.|An item sticks out of the wall or touches a corner: move it.|Ein Element ragt über die Wand oder berührt eine Ecke: Verschieben Sie es.|Een element steekt buiten de muur of raakt een hoek: verplaats het.
+Terrasse|Terrace|Terrasse|Terras
+Pas de place pour le trou de la lumière sur un bâtiment : libérez un coin de mur.|No room for the light hole on a building: free up a corner of a wall.|Kein Platz für das Lichtloch an einem Gebäude: Machen Sie eine Wandecke frei.|Geen plaats voor het lichtgat in een gebouw: maak een hoek van een muur vrij.
+Une porte ouverte n'a pas la place pour son battant : il n'est pas découpé.|An open door has no room for its leaf: it is not cut.|Eine offene Tür hat keinen Platz für ihr Türblatt: Es wird nicht geschnitten.|Een open deur heeft geen plaats voor haar deurblad: het wordt niet gesneden.
+Un balcon n'a pas la place de sortir : déplacez-le.|A balcony has no room to stick out: move it.|Ein Balkon hat keinen Platz: Verschieben Sie ihn.|Een balkon heeft geen plaats: verplaats het.
+Un balcon touche le bord du toit : descendez-le, ou tournez le toit.|A balcony touches the edge of the roof: lower it, or turn the roof.|Ein Balkon berührt den Dachrand: Setzen Sie ihn tiefer oder drehen Sie das Dach.|Een balkon raakt de dakrand: zet het lager, of draai het dak.
+Balcon collé sans tenon : laissez un peu de mur libre à sa hauteur.|Balcony glued without a tab: leave some free wall at its height.|Balkon ohne Zapfen geklebt: Lassen Sie auf seiner Höhe etwas Wand frei.|Balkon gelijmd zonder pen: laat op die hoogte wat muur vrij.
+Côté du garde-corps|Railing side|Seite des Geländers|Zijkant van de leuning
+Toit plat|Flat roof|Flachdach|Plat dak
+Dessus des murs|Top of the walls|Deckel der Wände|Bovenkant van de muren
+Rebord du toit|Roof ledge|Dachrand|Dakrand
+Grand côté du toit|Long side of the roof|Lange Dachseite|Lange kant van het dak
+Pan pointu du toit|Pointed roof panel|Spitzes Dachteil|Puntig dakvlak
+Pas de place pour une cheminée : elle n'est pas découpée.|No room for a chimney: it is not cut.|Kein Platz für einen Schornstein: Er wird nicht geschnitten.|Geen plaats voor een schoorsteen: hij wordt niet gesneden.
+Un arbre, une clôture ou un personnage touche un bâtiment : écartez-le.|A tree, fence or character touches a building: move it away.|Ein Baum, Zaun oder eine Figur berührt ein Gebäude: Rücken Sie es weg.|Een boom, hek of figuurtje raakt een gebouw: zet het verder weg.
+La clôture se plante dans un terrain : cochez « Avec un terrain ».|The fence plugs into a plot: tick “With a plot”.|Der Zaun steckt in einem Grundstück: Kreuzen Sie „Mit Grundstück“ an.|Het hek steekt in een terrein: vink “Met een terrein” aan.
+Clôture|Fence|Zaun|Hek
+Pas assez de place sous un bâtiment pour ce trou.|Not enough room under a building for this hole.|Nicht genug Platz unter einem Gebäude für dieses Loch.|Niet genoeg plaats onder een gebouw voor dit gat.
+Terrain|Plot|Grundstück|Terrein
+Le terrain est vide : prenez « Bâtiment » et tracez un rectangle sur le plan.|The plot is empty: choose “Building” and draw a rectangle on the plan.|Das Grundstück ist leer: Wählen Sie „Gebäude“ und ziehen Sie ein Rechteck im Plan.|Het terrein is leeg: kies “Gebouw” en teken een rechthoek op het plan.
+Posez le terrain à plat, les fentes vers le haut.|Lay the plot flat, slots facing up.|Legen Sie das Grundstück flach hin, Schlitze nach oben.|Leg het terrein plat, met de gleuven naar boven.
+Montez cette boîte à part, puis collez-la sur le toit plat, dans le contour gravé.|Assemble this box separately, then glue it onto the flat roof, inside the engraved outline.|Bauen Sie diesen Kasten separat und kleben Sie ihn in den gravierten Umriss auf dem Flachdach.|Monteer deze doos apart en lijm ze op het platte dak, binnen de gegraveerde omtrek.
+Collez les deux côtés et les planchers sur le mur avant, puis fermez avec le mur arrière. Plantez ensuite le tout dans le terrain.|Glue both sides and the floors to the front wall, then close with the back wall. Then plug it all into the plot.|Kleben Sie beide Seiten und die Böden an die vordere Wand, dann schließen Sie mit der hinteren. Stecken Sie alles in das Grundstück.|Lijm de twee zijkanten en de vloeren aan de voormuur en sluit met de achtermuur. Steek daarna alles in het terrein.
+Collez ces petites pièces sur les murs.|Glue these small pieces onto the walls.|Kleben Sie diese kleinen Teile an die Wände.|Lijm deze kleine stukken op de muren.
+Collez les quatre pans par leurs bords, avec du ruban de masquage à l'extérieur. Posez le toit fini sur les murs.|Glue the four panels along their edges, with masking tape on the outside. Set the finished roof on the walls.|Kleben Sie die vier Teile an den Kanten zusammen, außen mit Malerkrepp. Setzen Sie das fertige Dach auf die Wände.|Lijm de vier vlakken aan hun randen, met schilderstape aan de buitenkant. Zet het dak op de muren.
+Collez les pans ensemble, pas sur les murs : le toit reste démontable.|Glue the panels together, not to the walls: the roof stays removable.|Kleben Sie die Dachteile zusammen, nicht an die Wände: So bleibt das Dach abnehmbar.|Lijm de dakvlakken aan elkaar, niet aan de muren: zo blijft het dak los.
+Collez les épaisseurs de la cheminée l'une contre l'autre, puis sur le toit.|Glue the chimney layers together, then onto the roof.|Kleben Sie die Schichten des Schornsteins zusammen, dann auf das Dach.|Lijm de lagen van de schoorsteen tegen elkaar en dan op het dak.
+Croisez les deux moitiés de chaque arbre, puis plantez le tout dans le terrain.|Cross the two halves of each tree, then plug everything into the plot.|Stecken Sie die zwei Hälften jedes Baums ineinander und dann alles in das Grundstück.|Kruis de twee helften van elke boom en steek alles in het terrein.
+Garage|Garage|Garage|Garage
+Partez d'un terrain vide : tracez vos bâtiments, posez portes, fenêtres et toits. La vue en 3D et le fichier de découpe suivent.|Start with an empty plot: draw your buildings, add doors, windows and roofs. The 3D view and the cutting file follow.|Beginnen Sie mit einem leeren Grundstück: Zeichnen Sie Gebäude, setzen Sie Türen, Fenster und Dächer. 3D-Ansicht und Schneidedatei folgen.|Begin met een leeg terrein: teken je gebouwen, plaats deuren, ramen en daken. De 3D-weergave en het snijbestand volgen.
+Projet|Project|Projekt|Project
+Le modèle entier|The whole model|Das ganze Modell|Het hele model
+Taille d'un carreau (mm)|Size of a square (mm)|Größe eines Kästchens (mm)|Grootte van een vakje (mm)
+Une porte fait 1 carreau sur 1,5.|A door is 1 square by 1.5.|Eine Tür ist 1 mal 1,5 Kästchen groß.|Een deur is 1 vakje op 1,5.
+Avec un terrain|With a plot|Mit Grundstück|Met een terrein
+Texte sur le terrain|Text on the plot|Text auf dem Grundstück|Tekst op het terrein
+Dessin des balcons|Balcony pattern|Muster der Balkone|Patroon van de balkons
+Montez un bâtiment à la fois. Les lettres A, B, C sont les mêmes sur le plan et dans la vue 3D.|Assemble one building at a time. The letters A, B, C are the same on the plan and in the 3D view.|Bauen Sie ein Gebäude nach dem anderen. Die Buchstaben A, B, C sind im Plan und in 3D gleich.|Monteer één gebouw tegelijk. De letters A, B, C zijn dezelfde op het plan en in 3D.
+Ne collez pas le toit sur les murs : vous pourrez l'ouvrir pour placer la lumière.|Do not glue the roof to the walls: you can open it to place the light.|Kleben Sie das Dach nicht an die Wände: So können Sie es für das Licht öffnen.|Lijm het dak niet aan de muren: zo kun je het openen voor het licht.
+Les tuiles et les briques gravées prennent du temps. Pour aller plus vite, choisissez des murs lisses.|Engraved tiles and bricks take time. To go faster, choose smooth walls.|Gravierte Ziegel brauchen Zeit. Schneller geht es mit glatten Wänden.|Gegraveerde pannen en bakstenen kosten tijd. Kies gladde muren om sneller te gaan.
+Choisissez d'abord un bâtiment sur le plan, ou cliquez sur un mur dans la vue 3D.|First choose a building on the plan, or click a wall in the 3D view.|Wählen Sie zuerst ein Gebäude im Plan oder klicken Sie in der 3D-Ansicht auf eine Wand.|Kies eerst een gebouw op het plan, of klik op een muur in de 3D-weergave.
+La partie grise est cachée par un bâtiment voisin.|The grey area is hidden by a neighbouring building.|Der graue Teil ist von einem Nachbargebäude verdeckt.|Het grijze deel zit achter een buurgebouw.
+Moins|Less|Weniger|Minder
+Plus|More|Mehr|Meer
+Hauteur, en carreaux|Height, in squares|Höhe in Kästchen|Hoogte, in vakjes
+Dupliquer|Duplicate|Duplizieren|Dupliceren
+Supprimer|Delete|Löschen|Verwijderen
+Bâtiment|Building|Gebäude|Gebouw
+Bâtiments :|Buildings:|Gebäude:|Gebouwen:
+. Taille :|. Size:|. Größe:|. Grootte:
+Étages|Floors|Stockwerke|Verdiepingen
+Hauteur d'un étage|Floor height|Stockwerkhöhe|Hoogte per verdieping
+Largeur|Width|Breite|Breedte
+Profondeur|Depth|Tiefe|Diepte
+Sens du toit|Roof direction|Dachrichtung|Richting van het dak
+Tourner le toit|Turn the roof|Dach drehen|Draai het dak
+Pente|Slope|Neigung|Helling
+Douce|Gentle|Flach geneigt|Zacht
+Moyenne|Medium|Mittel|Gemiddeld
+Normale|Normal|Normal|Normaal
+Raide|Steep|Steil|Steil
+Dessin du toit|Roof pattern|Dachmuster|Dakpatroon
+Couleur des murs|Wall colour|Wandfarbe|Kleur van de muren
+Couleur du toit|Roof colour|Dachfarbe|Kleur van het dak
+Planchers entre les étages|Floors between levels|Böden zwischen den Stockwerken|Vloeren tussen de verdiepingen
+Portes et fenêtres|Doors and windows|Türen und Fenster|Deuren en ramen
+Construire en grand|Build full screen|Groß bauen|Bouw in het groot
+Annuler|Undo|Rückgängig|Ongedaan maken
+Rétablir|Redo|Wiederholen|Opnieuw
+Partir de|Start from|Beginnen mit|Begin met
+Choisir un départ…|Choose a starting point…|Vorlage wählen …|Kies een begin…
+Terrain vide|Empty plot|Leeres Grundstück|Leeg terrein
+Petite maison|Small house|Kleines Haus|Klein huis
+Maison en L|L-shaped house|Haus in L-Form|Huis in L-vorm
+Maison à toit plat|Flat-roofed house|Haus mit Flachdach|Huis met plat dak
+Château|Castle|Burg|Kasteel
+Église|Church|Kirche|Kerk
+1. Le plan|1. The plan|1. Der Plan|1. Het plan
+2. Les murs|2. The walls|2. Die Wände|2. De muren
+Choisir|Select|Auswählen|Kiezen
+Touchez un bâtiment pour le régler. Glissez-le pour le déplacer, tirez un coin pour changer sa taille.|Tap a building to adjust it. Drag to move it, pull a corner to resize it.|Tippen Sie auf ein Gebäude, um es einzustellen. Ziehen verschiebt es, eine Ecke ändert die Größe.|Tik op een gebouw om het in te stellen. Sleep om te verplaatsen, trek aan een hoek voor de grootte.
+Glissez sur la grille pour tracer un bâtiment. Sur un toit plat, il se pose dessus.|Drag on the grid to draw a building. On a flat roof, it sits on top.|Ziehen Sie auf dem Raster ein Gebäude auf. Auf einem Flachdach steht es obenauf.|Sleep op het raster om een gebouw te tekenen. Op een plat dak komt het erbovenop.
+Glissez en ligne droite pour tracer la clôture.|Drag in a straight line to draw the fence.|Ziehen Sie eine gerade Linie für den Zaun.|Sleep in een rechte lijn om het hek te tekenen.
+Touchez le terrain à l'endroit voulu.|Tap the plot where you want it.|Tippen Sie auf die gewünschte Stelle.|Tik op de gewenste plek op het terrein.
+Le devant est en bas.|The front is at the bottom.|Vorne ist unten.|De voorkant is onderaan.
+Touchez le mur à l'endroit voulu.|Tap the wall where you want it.|Tippen Sie auf die gewünschte Stelle der Wand.|Tik op de gewenste plek op de muur.
+Choisissez un élément, puis touchez le mur. Glissez-le pour le déplacer, tirez le point pour l'agrandir.|Choose an item, then tap the wall. Drag to move it, pull the dot to enlarge it.|Wählen Sie ein Element und tippen Sie auf die Wand. Ziehen verschiebt es, der Punkt vergrößert es.|Kies een element en tik op de muur. Sleep om te verplaatsen, trek aan het punt om te vergroten.
+Hauteur|Height|Höhe|Hoogte
+Copier à tous les étages|Copy to all floors|Auf alle Stockwerke kopieren|Kopieer naar alle verdiepingen
+Copier sur le mur d'en face|Copy to the opposite wall|Auf die Wand gegenüber kopieren|Kopieer naar de muur ertegenover
+Vider ce mur|Clear this wall|Diese Wand leeren|Maak deze muur leeg
+Garder mon projet dans un fichier|Keep my project in a file|Projekt in einer Datei behalten|Bewaar mijn project in een bestand
+Enregistrer|Save|Speichern|Opslaan
+Le projet reste aussi dans ce navigateur.|The project also stays in this browser.|Das Projekt bleibt auch in diesem Browser.|Het project blijft ook in deze browser.
+Projet ouvert.|Project opened.|Projekt geöffnet.|Project geopend.
+Ce fichier n'est pas un projet de cette page.|This file is not a project from this page.|Diese Datei ist kein Projekt von dieser Seite.|Dit bestand is geen project van deze pagina.
+Un panneau gravé qui glisse : le cœur montre la photo, puis un message caché quand on tire le ruban.|An engraved panel that slides: the heart shows the photo, then a hidden message when you pull the ribbon.|Eine gravierte Schiebeplatte: Das Herz zeigt das Foto und beim Ziehen am Band eine versteckte Botschaft.|Een gegraveerd paneel dat schuift: het hart toont de foto, en een verborgen boodschap als je aan het lint trekt.
+Texte du panneau, une ligne par idée|Panel text, one line per idea|Text der Platte, eine Zeile pro Idee|Tekst van het paneel, één regel per idee
+Rire\nensemble\nRêver\ntoujours\nAimer\nchaque jour|Laugh\ntogether\nDream\nalways\nLove\nevery day|Lachen\nzu zweit\nTräumen\nimmer\nLieben\njeden Tag|Lachen\nsamen\nDromen\naltijd\nHouden van\nelke dag
+Date ou prénoms|Date or names|Datum oder Namen|Datum of namen
+Message caché, une ou deux lignes|Hidden message, one or two lines|Versteckte Botschaft, ein oder zwei Zeilen|Verborgen boodschap, één of twee regels
+Je t'aime\npour la vie|I love you\nforever|Ich liebe dich\nfür immer|Ik hou van jou\nvoor altijd
+Première écriture|First lettering|Erste Schrift|Eerste lettertype
+Deuxième écriture|Second lettering|Zweite Schrift|Tweede lettertype
+Volutes en haut et en bas|Scrolls at top and bottom|Schnörkel oben und unten|Krullen boven en onder
+Petit dessin sur le socle|Small picture on the base|Kleines Motiv auf dem Sockel|Kleine tekening op de sokkel
+Collez une bande de papier sous chaque cale : ce petit jeu laisse glisser le panneau.|Glue a strip of paper under each spacer: this small gap lets the panel slide.|Kleben Sie unter jede Leiste einen Papierstreifen: Dieses kleine Spiel lässt die Platte gleiten.|Kleef een strookje papier onder elke vulstrook: door die speling kan het paneel schuiven.
+Pas de colle dans la coulisse. Frottez-la avec un peu de bougie si elle accroche.|No glue in the slide. Rub it with a little candle wax if it sticks.|Kein Kleber in der Führung. Reiben Sie sie mit etwas Kerzenwachs ein, wenn sie hakt.|Geen lijm in de geleiding. Wrijf er wat kaarsvet op als het hapert.
+Collez une photo de|Glue a photo of|Kleben Sie ein Foto von|Kleef een foto van
+mm dans le rectangle gravé, à droite.|mm into the engraved rectangle on the right.|mm in das gravierte Rechteck rechts.|mm in de gegraveerde rechthoek rechts.
+Nouez un ruban dans le trou du panneau pour le tirer. La butée l'arrête à droite.|Tie a ribbon through the hole to pull the panel. The stop holds it on the right.|Knoten Sie ein Band durch das Loch zum Ziehen. Rechts hält der Anschlag.|Knoop een lint door het gat om te trekken. Rechts houdt de aanslag het paneel tegen.
+Cadre :|Frame:|Rahmen:|Kader:
+La maison de la petite souris : un tiroir au prénom de l'enfant pour la pièce, et une petite boîte pour la dent.|The tooth fairy's house: a drawer with the child's name for the coin, and a small box for the tooth.|Das Haus der Zahnfee: eine Schublade mit dem Namen des Kindes für die Münze und eine kleine Box für den Zahn.|Het huisje van de tandenfee: een lade met de naam van het kind voor het muntje, en een doosje voor de tand.
+Prénom sur le tiroir|Name on the drawer|Name auf der Schublade|Naam op de lade
+Titre de la maison|Title on the house|Titel des Hauses|Titel van het huis
+Ma boîte|My tooth|Meine|Mijn
+Suite du titre|Rest of the title|Titel, zweiter Teil|Vervolg van de titel
+à dents|box|Zahnbox|tandendoos
+Texte sur la petite boîte|Text on the small box|Text auf der kleinen Box|Tekst op het doosje
+Ma dent|My tooth|Mein Zahn|Mijn tand
+À la fenêtre|At the window|Am Fenster|Aan het raam
+Une dent avec des ailes|A tooth with wings|Ein Zahn mit Flügeln|Een tand met vleugels
+Un autre dessin|Another picture|Ein anderes Motiv|Een andere tekening
+Rose poudré|Powder pink|Puderrosa|Poederroze
+Vert menthe|Mint green|Mintgrün|Muntgroen
+Bleu ciel|Sky blue|Himmelblau|Hemelsblauw
+Montez le tiroir à blanc d'abord : il doit glisser sans forcer.|Dry-fit the drawer first: it should slide without force.|Bauen Sie die Schublade zuerst trocken: Sie muss leicht gleiten.|Monteer de lade eerst zonder lijm: ze moet vlot schuiven.
+Collez le toit et la porte sur la façade avant de planter la maison.|Glue the roof and door onto the front before plugging in the house.|Kleben Sie Dach und Tür auf die Fassade, bevor Sie das Haus einstecken.|Lijm het dak en de deur op de gevel voor je het huis vastzet.
+Le couvercle de la petite boîte se pose. La dent en bois sert de poignée.|The lid of the small box lifts off. The wooden tooth is the handle.|Der Deckel der kleinen Box liegt auf. Der Holzzahn ist der Griff.|Het deksel van het doosje ligt los. De houten tand is het handvat.
+La petite boîte touche la maison : agrandissez le modèle.|The small box touches the house: make the model larger.|Die kleine Box berührt das Haus: Vergrößern Sie das Modell.|Het doosje raakt het huis: maak het model groter.
+mm. Photo :|mm. Photo:|mm. Foto:|mm. Foto:
+mm. Tiroir :|mm. Drawer:|mm. Schublade:|mm. Lade:
+Chez nous|Our home|Bei uns|Bij ons thuis

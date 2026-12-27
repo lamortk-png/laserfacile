@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Cadre photo coulissant</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'coulisse',coupe:true,neuf:true,dims:['w'],angle:[-.42,.12,1],titre:'Cadre photo coulissant',intro:'Un panneau gravé qui glisse : le cœur montre la photo, puis un message caché quand on tire le ruban.',
+champs:[{id:'w',l:'Largeur du cadre (mm)',t:'num',min:140,max:360,v:220},{id:'li',l:'Texte du panneau, une ligne par idée',t:'area',v:'Rire\nensemble\nRêver\ntoujours\nAimer\nchaque jour'},{id:'dat',l:'Date ou prénoms',t:'text',v:'14.02.2027'},{id:'msg',l:'Message caché, une ou deux lignes',t:'area',v:'Je t\'aime\npour la vie'},{h:'Le décor'},{id:'p1',l:'Première écriture',t:'sel',v:'classique',o:A.POL},{id:'p2',l:'Deuxième écriture',t:'sel',v:'elegante',o:A.POL},{id:'ouv',l:'Ouverture',t:'sel',v:'coeur',o:[['coeur','Cœur'],['ovale','Ovale'],['rect','Rectangle arrondi']]},{id:'orn',l:'Volutes en haut et en bas',t:'check',v:true},{id:'des',l:'Petit dessin sur le socle',t:'sel',v:'coeur',o:A.DESSINS}],
+aide:v=>['Collez une bande de papier sous chaque cale : ce petit jeu laisse glisser le panneau.','Pas de colle dans la coulisse. Frottez-la avec un peu de bougie si elle accroche.',`Collez une photo de ${Math.round(v.w*.42)} × ${Math.round(v.w*.42*1.18)} mm dans le rectangle gravé, à droite.`,'Nouez un ruban dans le trou du panneau pour le tirer. La butée l\'arrête à droite.'],
+faire(v,m){const t=m.t,s=m.slot,W=v.w,al=[];const P=[],add=(n,cut,eng,fn,co,ec)=>{P.push({n,cut,eng:eng&&eng.length?inter(A.eo(eng),offset(cut,-.6)):[],fn,...(co?{co}:{}),ec:ec||[0,0,0]});return P[P.length-1]},vu=(cut,t,co,fn,ec,z)=>P.push({vue:1,cut,t,co,fn,ec:ec||[0,0,0],...(z?{zones:z}:{})});const H=W*.86,b=Math.max(16,W*.115),rec=Math.max(4,W*.028),jeu=.5,he=H-2*b+2*rec,zc=H/2,fx=W*.27,pw=W*.42,ph=Math.min(pw*1.18,H-2*b-2),R=W*.18,co='#e2c08e',nb=W/2,lm=Math.max(6,W*.04),
+ fo=k=>v.ouv==='ovale'?[ell(0,0,R*.88+k,R*1.1+k,120)]:v.ouv==='rect'?[rr(0,0,R*1.8+2*k,R*2.1+2*k,6+k)]:offset([heart(0,0,R*2,R*1.86)],k),cy=he*.09,L=A.liste(v.li).slice(0,8),M=A.liste(v.msg).slice(0,2),lt=box2(-W*.22,-W*.3,W*.22,W*.3),te=W*.5;
+ // volute d'ornement
+ const vo=(x,y,g)=>{const o=[];for(const q of[-1,1]){const p=[];for(let i=0;i<=26;i++){const u=i/26,a=u*Math.PI*1.5;p.push([x+q*(W*.012+W*.13*u*(1-.12*Math.sin(a))),y+g*(Math.sin(u*Math.PI*2)*W*.013)])}o.push(...trait(p,W*.0045));o.push(...diff([circ(x+q*W*.139,y+g*W*.009,W*.011,24)],[circ(x+q*W*.139,y+g*W*.009,W*.007,24)]))}return[...union(o),rot([rect(0,0,W*.014,W*.014)],Math.PI/4)[0].map(p=>[p[0]+x,p[1]+y])]};
+ const hl=he*(v.orn?.68:.82)/Math.max(1,L.length),px=-W*.235,e=[];L.forEach((x,i)=>e.push(...text(x,i%2?v.p2:v.p1,px,he/2-(v.orn?he*.16:he*.09)-hl*(i+.5),W*.39,hl*(i%2?.74:.66))));if(v.orn)e.push(...vo(px,he*.41,1),...vo(px,-he*.41,-1));e.push(...text(v.dat,v.p1,fx,-he*.36,W*.36,he*.075),...diff(offset(fo(3),.4),offset(fo(3),-.4)));const tr=circ(-W/2+rec*2+1,0,Math.max(2.4,W*.013),30),pan=diff([rr(0,0,W-lm-jeu,he-2*jeu,2)],[...move(fo(0),fx-lm/2*0,cy),tr].map(r=>r));
+ // l'ouverture est écrite autour de 0 : on la place avec le reste
+ const e2=[...e.slice(0,e.length)],anneau=diff(offset(fo(3.4),0),offset(fo(2.7),0));const eg=[];L.forEach((x,i)=>eg.push(...text(x,i%2?v.p2:v.p1,px,he/2-(v.orn?he*.16:he*.09)-hl*(i+.5),W*.39,hl*(i%2?.74:.66))));if(v.orn)eg.push(...vo(px,he*.41,1),...vo(px,-he*.41,-1));eg.push(...text(v.dat,v.p1,fx,-he*.37,W*.36,he*.07),...move(anneau,fx,cy));
+ const tb=W*.24,xt=[-W*.28,W*.28],dos=union([rr(0,H/2,W,H,2)],xt.map(x=>box2(x-tb/2,-t,x+tb/2,3))),me=M.flatMap((x,i)=>text(x,i%2?v.p2:v.p1,-W*.23,zc+cy+(M.length>1?(i?-1:1)*R*.3:0),R*1.25,R*(M.length>1?.42:.5))),ga=W*.5,cd=[rr(W*.27-lm/2,zc+cy,pw,ph,1)].map(r=>r);
+ const xc=-lm/2,Z=z=>t*2+z;add('Dos',dos,[...me,...diff(cd,offset(cd,-.7))],PL([0,0,Z(0)],EX,EZ),co,[0,.5,0]);
+ {const q=Math.min(pw,ph)-6,h=pw-3,w2=ph-3;P.push({n:'Photo',vue:1,cut:[rect(0,0,h,w2)],eng:A.dessin('coeurs',0,0,q*.6,q*.7),co:'#9fb7c9',fn:(a,b,c)=>[W*.27-lm/2+a,-.3+.25*c/t,Z(zc+cy)+b],ec:[0,.4,0]})}
+ // cales : l'épaisseur du panneau. Règles : elles recouvrent un peu son bord
+ for(const[g,n]of[[1,'haut'],[-1,'bas']]){const y=g>0?H-(b-rec)/2:(b-rec)/2;add(g>0?'Cale du haut':'Cale du bas',[rect(0,0,W,b-rec)],[],PL([0,-t,Z(y)],EX,EZ),co,[0,-.3,0]);add(g>0?'Règle du haut':'Règle du bas',[rr(0,0,W,b,1.5)],[],PL([0,-2*t,Z(g>0?H-b/2:b/2)],EX,EZ),co,[0,-1.2,0])}
+ add('Butée',[rect(0,0,lm,he-.4)],[],PL([W/2-lm/2,-t,Z(zc)],EX,EZ),co,[0,-.3,0]);
+ const gl=W*.5-lm*0;add('Panneau',pan,diff(A.eo(eg),offset([tr],1.5)),(a,bb0,c,o)=>[xc+a-(o||0)*gl,-t+c,Z(zc)+bb0],'#ecd3a6',[0,-.75,0]);
+ const sd=Math.max(56,W*.3),ys=-t*1;add('Socle',diff([rr(0,0,W*1.08,sd,3)],xt.map(x=>rect(x,t*1.5,tb+.15,s))),A.dessin(v.des,0,-sd*.36,sd*.17,W*.3),PL([0,-t,2*t],EX,EY),co,[0,0,-.4]);add('Dessous du socle',[rr(0,0,W*1.08,sd,3)],[],PL([0,-t,t],EX,EY),co,[0,0,-.9]);
+ return{...A.monte(P),ouvrable:true,alertes:al,info:`Cadre : ${Math.round(W)} × ${Math.round(H)} mm. Photo : ${Math.round(pw)} × ${Math.round(ph)} mm.`,nom:'cadre-coulissant'}}});
+}
+</script></body></html>
