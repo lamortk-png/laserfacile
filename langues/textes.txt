@@ -3599,3 +3599,27 @@ La petite boîte touche la maison : agrandissez le modèle.|The small box touche
 mm. Photo :|mm. Photo:|mm. Foto:|mm. Foto:
 mm. Tiroir :|mm. Drawer:|mm. Schublade:|mm. Lade:
 Chez nous|Our home|Bei uns|Bij ons thuis
+Garder et partager|Save and share|Speichern und teilen|Bewaren en delen
+Nom du projet|Project name|Name des Projekts|Naam van het project
+Garder|Save|Speichern|Bewaren
+Mes projets|My projects|Meine Projekte|Mijn projecten
+Partager par un lien|Share with a link|Per Link teilen|Delen met een link
+Le projet reste dans ce navigateur. Le lien contient tous vos réglages.|The project stays in this browser. The link contains all your settings.|Das Projekt bleibt in diesem Browser. Der Link enthält alle Ihre Einstellungen.|Het project blijft in deze browser. De link bevat al je instellingen.
+Les photos et les traces GPX ne partent pas avec lui.|Photos and GPX tracks are not included.|Fotos und GPX-Tracks sind nicht dabei.|Foto's en GPX-routes gaan niet mee.
+Revenir à mon travail|Back to my work|Zurück zu meiner Arbeit|Terug naar mijn werk
+Ouvrir un projet gardé…|Open a saved project…|Gespeichertes Projekt öffnen …|Open een bewaard project…
+Ce navigateur ne peut plus rien garder.|This browser cannot save anything more.|Dieser Browser kann nichts mehr speichern.|Deze browser kan niets meer bewaren.
+Projet gardé. Il est aussi sur la page d'accueil, dans « Mes projets ».|Project saved. It is also on the home page, under “My projects”.|Projekt gespeichert. Es steht auch auf der Startseite unter „Meine Projekte“.|Project bewaard. Het staat ook op de startpagina, bij “Mijn projecten”.
+Confirmer|Confirm|Bestätigen|Bevestigen
+Projet supprimé.|Project deleted.|Projekt gelöscht.|Project verwijderd.
+Ce projet est trop gros pour un lien.|This project is too large for a link.|Dieses Projekt ist zu groß für einen Link.|Dit project is te groot voor een link.
+Lien copié. Collez-le dans un message ou un mail : la personne verra votre modèle et pourra le modifier.|Link copied. Paste it into a message or email: the person will see your model and can change it.|Link kopiert. Fügen Sie ihn in eine Nachricht oder E-Mail ein: Die Person sieht Ihr Modell und kann es ändern.|Link gekopieerd. Plak hem in een bericht of mail: de ander ziet je model en kan het aanpassen.
+Copiez ce lien :|Copy this link:|Kopieren Sie diesen Link:|Kopieer deze link:
+Votre travail est revenu.|Your work is back.|Ihre Arbeit ist wieder da.|Je werk is terug.
+Ce modèle vient d'un lien. Changez ce que vous voulez, puis gardez-le.|This model comes from a link. Change what you like, then save it.|Dieses Modell stammt aus einem Link. Ändern Sie es nach Wunsch und speichern Sie es.|Dit model komt van een link. Pas aan wat je wilt en bewaar het.
+Ce lien est abîmé ou incomplet.|This link is damaged or incomplete.|Dieser Link ist beschädigt oder unvollständig.|Deze link is beschadigd of onvolledig.
+Gardés dans ce navigateur|Saved in this browser|In diesem Browser gespeichert|Bewaard in deze browser
+Sauvegarder mes projets dans un fichier|Back up my projects to a file|Meine Projekte in einer Datei sichern|Mijn projecten opslaan in een bestand
+Ouvrir une sauvegarde|Open a backup|Sicherung öffnen|Open een back-up
+Projets retrouvés.|Projects restored.|Projekte wiederhergestellt.|Projecten teruggezet.
+Ce fichier n'est pas une sauvegarde de projets.|This file is not a project backup.|Diese Datei ist keine Projektsicherung.|Dit bestand is geen back-up van projecten.
