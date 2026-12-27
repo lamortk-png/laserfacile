@@ -15,7 +15,7 @@ return Object.assign(function(hote){
  const cv=document.createElement('canvas'),gl=cv.getContext('webgl',{alpha:true,antialias:true});if(!gl||!EC)return null;cv.tabIndex=0;hote.prepend(cv);
  const pr=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(pr,h)}gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){cv.remove();return null}gl.useProgram(pr);
  const U=n=>gl.getUniformLocation(pr,n),AT=['p','n','c'].map(n=>gl.getAttribLocation(pr,n)),um=U('m'),ur=U('r'),ub=U('b'),uf=U('f'),tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));
- const tampon=()=>({p:gl.createBuffer(),n:gl.createBuffer(),c:gl.createBuffer(),k:0}),T=tampon(),Li=tampon();let pcs=[],base=[1,1,1],ouv=0,ec=0,cen=[0,0,0],ray=100,url='',at=0;let V0=[-.5,.42,1],[lac,tan,zo]=V0,vu=false;
+ const tampon=()=>({p:gl.createBuffer(),n:gl.createBuffer(),c:gl.createBuffer(),k:0}),T=tampon(),Li=tampon();let pcs=[],base=[1,1,1],ouv=0,ec=0,cen=[0,0,0],ray=100,url='',at=0,fx=null;let V0=[-.5,.42,1],[lac,tan,zo]=V0,vu=false;
  const met=(b,d,dyn)=>{gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,d,dyn?gl.DYNAMIC_DRAW:gl.STATIC_DRAW)};
  // forme de chaque pièce, à plat
  function maj(liste,teintes,debout){if(!vu){vu=true;if(debout)V0=Array.isArray(debout)?debout:[-.38,.17,1];[lac,tan,zo]=V0}base=hexa(teintes[0]);const enc=hexa(teintes[1]);pcs=liste.map(o=>{const t=o.t,co=o.co?hexa(o.co):base,ch=mix(co,enc,.55),tr=[],tc=[],li=[],lc=[],ax=o.ax||0,br=o.br||[];
@@ -36,7 +36,7 @@ return Object.assign(function(hote){
  // place les pièces selon l'ouverture et l'écartement
  function pose(){const calc=k=>pcs.map(p=>{const d=p[k],o=new Float32Array(d.length);for(let i=0;i<d.length;i+=3){const q=p.o.fn(d[i],d[i+1],d[i+2],ouv);o[i]=q[0];o[i+1]=q[1];o[i+2]=q[2]}return o}),tr=calc('tr'),li=calc('li'),bt=l=>{const b=[1e9,1e9,1e9,-1e9,-1e9,-1e9];for(const d of l)for(let i=0;i<d.length;i++){const k=i%3;if(d[i]<b[k])b[k]=d[i];if(d[i]>b[k+3])b[k+3]=d[i]}return b},mi=b=>[0,1,2].map(i=>(b[i]+b[i+3])/2),c0=mi(bt(tr));
   if(ec)tr.forEach((d,j)=>{const c=mi(bt([d])),x=pcs[j].o.ec||[0,0,0],v=c.map((q,i)=>pcs[j].o.ec?x[i]*ec*40:(q-c0[i])*ec*.9);for(const e of[d,li[j]])for(let i=0;i<e.length;i++)e[i]+=v[i%3]});
-  const b=bt(tr);cen=mi(b);ray=Math.max(10,Math.hypot(b[3]-b[0],b[4]-b[1],b[5]-b[2])/2);
+  const b=bt(tr);if(fx)[cen,ray]=fx;else{cen=mi(b);ray=Math.max(10,Math.hypot(b[3]-b[0],b[4]-b[1],b[5]-b[2])/2)}
   const plat=(l)=>{const n=l.reduce((s,d)=>s+d.length,0),o=new Float32Array(n);let i=0;for(const d of l){o.set(d,i);i+=d.length}return o},P=plat(tr),N=new Float32Array(P.length);
   for(let i=0;i<P.length;i+=9){const n=croix([P[i+3]-P[i],P[i+4]-P[i+1],P[i+5]-P[i+2]],[P[i+6]-P[i],P[i+7]-P[i+1],P[i+8]-P[i+2]]),l=Math.hypot(...n)||1;for(let j=0;j<9;j++)N[i+j]=n[j%3]/l}
   met(T.p,P,1);met(T.n,N,1);T.k=P.length/3;const Q=plat(li);met(Li.p,Q,1);met(Li.n,new Float32Array(Q.length),1);Li.k=Q.length/3;dessine()}
@@ -52,4 +52,4 @@ return Object.assign(function(hote){
  cv.addEventListener('wheel',e=>{if(document.activeElement!==cv&&!e.ctrlKey)return;e.preventDefault();zo*=Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.004);borne()},{passive:false});
  cv.onkeydown=e=>{const k={ArrowLeft:[.12,0],ArrowRight:[-.12,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(k){lac+=k[0];tan+=k[1]}else if(e.key==='+')zo*=1.15;else if(e.key==='-')zo/=1.15;else return;e.preventDefault();borne()};
  new ResizeObserver(dessine).observe(cv);
- return{cv,maj,ouvre(s){ouv=s;pose()},ecarte(e){ec=e;pose()},zoom(k){zo*=k;borne()},centre(){[lac,tan,zo]=V0;borne()},vers(l,t){lac=l;tan=t;zo=V0[2];borne()}}},{plan})})();
+ return{cv,maj,redessine:pose,rayon:()=>ray,fige(x){fx=x?[cen,ray]:null},photo(){trace();return cv.toDataURL('image/png')},ouvre(s){ouv=s;pose()},ecarte(e){ec=e;pose()},zoom(k){zo*=k;borne()},centre(){[lac,tan,zo]=V0;borne()},vers(l,t){lac=l;tan=t;zo=V0[2];borne()}}},{plan})})();

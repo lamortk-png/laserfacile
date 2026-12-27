@@ -2338,3 +2338,528 @@ Aucun modèle ne correspond. Retirez un filtre.|No model matches. Remove a filte
 Quel laser avez-vous ?|Which laser do you have?|Welchen Laser haben Sie?|Welke laser heb je?
 Les vitesses et les tailles se règlent d'après lui.|Speeds and sizes follow from it.|Geschwindigkeiten und Größen richten sich danach.|Snelheden en maten volgen daaruit.
 Choisir mon laser|Choose my laser|Meinen Laser wählen|Mijn laser kiezen
+Tour de Hanoï|Tower of Hanoi|Türme von Hanoi|Toren van Hanoi
+Un casse-tête de 3 à 9 disques|A puzzle with 3 to 9 discs|Ein Denkspiel mit 3 bis 9 Scheiben|Een puzzel met 3 tot 9 schijven
+Casse-tête, logique, disques, enfant, éveil, montessori, jeu|Puzzle, logic, discs, child, learning, montessori, game|Denkspiel, Logik, Scheiben, Kind, Lernen, Montessori, Spiel|Puzzel, logica, schijven, kind, leren, montessori, spel
+Ferme la boîte|Shut the box|Klappe zu|Sluit de doos
+Deux dés et des numéros à cacher|Two dice and numbers to hide|Zwei Würfel und Zahlen zum Verdecken|Twee dobbelstenen en cijfers om te verbergen
+Dés, calcul, famille, aînés, enfants, numéros, jeu, soirée|Dice, maths, family, seniors, children, numbers, game, evening|Würfel, Rechnen, Familie, Senioren, Kinder, Zahlen, Spiel, Abend|Dobbelstenen, rekenen, familie, senioren, kinderen, cijfers, spel, avond
+Course de petits chevaux|Horse race game|Pferderennen|Paardenrace
+Quatre écuries à vos prénoms et un dé|Four stables with your names and a die|Vier Ställe mit Ihren Namen und ein Würfel|Vier stallen met jullie namen en een dobbelsteen
+Petits chevaux, dé, famille, plateau, prénoms, enfants, jeu, boîte|Horses, die, family, board, names, children, ludo, game, box|Pferde, Würfel, Familie, Spielbrett, Namen, Kinder, Spiel, Dose|Paarden, dobbelsteen, familie, bord, namen, kinderen, spel, doos
+Dames et échecs|Draughts and chess|Dame und Schach|Dammen en schaken
+Plateau, pièces gravées et boîte|Board, engraved pieces and box|Brett, gravierte Steine und Dose|Bord, gegraveerde stukken en doos
+Échiquier, damier, échecs, dames, plateau, stratégie, jeu, boîte|Chessboard, checkers, chess, draughts, board, strategy, game, box|Schachbrett, Damebrett, Schach, Dame, Brett, Strategie, Spiel, Dose|Schaakbord, dambord, schaken, dammen, bord, strategie, spel, doos
+Jeu de mémoire|Memory game|Gedächtnisspiel|Geheugenspel
+Des paires à retrouver, vos dessins ou vos mots|Pairs to find, your pictures or your words|Paare finden, Ihre Motive oder Wörter|Paren zoeken, met je tekeningen of woorden
+Memory, paires, cartes, enfant, prénoms, famille, aînés, mémoire, jeu, boîte|Memory, pairs, cards, child, names, family, seniors, game, box|Memory, Paare, Karten, Kind, Namen, Familie, Senioren, Gedächtnis, Spiel, Dose|Memory, paren, kaarten, kind, namen, familie, senioren, geheugen, spel, doos
+Hiver ou été, toit et barrière au choix|Winter or summer, choose the roof and fence|Winter oder Sommer, Dach und Zaun nach Wahl|Winter of zomer, dak en hekje naar keuze
+Bac à photos facile|Easy photo box|Einfache Fotobox|Makkelijke fotobak
+Grandes étiquettes, photos à portée de main|Large labels, photos within reach|Große Schilder, Fotos griffbereit|Grote labels, foto's binnen handbereik
+Contreplaqué 3 à 4 mm|3 to 4 mm plywood|Sperrholz 3 bis 4 mm|Multiplex 3 tot 4 mm
+Photo, boîte à photos, album, rangement, aînés, personne âgée, mamie, papy, souvenir, famille, étiquette, seniors|Photo, photo box, album, storage, elderly, grandma, grandpa, memory, family, label, seniors|Foto, Fotobox, Album, Ordnung, Senioren, Oma, Opa, Erinnerung, Familie, Schild|Foto, fotodoos, album, opbergen, ouderen, oma, opa, herinnering, familie, label, senioren
+Bibliothèque d'essais|Test library|Testkarten-Sammlung|Testbibliotheek
+Une carte par test et par bois, avec sa boîte|One card per test and per wood, with a box|Eine Karte pro Test und Holz, mit Dose|Eén kaart per test en per hout, met doos
+Toutes vos matières|All your materials|Alle Ihre Materialien|Al je materialen
+Test, matériau, échantillon, réglage, puissance, vitesse, kerf, intervalle, DPI, dégradé, fiche, carte, bois, cuir, boîte|Test, material, sample, setting, power, speed, kerf, interval, DPI, gradient, card, wood, leather, box|Test, Material, Muster, Einstellung, Leistung, Geschwindigkeit, Kerf, Schnittfuge, Abstand, DPI, Verlauf, Karte, Holz, Leder, Dose|Test, materiaal, staal, instelling, vermogen, snelheid, kerf, interval, DPI, verloop, fiche, kaart, hout, leer, doos
+Posez le sol à plat. Les fentes attendent les murs et les personnages.|Lay the floor flat. The slots are for the walls and the figures.|Legen Sie den Boden flach hin. Die Schlitze sind für Wände und Figuren.|Leg de vloer plat. De gleuven zijn voor de muren en de figuren.
+Emboîtez les doigts et mettez un filet de colle. Tenez le tout avec du ruban de masquage pendant une heure.|Fit the fingers together with a thin line of glue. Hold it all with masking tape for an hour.|Stecken Sie die Zinken mit etwas Leim zusammen. Eine Stunde mit Kreppband fixieren.|Schuif de vingers in elkaar met een dun lijntje lijm. Houd alles een uur vast met schilderstape.
+Posez les deux pans du toit. Le plus large passe par-dessus l'autre en haut.|Place the two roof panels. The wider one goes over the other at the top.|Legen Sie die beiden Dachflächen auf. Die breitere liegt oben über der anderen.|Leg de twee dakvlakken erop. Het breedste komt bovenaan over het andere.
+Collez le bord du toit devant, à fleur du toit.|Glue the roof edge in front, flush with the roof.|Kleben Sie die Dachkante vorne bündig an.|Lijm de dakrand vooraan, gelijk met het dak.
+Collez les quatre côtés de la cheminée, puis posez-la sur le toit.|Glue the four sides of the chimney, then place it on the roof.|Leimen Sie die vier Seiten des Schornsteins und setzen Sie ihn aufs Dach.|Lijm de vier zijden van de schoorsteen en zet hem op het dak.
+Posez le socle à plat, les fentes vers le haut.|Lay the base flat, slots facing up.|Legen Sie den Sockel flach hin, Schlitze nach oben.|Leg de sokkel plat, met de gleuven naar boven.
+Assemblez les quatre murs du bas autour des doigts, puis plantez leurs tenons dans le socle. Le mur à deux fenêtres et une porte va devant.|Join the four lower walls at the fingers, then set their tabs into the base. The wall with two windows and a door goes in front.|Fügen Sie die vier unteren Wände an den Zinken zusammen und stecken Sie die Zapfen in den Sockel. Die Wand mit zwei Fenstern und Tür kommt nach vorne.|Zet de vier onderste muren in elkaar en steek hun pennen in de sokkel. De muur met twee ramen en een deur komt vooraan.
+Posez le plancher sur les tenons du haut des murs. Le balcon dépasse devant.|Place the floor on the tabs at the top of the walls. The balcony sticks out in front.|Legen Sie den Boden auf die oberen Zapfen der Wände. Der Balkon steht vorne über.|Leg de vloer op de pennen boven aan de muren. Het balkon steekt vooraan uit.
+Assemblez les quatre murs du haut et plantez-les dans le plancher. Le nom va devant.|Join the four upper walls and set them into the floor. The name goes in front.|Fügen Sie die vier oberen Wände zusammen und stecken Sie sie in den Boden. Der Name kommt nach vorne.|Zet de vier bovenste muren in elkaar en steek ze in de vloer. De naam komt vooraan.
+Plantez les garde-corps dans les fentes du plancher, à 2 mm du bord.|Set the railings into the floor slots, 2 mm from the edge.|Stecken Sie die Geländer in die Schlitze des Bodens, 2 mm vom Rand.|Steek de balustrades in de gleuven van de vloer, 2 mm van de rand.
+Collez les deux limons debout sur le socle, contre le balcon.|Glue the two stair sides upright on the base, against the balcony.|Kleben Sie die beiden Treppenwangen aufrecht auf den Sockel, an den Balkon.|Lijm de twee trapbomen rechtop op de sokkel, tegen het balkon.
+Collez les marches une à une, en commençant par le bas. Une pince à épiler aide beaucoup.|Glue the steps one by one, starting at the bottom. Tweezers help a lot.|Kleben Sie die Stufen einzeln an, von unten nach oben. Eine Pinzette hilft sehr.|Lijm de treden een voor een, van onder naar boven. Een pincet helpt veel.
+Posez d'abord le petit pan, puis le grand, qui passe par-dessus au faîte. Laissez le toit sans colle si vous mettez une lampe.|Place the small panel first, then the large one, which goes over it at the ridge. Do not glue the roof if you add a lamp.|Zuerst die kleine Dachfläche, dann die große, die am First darüber liegt. Mit Lampe das Dach nicht verkleben.|Leg eerst het kleine vlak, dan het grote, dat bij de nok erover komt. Lijm het dak niet als je er een lampje in zet.
+Collez les deux joues de chaque côté de la cheminée, puis le chapeau. Plantez-la dans la fente du toit.|Glue the two cheeks to each side of the chimney, then the cap. Set it into the roof slot.|Kleben Sie die beiden Wangen an den Schornstein, dann die Haube. Stecken Sie ihn in den Dachschlitz.|Lijm de twee wangen aan de schoorsteen, dan de kap. Steek hem in de gleuf van het dak.
+Collez les volets à plat, de chaque côté des fenêtres.|Glue the shutters flat, on each side of the windows.|Kleben Sie die Läden flach neben die Fenster.|Lijm de luiken plat, aan weerszijden van de ramen.
+Jardinière|Flower box|Blumenkasten|Bloembak
+Collez les jardinières sous les fenêtres.|Glue the flower boxes under the windows.|Kleben Sie die Blumenkästen unter die Fenster.|Lijm de bloembakken onder de ramen.
+Collez les glaçons devant les pignons, sous le bord du toit.|Glue the icicles in front of the gables, under the roof edge.|Kleben Sie die Eiszapfen vor die Giebel, unter die Dachkante.|Lijm de ijspegels voor de gevels, onder de dakrand.
+Plantez les sapins dans le socle.|Set the trees into the base.|Stecken Sie die Tannen in den Sockel.|Steek de dennen in de sokkel.
+Collez ces deux pièces l'une sur l'autre, bien alignées, et posez un livre dessus pendant le séchage.|Glue these two pieces together, well aligned, and put a book on top while they dry.|Kleben Sie diese beiden Teile genau aufeinander und beschweren Sie sie beim Trocknen mit einem Buch.|Lijm deze twee stukken precies op elkaar en leg er tijdens het drogen een boek op.
+Plantez les murs dans les fentes du socle. Vérifiez l'équerre avec un livre avant que la colle prenne.|Set the walls into the base slots. Check they are square with a book before the glue sets.|Stecken Sie die Wände in den Sockel. Prüfen Sie den rechten Winkel mit einem Buch, bevor der Leim abbindet.|Steek de muren in de gleuven van de sokkel. Controleer de haakse hoek met een boek voor de lijm droogt.
+Collez la porte et les volets sur les murs.|Glue the door and the shutters to the walls.|Kleben Sie Tür und Läden an die Wände.|Lijm de deur en de luiken op de muren.
+Posez les deux pans sur leurs tenons. Ne les collez pas si vous voulez pouvoir changer la lumière.|Place the two panels on their tabs. Do not glue them if you want to change the light later.|Legen Sie beide Flächen auf ihre Zapfen. Nicht verkleben, wenn Sie das Licht wechseln möchten.|Leg de twee vlakken op hun pennen. Lijm ze niet als je het lampje wilt kunnen vervangen.
+Faîtage|Ridge|First|Nok
+Glissez le faîtage entre les deux pans, dans l'encoche des pignons.|Slide the ridge between the two panels, into the notch in the gables.|Schieben Sie den First zwischen die beiden Flächen in die Kerbe der Giebel.|Schuif de nok tussen de twee vlakken, in de inkeping van de gevels.
+Bordure du toit|Roof trim|Dachrand|Dakrand vooraan
+Collez cette bordure devant chaque pignon, sous le bord du toit.|Glue this trim in front of each gable, under the roof edge.|Kleben Sie diesen Rand vor jeden Giebel, unter die Dachkante.|Lijm deze rand voor elke gevel, onder de dakrand.
+Auvent|Porch roof|Vordach|Luifel
+Poteau|Post|Pfosten|Paal
+Collez les deux poteaux, puis l'auvent au-dessus de la porte.|Glue the two posts, then the porch roof above the door.|Kleben Sie die beiden Pfosten, dann das Vordach über die Tür.|Lijm de twee palen, dan de luifel boven de deur.
+Plantez les barrières dans le socle. Le passage reste devant la porte.|Set the fences into the base. The opening stays in front of the door.|Stecken Sie die Zäune in den Sockel. Der Durchgang bleibt vor der Tür.|Steek de hekjes in de sokkel. De doorgang blijft voor de deur.
+Plantez les huit pans dans le socle. Tenez-les avec du ruban de masquage tout autour, puis collez les joints.|Set the eight panels into the base. Hold them with masking tape all around, then glue the joints.|Stecken Sie die acht Wände in den Sockel. Rundum mit Kreppband halten, dann die Fugen leimen.|Steek de acht vlakken in de sokkel. Houd ze rondom vast met schilderstape en lijm dan de naden.
+Posez la galerie sur les huit tenons du premier étage.|Place the gallery on the eight tabs of the first floor.|Legen Sie die Galerie auf die acht Zapfen des ersten Stocks.|Leg de galerij op de acht pennen van de eerste verdieping.
+Plantez les huit pans plus étroits dans la galerie.|Set the eight narrower panels into the gallery.|Stecken Sie die acht schmaleren Wände in die Galerie.|Steek de acht smallere vlakken in de galerij.
+Plantez les huit garde-corps au bord de la galerie.|Set the eight railings at the edge of the gallery.|Stecken Sie die acht Geländer an den Rand der Galerie.|Steek de acht balustrades aan de rand van de galerij.
+Posez la plaque sur les tenons du deuxième étage.|Place the plate on the tabs of the second floor.|Legen Sie die Platte auf die Zapfen des zweiten Stocks.|Leg de plaat op de pennen van de tweede verdieping.
+Plantez les huit pans de la tête. Les deux pans percés se font face : c'est là que passe l'axe.|Set the eight cap panels. The two with holes face each other: the shaft goes through them.|Stecken Sie die acht Haubenwände ein. Die beiden mit Loch stehen sich gegenüber: dort läuft die Achse.|Steek de acht vlakken van de kap. De twee met een gat staan tegenover elkaar: daar loopt de as door.
+Collez les trois bandes ensemble pour faire une barre carrée. Laissez sécher, puis glissez-la dans la tête.|Glue the three strips together to make a square bar. Let it dry, then slide it into the cap.|Leimen Sie die drei Streifen zu einem Vierkantstab. Trocknen lassen, dann in die Haube schieben.|Lijm de drie stroken tot een vierkante staaf. Laat drogen en schuif hem in de kap.
+Enfilez les paliers ronds dans les trous et les arrêts de chaque côté. Aucune colle entre le palier et le trou : il doit tourner.|Fit the round bearings into the holes and the stops on each side. No glue between bearing and hole: it must turn.|Setzen Sie die runden Lager in die Löcher und die Stopper auf beide Seiten. Kein Leim zwischen Lager und Loch: es muss sich drehen.|Schuif de ronde lagers in de gaten en de stoppen aan weerszijden. Geen lijm tussen lager en gat: het moet draaien.
+Enfilez les ailes devant, puis le moyeu, et collez-les sur l'axe.|Fit the sails in front, then the hub, and glue them to the shaft.|Stecken Sie vorne die Flügel, dann die Nabe auf und kleben Sie beide an die Achse.|Schuif vooraan de wieken, dan de naaf op de as en lijm ze vast.
+Enfilez la manivelle derrière. La poignée est faite de rondelles collées sur leur cheville.|Fit the crank at the back. The handle is made of washers glued onto their peg.|Stecken Sie hinten die Kurbel auf. Der Griff besteht aus Scheiben, die auf ihren Zapfen geklebt werden.|Schuif achteraan de zwengel erop. Het handvat bestaat uit schijfjes, gelijmd op hun pen.
+Empilez les tranches du toit, de la plus grande à la plus petite. Posez le toit sans le coller, pour pouvoir cirer l'axe.|Stack the roof slices from largest to smallest. Place the roof without glue, so you can wax the shaft.|Stapeln Sie die Dachschichten von groß nach klein. Das Dach nicht verkleben, um die Achse wachsen zu können.|Stapel de daklagen van groot naar klein. Lijm het dak niet, zodat je de as kunt insmeren.
+Assemblez trois côtés et le fond. Gardez le devant pour plus tard.|Join three sides and the bottom. Keep the front for later.|Fügen Sie drei Seiten und den Boden zusammen. Die Vorderseite kommt später.|Zet drie zijden en de bodem in elkaar. Bewaar de voorkant voor later.
+Collez les trois bandes ensemble pour faire une barre carrée.|Glue the three strips together to make a square bar.|Leimen Sie die drei Streifen zu einem Vierkantstab.|Lijm de drie stroken tot een vierkante staaf.
+Enfilez les cames sur l'axe, chacune sous son personnage. Collez-les bien droites.|Fit the cams onto the shaft, each under its figure. Glue them perfectly straight.|Schieben Sie die Nocken auf die Achse, jede unter ihre Figur. Ganz gerade ankleben.|Schuif de nokken op de as, elk onder zijn figuur. Lijm ze goed recht.
+Glissez les paliers dans les trous des côtés, puis les arrêts. Pas de colle entre le palier et le trou.|Slide the bearings into the side holes, then the stops. No glue between bearing and hole.|Schieben Sie die Lager in die Seitenlöcher, dann die Stopper. Kein Leim zwischen Lager und Loch.|Schuif de lagers in de gaten opzij, dan de stoppen. Geen lijm tussen lager en gat.
+Fermez le devant de la boîte.|Close the front of the box.|Schließen Sie die Vorderseite des Kastens.|Sluit de voorkant van de doos.
+Collez le guide : il tient les poussoirs droits.|Glue the guide: it keeps the push rods straight.|Kleben Sie die Führung ein: Sie hält die Stößel gerade.|Lijm de geleider: die houdt de stoters recht.
+Posez le dessus. Les fentes laissent passer les poussoirs.|Place the top. The slots let the push rods through.|Legen Sie den Deckel auf. Durch die Schlitze gehen die Stößel.|Leg de bovenkant erop. De stoters gaan door de gleuven.
+Glissez les poussoirs dans les fentes, le pied rond sur la came. Ils doivent retomber tout seuls.|Slide the push rods into the slots, round foot on the cam. They must drop back by themselves.|Schieben Sie die Stößel in die Schlitze, den runden Fuß auf die Nocke. Sie müssen von selbst zurückfallen.|Schuif de stoters in de gleuven, met de ronde voet op de nok. Ze moeten vanzelf terugvallen.
+Collez la manivelle au bout de l'axe, puis les rondelles de la poignée sur leur cheville.|Glue the crank to the end of the shaft, then the handle washers onto their peg.|Kleben Sie die Kurbel ans Ende der Achse, dann die Griffscheiben auf ihren Zapfen.|Lijm de zwengel aan het uiteinde van de as, dan de schijfjes van het handvat op hun pen.
+Collez les personnages en haut des poussoirs.|Glue the figures to the top of the push rods.|Kleben Sie die Figuren oben auf die Stößel.|Lijm de figuren boven op de stoters.
+Collez les décors en dernier.|Glue the scenery last.|Kleben Sie die Dekoration zuletzt an.|Lijm de decors als laatste.
+Collez les trois épaisseurs du cadre, trous bien alignés sur les chevilles.|Glue the three frame layers, holes well aligned on the pegs.|Leimen Sie die drei Rahmenschichten, die Löcher genau auf den Zapfen.|Lijm de drie lagen van het frame, met de gaten precies op de pennen.
+Pour chaque roue : un pneu de chaque côté, puis les moyeux au centre.|For each wheel: a tyre on each side, then the hubs in the centre.|Für jedes Rad: ein Reifen auf jede Seite, dann die Naben in die Mitte.|Voor elk wiel: een band aan elke kant, dan de naven in het midden.
+Cylindre|Cylinder|Zylinder|Cilinder
+Couvre-culasse|Cylinder head cover|Zylinderkopfdeckel|Kleppendeksel
+Marchepied|Footboard|Trittbrett|Treeplank
+Collez les flancs du moteur de chaque côté du cadre, puis les carters.|Glue the engine sides to each side of the frame, then the covers.|Kleben Sie die Motorseiten beidseitig an den Rahmen, dann die Deckel.|Lijm de motorflanken aan weerszijden van het frame, dan de carters.
+Prenez la roue arrière entre les deux bras et bloquez-la avec sa cheville.|Hold the rear wheel between the two arms and lock it with its peg.|Setzen Sie das Hinterrad zwischen die beiden Schwingen und sichern Sie es mit dem Zapfen.|Zet het achterwiel tussen de twee armen en zet het vast met zijn pen.
+Prenez la roue avant entre les deux fourreaux.|Hold the front wheel between the two fork legs.|Setzen Sie das Vorderrad zwischen die beiden Gabelholme.|Zet het voorwiel tussen de twee vorkpoten.
+Collez le réservoir et la selle sur le haut du cadre.|Glue the tank and the seat to the top of the frame.|Kleben Sie Tank und Sitzbank oben an den Rahmen.|Lijm de tank en het zadel boven op het frame.
+Carénage|Fairing|Verkleidung|Kuip
+Écope|Side scoop|Seitenblende|Zijkap
+Plaque ronde|Round number plate|Runde Startnummer|Rond nummerbord
+Collez ces habillages de chaque côté, une fois les roues en place.|Glue these panels on each side once the wheels are in place.|Kleben Sie diese Verkleidungen beidseitig an, wenn die Räder sitzen.|Lijm deze panelen aan weerszijden als de wielen erin zitten.
+Pare-brise|Windscreen|Windschild|Windscherm
+Glissez le guidon en haut de la fourche, puis collez le phare.|Slide the handlebar into the top of the fork, then glue the headlight.|Schieben Sie den Lenker oben in die Gabel und kleben Sie den Scheinwerfer an.|Schuif het stuur boven in de vork en lijm de koplamp.
+Collez l'échappement sur le côté droit.|Glue the exhaust to the right-hand side.|Kleben Sie den Auspuff an die rechte Seite.|Lijm de uitlaat aan de rechterkant.
+Valise|Pannier|Koffer|Zijkoffer
+Couvercle de valise|Pannier lid|Kofferdeckel|Deksel van de zijkoffer
+Coffre arrière|Top box|Topcase|Topkoffer
+Collez les épaisseurs de chaque valise, puis fixez-les à l'arrière.|Glue the layers of each pannier, then fix them at the back.|Leimen Sie die Schichten jedes Koffers und befestigen Sie sie hinten.|Lijm de lagen van elke koffer en bevestig ze achteraan.
+Les chevilles traversent les couches et les tiennent alignées. Coupez ce qui dépasse.|The pegs go through the layers and keep them aligned. Trim what sticks out.|Die Zapfen gehen durch die Schichten und halten sie ausgerichtet. Überstand abschneiden.|De pennen gaan door de lagen en houden ze op hun plaats. Snij af wat uitsteekt.
+Plantez la moto dans son socle.|Set the motorbike into its base.|Stecken Sie das Motorrad in den Sockel.|Zet de motor in zijn sokkel.
+Collez les panneaux dans les fentes d'un flanc couché à plat, dans l'ordre : du pare-chocs avant à l'arrière.|Glue the panels into the slots of one side lying flat, in order from the front bumper to the back.|Leimen Sie die Platten in die Schlitze einer flach liegenden Seite, der Reihe nach von vorne nach hinten.|Lijm de panelen in de gleuven van een plat liggende flank, in volgorde van voorbumper naar achter.
+Posez l'autre flanc par-dessus et appuyez doucement, panneau après panneau.|Place the other side on top and press gently, panel after panel.|Legen Sie die andere Seite darauf und drücken Sie sanft, Platte für Platte.|Leg de andere flank erop en druk zachtjes, paneel per paneel.
+Collez les couches de chaque roue, centrées.|Glue the layers of each wheel, centred.|Leimen Sie die Schichten jedes Rades mittig aufeinander.|Lijm de lagen van elk wiel, goed gecentreerd.
+Passez les essieux dans les flancs, puis une rondelle de chaque côté.|Pass the axles through the sides, then a washer on each side.|Schieben Sie die Achsen durch die Seiten, dann je eine Scheibe.|Steek de assen door de flanken, dan een ringetje aan elke kant.
+Collez les accessoires en dernier.|Glue the accessories last.|Kleben Sie das Zubehör zuletzt an.|Lijm de accessoires als laatste.
+Plantez les deux berceaux dans le socle.|Set the two cradles into the base.|Stecken Sie die beiden Halter in den Sockel.|Steek de twee steunen in de sokkel.
+Empilez les tranches de la coque, la plus petite en bas. Les deux chevilles les gardent alignées.|Stack the hull slices, smallest at the bottom. The two pegs keep them aligned.|Stapeln Sie die Rumpfschichten, die kleinste unten. Die zwei Zapfen halten sie ausgerichtet.|Stapel de romplagen, de kleinste onderaan. De twee pennen houden ze op hun plaats.
+Enfoncez les chevilles dans les trous carrés avant de serrer.|Push the pegs into the square holes before clamping.|Drücken Sie die Zapfen vor dem Pressen in die eckigen Löcher.|Duw de pennen in de vierkante gaten voor je aandrukt.
+Collez les ponts du plus grand au plus petit.|Glue the decks from largest to smallest.|Kleben Sie die Decks von groß nach klein auf.|Lijm de dekken van groot naar klein.
+Collez la passerelle devant.|Glue the bridge in front.|Kleben Sie die Brücke vorne an.|Lijm de brug vooraan.
+Empilez et collez les rondelles de chaque cheminée.|Stack and glue the discs of each funnel.|Stapeln und kleben Sie die Scheiben jedes Schornsteins.|Stapel en lijm de schijfjes van elke schoorsteen.
+Collez les cales, puis plantez les mâts.|Glue the blocks, then set the masts.|Kleben Sie die Klötze, dann stecken Sie die Masten.|Lijm de blokjes en zet dan de masten.
+Collez les canots le long du bord.|Glue the lifeboats along the edge.|Kleben Sie die Rettungsboote am Rand entlang.|Lijm de sloepen langs de rand.
+Posez le socle à plat.|Lay the base flat.|Legen Sie den Sockel flach hin.|Leg de sokkel plat.
+Emboîtez les quatre panneaux du bas et plantez-les dans le socle. Ils penchent vers l'intérieur : tenez-les avec du ruban.|Fit the four lower panels together and set them into the base. They lean inwards: hold them with tape.|Fügen Sie die vier unteren Felder zusammen und stecken Sie sie in den Sockel. Sie neigen sich nach innen: mit Klebeband halten.|Zet de vier onderste panelen in elkaar en in de sokkel. Ze hellen naar binnen: houd ze vast met tape.
+Posez la première plateforme sur les tenons.|Place the first platform on the tabs.|Legen Sie die erste Plattform auf die Zapfen.|Leg het eerste platform op de pennen.
+Même chose pour le deuxième étage.|Same for the second floor.|Genauso für den zweiten Stock.|Hetzelfde voor de tweede verdieping.
+Posez la deuxième plateforme.|Place the second platform.|Legen Sie die zweite Plattform auf.|Leg het tweede platform erop.
+Le dernier étage est fin : ne forcez pas.|The last floor is thin: do not force it.|Der letzte Stock ist dünn: nicht mit Gewalt.|De laatste verdieping is dun: forceer niet.
+Posez la dernière plateforme et empilez le pavillon.|Place the last platform and stack the top cabin.|Legen Sie die letzte Plattform auf und stapeln Sie die Kabine.|Leg het laatste platform en stapel de cabine.
+Plantez l'antenne au sommet.|Set the antenna on top.|Stecken Sie die Antenne oben auf.|Steek de antenne bovenaan.
+Pour chaque véhicule : collez deux longerons sous le plateau, les trous alignés.|For each vehicle: glue two side bars under the deck, holes aligned.|Für jedes Fahrzeug: zwei Längsträger unter die Platte leimen, Löcher ausgerichtet.|Voor elk voertuig: lijm twee langsliggers onder het plateau, met de gaten op één lijn.
+Passez les essieux dans les longerons, puis collez les roues au bout.|Pass the axles through the side bars, then glue the wheels to the ends.|Schieben Sie die Achsen durch die Träger und kleben Sie die Räder an die Enden.|Steek de assen door de langsliggers en lijm de wielen aan de uiteinden.
+Collez deux plots l'un sur l'autre à chaque bout.|Glue two pegs on top of each other at each end.|Kleben Sie an jedem Ende zwei Zapfen aufeinander.|Lijm aan elk uiteinde twee pennen op elkaar.
+Couchez les trois octogones et collez les huit lattes autour. Du ruban de masquage tient le tout.|Line up the three octagons and glue the eight slats around them. Masking tape holds it all.|Richten Sie die drei Achtecke aus und kleben Sie die acht Leisten darum. Kreppband hält alles.|Zet de drie achthoeken op een rij en lijm de acht latten eromheen. Schilderstape houdt alles vast.
+Collez le grand disque devant, puis la porte.|Glue the large disc in front, then the door.|Kleben Sie vorne die große Scheibe an, dann die Tür.|Lijm vooraan de grote schijf, dan de deur.
+Montez la cabine et collez-la derrière la chaudière.|Build the cab and glue it behind the boiler.|Bauen Sie das Führerhaus und kleben Sie es hinter den Kessel.|Zet de cabine in elkaar en lijm ze achter de ketel.
+Collez le toit, avec le même débord partout.|Glue the roof, with the same overhang all round.|Kleben Sie das Dach mit gleichem Überstand auf.|Lijm het dak, met overal dezelfde overstek.
+Empilez les rondelles de la cheminée et du dôme sur la chaudière.|Stack the chimney and dome discs on the boiler.|Stapeln Sie die Scheiben von Schornstein und Dom auf den Kessel.|Stapel de schijfjes van de schoorsteen en de dom op de ketel.
+Montez chaque wagon comme une petite boîte, puis collez-le sur son châssis.|Build each wagon like a small box, then glue it to its chassis.|Bauen Sie jeden Wagen wie eine kleine Kiste und kleben Sie ihn auf sein Fahrgestell.|Bouw elke wagon als een doosje en lijm hem op zijn onderstel.
+Posez les attelages sur les plots, sans colle.|Place the couplings on the pegs, without glue.|Legen Sie die Kupplungen ohne Leim auf die Zapfen.|Leg de koppelingen op de pennen, zonder lijm.
+Couchez ce côté à plat, le dessin dessous.|Lay this side flat, picture facing down.|Legen Sie diese Seite flach hin, Motiv nach unten.|Leg deze zijkant plat, met de tekening onderaan.
+Plantez ces trois pièces debout dans les fentes, avec un point de colle.|Stand these three pieces in the slots with a dot of glue.|Stecken Sie diese drei Teile mit etwas Leim aufrecht in die Schlitze.|Zet deze drie stukken rechtop in de gleuven met een druppel lijm.
+Ajoutez le siège et son devant.|Add the seat and its front.|Fügen Sie den Sitz und seine Front hinzu.|Voeg de zitting en haar voorkant toe.
+Posez l'autre côté par-dessus. Entrez les tenons un par un, sans forcer.|Place the other side on top. Ease the tabs in one by one, without forcing.|Legen Sie die andere Seite darauf. Die Zapfen einzeln und ohne Gewalt einführen.|Leg de andere zijkant erop. Breng de pennen een voor een in, zonder te forceren.
+Plantez le fond dans le socle.|Set the back into the base.|Stecken Sie die Rückwand in den Sockel.|Steek de achterwand in de sokkel.
+Plantez les deux murs, leurs tenons dans le fond.|Set the two walls, their tabs in the back.|Setzen Sie die beiden Wände ein, die Zapfen in der Rückwand.|Zet de twee muren, met hun pennen in de achterwand.
+Plantez la façade : elle reçoit les tenons des murs.|Set the front: it takes the wall tabs.|Setzen Sie die Front ein: Sie nimmt die Zapfen der Wände auf.|Zet de voorgevel: die ontvangt de pennen van de muren.
+Posez d'abord les deux petits pans des côtés.|First place the two small side panels.|Legen Sie zuerst die beiden kleinen Seitenflächen auf.|Leg eerst de twee kleine zijvlakken.
+Posez ensuite les deux grands pans : ils passent au-dessus des petits.|Then place the two large panels: they go over the small ones.|Dann die beiden großen Flächen: Sie liegen über den kleinen.|Leg daarna de twee grote vlakken: die komen over de kleine.
+Collez la petite étoile sur la grande, puis les deux sur le pignon.|Glue the small star onto the large one, then both onto the gable.|Kleben Sie den kleinen Stern auf den großen, dann beide an den Giebel.|Lijm de kleine ster op de grote, dan beide op de gevel.
+Plantez les palmiers derrière l'étable.|Set the palm trees behind the stable.|Stecken Sie die Palmen hinter den Stall.|Zet de palmbomen achter de stal.
+Collez la guirlande sur la balustrade.|Glue the garland to the balustrade.|Kleben Sie die Girlande an die Brüstung.|Lijm de slinger op de balustrade.
+Plantez la balustrade dans le balcon, puis le balcon dans le fond.|Set the balustrade into the balcony, then the balcony into the back.|Stecken Sie die Brüstung in den Balkon, dann den Balkon in die Rückwand.|Steek de balustrade in het balkon, dan het balkon in de achterwand.
+Plantez les murs dans le socle : ils tiennent aussi le balcon.|Set the walls into the base: they also hold the balcony.|Stecken Sie die Wände in den Sockel: Sie halten auch den Balkon.|Steek de muren in de sokkel: ze houden ook het balkon vast.
+Plantez la façade devant les murs.|Set the front in front of the walls.|Setzen Sie die Front vor die Wände.|Zet de voorgevel voor de muren.
+Passez la cheminée dans la fente du pan de droite, puis posez l'autre pan.|Pass the chimney through the slot in the right panel, then place the other panel.|Führen Sie den Schornstein durch den Schlitz der rechten Fläche, dann legen Sie die andere auf.|Steek de schoorsteen door de gleuf van het rechtervlak en leg dan het andere vlak.
+Collez la neige devant, à fleur du toit.|Glue the snow in front, flush with the roof.|Kleben Sie den Schnee vorne bündig ans Dach.|Lijm de sneeuw vooraan, gelijk met het dak.
+Collez les plaques du socle l'une sur l'autre, la plus petite au-dessus.|Glue the base plates on top of each other, the smallest on top.|Kleben Sie die Sockelplatten aufeinander, die kleinste oben.|Lijm de platen van de sokkel op elkaar, de kleinste bovenaan.
+Plantez chaque village dans son étage. Du plus large en bas au plus étroit en haut.|Set each village into its floor, from the widest at the bottom to the narrowest at the top.|Stecken Sie jedes Dorf in seine Etage, unten die breiteste, oben die schmalste.|Steek elk dorp in zijn verdieping, van breed onderaan naar smal bovenaan.
+Plantez les étages dans ce sapin, couché à plat.|Set the floors into this tree, lying flat.|Stecken Sie die Etagen in diesen flach liegenden Baum.|Steek de verdiepingen in deze boom, die plat ligt.
+Posez l'autre sapin sur les tenons, puis plantez le tout dans le socle.|Place the other tree on the tabs, then set it all into the base.|Setzen Sie den anderen Baum auf die Zapfen, dann alles in den Sockel.|Leg de andere boom op de pennen en zet alles in de sokkel.
+Collez les deux étoiles au sommet.|Glue the two stars at the top.|Kleben Sie die beiden Sterne an die Spitze.|Lijm de twee sterren bovenaan.
+Collez chaque dentelle peinte sur son mur, bord à bord, puis plantez-la dans le socle.|Glue each painted lace onto its wall, edge to edge, then set it into the base.|Kleben Sie jede bemalte Spitze Kante auf Kante auf ihre Wand und stecken Sie sie in den Sockel.|Lijm elk geschilderd kant op zijn muur, rand op rand, en steek het in de sokkel.
+Même chose pour les sapins.|Same for the trees.|Genauso für die Tannen.|Hetzelfde voor de dennen.
+Fermez le dessus. Le grand trou laisse tomber les pièces.|Close the top. The large hole lets the coins drop.|Schließen Sie oben. Durch das große Loch fallen die Münzen.|Sluit de bovenkant. Door het grote gat vallen de munten.
+Plantez les quatre pans penchés dans le dessus. Tenez-les en haut avec du ruban.|Set the four sloping panels into the top. Hold them at the tip with tape.|Stecken Sie die vier schrägen Seiten oben ein. An der Spitze mit Klebeband halten.|Steek de vier schuine vlakken in de bovenkant. Houd ze bovenaan vast met tape.
+Collez les deux carrés de la pointe.|Glue the two squares of the tip.|Kleben Sie die beiden Quadrate der Spitze auf.|Lijm de twee vierkantjes van de punt.
+Collez le tour du hublot devant.|Glue the porthole ring in front.|Kleben Sie den Bullaugenring vorne an.|Lijm de rand van de patrijspoort vooraan.
+Glissez chaque aileron dans les deux fentes de son côté.|Slide each fin into the two slots on its side.|Schieben Sie jede Flosse in die beiden Schlitze ihrer Seite.|Schuif elke vin in de twee gleuven van haar kant.
+Vissez la trappe : elle sert à vider la tirelire.|Screw on the hatch: it is used to empty the money box.|Schrauben Sie die Klappe an: Damit leert man die Spardose.|Schroef het luik vast: daarmee maak je de spaarpot leeg.
+Collez les doigts avec soin : ce sont eux qui portent. Serrez avec des serre-joints ou une ficelle.|Glue the fingers carefully: they carry the weight. Clamp, or tie with string.|Leimen Sie die Zinken sorgfältig: Sie tragen das Gewicht. Mit Zwingen oder Schnur spannen.|Lijm de vingers zorgvuldig: zij dragen het gewicht. Klem met lijmtangen of een touwtje.
+Croisez les séparations par leurs encoches, puis glissez-les dans les fentes.|Cross the dividers at their notches, then slide them into the slots.|Stecken Sie die Trennwände an den Kerben zusammen und schieben Sie sie in die Schlitze.|Kruis de tussenschotten in hun inkepingen en schuif ze in de gleuven.
+Passez la poignée à travers les deux bouts.|Pass the handle through both ends.|Schieben Sie den Griff durch beide Enden.|Steek het handvat door beide uiteinden.
+Enfoncez les clavettes : elles bloquent la poignée. Attendez une nuit avant de porter.|Push in the wedges: they lock the handle. Wait overnight before carrying.|Drücken Sie die Keile ein: Sie sichern den Griff. Vor dem Tragen eine Nacht warten.|Duw de spieën erin: die zetten het handvat vast. Wacht een nacht voor je draagt.
+Collez les bandes à l'intérieur : elles dépassent et guident le couvercle.|Glue the strips inside: they stick up and guide the lid.|Kleben Sie die Streifen innen ein: Sie stehen über und führen den Deckel.|Lijm de stroken binnenin: ze steken uit en geleiden het deksel.
+Montez le couvercle comme une petite boîte sans fond.|Build the lid like a small box without a bottom.|Bauen Sie den Deckel wie eine kleine Kiste ohne Boden.|Bouw het deksel als een doosje zonder bodem.
+Collez les panneaux ajourés, centrés sur chaque côté. Très peu de colle, au pinceau.|Glue the fretwork panels, centred on each side. Very little glue, with a brush.|Kleben Sie die durchbrochenen Felder mittig auf jede Seite. Sehr wenig Leim, mit dem Pinsel.|Lijm de opengewerkte panelen, gecentreerd op elke kant. Heel weinig lijm, met een penseel.
+Collez les frises et le cadre sur le couvercle.|Glue the friezes and the frame onto the lid.|Kleben Sie Friese und Rahmen auf den Deckel.|Lijm de friezen en het kader op het deksel.
+Collez la cale au milieu du fond. La lanterne se pose autour, sans colle.|Glue the spacer in the middle of the base. The lantern sits around it, without glue.|Kleben Sie das Bodenstück in die Mitte. Die Laterne wird ohne Leim darübergestellt.|Lijm het blokje midden op de bodem. De lantaarn komt eromheen, zonder lijm.
+Emboîtez la plaque, puis collez le débord dessus, centré.|Fit the plate, then glue the overhang on top, centred.|Setzen Sie die Platte ein und kleben Sie den Überstand mittig darauf.|Zet de plaat erop en lijm de dakrand er gecentreerd bovenop.
+Montez la tourelle et collez-la au milieu du toit.|Build the turret and glue it to the middle of the roof.|Bauen Sie das Türmchen und kleben Sie es mitten aufs Dach.|Bouw het torentje en lijm het midden op het dak.
+Collez les deux plaques du chapeau. La petite entre dans la tourelle.|Glue the two cap plates. The small one fits inside the turret.|Kleben Sie die beiden Haubenplatten. Die kleine passt ins Türmchen.|Lijm de twee platen van de kap. De kleine past in het torentje.
+Plantez le disque dans la fente.|Set the disc into the slot.|Stecken Sie die Scheibe in den Schlitz.|Steek de schijf in de gleuf.
+Posez le premier anneau à plat. L'autre viendra par-dessus les barrettes.|Lay the first ring flat. The other goes on top of the bars later.|Legen Sie den ersten Ring flach hin. Der andere kommt später auf die Stäbe.|Leg de eerste ring plat. De andere komt later op de staafjes.
+Plantez la scène dans le sol, puis le sol dans les fentes de l'anneau.|Set the scene into the floor, then the floor into the ring slots.|Stecken Sie die Szene in den Boden, dann den Boden in die Schlitze des Rings.|Steek het tafereel in de vloer, dan de vloer in de gleuven van de ring.
+Collez les barrettes tout autour, puis posez le second anneau dessus.|Glue the bars all around, then place the second ring on top.|Kleben Sie die Stäbe rundherum ein und legen Sie den zweiten Ring darauf.|Lijm de staafjes rondom en leg de tweede ring erop.
+Collez les deux barres, puis empilez les étages du col.|Glue the two bars, then stack the neck levels.|Kleben Sie die beiden Stäbe und stapeln Sie die Stufen des Halses.|Lijm de twee staven en stapel dan de lagen van de hals.
+Plantez le petit anneau dans les trois derniers étages.|Set the small ring into the last three levels.|Stecken Sie den kleinen Ring in die letzten drei Stufen.|Steek de kleine ring in de laatste drie lagen.
+Collez les deux pieds dessous.|Glue the two feet underneath.|Kleben Sie die beiden Füße darunter.|Lijm de twee voeten eronder.
+Collez les deux branchages devant l'anneau.|Glue the two foliage layers in front of the ring.|Kleben Sie die beiden Zweigschichten vor den Ring.|Lijm de twee lagen takjes voor de ring.
+Montez chaque maison comme une petite boîte sans fond.|Build each house like a small box without a bottom.|Bauen Sie jedes Haus wie eine kleine Kiste ohne Boden.|Bouw elk huisje als een doosje zonder bodem.
+Collez le petit pan, puis le grand, qui passe par-dessus.|Glue the small panel, then the large one, which goes over it.|Kleben Sie die kleine Fläche, dann die große, die darüber liegt.|Lijm het kleine vlak, dan het grote, dat erover komt.
+Collez les cheminées sur les toits.|Glue the chimneys onto the roofs.|Kleben Sie die Schornsteine auf die Dächer.|Lijm de schoorstenen op de daken.
+Montez le clocher et croisez les deux pièces de son toit.|Build the bell tower and cross the two pieces of its roof.|Bauen Sie den Kirchturm und stecken Sie die zwei Dachteile über Kreuz.|Bouw de klokkentoren en kruis de twee stukken van zijn dak.
+Plantez chaque sapin dans son pied.|Set each tree into its foot.|Stecken Sie jede Tanne in ihren Fuß.|Steek elke den in zijn voet.
+Glissez les deux pieds sous la barrière.|Slide the two feet under the fence.|Schieben Sie die beiden Füße unter den Zaun.|Schuif de twee voeten onder het hekje.
+Posez une façade à plat.|Lay one face flat.|Legen Sie eine Frontplatte flach hin.|Leg één voorkant plat.
+Collez les peignes l'un sur l'autre : ils laissent la place des jetons.|Glue the combs on top of each other: they leave room for the tokens.|Kleben Sie die Kämme aufeinander: Sie lassen Platz für die Spielsteine.|Lijm de kammen op elkaar: ze laten plaats voor de schijfjes.
+Croisez les pieds sous la grille.|Cross the feet under the grid.|Stecken Sie die Füße unter dem Gitter über Kreuz.|Kruis de voeten onder het rooster.
+Posez le fond, le dessin dessous.|Lay the base, picture facing down.|Legen Sie den Boden hin, Motiv nach unten.|Leg de bodem, met de tekening onderaan.
+Collez cette couche : ses trous deviennent les pièges.|Glue this layer: its holes become the traps.|Kleben Sie diese Schicht auf: Ihre Löcher werden die Fallen.|Lijm deze laag: de gaten worden de vallen.
+Collez les murs, bien alignés. Pas de colle dans les couloirs : la bille doit rouler.|Glue the walls, well aligned. No glue in the paths: the ball must roll.|Kleben Sie die Wände genau auf. Kein Leim in den Gängen: Die Kugel muss rollen.|Lijm de muren, goed uitgelijnd. Geen lijm in de gangen: de kogel moet rollen.
+Collez le cadre sur le fond.|Glue the frame to the back.|Kleben Sie den Rahmen auf die Rückwand.|Lijm het kader op de achterkant.
+Collez les axes bien droits dans le fond.|Glue the shafts perfectly straight into the back.|Kleben Sie die Achsen ganz gerade in die Rückwand.|Lijm de assen goed recht in de achterkant.
+Posez les roues sur leurs axes, sans colle. Elles doivent tourner librement.|Place the wheels on their shafts, without glue. They must turn freely.|Setzen Sie die Räder ohne Leim auf ihre Achsen. Sie müssen sich frei drehen.|Leg de wielen op hun assen, zonder lijm. Ze moeten vrij draaien.
+Fermez avec la façade et vérifiez que tout tourne avant de coller.|Close with the front and check that everything turns before gluing.|Schließen Sie mit der Front und prüfen Sie vor dem Kleben, ob sich alles dreht.|Sluit met de voorkant en controleer of alles draait voor je lijmt.
+Plantez les pieds.|Set the feet.|Stecken Sie die Füße ein.|Steek de voeten erin.
+Corps|Body|Körper|Lijf
+Le corps est d'une seule pièce.|The body is a single piece.|Der Körper ist aus einem Stück.|Het lijf is één stuk.
+Glissez les pattes sous le corps : les deux encoches se croisent.|Slide the feet under the body: the two notches cross.|Schieben Sie die Pfoten unter den Körper: Die beiden Kerben greifen ineinander.|Schuif de poten onder het lijf: de twee inkepingen kruisen elkaar.
+Posez un dessous dans chaque fente du dos.|Place a coaster in each slot on the back.|Stecken Sie in jeden Rückenschlitz einen Untersetzer.|Zet een onderzetter in elke gleuf op de rug.
+Roulez doucement le panneau et plantez-le dans la rainure. Humidifiez-le un peu s'il craque.|Gently roll the panel and set it into the groove. Dampen it a little if it cracks.|Rollen Sie die Platte vorsichtig und stecken Sie sie in die Nut. Bei Knacken leicht anfeuchten.|Rol het paneel zachtjes en steek het in de groef. Bevochtig het licht als het kraakt.
+Posez la couronne en haut : elle garde le panneau bien rond.|Place the crown on top: it keeps the panel round.|Setzen Sie den Ring oben auf: Er hält die Platte rund.|Leg de kroon bovenaan: die houdt het paneel mooi rond.
+Posez le dos à plat, le rabat ouvert.|Lay the back flat, flap open.|Legen Sie die Rückseite flach hin, Klappe offen.|Leg de rug plat, met de klep open.
+Collez l'entretoise en U : c'est elle qui fait la place des billets.|Glue the U-shaped spacer: it makes room for the notes.|Kleben Sie das U-förmige Zwischenstück auf: Es schafft Platz für die Scheine.|Lijm het U-vormige tussenstuk: dat maakt plaats voor de biljetten.
+Collez la façade par-dessus.|Glue the front on top.|Kleben Sie die Front darauf.|Lijm de voorkant erop.
+Collez les deux boutons l'un sur l'autre, en face du trou du rabat.|Glue the two buttons on top of each other, facing the hole in the flap.|Kleben Sie die beiden Knöpfe aufeinander, gegenüber dem Loch der Klappe.|Lijm de twee knoppen op elkaar, tegenover het gat in de klep.
+Couchez un côté à plat.|Lay one side flat.|Legen Sie eine Seite flach hin.|Leg één zijkant plat.
+Plantez les étages, le dos et le bandeau, puis posez l'autre côté.|Set the shelves, the back and the strip, then place the other side.|Stecken Sie Böden, Rückwand und Leiste ein, dann die andere Seite.|Steek de schappen, de achterkant en de strook erin en leg dan de andere zijkant.
+Montez le classeur et collez-le contre le côté.|Build the file holder and glue it against the side.|Bauen Sie den Stehsammler und kleben Sie ihn an die Seite.|Bouw de documentenhouder en lijm hem tegen de zijkant.
+Posez la base à plat.|Lay the base plate flat.|Legen Sie die Grundplatte flach hin.|Leg de basis plat.
+Montez le pot à crayons.|Build the pencil pot.|Bauen Sie den Stifteköcher.|Bouw het pennenbakje.
+Montez le bac.|Build the tray.|Bauen Sie die Ablage.|Bouw het bakje.
+Montez le support du téléphone entre ses deux joues.|Build the phone stand between its two sides.|Bauen Sie den Handyhalter zwischen seine beiden Wangen.|Bouw de telefoonhouder tussen zijn twee wangen.
+Commencez par le dos.|Start with the back.|Beginnen Sie mit der Rückseite.|Begin met de achterkant.
+Collez les scènes entre les cadres, du fond vers l'avant.|Glue the scenes between the frames, from back to front.|Kleben Sie die Szenen zwischen die Rahmen, von hinten nach vorne.|Lijm de taferelen tussen de kaders, van achter naar voor.
+Les cadres donnent la profondeur. Passez le fil de la guirlande par l'encoche.|The frames give depth. Pass the fairy light wire through the notch.|Die Rahmen geben Tiefe. Führen Sie das Kabel der Lichterkette durch die Kerbe.|De kaders geven diepte. Steek de draad van het lichtsnoer door de inkeping.
+Terminez par le cadre de devant.|Finish with the front frame.|Zum Schluss kommt der vordere Rahmen.|Eindig met het voorste kader.
+Plantez les côtés et le dos.|Set the sides and the back.|Stecken Sie Seiten und Rückwand ein.|Steek de zijkanten en de achterkant erin.
+Glissez les plaques du fond vers l'avant.|Slide the plates in from back to front.|Schieben Sie die Platten von hinten nach vorne ein.|Schuif de platen erin, van achter naar voor.
+Posez le dessus sans le coller, pour changer la bougie LED.|Place the top without glue, so you can change the LED candle.|Legen Sie den Deckel ohne Leim auf, um die LED-Kerze zu wechseln.|Leg de bovenkant erop zonder lijm, om de ledkaars te vervangen.
+Couchez une joue à plat, la gravure dessous.|Lay one side flat, engraving facing down.|Legen Sie eine Wange flach hin, Gravur nach unten.|Leg één wang plat, met de gravure onderaan.
+Plantez le fond et la façade basse dans les fentes, avec de la colle.|Set the floor and the low front into the slots, with glue.|Stecken Sie Boden und niedrige Front mit Leim in die Schlitze.|Steek de bodem en de lage voorkant met lijm in de gleuven.
+Intercalaire|Divider|Trennkarte|Tussenkaart
+Plantez les intercalaires penchés, puis le dos. Les étiquettes regardent vers la façade.|Set the sloping dividers, then the back. The labels face the front.|Stecken Sie die schrägen Trennwände ein, dann die Rückwand. Die Schilder zeigen nach vorne.|Steek de schuine tussenkaarten erin, dan de achterkant. De labels kijken naar voor.
+Plantez le rebord où l'on pose la photo choisie.|Set the ledge that holds the chosen photo.|Stecken Sie die Leiste ein, auf der das gewählte Foto steht.|Steek het randje erin waarop de gekozen foto staat.
+Autre joue|Other side support|Anderes Seitenteil|Andere zijsteun
+Posez l'autre joue et entrez les tenons un par un. Serrez avec deux livres pendant une nuit.|Place the other side and ease the tabs in one by one. Press between two books overnight.|Legen Sie die andere Wange auf und führen Sie die Zapfen einzeln ein. Über Nacht zwischen zwei Büchern pressen.|Leg de andere wang erop en breng de pennen een voor een in. Klem een nacht tussen twee boeken.
+Emboîtez les quatre quarts : ils tiennent sans colle.|Fit the four quarters together: they hold without glue.|Stecken Sie die vier Viertel zusammen: Sie halten ohne Leim.|Schuif de vier kwarten in elkaar: ze houden zonder lijm.
+Montez l'étui : quatre côtés et le fond. Le devant reste ouvert pour le tiroir.|Build the sleeve: four sides and the bottom. The front stays open for the drawer.|Bauen Sie die Hülle: vier Seiten und Boden. Vorne bleibt sie für die Schublade offen.|Bouw de hoes: vier zijden en de bodem. De voorkant blijft open voor de lade.
+Montez le tiroir à part, puis glissez-le dans l'étui avant que la colle prenne. S'il frotte, poncez un peu ses côtés.|Build the drawer separately, then slide it into the sleeve before the glue sets. If it rubs, sand its sides a little.|Bauen Sie die Schublade separat und schieben Sie sie in die Hülle, bevor der Leim abbindet. Wenn sie klemmt, die Seiten etwas schleifen.|Bouw de lade apart en schuif ze in de hoes voor de lijm droogt. Schuurt ze, schuur dan de zijkanten wat bij.
+Socle de cheval|Horse base|Pferdesockel|Voet van het paard
+Cheval|Horse|Pferd|Paard
+Plantez chaque cheval dans son socle, avec un point de colle.|Set each horse into its base with a dot of glue.|Stecken Sie jedes Pferd mit etwas Leim in seinen Sockel.|Steek elk paard met een druppel lijm in zijn voet.
+Dé,|Die,|Würfel,|Dobbelsteen,
+Assemblez les six faces du dé avec de la colle. Poncez un peu les arêtes.|Glue the six faces of the die together. Sand the edges a little.|Leimen Sie die sechs Würfelseiten zusammen. Die Kanten etwas schleifen.|Lijm de zes vlakken van de dobbelsteen. Schuur de randen een beetje.
+Posez le fond, le dessin vers vous.|Lay the base, picture facing you.|Legen Sie den Boden hin, Motiv zu Ihnen.|Leg de bodem, met de tekening naar je toe.
+Couloirs|Channels|Bahnen|Gleuven
+Collez les couloirs sur le fond. Essuyez toute la colle qui dépasse à l'intérieur.|Glue the channels to the base. Wipe away any glue inside them.|Kleben Sie die Bahnen auf den Boden. Überschüssigen Leim innen abwischen.|Lijm de gleuven op de bodem. Veeg alle lijm binnenin weg.
+Curseur|Slider|Schieber|Schuiver
+Posez les neuf curseurs dans leurs couloirs, sans colle. Ils doivent glisser librement : poncez-les un peu.|Place the sliders in their channels, without glue. They must slide freely: sand them a little.|Legen Sie die Schieber ohne Leim in ihre Bahnen. Sie müssen frei gleiten: etwas schleifen.|Leg de schuivers in hun gleuven, zonder lijm. Ze moeten vrij glijden: schuur ze wat bij.
+Collez une bande de papier sur les couloirs, puis la façade : ce jeu laisse glisser les curseurs.|Glue a strip of paper on the channels, then the front: this gap lets the sliders move.|Kleben Sie einen Papierstreifen auf die Bahnen, dann die Front: Dieses Spiel lässt die Schieber gleiten.|Lijm een strook papier op de gleuven, dan de voorkant: die speling laat de schuivers glijden.
+Collez un bouton sur chaque curseur, à travers la fente. Peu de colle.|Glue a button onto each slider, through the slot. Little glue.|Kleben Sie durch den Schlitz einen Knopf auf jeden Schieber. Wenig Leim.|Lijm een knop op elke schuiver, door de gleuf. Weinig lijm.
+Assemblez les six faces de chaque dé avec de la colle. Poncez un peu les arêtes.|Glue the six faces of each die together. Sand the edges a little.|Leimen Sie die sechs Seiten jedes Würfels zusammen. Die Kanten etwas schleifen.|Lijm de zes vlakken van elke dobbelsteen. Schuur de randen een beetje.
+Fond du socle|Bottom of the stand|Sockelboden|Bodem van de sokkel
+Collez les deux plaques. Les trous carrés ne traversent que celle du dessus.|Glue the two plates. The cross-shaped holes only go through the top one.|Kleben Sie die beiden Platten zusammen. Die Löcher gehen nur durch die obere.|Lijm de twee platen. De gaten gaan alleen door de bovenste.
+Croisez les deux moitiés de chaque mât, puis plantez-les avec de la colle.|Cross the two halves of each peg, then set them with glue.|Stecken Sie die beiden Hälften jedes Stabes über Kreuz und leimen Sie sie ein.|Kruis de twee helften van elke paal en zet ze vast met lijm.
+Collez chaque dessus sur son fond : les trous deviennent des creux.|Glue each top to its base: the holes become hollows.|Kleben Sie jede Oberseite auf ihren Boden: Aus Löchern werden Mulden.|Lijm elke bovenkant op zijn bodem: de gaten worden kuiltjes.
+Croisez les deux moitiés de chaque pion avec une goutte de colle.|Cross the two halves of each peg with a drop of glue.|Stecken Sie die beiden Hälften jedes Steckers mit einem Tropfen Leim über Kreuz.|Kruis de twee helften van elke pion met een druppel lijm.
+Emboîtez les quatre quarts.|Fit the four quarters together.|Stecken Sie die vier Viertel zusammen.|Schuif de vier kwarten in elkaar.
+Collez les bandes sur chaque base : elles tiennent les lettres debout.|Glue the strips onto each base: they hold the letters upright.|Kleben Sie die Leisten auf jede Basis: Sie halten die Buchstaben aufrecht.|Lijm de stroken op elke basis: ze houden de letters rechtop.
+Plantez chaque pion dans son socle.|Set each piece into its base.|Stecken Sie jede Figur in ihren Sockel.|Steek elke pion in zijn voet.
+Plantez la pointe bien droite dans la toupie.|Set the tip perfectly straight into the spinner.|Stecken Sie die Spitze ganz gerade in den Kreisel.|Steek de punt goed recht in de tol.
+Pièce|Piece|Teil|Stuk
+Montage pas à pas|Step-by-step assembly|Aufbau Schritt für Schritt|Stap voor stap monteren
+Étape|Step|Schritt|Stap
+Précédent|Back|Zurück|Vorige
+Suivant|Next|Weiter|Volgende
+Terminer|Finish|Fertig|Klaar
+Revoir|Replay|Noch einmal|Opnieuw tonen
+Imprimer la notice|Print the instructions|Anleitung drucken|Handleiding printen
+Quitter|Exit|Beenden|Stoppen met montage
+Imprimer|Print|Drucken|Printen
+Avant de commencer|Before you start|Bevor Sie beginnen|Voor je begint
+Les étapes|The steps|Die Schritte|De stappen
+Où sont les pièces ?|Where are the pieces?|Wo sind die Teile?|Waar zijn de stukken?
+Chaque numéro rouge est le même que dans les étapes. Il n'est pas gravé : écrivez-le au crayon au dos.|Each red number is the same as in the steps. It is not engraved: write it in pencil on the back.|Jede rote Nummer ist dieselbe wie in den Schritten. Sie wird nicht graviert: mit Bleistift auf die Rückseite schreiben.|Elk rood nummer is hetzelfde als in de stappen. Het wordt niet gegraveerd: schrijf het met potlood op de achterkant.
+Les numéros rouges renvoient au montage pas à pas. Ils ne sont pas gravés.|The red numbers refer to the step-by-step assembly. They are not engraved.|Die roten Nummern gehören zum Aufbau Schritt für Schritt. Sie werden nicht graviert.|De rode nummers horen bij de stap-voor-stapmontage. Ze worden niet gegraveerd.
+À lattes|Louvred|Mit Lamellen|Met latjes
+Pleins, avec un cœur|Solid, with a heart|Geschlossen, mit Herz|Vol, met een hart
+Pleins, en Z|Solid, Z-braced|Geschlossen, mit Z-Leiste|Vol, met Z-lat
+Pleins, avec un sapin|Solid, with a tree|Geschlossen, mit Tanne|Vol, met een den
+Gravés sur le mur|Engraved on the wall|In die Wand graviert|In de muur gegraveerd
+Sans volets|No shutters|Ohne Läden|Zonder luiken
+Écailles|Scales|Schuppen|Schubben
+Tuiles droites|Straight tiles|Gerade Ziegel|Rechte pannen
+Planches|Boards|Bretter|Planken
+Ardoises en losange|Diamond slates|Rauten-Schiefer|Leien in ruitvorm
+Fuseaux|Spindles|Stäbe|Spijlen
+Croix|Crosses|Kreuze|Kruisen
+Sapins|Trees|Tannen|Dennen
+Bois clair, toit rouge|Light wood, red roof|Helles Holz, rotes Dach|Licht hout, rood dak
+Rouge suédois, toit gris|Swedish red, grey roof|Schwedenrot, graues Dach|Zweeds rood, grijs dak
+Vert sauge, toit brun|Sage green, brown roof|Salbeigrün, braunes Dach|Saliegroen, bruin dak
+Bleu gris, toit ardoise|Blue-grey, slate roof|Blaugrau, Schieferdach|Blauwgrijs, leien dak
+Blanc, toit brun|White, brown roof|Weiß, braunes Dach|Wit, bruin dak
+Volets|Shutters|Fensterläden|Luiken
+Dessin du balcon|Balcony pattern|Muster des Balkons|Motief van het balkon
+À ajouter|Extras|Zum Hinzufügen|Toevoegen
+Escalier dehors|Outside stairs|Außentreppe|Buitentrap
+Jardinières fleuries|Flower boxes|Blumenkästen|Bloembakken
+Glaçons au bord du toit|Icicles on the roof edge|Eiszapfen an der Dachkante|IJspegels aan de dakrand
+Trou sous le socle pour une petite lampe|Hole under the base for a small lamp|Loch im Sockel für eine kleine Lampe|Gat onder de sokkel voor een lampje
+Devant le chalet|In front of the chalet|Vor dem Chalet|Voor de chalet
+Le grand classique en famille : la croix, quatre écuries, seize chevaux et un vrai dé en bois.|The great family classic: the cross, four stables, sixteen horses and a real wooden die.|Der Familienklassiker: das Kreuz, vier Ställe, sechzehn Pferde und ein echter Holzwürfel.|De familieklassieker: het kruis, vier stallen, zestien paarden en een echte houten dobbelsteen.
+Écurie en haut à gauche|Stable, top left|Stall oben links|Stal linksboven
+Écurie en haut à droite|Stable, top right|Stall oben rechts|Stal rechtsboven
+Écurie en bas à droite|Stable, bottom right|Stall unten rechts|Stal rechtsonder
+Écurie en bas à gauche|Stable, bottom left|Stall unten links|Stal linksonder
+Papy|Grandpa|Opa|Opa
+Des chevaux|Horses|Pferde|Paarden
+Un dessin par écurie|One picture per stable|Ein Motiv pro Stall|Eén tekening per stal
+Dessin de l'écurie|Picture for stable|Motiv für Stall|Tekening van stal
+La course des|The great|Das Rennen der|De race van de
+Chevaux|Horse race|Pferde|Paarden
+Peignez chaque groupe de quatre pions dans une couleur, et l'écurie de la même couleur.|Paint each group of four pieces in one colour, and the stable in the same colour.|Malen Sie je vier Figuren in einer Farbe an und den Stall in derselben.|Schilder elke groep van vier pionnen in één kleur, en de stal in dezelfde kleur.
+Il faut faire 6 pour sortir un cheval. On fait le tour, puis on monte les cases de 1 à 6.|You need a 6 to bring out a horse. Go all the way round, then climb squares 1 to 6.|Mit einer 6 kommt ein Pferd heraus. Einmal herum, dann die Felder 1 bis 6 hinauf.|Je moet 6 gooien om een paard buiten te laten. Ga rond en klim dan de vakjes 1 tot 6 op.
+Un cheval qui tombe sur un autre le renvoie à l'écurie.|A horse that lands on another sends it back to the stable.|Ein Pferd, das auf ein anderes trifft, schickt es zurück in den Stall.|Een paard dat op een ander terechtkomt, stuurt het terug naar de stal.
+Le dé est creux et léger : poncez ses arêtes en même temps pour qu'il roule bien.|The die is hollow and light: sand its edges evenly so it rolls well.|Der Würfel ist hohl und leicht: Schleifen Sie die Kanten gleichmäßig, damit er gut rollt.|De dobbelsteen is hol en licht: schuur de randen gelijkmatig zodat hij goed rolt.
+Cases de|Squares of|Felder von|Vakjes van
+Une petite maison éclairée, sous la neige ou en été, avec sa barrière, son jardin et son toit au choix.|A little lit house, in the snow or in summer, with your choice of fence, garden and roof.|Ein kleines beleuchtetes Haus, im Schnee oder im Sommer, mit Zaun, Garten und Dach nach Wahl.|Een klein verlicht huisje, in de sneeuw of in de zomer, met hekje, tuin en dak naar keuze.
+Saison|Season|Jahreszeit|Seizoen
+Hiver, avec la neige et les glaçons|Winter, with snow and icicles|Winter, mit Schnee und Eiszapfen|Winter, met sneeuw en ijspegels
+Été, avec un jardin|Summer, with a garden|Sommer, mit Garten|Zomer, met een tuin
+Fenêtres sur chaque côté|Windows on each side|Fenster auf jeder Seite|Ramen aan elke kant
+Au sommet du toit|On top of the roof|Auf dem Dachfirst|Boven op het dak
+Le traîneau et ses rennes|The sleigh and its reindeer|Der Schlitten mit Rentieren|De slee met rendieren
+Un chat|A cat|Eine Katze|Een kat
+Deux oiseaux|Two birds|Zwei Vögel|Twee vogels
+Une simple crête|A simple crest|Ein einfacher Kamm|Een eenvoudige kam
+Sans barrière|No fence|Ohne Zaun|Zonder hekje
+Auvent au-dessus de la porte|Porch roof above the door|Vordach über der Tür|Luifel boven de deur
+À droite de la porte|Right of the door|Rechts neben der Tür|Rechts van de deur
+À gauche de la porte|Left of the door|Links neben der Tür|Links van de deur
+Peignez les pièces avant de les coller, encore à plat.|Paint the pieces before gluing, while they lie flat.|Bemalen Sie die Teile vor dem Kleben, solange sie flach liegen.|Schilder de stukken voor je ze lijmt, terwijl ze plat liggen.
+Posez le toit sans le coller, pour changer la lumière.|Place the roof without glue, so you can change the light.|Legen Sie das Dach ohne Leim auf, um das Licht zu wechseln.|Leg het dak erop zonder lijm, om het lampje te vervangen.
+Suivez le « Montage pas à pas » sous l'aperçu : chaque étape montre où vont les pièces.|Follow the “Step-by-step assembly” under the preview: each step shows where the pieces go.|Folgen Sie dem „Aufbau Schritt für Schritt“ unter der Vorschau: Jeder Schritt zeigt, wohin die Teile gehören.|Volg ‘Stap voor stap monteren’ onder het voorbeeld: elke stap toont waar de stukken komen.
+Place pour|Room for|Platz für|Plaats voor
+fenêtres par côté : allongez la maison.|windows per side: make the house longer.|Fenster pro Seite: Machen Sie das Haus länger.|ramen per kant: maak het huis langer.
+Le plateau et ses pièces plates gravées, à ranger dans une boîte à tiroir.|The board and its flat engraved pieces, stored in a drawer box.|Das Brett und seine flachen gravierten Steine, in einer Schubladendose.|Het bord en zijn platte gegraveerde stukken, in een schuifdoos.
+Jeu|Game|Spiel|Spel
+Dames et échecs, sur 64 cases|Draughts and chess, 64 squares|Dame und Schach, 64 Felder|Dammen en schaken, 64 vakjes
+Échecs|Chess|Schach|Schaken
+Dames, sur 64 cases|Draughts, 64 squares|Dame, 64 Felder|Dammen, 64 vakjes
+Dames, sur 100 cases|Draughts, 100 squares|Dame, 100 Felder|Dammen, 100 vakjes
+Cases foncées|Dark squares|Dunkle Felder|Donkere vakjes
+Hachurées, plus rapide|Hatched, faster|Schraffiert, schneller|Gearceerd, sneller
+Pleines, plus long|Solid, slower|Gefüllt, dauert länger|Vol, duurt langer
+Lettres et chiffres au bord|Letters and numbers on the edge|Buchstaben und Zahlen am Rand|Letters en cijfers aan de rand
+Dames|Draughts|Dame|Dammen
+Un camp a des pièces claires, l'autre des pièces à fond gravé. Vous pouvez aussi teinter un camp.|One side has light pieces, the other has engraved dark ones. You can also stain one side.|Eine Seite hat helle Steine, die andere dunkel gravierte. Sie können eine Seite auch beizen.|De ene kant heeft lichte stukken, de andere donker gegraveerde. Je kunt één kant ook beitsen.
+Aux échecs, la case claire du coin se trouve à droite de chaque joueur.|In chess, the light corner square is on each player's right.|Beim Schach liegt das helle Eckfeld rechts von jedem Spieler.|Bij schaken ligt het lichte hoekvakje rechts van elke speler.
+Aux dames, deux jetons l'un sur l'autre font une dame.|In draughts, two pieces stacked make a king.|Beim Damespiel ergeben zwei Steine übereinander eine Dame.|Bij dammen vormen twee schijven op elkaar een dam.
+Pièce foncée|Dark piece|Dunkler Stein|Donker stuk
+Pièce claire|Light piece|Heller Stein|Licht stuk
+Traits et textes|Lines and text|Linien und Texte|Lijnen en tekst
+Intervalle de gravure|Engraving interval|Gravurabstand|Graveerinterval
+Dégradé|Gradient|Verlauf|Verloop
+Fentes et ajustement|Slots and fit|Schlitze und Passung|Gleuven en passing
+Pliage du bois|Wood bending|Holz biegen|Hout buigen
+Fiche de la matière|Material sheet|Materialkarte|Materiaalfiche
+Une petite carte par essai, pour chaque bois. On les garde dans leur boîte et on retrouve le bon réglage en un coup d'œil.|One small card per test, for each wood. Keep them in their box and find the right setting at a glance.|Eine kleine Karte pro Test und Holz. In der Dose aufbewahrt, finden Sie die richtige Einstellung auf einen Blick.|Eén kaartje per test, voor elk hout. Bewaar ze in hun doos en vind in één oogopslag de juiste instelling.
+À créer|To create|Erstellen|Te maken
+Les cartes d'essai|The test cards|Die Testkarten|De testkaarten
+La boîte pour les ranger|The box to store them|Die Dose zum Aufbewahren|De doos om ze te bewaren
+Les cartes à faire|Cards to make|Gewünschte Karten|Te maken kaarten
+Nom de la matière sur les cartes|Material name on the cards|Materialname auf den Karten|Naam van het materiaal op de kaarten
+Laissez vide : la matière choisie plus bas est écrite toute seule.|Leave empty: the material chosen below is written automatically.|Leer lassen: Das unten gewählte Material wird automatisch eingetragen.|Laat leeg: het materiaal dat je onderaan kiest, komt er vanzelf op.
+Date ou magasin|Date or shop|Datum oder Laden|Datum of winkel
+Nombre de cartes à ranger|Number of cards to store|Anzahl der Karten|Aantal kaarten in de doos
+Épaisseur d'une carte (mm)|Card thickness (mm)|Dicke einer Karte (mm)|Dikte van een kaart (mm)
+Mes essais laser|My laser tests|Meine Lasertests|Mijn lasertests
+Intercalaires, un par matière|Dividers, one per material|Trennkarten, eine pro Material|Tussenkaarten, één per materiaal
+MDF\nPeuplier\nBouleau\nCuir|MDF\nPoplar\nBirch\nLeather|MDF\nPappel\nBirke\nLeder|MDF\nPopulier\nBerk\nLeer
+Un intercalaire dépasse par matière : les cartes se rangent derrière.|One divider sticks up per material: the cards go behind it.|Pro Material ragt eine Trennkarte heraus: Die Karten kommen dahinter.|Per materiaal steekt één tussenkaart uit: de kaarten komen erachter.
+Découpez la boîte dans votre bois habituel, avec vos réglages déjà trouvés.|Cut the box from your usual wood, with settings you already know.|Schneiden Sie die Dose aus Ihrem üblichen Holz mit bekannten Einstellungen.|Snij de doos uit je gewone hout, met instellingen die je al kent.
+Choisissez d'abord votre matière, plus haut. Les vitesses et puissances à essayer en découlent.|First choose your material above. The speeds and powers to test follow from it.|Wählen Sie zuerst oben Ihr Material. Geschwindigkeiten und Leistungen richten sich danach.|Kies eerst hierboven je materiaal. De te testen snelheden en vermogens volgen daaruit.
+Chaque carte est un fichier LightBurn à part, avec toutes ses vitesses déjà réglées.|Each card is a separate LightBurn file, with all its speeds already set.|Jede Karte ist eine eigene LightBurn-Datei mit allen Geschwindigkeiten.|Elke kaart is een apart LightBurn-bestand, met alle snelheden al ingesteld.
+Entourez le meilleur essai au crayon, et recopiez-le sur la fiche de la matière.|Circle the best test in pencil and copy it onto the material sheet.|Kreisen Sie den besten Test mit Bleistift ein und übertragen Sie ihn auf die Materialkarte.|Omcirkel de beste test met potlood en noteer hem op de materiaalfiche.
+Le trou dans le coin sert à les attacher avec un anneau.|The hole in the corner lets you hold them together with a ring.|Durch das Loch in der Ecke passt ein Ring zum Zusammenhalten.|Door het gat in de hoek kun je ze met een ring samenhouden.
+Reportez ensuite le bon réglage dans la « Grille de test » : tous les outils le reprendront.|Then enter the right setting in the “Test grid”: every tool will use it.|Tragen Sie die richtige Einstellung dann im „Testraster“ ein: Alle Werkzeuge übernehmen sie.|Zet de juiste instelling daarna in het ‘Testraster’: alle tools nemen ze over.
+Jamais de PVC ni de similicuir : leurs fumées sont toxiques.|Never PVC or imitation leather: their fumes are toxic.|Niemals PVC oder Kunstleder: Die Dämpfe sind giftig.|Nooit pvc of kunstleer: de dampen zijn giftig.
+Cette matière ne se découpe pas avec ce laser : choisissez un bois pour la boîte.|This material cannot be cut with this laser: choose a wood for the box.|Dieses Material lässt sich mit diesem Laser nicht schneiden: Wählen Sie Holz für die Dose.|Dit materiaal kan niet gesneden worden met deze laser: kies hout voor de doos.
+Boîte de|Box of|Dose von|Doos van
+Ce laser n'accepte pas LightBurn : un fichier SVG ne garde ni vitesse ni puissance.|This laser does not accept LightBurn: an SVG file keeps neither speed nor power.|Dieser Laser unterstützt LightBurn nicht: Eine SVG-Datei speichert weder Geschwindigkeit noch Leistung.|Deze laser werkt niet met LightBurn: een SVG-bestand bewaart geen snelheid of vermogen.
+Textes|Text|Texte|Teksten
+Découpe des traits|Line cuts|Linienschnitte|Lijnen snijden
+Découpe de la carte|Card outline cut|Kartenumriss schneiden|Kaart uitsnijden
+Découpe,|Cut,|Schnitt,|Snijden,
+Cette matière ne se découpe pas avec ce laser : pas de carte de découpe.|This material cannot be cut with this laser: no cutting card.|Dieses Material lässt sich mit diesem Laser nicht schneiden: keine Schnittkarte.|Dit materiaal kan niet gesneden worden met deze laser: geen snijkaart.
+Trait|Line|Linie|Lijn
+Intervalle|Interval|Abstand|Interval
+Points de 0,35 à 3 mm|Dots from 0.35 to 3 mm|Punkte von 0,35 bis 3 mm|Punten van 0,35 tot 3 mm
+Glissez la même matière dans chaque fente : celle qui serre juste est la bonne.|Slide the same material into each slot: the one that just grips is right.|Stecken Sie dasselbe Material in jeden Schlitz: Der gerade klemmende passt.|Steek hetzelfde materiaal in elke gleuf: die net klemt, is de juiste.
+8 blocs de 6 mm : 48 mm. Poussez-les d'un côté,|8 blocks of 6 mm: 48 mm. Push them to one side,|8 Blöcke zu 6 mm: 48 mm. Zur Seite schieben,|8 blokjes van 6 mm: 48 mm. Duw ze opzij,
+mesurez le vide et divisez par 9 : c'est le trait du laser.|measure the gap and divide by 9: that is the laser kerf.|Lücke messen und durch 9 teilen: Das ist die Schnittfuge.|meet de opening en deel door 9: dat is de snijbreedte.
+Pas de carte de fentes : cette matière ne se découpe pas ici.|No slot card: this material cannot be cut here.|Keine Schlitzkarte: Dieses Material lässt sich hier nicht schneiden.|Geen gleuvenkaart: dit materiaal kan hier niet gesneden worden.
+Serré|Tight|Eng|Dicht
+Large|Wide|Weit|Breed
+Fente|Slot|Schlitz|Gleuf
+Notes|Notes|Notizen|Notities
+cartes de|cards of|Karten von|kaarten van
+mm, un fichier par carte.|mm, one file per card.|mm, eine Datei pro Karte.|mm, één bestand per kaart.
+Un jeu de dés pour toute la famille : on lance deux dés et on cache les numéros en faisant glisser les boutons.|A dice game for the whole family: roll two dice and hide the numbers by sliding the buttons.|Ein Würfelspiel für die ganze Familie: Mit zwei Würfeln würfeln und die Zahlen per Schieber verdecken.|Een dobbelspel voor de hele familie: gooi twee dobbelstenen en verberg de cijfers met de schuivers.
+Numéros|Numbers|Zahlen|Cijfers
+De 1 à 9|1 to 9|1 bis 9|1 tot 9
+Dessin au fond de la piste|Picture in the dice tray|Motiv in der Würfelbahn|Tekening in de dobbelbak
+Poncez les deux faces des curseurs avant de les poser.|Sand both faces of the sliders before fitting them.|Schleifen Sie die Schieber vor dem Einsetzen beidseitig.|Schuur beide kanten van de schuivers voor je ze plaatst.
+Règle : lancez les deux dés, puis cachez un ou plusieurs numéros qui font le même total.|Rule: roll both dice, then hide one or more numbers that add up to the same total.|Regel: Beide Würfel werfen, dann eine oder mehrere Zahlen mit derselben Summe verdecken.|Regel: gooi beide dobbelstenen en verberg een of meer cijfers met hetzelfde totaal.
+Quand on ne peut plus rien cacher, on additionne les numéros restants. Le plus petit total gagne.|When you cannot hide any more, add up the numbers left. The lowest total wins.|Geht nichts mehr, zählt man die übrigen Zahlen zusammen. Die kleinste Summe gewinnt.|Kun je niets meer verbergen, tel dan de overgebleven cijfers op. Het laagste totaal wint.
+Collez une feutrine au fond de la piste : les dés font moins de bruit.|Glue felt in the tray: the dice make less noise.|Filz in der Bahn dämpft das Geräusch der Würfel.|Lijm vilt in de dobbelbak: zo maken de dobbelstenen minder lawaai.
+Tige du bouton|Button stem|Knopfstift|Steel van de knop
+Numéros étroits : élargissez le jeu.|Narrow numbers: make the game wider.|Schmale Zahlen: Machen Sie das Spiel breiter.|Smalle cijfers: maak het spel breder.
+Plateau de|Board of|Brett von|Bord van
+Un casse-tête : déplacer la pile d'un mât à l'autre, sans jamais poser un grand disque sur un petit.|A puzzle: move the stack from one peg to another, never placing a large disc on a small one.|Ein Denkspiel: den Stapel von einem Stab zum anderen bringen, nie eine große Scheibe auf eine kleine.|Een puzzel: verplaats de stapel van de ene paal naar de andere, nooit een grote schijf op een kleine.
+Nombre de disques|Number of discs|Anzahl der Scheiben|Aantal schijven
+Largeur du plus grand disque (mm)|Width of the largest disc (mm)|Breite der größten Scheibe (mm)|Breedte van de grootste schijf (mm)
+Couches par disque|Layers per disc|Schichten pro Scheibe|Lagen per schijf
+Deux couches collées : plus facile à prendre en main.|Two glued layers: easier to grip.|Zwei verleimte Schichten: besser zu greifen.|Twee gelijmde lagen: makkelijker vast te nemen.
+Disques ronds|Round discs|Runde Scheiben|Ronde schijven
+Fleurs|Flowers|Blumen|Bloemen
+Voir les disques peints|Show the discs painted|Scheiben bemalt zeigen|Toon de schijven geschilderd
+Il faut au moins|You need at least|Man braucht mindestens|Je hebt minstens
+mouvements avec|moves with|Züge mit|zetten nodig met
+disques.|discs.|Scheiben.|schijven.
+On ne déplace qu'un disque à la fois.|Only one disc is moved at a time.|Es wird immer nur eine Scheibe bewegt.|Je verplaatst maar één schijf tegelijk.
+Collez les couches de chaque disque en les enfilant sur un mât : les trous restent alignés.|Glue the layers of each disc while they are on a peg: the holes stay aligned.|Kleben Sie die Schichten jeder Scheibe auf einem Stab: So bleiben die Löcher ausgerichtet.|Lijm de lagen van elke schijf terwijl ze op een paal zitten: zo blijven de gaten op één lijn.
+Peignez chaque disque dans une couleur.|Paint each disc in its own colour.|Malen Sie jede Scheibe in einer eigenen Farbe an.|Schilder elke schijf in een eigen kleur.
+Disque|Disc|Scheibe|Schijf
+Disques presque pareils : agrandissez le plus grand ou réduisez leur nombre.|Discs almost the same: make the largest bigger or use fewer.|Scheiben fast gleich: Vergrößern Sie die größte oder nehmen Sie weniger.|Schijven bijna gelijk: maak de grootste groter of neem er minder.
+Socle de|Base of|Sockel von|Sokkel van
+Tout-terrain|Off-road|Gelände|Terrein
+Grande voyageuse, cylindres à plat|Adventure tourer, flat twin|Reiseenduro, Boxermotor|Reismotor, boxermotor
+Sportive carénée|Sports bike with fairing|Sportler mit Verkleidung|Sportmotor met kuip
+Roadster|Roadster|Roadster|Roadster
+Custom, longue et basse|Custom, long and low|Custom, lang und flach|Custom, lang en laag
+Café racer|Café racer|Café Racer|Caféracer
+Scooter|Scooter|Roller|Scooter
+Valises sur les côtés|Side panniers|Seitenkoffer|Zijkoffers
+Numéro de course|Race number|Startnummer|Startnummer
+Blanc|White|Weiß|Wit
+Noir|Black|Schwarz|Zwart
+Vert vif|Bright green|Knallgrün|Felgroen
+Orange|Orange|Orange|Oranje
+Jaune|Yellow|Gelb|Geel
+Gris|Grey|Grau|Grijs
+Turquoise|Turquoise|Türkis|Turquoise
+Deuxième couleur|Second colour|Zweite Farbe|Tweede kleur
+La même|The same|Dieselbe|Dezelfde
+Échappement gauche|Left exhaust|Auspuff links|Linker uitlaat
+Des paires de cartes en bois à retrouver, avec les dessins ou les prénoms de votre choix.|Pairs of wooden cards to find, with the pictures or names of your choice.|Holzkarten-Paare zum Finden, mit Motiven oder Namen Ihrer Wahl.|Paren houten kaartjes om te zoeken, met tekeningen of namen naar keuze.
+Dessins|Pictures|Motive|Tekeningen
+Un peu de tout|A bit of everything|Von allem etwas|Van alles wat
+Mes mots, un par ligne|My words, one per line|Meine Wörter, eins pro Zeile|Mijn woorden, één per regel
+Mes mots|My words|Meine Wörter|Mijn woorden
+Papa\nMaman\nMamie\nPapy\nEmma\nNoah\nMilou\nLéa|Dad\nMum\nGrandma\nGrandpa\nEmma\nNoah\nBuddy\nLea|Papa\nMama\nOma\nOpa\nEmma\nNoah\nBello\nLea|Papa\nMama\nOma\nOpa\nEmma\nNoah\nMax\nLea
+Largeur d'une carte (mm)|Card width (mm)|Breite einer Karte (mm)|Breedte van een kaart (mm)
+60 mm et plus : facile à voir et à prendre pour les petits et les aînés.|60 mm and up: easy to see and hold for little ones and seniors.|Ab 60 mm: gut zu sehen und zu greifen für Kleine und Senioren.|60 mm en meer: goed te zien en vast te nemen voor kleintjes en ouderen.
+Écrire le nom sous le dessin|Write the name under the picture|Namen unter das Motiv schreiben|Naam onder de tekening schrijven
+Carrée, coins ronds|Square, rounded corners|Quadratisch, runde Ecken|Vierkant, ronde hoeken
+Mémoire|Memory|Gedächtnis|Geheugen
+Poncez le dos des cartes : elles doivent toutes se ressembler quand elles sont retournées.|Sand the backs of the cards: they must all look alike when turned over.|Schleifen Sie die Rückseiten: Umgedreht müssen alle Karten gleich aussehen.|Schuur de achterkant van de kaarten: omgedraaid moeten ze er allemaal hetzelfde uitzien.
+Prenez une plaque sans nœud ni marque au dos.|Use a sheet without knots or marks on the back.|Nehmen Sie eine Platte ohne Äste oder Flecken auf der Rückseite.|Neem een plaat zonder knoesten of vlekken op de achterkant.
+Règle : on retourne deux cartes. Si elles sont pareilles, on les garde et on rejoue.|Rule: turn over two cards. If they match, keep them and play again.|Regel: Zwei Karten umdrehen. Sind sie gleich, behält man sie und spielt noch einmal.|Regel: draai twee kaarten om. Zijn ze gelijk, dan hou je ze en speel je opnieuw.
+Carte|Card|Karte|Kaart
+Ce choix donne|This choice gives|Diese Auswahl ergibt|Deze keuze geeft
+paires au plus.|pairs at most.|Paare höchstens.|paren hoogstens.
+Un bac ouvert, penché vers soi, avec de grandes étiquettes : on voit les photos et on les prend à pleine main, sans couvercle ni tiroir.|An open box, tilted towards you, with large labels: you see the photos and take them easily, with no lid or drawer.|Eine offene, zu Ihnen geneigte Box mit großen Schildern: Man sieht die Fotos und nimmt sie leicht heraus, ohne Deckel oder Schublade.|Een open bak, naar je toe gekanteld, met grote labels: je ziet de foto's en neemt ze makkelijk vast, zonder deksel of lade.
+Format des photos|Photo size|Fotoformat|Formaat van de foto's
+Sens des photos|Photo direction|Ausrichtung der Fotos|Richting van de foto's
+Couchées, plus stable|Landscape, more stable|Querformat, stabiler|Liggend, stabieler
+Debout|Portrait|Hochformat|Staand
+Étiquettes, une par ligne|Labels, one per line|Schilder, eins pro Zeile|Labels, één per regel
+Famille\nVacances\nMariage|Family\nHolidays\nWedding|Familie\nUrlaub\nHochzeit|Familie\nVakantie\nHuwelijk
+Photos par case|Photos per section|Fotos pro Fach|Foto's per vak
+Laissez de la place : un bac trop plein est difficile à fouiller.|Leave some room: an overfull box is hard to look through.|Lassen Sie Platz: In einer übervollen Box sucht es sich schlecht.|Laat wat plaats: in een te volle bak zoek je moeilijk.
+Nos photos|Our photos|Unsere Fotos|Onze foto's
+« Affiche » est la plus facile à lire.|The poster lettering is the easiest to read.|Die Plakatschrift ist am besten lesbar.|Het afficheschrift is het makkelijkst te lezen.
+Dessin sur les côtés|Picture on the sides|Motiv an den Seiten|Tekening op de zijkanten
+Rebord devant, pour poser la photo choisie|Ledge in front, to place the chosen photo|Leiste vorne für das gewählte Foto|Randje vooraan, voor de gekozen foto
+Grandes poignées sur les côtés|Large handles on the sides|Große Griffe an den Seiten|Grote handgrepen opzij
+Voir le bac en deux teintes|Show the box in two shades|Box in zwei Farbtönen zeigen|Toon de bak in twee tinten
+Peignez les étiquettes d'une couleur différente par case : on les reconnaît sans lire.|Paint each label a different colour: you recognise them without reading.|Malen Sie jedes Schild in einer anderen Farbe: So erkennt man es ohne Lesen.|Schilder elk label in een andere kleur: zo herken je ze zonder te lezen.
+Noircissez les lettres au feutre après la gravure, pour un bon contraste.|Darken the letters with a felt pen after engraving, for good contrast.|Schwärzen Sie die Buchstaben nach der Gravur mit Filzstift, für guten Kontrast.|Maak de letters na het graveren zwart met een stift, voor een goed contrast.
+Poncez tous les bords et les coins : rien ne doit accrocher les doigts.|Sand all edges and corners: nothing should catch the fingers.|Schleifen Sie alle Kanten und Ecken: Nichts darf an den Fingern hängen bleiben.|Schuur alle randen en hoeken: niets mag aan de vingers haken.
+Collez des patins en caoutchouc dessous, pour que le bac ne glisse pas quand on fouille.|Stick rubber feet underneath, so the box does not slide while you look through it.|Kleben Sie Gummifüße darunter, damit die Box beim Blättern nicht rutscht.|Kleef rubberen voetjes eronder, zodat de bak niet schuift terwijl je zoekt.
+Rempli, le bac peut être lourd : posez-le sur la table plutôt que de le porter.|A full box can be heavy: leave it on the table rather than carrying it.|Gefüllt kann die Box schwer sein: Lassen Sie sie lieber auf dem Tisch stehen.|Een volle bak kan zwaar zijn: laat hem liever op tafel staan dan hem te dragen.
+Six cases au plus.|Six sections at most.|Höchstens sechs Fächer.|Hoogstens zes vakken.
+Taille :|Size:|Größe:|Afmeting:
+mm, hauteur|mm, height|mm, Höhe|mm, hoogte
+cases.|sections.|Fächer.|vakken.
+Boîte, Arrière|Box, Back|Box, Rückseite|Doos, Achterkant
+Boîte, Avant|Box, Front|Box, Vorderseite|Doos, Voorkant
+Boîte, Côté droit|Box, Right side|Box, Rechte Seite|Doos, Rechterkant
+Boîte, Côté gauche|Box, Left side|Box, Linke Seite|Doos, Linkerkant
+Boîte, Dessus|Box, Top|Box, Oberseite|Doos, Bovenkant
+Boîte, Fond|Box, Base|Box, Boden|Doos, Bodem
+Corps, Arrière|Body, Back|Rumpf, Rückseite|Romp, Achterkant
+Corps, Avant|Body, Front|Rumpf, Vorderseite|Romp, Voorkant
+Corps, Côté droit|Body, Right side|Rumpf, Rechte Seite|Romp, Rechterkant
+Corps, Côté gauche|Body, Left side|Rumpf, Linke Seite|Romp, Linkerkant
+Corps, Dessus|Body, Top|Rumpf, Oberseite|Romp, Bovenkant
+Corps, Fond|Body, Base|Rumpf, Boden|Romp, Bodem
+Pan, étage 1|Panel, floor 1|Wand, Stockwerk 1|Vlak, verdieping 1
+Pan, étage 2|Panel, floor 2|Wand, Stockwerk 2|Vlak, verdieping 2
+Panneau large, étage 1|Wide panel, level 1|Breite Platte, Stufe 1|Breed paneel, verdieping 1
+Panneau large, étage 2|Wide panel, level 2|Breite Platte, Stufe 2|Breed paneel, verdieping 2
+Panneau large, étage 3|Wide panel, level 3|Breite Platte, Stufe 3|Breed paneel, verdieping 3
+Panneau étroit, étage 1|Narrow panel, level 1|Schmale Platte, Stufe 1|Smal paneel, verdieping 1
+Panneau étroit, étage 2|Narrow panel, level 2|Schmale Platte, Stufe 2|Smal paneel, verdieping 2
+Panneau étroit, étage 3|Narrow panel, level 3|Schmale Platte, Stufe 3|Smal paneel, verdieping 3
+Plateforme 1|Platform 1|Plattform 1|Platform 1
+Plateforme 2|Platform 2|Plattform 2|Platform 2
+Plateforme 3|Platform 3|Plattform 3|Platform 3
+Posez le fond à plat.|Lay the base flat.|Legen Sie den Boden flach hin.|Leg de bodem plat.
+Glissez les séparations avant que la colle prenne.|Slide in the dividers before the glue sets.|Schieben Sie die Trennwände ein, bevor der Leim abbindet.|Schuif de tussenschotten erin voor de lijm droogt.
+Posez le couvercle en dernier. S'il a une plaque dessous, collez-la bien au milieu : elle le tient en place.|Fit the lid last. If it has a plate underneath, glue it exactly in the middle: it keeps the lid in place.|Der Deckel kommt zuletzt. Hat er eine Platte darunter, kleben Sie sie genau mittig: Sie hält ihn an seinem Platz.|Het deksel komt als laatste. Heeft het een plaatje eronder, lijm dat dan precies in het midden: het houdt het deksel op zijn plaats.
+Posez l'arrière à plat.|Lay the back flat.|Legen Sie die Rückseite flach hin.|Leg de achterkant plat.
+Collez cette couche en U : la photo se glisse dedans.|Glue this U-shaped layer: the photo slides into it.|Kleben Sie diese U-Schicht auf: Das Foto wird hineingeschoben.|Lijm deze U-vormige laag: de foto schuift erin.
+Collez le devant. Pas de colle près de la photo.|Glue the front. No glue near the photo.|Kleben Sie die Vorderseite auf. Kein Leim in der Nähe des Fotos.|Lijm de voorkant. Geen lijm bij de foto.
+Plantez les pieds dessous.|Set the feet underneath.|Stecken Sie die Füße darunter.|Steek de voeten eronder.
+Posez la plaque à plat.|Lay the plate flat.|Legen Sie die Platte flach hin.|Leg de plaat plat.
+Collez les couches dans l'ordre des numéros, de la plus grande à la plus petite.|Glue the layers in number order, from largest to smallest.|Kleben Sie die Schichten der Reihe nach auf, von groß nach klein.|Lijm de lagen in volgorde van de nummers, van groot naar klein.
+Collez les deux plaques du socle, puis plantez la plaque dedans.|Glue the two base plates, then set the plate into them.|Kleben Sie die beiden Sockelplatten zusammen und stecken Sie die Platte hinein.|Lijm de twee platen van de voet en steek de plaat erin.
+Collez les cadres les uns sur les autres : ils font la profondeur. Collez la guirlande LED à l'intérieur.|Glue the frames on top of each other: they give depth. Glue the LED fairy lights inside.|Kleben Sie die Rahmen aufeinander: Sie geben Tiefe. Die LED-Lichterkette innen einkleben.|Lijm de kaders op elkaar: ze geven diepte. Lijm het ledsnoer binnenin.
+Collez la façade en dernier.|Glue the front last.|Kleben Sie die Front zuletzt auf.|Lijm de voorkant als laatste.
+Posez le ciel à plat.|Lay the sky flat.|Legen Sie den Himmel flach hin.|Leg de lucht plat.
+Collez les couches du fond vers l'avant, bien alignées.|Glue the layers from back to front, well aligned.|Kleben Sie die Schichten von hinten nach vorne genau aufeinander.|Lijm de lagen van achter naar voor, goed uitgelijnd.
+Collez les cales, puis le cadran dessus. Le trou reste libre pour le mécanisme.|Glue the spacers, then the dial on top. Keep the hole free for the movement.|Kleben Sie die Abstandshalter, dann das Zifferblatt. Das Loch bleibt für das Uhrwerk frei.|Lijm de vulstukken, dan de wijzerplaat erop. Het gat blijft vrij voor het uurwerk.
+Collez les personnages en dernier.|Glue the figures last.|Kleben Sie die Figuren zuletzt an.|Lijm de figuren als laatste.
+Collez les lettres sur le fond, dans l'ordre.|Glue the letters onto the back, in order.|Kleben Sie die Buchstaben der Reihe nach auf den Hintergrund.|Lijm de letters in volgorde op de achtergrond.
+Plantez le tout dans le socle.|Set it all into the base.|Stecken Sie alles in den Sockel.|Steek alles in de sokkel.
+Posez les pièces du puzzle dans le cadre, sans colle.|Place the puzzle pieces in the frame, without glue.|Legen Sie die Puzzleteile ohne Leim in den Rahmen.|Leg de puzzelstukken in het kader, zonder lijm.
+Plantez le dossier et la tablette, puis posez l'autre côté. Tout tient sans colle.|Set the back and the shelf, then place the other side. It all holds without glue.|Stecken Sie Rückenlehne und Ablage ein, dann die andere Seite. Alles hält ohne Leim.|Steek de rugplaat en het plankje erin en leg dan de andere zijkant. Alles houdt zonder lijm.
+Terminez par ces pièces. Chaque personnage se plante dans son pied, avec un point de colle.|Finish with these pieces. Each figure goes into its foot with a dot of glue.|Zum Schluss kommen diese Teile. Jede Figur wird mit etwas Leim in ihren Fuß gesteckt.|Eindig met deze stukken. Elk figuur gaat met een druppel lijm in zijn voet.

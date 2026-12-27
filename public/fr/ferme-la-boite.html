@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Ferme la boîte - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=37efd430"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Un jeu de dés pour toute la famille : on lance deux dés et on cache les numéros en faisant glisser les boutons.">
+<link rel="canonical" href="https://laserfacile.com/fr/ferme-la-boite.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/ferme-la-boite.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/shut-the-box.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/klappe-zu.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/sluit-de-doos.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/shut-the-box.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Ferme la boîte - Laser Facile"><meta property="og:description" content="Un jeu de dés pour toute la famille : on lance deux dés et on cache les numéros en faisant glisser les boutons."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/ferme-la-boite.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/ferme-la-boite.html"],["en","English","../en/shut-the-box.html"],["de","Deutsch","../de/klappe-zu.html"],["nl","Nederlands","../nl/sluit-de-doos.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=37efd430"></script><script src="../commun/clipper.js?v=37efd430"></script><script src="../commun/dessins.js?v=37efd430"></script><script src="../commun/polices.js?v=37efd430"></script><script src="../commun/earcut.js?v=37efd430"></script><script src="../commun/vue3d.js?v=37efd430"></script><script src="lasers.js?v=37efd430"></script><script src="matieres.js?v=37efd430"></script><script src="atelier.js?v=37efd430"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const des=(a,t,pol,O)=>{const F=A.caisse(a,a,a,t,'gdarbh',a/3),pt={1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,1],[-1,1],[1,-1]],5:[[-1,-1],[1,1],[-1,1],[1,-1],[0,0]],6:[[-1,-1],[-1,0],[-1,1],[1,-1],[1,0],[1,1]]},f=n=>pt[n].map(([x,y])=>circ(a/2+x*a*.25,a/2+y*a*.25,a*.085,20)),q=A.pose3(F,a,a,a,t,O,null,{a:f(1),r:f(6),g:f(2),d:f(5),h:f(3),b:f(4)},'Dé, ');return q};
+A.outil({id:'ferme',coupe:true,neuf:true,dims:['w'],angle:[-.3,.95,1],titre:'Ferme la boîte',intro:'Un jeu de dés pour toute la famille : on lance deux dés et on cache les numéros en faisant glisser les boutons.',
+champs:[{id:'n',l:'Numéros',t:'sel',v:'9',o:[['9','De 1 à 9'],['12','De 1 à 12']]},{id:'w',l:'Largeur (mm)',t:'num',min:180,max:420,v:270},{id:'txt',l:'Titre',t:'text',v:'Ferme la boîte'},{id:'des',l:'Dessin au fond de la piste',t:'sel',v:'trefle',o:A.DESSINS},{id:'pol',l:'Écriture',t:'sel',v:'affiche',o:A.POL}],
+aide:['Poncez les deux faces des curseurs avant de les poser.','Règle : lancez les deux dés, puis cachez un ou plusieurs numéros qui font le même total.','Quand on ne peut plus rien cacher, on additionne les numéros restants. Le plus petit total gagne.','Collez une feutrine au fond de la piste : les dés font moins de bruit.'],
+faire(v,m){const t=m.t,W=v.w,n=+v.n,parts=[],V=[],mg=W*.05,p=(W-2*mg)/n,cw=p*.84,ha=p*1.02,cl=2*ha+3,course=ha,H1=cl+course+4,H2=W*.46,H=H1+H2+mg*3+W*.05,f=[rr(W/2,H/2,W,H,W*.03)],y1=H-mg-W*.05-H1,add=(q,z,ec,co)=>{parts.push({eng:[],...q});V.push({eng:[],...q,ec:[0,0,ec],...(co?{co}:{}),fn:PL([-W/2,0,z],EX,EY)})},pis=[rr(W/2,mg+H2/2,W-2*mg,H2,W*.03)],xs=Array.from({length:n},(_,i)=>mg+(i+.5)*p);
+ const ed=v.des==='aucun'?[]:A.dessin(v.des,W/2,mg+H2/2,H2*.62,W*.6);add({n:'Fond',cut:f,eng:[...ed,...diff(offset(pis,-2.4),offset(pis,-3.2)),...xs.flatMap(x=>[star(x,y1+H1-2-ha*.5,cw*.24,.45)])]},t,-.6);
+ add({n:'Couloirs',cut:diff(f,[...pis,...xs.map(x=>box2(x-cw/2,y1,x+cw/2,y1+H1))])},2*t,-.2);
+ // curseur : le numéro en haut, le bouton en bas ; baissé, la fenêtre montre l'étoile du fond
+ const sw=cw-.8;xs.forEach((x,i)=>{const c=[rr(0,cl/2,sw,cl,1.4)],q={n:'Curseur '+(i+1),cut:c,eng:text(String(i+1),v.pol,0,cl-ha*.5-1,sw*.72,ha*.62)};parts.push(q);V.push({...q,ec:[0,0,.3],fn:(a,b,z,o)=>[-W/2+x+a,y1+course+3-(i%3===1?1:0)*course*Math.min(1,o*1.6)+b,2*t-z]});const bo={n:'Bouton',cut:[circ(0,0,Math.max(4,cw*.3),30)],eng:[]};parts.push(bo);V.push({...bo,co:'#a8322c',ec:[0,0,1.2],fn:(a,b,z,o)=>[-W/2+x+a,y1+course+3+ha*.42-(i%3===1?1:0)*course*Math.min(1,o*1.6)+b,3*t+t-z]})});
+ const wf=ha*.8,fe=xs.map(x=>rr(x,y1+H1-2-ha*.5,cw*.8,wf,1.6));
+ // le bouton est collé à travers la fente : la fente est plus étroite que lui
+ const lf=Math.max(3.4,cw*.24),fx=xs.map(x=>rr(x,y1+3+ha*.42+course/2,lf,course+lf,lf/2));add({n:'Façade',cut:diff(f,[...pis,...fe,...fx]),eng:[...text(v.txt,v.pol,W/2,H-mg*.62-W*.02,W*.7,W*.05),...diff(offset(pis,2.2),offset(pis,1.5)),...diff(offset(fe,1.5),offset(fe,.9))]},3*t,.7);
+ const te=xs.map((x,i)=>i);for(const i of te){const q={n:'Tige du bouton',cut:[circ(0,0,(lf-.7)/2,20)],eng:[]};parts.push(q);V.push({...q,ec:[0,0,.9],fn:(a,b,z,o)=>[-W/2+xs[i]+a,y1+course+3+ha*.42-(i%3===1?1:0)*course*Math.min(1,o*1.6)+b,3*t-z]})}
+ const a=Math.max(15,5.4*t);[[-.16,.5],[.12,.38]].forEach(([x,y])=>{const Q=des(a,t,v.pol,[W*x-a/2,mg+H2*y-a/2,t]);parts.push(...Q.parts);V.push(...Q.V.map(q=>({...q,ec:[0,0,1.3]})))});
+ return{parts,trois:V,ouvrable:true,alertes:cw<13?['Numéros étroits : élargissez le jeu.']:[],info:`Plateau de ${Math.round(W)} × ${Math.round(H)} mm.`,nom:'ferme-la-boite',vue:svg(bb(f),draw(parts.find(q=>q.eng.length&&q.cut.length>n)||parts[0]))}}});
+}
+</script></body></html>
