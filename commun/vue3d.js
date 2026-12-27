@@ -52,4 +52,4 @@ return Object.assign(function(hote){
  cv.addEventListener('wheel',e=>{if(document.activeElement!==cv&&!e.ctrlKey)return;e.preventDefault();zo*=Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.004);borne()},{passive:false});
  cv.onkeydown=e=>{const k={ArrowLeft:[.12,0],ArrowRight:[-.12,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];if(k){lac+=k[0];tan+=k[1]}else if(e.key==='+')zo*=1.15;else if(e.key==='-')zo/=1.15;else return;e.preventDefault();borne()};
  new ResizeObserver(dessine).observe(cv);
- return{cv,maj,ouvre(s){ouv=s;pose()},ecarte(e){ec=e;pose()},zoom(k){zo*=k;borne()},centre(){[lac,tan,zo]=V0;borne()}}},{plan})})();
+ return{cv,maj,ouvre(s){ouv=s;pose()},ecarte(e){ec=e;pose()},zoom(k){zo*=k;borne()},centre(){[lac,tan,zo]=V0;borne()},vers(l,t){lac=l;tan=t;zo=V0[2];borne()}}},{plan})})();

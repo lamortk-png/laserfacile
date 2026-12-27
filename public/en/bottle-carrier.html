@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Bottle carrier - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=a7946c6e"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="A wooden basket to give or carry your bottles, with a handle and your engravings.">
+<link rel="canonical" href="https://laserfacile.com/en/bottle-carrier.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/porte-bouteilles.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/bottle-carrier.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/flaschentraeger.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/flessendrager.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/bottle-carrier.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Bottle carrier - Laser Facile"><meta property="og:description" content="A wooden basket to give or carry your bottles, with a handle and your engravings."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/bottle-carrier.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/porte-bouteilles.html"],["en","English","../en/bottle-carrier.html"],["de","Deutsch","../de/flaschentraeger.html"],["nl","Nederlands","../nl/flessendrager.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=a7946c6e"></script><script src="../commun/clipper.js?v=a7946c6e"></script><script src="../commun/dessins.js?v=a7946c6e"></script><script src="../commun/polices.js?v=a7946c6e"></script><script src="../commun/earcut.js?v=a7946c6e"></script><script src="../commun/vue3d.js?v=a7946c6e"></script><script src="lasers.js?v=a7946c6e"></script><script src="matieres.js?v=a7946c6e"></script><script src="atelier.js?v=a7946c6e"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'bouteilles',coupe:true,neuf:true,leger:{d1:'etoile',d2:'etoile'},dims:['ht'],angle:[-.55,.32,1],titre:"Bottle carrier",intro:"A wooden basket to give or carry your bottles, with a handle and your engravings.",
+champs:[{id:'nx',l:"Bottles lengthwise",t:'num',min:1,max:5,step:1,v:3},{id:'ny',l:"Rows",t:'sel',v:'2',o:[['1',"One"],['2',"Two"]]},{id:'d',l:"Bottle diameter (mm)",t:'num',min:50,max:110,v:64,note:"33 cl: about 61 mm. Wine: about 76 mm. Measure yours."},{id:'hb',l:"Height of the sides (mm)",t:'num',min:50,max:180,v:92},{id:'ht',l:"Handle height (mm)",t:'num',min:180,max:390,v:290,note:"Allow for the bottle, plus room for your hand."},{h:"Decoration"},{id:'txt',l:"Text on the front",t:'text',v:"Noah's reserve"},{id:'pol',l:"Lettering",t:'sel',v:'affiche',o:A.POL},{id:'d1',l:"Picture on the ends",t:'sel',v:'g_chope',o:A.DESSINS},{id:'d2',l:"Picture on the front, each side of the text",t:'sel',v:'trefle',o:A.DESSINS}],
+aide:["Use 4 or 5 mm plywood for full bottles: MDF is too weak to carry them.","Glue the base and sides carefully, then wait overnight before carrying it.","The handle goes through both ends and is locked by the two small wedges.","The first time, always keep one hand under the base."],
+faire(v,m){const t=m.t,s=m.slot,nx=Math.round(v.nx),ny=+v.ny,c=v.d+3,W=nx*c+(nx-1)*t+2*t,D=ny*c+(ny-1)*t+2*t,Hb=v.hb,H=v.ht,parts=[],V=[],al=[],F=A.caisse(W,D,Hb,t,'gdarb',22);if(t<3.9)al.push("To carry full bottles, use wood 4 mm thick or more.");
+ // les bouts montent en trapèze jusqu'à la poignée
+ const lw=Math.max(46,D*.42),hp=34,yp=H-hp-16,bt=offset(offset([[[0,Hb-.02],[D,Hb-.02],[D/2+lw/2,H],[D/2-lw/2,H]]],-8),8),tz=union([box2(0,Hb-.02,D,Hb+12)].map(r=>r),bt),bout=inter(tz,[[[0,Hb-.02],[D,Hb-.02],[D/2+lw/2,H],[D/2-lw/2,H]]]),fp=[rect(D/2,yp+hp/2,s,hp+.3)],hs=Hb*.82,cl=[];
+ const xs=Array.from({length:nx-1},(_,i)=>t+c+i*(c+t)),fd=ny>1?[rect(D/2,t+hs*.28,s,hs*.34+.2)]:[],ta=Math.min(26,D*.3),g=diff(union(F.g,bout),[...fp,...fd]),dd=diff(union(F.d,bout),[...fp,...fd]);F.g=g;F.d=dd;const fx=xs.map(x=>rect(x+t/2,t+hs*.28,s,hs*.34+.2));F.a=diff(F.a,fx);F.r=diff(F.r,fx);
+ const eb=[...A.dessin(v.d1,D/2,Hb*.3+(yp-Hb*.1)/2*.95,Math.min(yp-Hb*.35,D*1.1),D*.66),...diff(offset(dd,-4),offset(dd,-4.9))],ef=(()=>{const o=[],w=W-14,h=Hb-20,ic=v.d2!=='aucun',iw=ic?Math.min(h*.9,w*.18):0;o.push(...text(v.txt,v.pol,W/2,Hb*.69,(w-2*iw)*.88,h*.42));if(ic)for(const q of[-1,1])o.push(...A.dessin(v.d2,W/2+q*(w/2-iw/2-3),Hb/2,h*.72,iw));o.push(...diff([rr(W/2,Hb/2+1,W-2*t-8,Hb-2*t-6,4)],[rr(W/2,Hb/2+1,W-2*t-9.6,Hb-2*t-7.6,3.4)]));return diff(o,offset(fx,2))})();
+ const q=A.pose3(F,W,D,Hb,t,[-W/2,0,0],null,{a:ef,r:ef,g:diff(eb,offset([...fp,...fd],2)),d:diff(eb,offset([...fp,...fd],2))});parts.push(...q.parts);V.push(...q.V);
+ // séparations à mi-bois
+ if(ny>1){const p={n:"Long divider",cut:diff(union([box2(t,t,W-t,t+hs)],[box2(0,t+hs*.11,W,t+hs*.45)]),xs.map(x=>box2(x+t/2-s/2,t+hs/2,x+t/2+s/2,t+hs+5))),eng:[]};parts.push(p);V.push({...p,ec:[0,0,.9],fn:PL([-W/2,D/2-t/2,0],EX,EZ)})}
+ for(const x of xs){const p={n:"Short divider",cut:diff(union([box2(t,t,D-t,t+hs)],[box2(0,t+hs*.11,D,t+hs*.45)]),ny>1?[box2(D/2-s/2,t-5,D/2+s/2,t+hs/2)]:[]),eng:[]};parts.push(p);V.push({...p,ec:[0,0,1.4],fn:PL([-W/2+x+t,0,0],EY,EZ)})}
+ // poignée et clavettes
+ const ex=t+11,po={n:"Handle",cut:diff([rr(W/2,yp+hp/2,W+2*ex,hp,6)],[rr(W/2,yp+hp/2+1,Math.min(100,W*.56),hp-14,10),...[-1,1].map(g=>rect(W/2+g*(W/2+4.2),yp+hp/2,8.6,s))]),eng:[]};po.eng=[];parts.push(po);V.push({...po,ec:[0,0,1.6],fn:PL([-W/2,D/2-t/2,0],EX,EZ)});for(const g of[-1,1]){const k={n:"Wedge",cut:[[[0,-14],[7.4,-14],[8.6,14],[0,14]]],eng:[]};parts.push(k);V.push({...k,ec:[g*1.2,0,1.6],fn:PL(g>0?[W/2+.05,D/2,yp+hp/2+t/2]:[-W/2-.05,D/2,yp+hp/2+t/2],g>0?EX:[-1,0,0],g>0?EY:[0,-1,0])})}
+ for(let i=0;i<nx;i++)for(let j=0;j<ny;j++){const X=-W/2+t+c/2+i*(c+t),Y=t+c/2+j*(c+t),r=v.d/2;for(const[z,h,q]of[[0,150,1],[150,14,.86],[164,14,.62],[178,42,.42],[220,8,.46]])V.push({cut:[circ(0,0,r*q,40)],t:h*r/32,co:q===.46?'#d9a62e':'#4a2f1a',ec:[0,0,2.6],fn:PL([X,Y,t+(z+h)*r/32],EX,EY)})}
+ return{parts,trois:V,alertes:al,info:`${nx*ny} bouteilles. Panier : ${Math.round(W)} × ${Math.round(D)} × ${Math.round(H)} mm.`,nom:'porte-bouteilles',vue:svg([0,0,W,Hb],draw({cut:F.a,eng:ef}))}}});
+}
+</script></body></html>
