@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Rangement de bureau</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+A.outil({id:'bureau',coupe:true,dims:['l','p'],angle:[-.5,.42,1],titre:'Rangement de bureau',intro:'Un pot à crayons, un bac pour les petites choses et un support de téléphone, sur la même base.',
+champs:[{id:'l',l:'Largeur de la base (mm)',t:'num',min:180,max:390,v:250},{id:'p',l:'Profondeur de la base (mm)',t:'num',min:110,max:300,v:150},{id:'cr',l:'Côté du pot à crayons (mm)',t:'num',min:50,max:120,v:78},{id:'hp',l:'Hauteur du pot (mm)',t:'num',min:60,max:160,v:100},{id:'hb',l:'Hauteur du bac (mm)',t:'num',min:15,max:70,v:32},{id:'tel',l:'Largeur du support de téléphone (mm)',t:'num',min:60,max:240,v:92},{id:'cab',l:'Trou pour le câble de charge',t:'check',v:true},{h:'Le décor'},{id:'txt',l:'Texte sur le bac',t:'text',v:'Emma'},{id:'des',l:'Dessin sur le pot',t:'sel',v:'moto',o:A.DESSINS},{id:'d2',l:'Dessin sur le support de téléphone',t:'sel',v:'aucun',o:A.DESSINS},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL}],
+aide:['Montez et collez d\'abord le pot, le bac et le support, chacun à part.','Collez-les ensuite sur la base, dans les traits gravés.','Collez quatre pastilles de feutre ou de liège sous la base.','Mesurez votre téléphone avec sa coque : il doit être moins large que le support.'],
+faire(v,m){const t=m.t,s=m.slot,L=v.l,Pp=v.p,al=[],parts=[],V=[],c=v.cr,g=6,x0=-L/2+g,xt=L/2-g-v.tel,lb=xt-g-x0,yb=-Pp/2+g,pb=Pp-2*g-c,mets=(W,D,H,O,E,nom)=>{const F=A.caisse(W,D,H,t,'gdarb'),q=A.pose3(F,W,D,H,t,O,null,E,nom);parts.push(...q.parts);V.push(...q.V)};
+ if(lb<c)al.push('Base trop étroite : élargissez-la ou réduisez le support.');if(pb<30)al.push('Base pas assez profonde pour le bac : augmentez la profondeur ou réduisez le pot.');const ok=pb>=30&&lb>=40;
+ mets(c,c,v.hp,[x0,Pp/2-g-c,t],{a:A.dessin(v.des,c/2,v.hp*.62,v.hp*.5,c*.7)},'Pot, ');if(ok)mets(lb,pb-3,v.hb,[x0,yb,t],{a:text(v.txt,v.pol,lb/2,v.hb*.52,lb*.6,v.hb*.44)},'Bac, ');
+ // support de téléphone : deux joues, un dossier et une tablette, à tenons
+ const a=1.16,ca=Math.cos(a),sa=Math.sin(a),D=Math.min(Pp-2*g,110),hd=118,tw=16,W=v.tel,y1=-Pp/2+g,J0=[14,20],pt=(u,w)=>[J0[0]+u*ca-w*sa,J0[1]+u*sa+w*ca],B=(u0,w0,u1,w1)=>[pt(u0,w0),pt(u1,w0),pt(u1,w1),pt(u0,w1)].map(p=>p),o=q=>area(q)<0?[...q].reverse():q,de=16;
+ // joue : profil vu de côté, y vers le fond, z vers le haut
+ const prof=offset(offset(union([o([[2,0],[D,0],[D*.86,14],pt(hd*.9,-9),pt(hd*.9,3.4),pt(-6,3.4+t*.2),[2,14]])],[o([...B(-t-6,-6,4,24)])]),-2),2),fentes=[...[.2,.62].map(k=>o(B(hd*k,-s/2-t*.5+t*.5-t/2,hd*k+tw+.2,s/2-t/2))),o(B(-t/2-s/2,de*.35,-t/2+s/2,de*.35+10.2))],joue={n:'Joue',cut:diff(prof,fentes)};
+ for(const q of[xt,xt+W-t]){parts.push(joue);V.push({...joue,ec:[q>xt?.8:-.8,0,0],fn:PL([q,y1,t],EY,EZ)})}
+ const wi=W-2*t,ten=(y,w)=>[box2(-t,y,.02,y+w),box2(wi-.02,y,wi+t,y+w)],dos={n:'Dossier',cut:diff(union([box2(0,0,wi,hd)],ten(hd*.2,tw),ten(hd*.62,tw)),v.cab?[rr(wi/2,16,22,14,7)]:[]),eng:A.dessin(v.d2,wi/2,hd*.62,hd*.4,wi*.7)},ta={n:'Tablette',cut:diff(union([box2(0,0,wi,de+6)],ten(de*.35,10)),v.cab?[rr(wi/2,0,22,20,6)]:[])},le={n:'Rebord',cut:[rr(wi/2,6,wi,12+0,2)]};
+ // axes du dossier : u monte le long du dossier, w va vers le téléphone
+ const P3=(u,w)=>{const p=pt(u,w);return[xt+t,y1+p[0],t+p[1]]},U=[0,ca,sa],N=[0,-sa,ca];parts.push(dos,ta,le);V.push({...dos,ec:[0,.4,.6],fn:PL(P3(0,0),EX,U)},{...ta,ec:[0,-.4,0],fn:(x,y,z)=>{const p=P3(-z,y);return[p[0]+x,p[1],p[2]]}},{...le,ec:[0,-.8,0],fn:(x,y,z)=>{const p=P3(y-t,de+6+t-z);return[p[0]+x,p[1],p[2]]}});
+ const re=(x,y,w,d)=>diff([rect(x+w/2,y+d/2,w,d)],[rect(x+w/2,y+d/2,w-.8,d-.8)]),ba={n:'Base',cut:[rr(0,0,L,Pp,8)],eng:[...re(x0,Pp/2-g-c,c,c),...(ok?re(x0,yb,lb,pb-3):[]),...re(xt,y1+2,t,D-2),...re(xt+W-t,y1+2,t,D-2)]};parts.push(ba);V.push({...ba,ec:[0,0,-.8],fn:PL([0,0,t],EX,EY)});V.push({cut:[rr(wi/2,72,Math.min(72,wi-4),142,8)],co:'#2a3038',t:7,ec:[0,-1,.6],fn:PL(P3(0,7.2),EX,U)});
+ return{parts,trois:V,alertes:al,nom:'rangement-bureau'}}});
+}
+</script></body></html>
