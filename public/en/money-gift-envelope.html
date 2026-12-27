@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Money gift envelope - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=0f37a3a0"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="A wooden envelope with a flexible flap and a button, to give money or a card.">
+<link rel="canonical" href="https://laserfacile.com/en/money-gift-envelope.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/pochette-cadeau-billets.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/money-gift-envelope.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/geldgeschenk-umschlag.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/geldenvelop.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/money-gift-envelope.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Money gift envelope - Laser Facile"><meta property="og:description" content="A wooden envelope with a flexible flap and a button, to give money or a card."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/money-gift-envelope.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/pochette-cadeau-billets.html"],["en","English","../en/money-gift-envelope.html"],["de","Deutsch","../de/geldgeschenk-umschlag.html"],["nl","Nederlands","../nl/geldenvelop.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=0f37a3a0"></script><script src="../commun/clipper.js?v=0f37a3a0"></script><script src="../commun/dessins.js?v=0f37a3a0"></script><script src="../commun/polices.js?v=0f37a3a0"></script><script src="../commun/earcut.js?v=0f37a3a0"></script><script src="../commun/vue3d.js?v=0f37a3a0"></script><script src="lasers.js?v=0f37a3a0"></script><script src="matieres.js?v=0f37a3a0"></script><script src="atelier.js?v=0f37a3a0"></script>
+<script>
+{
+const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
+const lisse=(P,n=8)=>{const o=[],N=P.length;for(let i=0;i<N;i++){const a=P[(i+N-1)%N],b=P[i],c=P[(i+1)%N],d=P[(i+2)%N];for(let j=0;j<n;j++){const t=j/n;o.push([0,1].map(k=>.5*(2*b[k]+(c[k]-a[k])*t+(2*a[k]-5*b[k]+4*c[k]-d[k])*t*t+(3*b[k]-a[k]-3*c[k]+d[k])*t**3)))}}return area(o)<0?o.reverse():o},pos=r=>area(r)<0?[...r].reverse():r,alea=g=>()=>{g=(g*1103515245+12345)%2147483648;return g/2147483648};
+
+A.outil({id:'pochette',coupe:true,neuf:true,dims:['w','h'],angle:[-.35,.95,1],titre:"Money gift envelope",intro:"A wooden envelope with a flexible flap and a button, to give money or a card.",
+champs:[{id:'txt',l:"Text on the flap",t:'text',v:"Happy birthday"},{id:'t2',l:"Text on the front",t:'text',v:''},{id:'pol',l:"Lettering",t:'sel',v:'elegante',o:A.POL},{id:'des',l:"Picture",t:'sel',v:'coeurs',o:A.DESSINS},{id:'dg',l:"Picture position",t:'sel',v:'g',o:[['g',"Left"],['d',"Right"]]},{id:'bo',l:"Button",t:'sel',v:'coeur',o:[['rond',"Round"],['coeur',"Heart"],['etoile',"Star"]]},{h:"Sizes"},{id:'w',l:"Width (mm)",t:'num',min:110,max:260,v:182,note:"A 50 euro note is 140 × 77 mm."},{id:'h',l:"Height (mm)",t:'num',min:70,max:160,v:92},{id:'nc',l:"Layers in the middle",t:'num',min:1,max:3,step:1,v:1}],
+aide:["Use 2 or 3 mm plywood, with the grain running along the slits. MDF breaks at the bend.","Test the bend on a scrap first: every wood bends differently.","Glue the spacer to the back, then the front, then the button in two layers on the front.","Bend the flap gently. Dampening the slits a little helps the first time."],
+faire(v,m){const t=m.t,s=m.slot,W=v.w,H=v.h,nc=Math.round(v.nc),al=[],parts=[],V=[],T=t*(2+nc),kf=m.kerf||0;if(t>3.3)al.push("Above 3 mm, the flap breaks instead of bending.");
+ // dos + pli + rabat en une pièce ; le pli fait un demi-tour autour de l'épaisseur
+ const Rm=(T+t)/2+.25,lp=Math.PI*Rm,hr=H*.52,mg=11,rx=4,bx=v.bo==='rond'?W*.5:W*.76,by=hr*.62,courb=x=>hr*(.72+.28*Math.cos((x/W-(bx-0)/W)*2.6)),raba=[[0,0],[W,0]];for(let i=30;i>=0;i--){const x=W*i/30;raba.push([x,Math.max(hr*.45,courb(x))])}const rab=offset(offset([pos(raba)],-5),5);
+ const y1=H,y2=H+lp,fente=[],pas=Math.max(1.9,t*.75),n=Math.max(4,Math.round(lp/pas)),nl=Math.max(3,Math.round(W/46));for(let i=0;i<=n;i++){const y=y1+lp*i/n;for(let j=-1;j<=nl;j++){const l=W/nl,x0=j*l+(i%2?l/2:0)+2.1,x1=x0+l-4.2,a=Math.max(i%2?-1:2.6,x0),b=Math.min(i%2?W+1:W-2.6,x1);if(b-a>5)fente.push(box2(a,y-.12,b,y+.12))}}
+ const ren=r=>r.map(q=>q.map(([x,z])=>[x,y2-z]).reverse()),trou={rond:circ(bx,-by,11.4,50),coeur:heart(bx,-by,25,23),etoile:star(bx,-by,14.4,.5)}[v.bo],corps=offset(offset(union([box2(0,0,W,H)]),-rx),rx),dos=diff(union(corps,[box2(0,rx,W,y2+.2)],move(rab,0,y2-.1)),[...fente,...ren(offset([trou],.35))]);
+ const er=[];er.push(...text(v.txt,v.pol,v.bo==='rond'?W*.5:W*.38,v.bo==='rond'?-hr*.2:-hr*.34,W*(v.bo==='rond'?.6:.58),hr*(v.bo==='rond'?.2:.34)));const demi=ren(er);
+ const pl=(y,c,o)=>{const O=o*Math.PI,ou=Math.PI-O;return[y,c]};
+ // le rabat se voit de l'autre côté : gravure au verso du dos, donc dos coupé en miroir
+ const mir=r=>r.map(q=>q.map(p=>[W-p[0],p[1]]).reverse()),dm=mir(dos),em=mir(demi);const DP={n:"Back and flap",cut:dm,eng:inter(em,offset(dm,-.4))};parts.push(DP);
+ const pli=(x,y,c,s_)=>{const X=W/2-x,a=Math.PI*(1-Math.min(1,(s_||0)*1.15)*.86);// c=0 : face gravée, dehors
+  if(y<=y1)return[X,T-c-t+0*c,y].map((q,i)=>i===1?T-c:q);const u=Math.min(1,(y-y1)/lp),th=a*u,R0=lp/Math.max(a,.02),e=t/2-c,cy=T-t/2-R0,cz=y1,py=cy+(R0+e)*Math.cos(th),pz=cz+(R0+e)*Math.sin(th),r=Math.max(0,y-y2);return[X,py-r*Math.sin(th),pz+r*Math.cos(th)]};
+ // affinage du maillage du pli
+ V.push({...DP,ec:[0,1.2,0],fn:pli});
+ const U=diff(corps,[rr(W/2,H/2+mg,W-2*mg,H,3)]),bas=inter(offset(offset(union([box2(0,0,W,H)]),-rx),rx),[box2(-1,-1,W+1,H-0)]),enc=[ell(W/2,H+2,W*.3,17,60)],fc=diff(bas,enc);for(let i=0;i<nc;i++){const p={n:"Spacer",cut:diff(corps,[box2(mg,mg,W-mg,H+9)]),eng:[]};parts.push(p);V.push({...p,ec:[0,.6-i*.1,0],fn:PL([-W/2,t*(1+i),0],EX,EZ)})}
+ const zf=H-hr-2,dd=v.des!=='aucun',dx=v.dg==='g'?W*.2:W*.8,ef=[...(dd?A.dessin(v.des,dx,Math.max(22,zf*.62),W*.3,Math.max(30,zf*1.0)):[])],bf=ef.length?bb(ef):null;if(v.t2)ef.push(...text(v.t2,v.pol,dd?(v.dg==='g'?W*.62:W*.38):W/2,zf*.42,W*(dd?.52:.8),zf*.4));const yb=H+0-by,pt=[...A.semis(diff([box2(8,7,W-8,Math.max(12,zf-3))],[...(bf?[box2(bf[0]-3,bf[1]-3,bf[2]+3,bf[3]+3)]:[]),...(v.t2?[box2(...bb(text(v.t2,v.pol,dd?(v.dg==='g'?W*.62:W*.38):W/2,zf*.42,W*(dd?.52:.8),zf*.4)))]:[])]),(i,x,y,r)=>v.bo==='etoile'?[star(x,y,r*.8,.45)]:diff([heart(x,y,r*1.7,r*1.6)],i%2?[]:offset([heart(x,y,r*1.7,r*1.6)],-.45)),[3.2,2.2],14,4)];
+ const fa={n:"Front",cut:fc,eng:inter(A.eo([...ef,...pt]),offset(fc,-1))};parts.push(fa);V.push({...fa,ec:[0,-.5,0],fn:PL([-W/2,0,0],EX,EZ)});
+ const bouton=[{rond:circ(0,0,11,50),coeur:heart(0,0,24.2,22.2),etoile:star(0,0,14,.5)}[v.bo]],yB=H-by+0;for(let i=0;i<2;i++){const p={n:"Button",cut:bouton,eng:i?diff(offset(bouton,-1.6),offset(bouton,-2.2)):[]};parts.push(p);const mz=v.bo==='rond'?bouton:bouton;V.push({...p,ec:[0,-1-i*.3,0],fn:PL([bx-W/2,-t*(i+1),yB],EX,EZ)})}
+ return{parts,trois:V,ouvrable:true,alertes:al,info:`Space inside: ${Math.round(W-2*mg)} × ${Math.round(H-mg)} mm, depth ${(nc*t).toFixed(1).replace('.0','')} mm.`,nom:'pochette-billets',vue:svg(bb(fc),draw(fa))}}});
+}
+</script></body></html>

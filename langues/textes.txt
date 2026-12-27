@@ -2134,3 +2134,169 @@ Bois trop épais pour cette taille : agrandissez le traîneau.|Wood too thick fo
 Devant du siège|Seat front|Sitzfront|Voorkant van de zitting
 Place à l'intérieur :|Space inside:|Platz innen:|Ruimte binnenin:
 Plateau du châssis|Chassis deck|Platte des Fahrgestells|Plateau van het onderstel
+Crèche|Nativity|Krippe|Kerststal
+Lanternes ajourées|Cut-out lanterns|Durchbrochene Laternen|Opengewerkte lantaarns
+Carrée ou ronde, avec sa scène|Square or round, with its scene|Eckig oder rund, mit Szene|Vierkant of rond, met tafereel
+Noël, lanterne, bougie, LED, lumière, étoile, crèche, lampe, houx, hiver|Christmas, lantern, candle, LED, light, star, nativity, lamp, holly, winter|Weihnachten, Laterne, Kerze, LED, Licht, Stern, Krippe, Lampe, Stechpalme, Winter|Kerst, lantaarn, kaars, led, licht, ster, kerststal, lamp, hulst, winter
+Sapin à étages|Tiered Christmas tree|Weihnachtsbaum mit Etagen|Kerstboom met verdiepingen
+Un village enneigé à chaque étage|A snowy village on every floor|Ein verschneites Dorf auf jeder Etage|Een besneeuwd dorp op elke verdieping
+Noël, sapin, arbre, village, maison, neige, lumière, LED, étoile, décoration|Christmas, tree, village, house, snow, light, LED, star, decoration|Weihnachten, Baum, Tanne, Dorf, Haus, Schnee, Licht, LED, Stern, Dekoration|Kerst, kerstboom, dorp, huis, sneeuw, licht, led, ster, decoratie
+Crèche de Noël|Nativity scene|Weihnachtskrippe|Kerststal met figuren
+Pour vos santons, ou avec ses personnages|For your own figures, or with wooden ones|Für Ihre Figuren oder mit Holzfiguren|Voor uw eigen beeldjes, of met houten figuren
+Noël, crèche, étable, santon, Jésus, Marie, Joseph, rois mages, ange, berger, nativité, palmier, étoile|Christmas, nativity, stable, crib, Jesus, Mary, Joseph, three kings, angel, shepherd, palm, star|Weihnachten, Krippe, Stall, Jesus, Maria, Josef, Heilige Drei Könige, Engel, Hirte, Palme, Stern|Kerst, kerststal, kribbe, Jezus, Maria, Jozef, drie koningen, engel, herder, palmboom, ster
+Atelier du Père Noël|Santa's workshop|Werkstatt des Weihnachtsmanns|Atelier van de Kerstman
+Deux étages, un balcon et les lutins|Two floors, a balcony and the elves|Zwei Etagen, ein Balkon und die Wichtel|Twee verdiepingen, een balkon en de elfen
+Noël, Père Noël, lutins, maison, lumière, LED, garage, atelier, balcon, cheminée, village|Christmas, Santa, elves, house, light, LED, garage, workshop, balcony, chimney, village|Weihnachten, Weihnachtsmann, Wichtel, Haus, Licht, LED, Garage, Werkstatt, Balkon, Schornstein, Dorf|Kerst, Kerstman, elfen, huis, licht, led, garage, atelier, balkon, schoorsteen, dorp
+Pochette cadeau pour billets|Money gift envelope|Umschlag für Geldgeschenke|Geschenkenvelop voor geld
+Rabat souple, bouton et dessin gravé|Flexible flap, button and engraved picture|Biegsame Klappe, Knopf und graviertes Motiv|Soepele klep, knop en gegraveerde tekening
+Contreplaqué 2 ou 3 mm|2 or 3 mm plywood|Sperrholz 2 oder 3 mm|Multiplex 2 of 3 mm
+Argent, billet, enveloppe, carte, anniversaire, mariage, communion, Saint-Valentin, cadeau, charnière souple|Money, banknote, envelope, card, birthday, wedding, communion, Valentine, gift, living hinge|Geld, Geldschein, Umschlag, Karte, Geburtstag, Hochzeit, Kommunion, Valentinstag, Geschenk, Biegescharnier|Geld, biljet, envelop, kaart, verjaardag, huwelijk, communie, Valentijn, cadeau, buigscharnier
+Hérisson à dessous de verre|Hedgehog coaster holder|Igel für Untersetzer|Egel voor onderzetters
+Il les range sur son dos|It keeps them on its back|Er trägt sie auf dem Rücken|Hij bewaart ze op zijn rug
+Sous-verre, hérisson, animal, automne, table, cadeau, rosace, mandala, support|Coaster, hedgehog, animal, autumn, table, gift, rosette, mandala, holder|Untersetzer, Igel, Tier, Herbst, Tisch, Geschenk, Rosette, Mandala, Halter|Onderzetter, egel, dier, herfst, tafel, cadeau, rozet, mandala, houder
+Cottage enneigé|Snowy cottage|Verschneites Häuschen|Besneeuwd huisje
+Barrière, glaçons et traîneau sur le toit|Fence, icicles and a sleigh on the roof|Zaun, Eiszapfen und Schlitten auf dem Dach|Hekje, ijspegels en een slee op het dak
+Noël, maison, neige, village, lumière, LED, rennes, traîneau, barrière, sapin, maquette|Christmas, house, snow, village, light, LED, reindeer, sleigh, fence, tree, model|Weihnachten, Haus, Schnee, Dorf, Licht, LED, Rentiere, Schlitten, Zaun, Tanne, Modell|Kerst, huis, sneeuw, dorp, licht, led, rendieren, slee, hek, kerstboom, schaalmodel
+Enfant Jésus|Baby Jesus|Jesuskind|Kindje Jezus
+Marie|Mary|Maria|Maria
+Joseph|Joseph|Josef|Jozef
+Berger|Shepherd|Hirte|Herder
+Gaspard|Caspar|Kaspar|Caspar
+Melchior|Melchior|Melchior|Melchior
+Balthazar|Balthazar|Balthasar|Balthasar
+Ange|Angel|Engel|Engel
+Âne|Donkey|Esel|Ezel
+Bœuf|Ox|Ochse|Os
+Une maison ouverte à deux étages : les lutins travaillent en bas, le Père Noël est au balcon.|An open house on two floors: the elves work downstairs, Santa is on the balcony.|Ein offenes Haus mit zwei Etagen: unten arbeiten die Wichtel, der Weihnachtsmann steht auf dem Balkon.|Een open huis met twee verdiepingen: de elfen werken beneden, de Kerstman staat op het balkon.
+L'atelier du Père Noël|Santa's workshop|Die Weihnachtswerkstatt|Het atelier van de Kerstman
+En bas, à gauche|Downstairs, left|Unten links|Beneden links
+En bas, au milieu à gauche|Downstairs, middle left|Unten, Mitte links|Beneden, midden links
+En bas, au milieu à droite|Downstairs, middle right|Unten, Mitte rechts|Beneden, midden rechts
+En bas, à droite|Downstairs, right|Unten rechts|Beneden rechts
+Au balcon, à gauche|On the balcony, left|Auf dem Balkon, links|Op het balkon, links
+Au balcon, à droite|On the balcony, right|Auf dem Balkon, rechts|Op het balkon, rechts
+Voir l'atelier peint|Show the workshop painted|Werkstatt bemalt zeigen|Toon het atelier geschilderd
+Montez d'abord le balcon entre le fond et les deux murs, puis plantez le tout dans le socle.|First fit the balcony between the back and the two walls, then set it all into the base.|Setzen Sie zuerst den Balkon zwischen Rückwand und Seitenwände, dann alles in den Sockel.|Plaats eerst het balkon tussen de achterwand en de twee zijmuren, en zet alles dan in de sokkel.
+Ajoutez ensuite la façade, puis les deux pans du toit sur leurs tenons.|Then add the front, and the two roof panels on their tabs.|Fügen Sie dann die Front hinzu und die beiden Dachflächen auf ihre Zapfen.|Voeg dan de voorgevel toe en de twee dakvlakken op hun pennen.
+Collez la bordure de neige et de glaçons en dernier, devant la façade.|Glue the snow and icicle trim last, in front of the house.|Kleben Sie den Rand aus Schnee und Eiszapfen zuletzt vor die Front.|Lijm de rand met sneeuw en ijspegels als laatste, voor de gevel.
+Une guirlande LED collée sous le balcon et sous le toit éclaire les deux étages. Jamais de vraie bougie.|LED fairy lights glued under the balcony and the roof light both floors. Never use a real candle.|Eine LED-Lichterkette unter Balkon und Dach beleuchtet beide Etagen. Niemals echte Kerzen.|Een ledsnoer onder het balkon en het dak verlicht beide verdiepingen. Nooit een echte kaars.
+Bois trop épais pour cette taille : agrandissez la maison.|Wood too thick for this size: make the house bigger.|Holz zu dick für diese Größe: Machen Sie das Haus größer.|Hout te dik voor dit formaat: maak het huis groter.
+Fond avec cheminée|Back with chimney|Rückwand mit Schornstein|Achterwand met schoorsteen
+Mur de côté|Side wall|Seitenwand|Zijmuur
+Balcon|Balcony|Balkon|Balkon
+Balustrade|Balustrade|Brüstung|Balustrade
+Guirlande|Garland|Girlande|Slinger
+Pan du toit|Roof panel|Dachfläche|Dakvlak
+Bordure de neige|Snow trim|Schneerand|Sneeuwrand
+Une petite maison éclairée, avec ses glaçons, sa barrière, son sapin et le traîneau sur le toit.|A little lit house, with icicles, a fence, a tree and the sleigh on the roof.|Ein kleines beleuchtetes Haus mit Eiszapfen, Zaun, Baum und Schlitten auf dem Dach.|Een klein verlicht huis met ijspegels, een hekje, een boom en de slee op het dak.
+Nom au-dessus de la porte|Name above the door|Name über der Tür|Naam boven de deur
+Traîneau sur le toit|Sleigh on the roof|Schlitten auf dem Dach|Slee op het dak
+Barrière et sapin|Fence and tree|Zaun und Baum|Hekje en boom
+Collez les volets et la porte sur les murs, encore à plat.|Glue the shutters and the door to the walls while they lie flat.|Kleben Sie Läden und Tür auf die Wände, solange diese flach liegen.|Lijm de luiken en de deur op de muren terwijl die nog plat liggen.
+Plantez les quatre murs dans le socle, puis posez le toit sans le coller, pour changer la lumière.|Set the four walls into the base, then place the roof without glue, so you can change the light.|Stecken Sie die vier Wände in den Sockel und legen Sie das Dach ohne Leim auf, um das Licht wechseln zu können.|Zet de vier muren in de sokkel en leg het dak erop zonder lijm, om het lampje te kunnen vervangen.
+Une petite lampe LED se glisse par le trou du fond. Jamais de vraie bougie.|A small LED lamp goes in through the hole at the back. Never use a real candle.|Eine kleine LED-Lampe passt durch das Loch hinten. Niemals echte Kerzen.|Een klein ledlampje gaat door het gat achteraan. Nooit een echte kaars.
+Collez les glaçons devant les pignons, puis la barrière dans le socle.|Glue the icicles in front of the gables, then the fence into the base.|Kleben Sie die Eiszapfen vor die Giebel, dann den Zaun in den Sockel.|Lijm de ijspegels voor de gevels, dan het hekje in de sokkel.
+Volet|Shutter|Fensterladen|Luik
+Glaçons de façade|Front icicles|Eiszapfen vorne|IJspegels vooraan
+Glaçons du fond|Back icicles|Eiszapfen hinten|IJspegels achteraan
+Faîtage au traîneau|Ridge with sleigh|First mit Schlitten|Nok met slee
+Barrière de devant|Front fence|Zaun vorne|Hekje vooraan
+Barrière de côté|Side fence|Zaun seitlich|Hekje opzij
+Une étable à colombages, vide pour vos santons ou avec ses personnages en bois.|A timber-framed stable, empty for your own figures or with wooden ones.|Ein Fachwerkstall, leer für Ihre Figuren oder mit Holzfiguren.|Een stal in vakwerk, leeg voor uw beeldjes of met houten figuren.
+Personnages en bois|Wooden figures|Holzfiguren|Houten figuren
+Aucun, j'ai mes santons|None, I have my own figures|Keine, ich habe eigene Figuren|Geen, ik heb mijn beeldjes
+La Sainte Famille, l'âne et le bœuf|The Holy Family, the donkey and the ox|Die Heilige Familie, Esel und Ochse|De Heilige Familie, de ezel en de os
+Tous, avec l'ange, le berger et les rois mages|All, with the angel, the shepherd and the three kings|Alle, mit Engel, Hirte und den Heiligen Drei Königen|Allemaal, met de engel, de herder en de drie koningen
+Avec des palmiers|With palm trees|Mit Palmen|Met palmbomen
+Murs des côtés|Side walls|Seitenwände|Zijmuren
+Bas, on voit à travers|Low, you can see through|Niedrig, man sieht hindurch|Laag, u kijkt erdoor
+Hauts|High|Hoch|Hoog
+Voir la crèche peinte|Show the scene painted|Krippe bemalt zeigen|Toon de kerststal geschilderd
+Largeur de l'étable (mm)|Width of the stable (mm)|Breite des Stalls (mm)|Breedte van de stal (mm)
+Mesurez votre plus grand santon : l'ouverture du milieu est indiquée sous l'aperçu.|Measure your tallest figure: the middle opening is shown under the preview.|Messen Sie Ihre größte Figur: Die mittlere Öffnung steht unter der Vorschau.|Meet uw grootste beeldje: de middelste opening staat onder het voorbeeld.
+Plantez la façade, le fond et les murs des côtés dans le socle, puis posez les quatre pans du toit sur leurs tenons.|Set the front, the back and the side walls into the base, then place the four roof panels on their tabs.|Stecken Sie Front, Rückwand und Seitenwände in den Sockel und legen Sie die vier Dachflächen auf ihre Zapfen.|Zet de voorgevel, de achterwand en de zijmuren in de sokkel en leg de vier dakvlakken op hun pennen.
+Commencez par les deux pans du bas : ceux du milieu passent au-dessus.|Start with the two lower panels: the middle ones go over them.|Beginnen Sie mit den beiden unteren Flächen: Die mittleren liegen darüber.|Begin met de twee onderste vlakken: de middelste komen erover.
+Une guirlande LED sous le toit fait une belle lumière. Jamais de vraie bougie.|LED fairy lights under the roof give a lovely glow. Never use a real candle.|Eine LED-Lichterkette unter dem Dach macht schönes Licht. Niemals echte Kerzen.|Een ledsnoer onder het dak geeft mooi licht. Nooit een echte kaars.
+Chaque personnage se plante dans son pied ovale : on peut les déplacer.|Each figure stands in its oval foot, so you can move them around.|Jede Figur steckt in ihrem ovalen Fuß und lässt sich versetzen.|Elk figuur staat in zijn ovale voet: u kunt ze verplaatsen.
+Bois trop épais pour cette taille : agrandissez la crèche.|Wood too thick for this size: make the stable bigger.|Holz zu dick für diese Größe: Machen Sie die Krippe größer.|Hout te dik voor dit formaat: maak de kerststal groter.
+Toit, pan du bas|Roof, lower panel|Dach, untere Fläche|Dak, onderste vlak
+Toit, pan du haut|Roof, upper panel|Dach, obere Fläche|Dak, bovenste vlak
+Grande étoile|Large star|Großer Stern|Grote ster
+Petite étoile|Small star|Kleiner Stern|Kleine ster
+Personnages trop grands pour l'étable : réduisez-les.|Figures too tall for the stable: make them smaller.|Figuren zu groß für den Stall: Verkleinern Sie sie.|Figuren te groot voor de stal: maak ze kleiner.
+Les personnages se touchent : réduisez-les ou élargissez l'étable.|The figures touch each other: make them smaller or the stable wider.|Die Figuren berühren sich: Verkleinern Sie sie oder machen Sie den Stall breiter.|De figuren raken elkaar: maak ze kleiner of de stal breder.
+Palmier|Palm tree|Palme|Palmboom
+Ouverture du milieu :|Middle opening:|Mittlere Öffnung:|Middelste opening:
+Un hérisson qui range ses dessous de verre sur son dos : ce sont ses piquants.|A hedgehog that keeps its coasters on its back: they are its spines.|Ein Igel, der seine Untersetzer auf dem Rücken trägt: Sie sind seine Stacheln.|Een egel die zijn onderzetters op zijn rug bewaart: het zijn zijn stekels.
+Diamètre d'un dessous (mm)|Coaster diameter (mm)|Durchmesser eines Untersetzers (mm)|Diameter van een onderzetter (mm)
+Une rosace|A rosette|Eine Rosette|Een rozet
+Un prénom, un par ligne|A name, one per line|Ein Name, einer pro Zeile|Een naam, één per regel
+Voir le hérisson en deux teintes|Show the hedgehog in two shades|Igel in zwei Farbtönen zeigen|Toon de egel in twee tinten
+Plantez les deux pattes sous le corps : elles se croisent sans colle.|Slot the two feet under the body: they cross without glue.|Stecken Sie die beiden Pfoten unter den Körper: Sie kreuzen sich ohne Leim.|Steek de twee poten onder het lijf: ze passen in elkaar zonder lijm.
+Glissez chaque dessous de verre dans une fente du dos.|Slide each coaster into a slot on the back.|Schieben Sie jeden Untersetzer in einen Schlitz im Rücken.|Schuif elke onderzetter in een gleuf op de rug.
+Passez un vernis pour bois sur les deux faces : un verre froid laisse une trace d'eau.|Varnish both sides: a cold glass leaves a water ring.|Lackieren Sie beide Seiten: Ein kaltes Glas hinterlässt einen Wasserrand.|Vernis beide kanten: een koud glas laat een waterkring na.
+Du liège autocollant dessous protège la table.|Self-adhesive cork underneath protects the table.|Selbstklebender Kork darunter schützt den Tisch.|Zelfklevende kurk eronder beschermt de tafel.
+Pattes de devant|Front feet|Vorderpfoten|Voorpoten
+Pattes de derrière|Back feet|Hinterpfoten|Achterpoten
+Longueur :|Length:|Länge:|Lengte:
+La Sainte Famille|The Holy Family|Die Heilige Familie|De Heilige Familie
+Père Noël et lutins|Santa and elves|Weihnachtsmann und Wichtel|Kerstman en elfen
+Forêt en hiver|Winter forest|Winterwald|Winterbos
+Une lanterne carrée ou ronde, avec une scène dans la fenêtre et une bougie LED dedans.|A square or round lantern, with a scene in the window and an LED candle inside.|Eine eckige oder runde Laterne mit einer Szene im Fenster und einer LED-Kerze darin.|Een vierkante of ronde lantaarn, met een tafereel in het venster en een ledkaars erin.
+Carrée, à étoiles|Square, with stars|Eckig, mit Sternen|Vierkant, met sterren
+Ronde, avec son anneau|Round, with its ring|Rund, mit Ring|Rond, met ring
+Hauteur de la fenêtre (mm)|Window height (mm)|Höhe des Fensters (mm)|Hoogte van het venster (mm)
+Épaisseur de la lanterne (mm)|Lantern depth (mm)|Tiefe der Laterne (mm)|Dikte van de lantaarn (mm)
+Voir la lanterne peinte|Show the lantern painted|Laterne bemalt zeigen|Toon de lantaarn geschilderd
+Collez les barrettes dans le premier anneau, posé à plat, puis l'autre anneau par-dessus.|Glue the bars into the first ring lying flat, then the other ring on top.|Leimen Sie die Stäbe in den ersten, flach liegenden Ring, dann den anderen Ring darauf.|Lijm de staafjes in de eerste ring, plat gelegd, en dan de andere ring erop.
+Collez les quatre côtés, puis le toit. Le fond ne se colle pas : la lanterne se soulève pour changer la bougie.|Glue the four sides, then the roof. Do not glue the base: you lift the lantern to change the candle.|Leimen Sie die vier Seiten, dann das Dach. Der Boden wird nicht geleimt: Zum Wechseln der Kerze heben Sie die Laterne ab.|Lijm de vier zijden, dan het dak. De bodem lijmt u niet: til de lantaarn op om de kaars te vervangen.
+Uniquement une bougie LED : une vraie flamme mettrait le feu au bois.|LED candle only: a real flame would set the wood on fire.|Nur eine LED-Kerze: Eine echte Flamme würde das Holz in Brand setzen.|Alleen een ledkaars: een echte vlam zet het hout in brand.
+Collez du papier calque derrière les fenêtres pour une lumière plus douce.|Glue tracing paper behind the windows for a softer light.|Transparentpapier hinter den Fenstern macht das Licht weicher.|Lijm kalkpapier achter de vensters voor zachter licht.
+Le branchage se colle devant l'anneau, en deux couches.|The foliage is glued in front of the ring, in two layers.|Die Zweige werden in zwei Schichten vor den Ring geklebt.|De takjes lijmt u voor de ring, in twee lagen.
+L'anneau du haut sert à décorer. Pour porter la lanterne, tenez-la par le dessous.|The top ring is decorative. To carry the lantern, hold it from below.|Der obere Ring ist nur Zierde. Tragen Sie die Laterne von unten.|De ring bovenaan is versiering. Draag de lantaarn langs onder.
+Côté avant|Front side|Seite vorne|Voorkant
+Côté arrière|Back side|Seite hinten|Achterkant
+Plaque du toit|Roof plate|Dachplatte|Dakplaat
+Débord du toit|Roof overhang|Dachüberstand|Dakrand
+Tourelle,|Turret,|Türmchen,|Torentje,
+Chapeau, dessous|Cap, lower part|Haube, unten|Kap, onderaan
+Chapeau, dessus|Cap, upper part|Haube, oben|Kap, bovenaan
+Disque à étoile|Star disc|Sternscheibe|Schijf met ster
+Cale du fond, à coller au milieu|Base spacer, glue in the middle|Bodenstück, in die Mitte kleben|Blokje van de bodem, in het midden lijmen
+mm. Prévoyez une bougie LED de|mm. Use an LED candle of|mm. Nehmen Sie eine LED-Kerze von|mm. Neem een ledkaars van
+Barrette|Bar|Stab|Staafje
+Branchage, derrière|Foliage, back|Zweige, hinten|Takjes, achteraan
+Branchage, devant|Foliage, front|Zweige, vorne|Takjes, vooraan
+Pied en berceau|Cradle foot|Wiegenfuß|Wiegvoet
+Barre du col|Neck bar|Halsstab|Halsstaaf
+Col, étage|Neck, level|Hals, Stufe|Hals, laag
+Anneau du haut|Top ring|Oberer Ring|Bovenste ring
+Une enveloppe en bois à rabat souple, fermée par un bouton, pour offrir de l'argent ou une carte.|A wooden envelope with a flexible flap and a button, to give money or a card.|Ein Holzumschlag mit biegsamer Klappe und Knopf, für Geldgeschenke oder eine Karte.|Een houten envelop met soepele klep en knop, om geld of een kaart te geven.
+Texte sur le rabat|Text on the flap|Text auf der Klappe|Tekst op de klep
+Bouton|Button|Knopf|Knop
+Rond|Round|Rund|Rond
+Un billet de 50 euros fait 140 × 77 mm.|A 50 euro note is 140 × 77 mm.|Ein 50-Euro-Schein misst 140 × 77 mm.|Een biljet van 50 euro is 140 × 77 mm.
+Couches au milieu|Layers in the middle|Schichten in der Mitte|Lagen in het midden
+Prenez du contreplaqué de 2 ou 3 mm, avec le fil du bois dans le sens des fentes. Le MDF casse au pli.|Use 2 or 3 mm plywood, with the grain running along the slits. MDF breaks at the bend.|Nehmen Sie Sperrholz mit 2 oder 3 mm, die Maserung in Richtung der Schlitze. MDF bricht an der Biegung.|Neem multiplex van 2 of 3 mm, met de nerf in de richting van de sleuven. MDF breekt bij het plooien.
+Essayez d'abord le pli sur une chute : chaque bois plie autrement.|Test the bend on a scrap first: every wood bends differently.|Testen Sie die Biegung zuerst an einem Reststück: Jedes Holz biegt sich anders.|Probeer de plooi eerst op een reststuk: elk hout buigt anders.
+Collez l'entretoise sur le dos, puis la façade, puis le bouton en deux couches sur la façade.|Glue the spacer to the back, then the front, then the button in two layers on the front.|Kleben Sie das Zwischenstück auf die Rückseite, dann die Front, dann den Knopf in zwei Schichten darauf.|Lijm het tussenstuk op de rug, dan de voorkant, dan de knop in twee lagen op de voorkant.
+Pliez doucement le rabat. Humidifier un peu les fentes aide le bois la première fois.|Bend the flap gently. Dampening the slits a little helps the first time.|Biegen Sie die Klappe vorsichtig. Leichtes Anfeuchten der Schlitze hilft beim ersten Mal.|Plooi de klep voorzichtig. De sleuven licht bevochtigen helpt de eerste keer.
+Au-delà de 3 mm, le rabat casse au lieu de plier.|Above 3 mm, the flap breaks instead of bending.|Über 3 mm bricht die Klappe, statt sich zu biegen.|Boven 3 mm breekt de klep in plaats van te buigen.
+Dos et rabat|Back and flap|Rückseite und Klappe|Rug en klep
+Entretoise|Spacer|Zwischenstück|Tussenstuk
+mm, sur|mm, depth|mm, Tiefe|mm, diepte
+Un grand sapin creux, avec un petit village enneigé à chaque étage et une lumière derrière.|A large hollow tree, with a small snowy village on every floor and a light behind.|Ein großer hohler Baum mit einem kleinen verschneiten Dorf auf jeder Etage und Licht dahinter.|Een grote holle kerstboom, met een besneeuwd dorpje op elke verdieping en een licht erachter.
+Hauteur du sapin (mm)|Tree height (mm)|Höhe des Baums (mm)|Hoogte van de boom (mm)
+Changez-le pour un autre village.|Change it for another village.|Ändern Sie sie für ein anderes Dorf.|Verander het voor een ander dorp.
+Voir le sapin peint|Show the tree painted|Baum bemalt zeigen|Toon de boom geschilderd
+Collez chaque village dans son étage, puis plantez les étages dans le sapin de derrière.|Glue each village into its floor, then set the floors into the back tree.|Leimen Sie jedes Dorf in seine Etage und stecken Sie die Etagen in den hinteren Baum.|Lijm elk dorp in zijn verdieping en steek de verdiepingen in de achterste boom.
+Posez le sapin de devant sur les tenons, puis plantez le tout dans le socle.|Place the front tree on the tabs, then set it all into the base.|Setzen Sie den vorderen Baum auf die Zapfen, dann alles in den Sockel.|Zet de voorste boom op de pennen en plaats alles in de sokkel.
+Collez une guirlande LED à l'intérieur, le long des bords. Jamais de vraie bougie.|Glue LED fairy lights inside, along the edges. Never use a real candle.|Kleben Sie eine LED-Lichterkette innen entlang der Ränder. Niemals echte Kerzen.|Lijm een ledsnoer binnenin, langs de randen. Nooit een echte kaars.
+Collez les deux étoiles en dernier.|Glue the two stars last.|Kleben Sie die beiden Sterne zuletzt an.|Lijm de twee sterren als laatste.
+Sapin, devant|Tree, front|Baum, vorne|Boom, vooraan
+Sapin, derrière|Tree, back|Baum, hinten|Boom, achteraan
+Village|Village|Dorf|Dorp
+Les étages du haut sont trop petits pour un village : ils restent pleins.|The top floors are too small for a village: they stay solid.|Die oberen Etagen sind zu klein für ein Dorf: Sie bleiben geschlossen.|De bovenste verdiepingen zijn te klein voor een dorp: ze blijven dicht.
+
+mm. Largeur :|mm. Width:|mm. Breite:|mm. Breedte:
+mm. Hauteur :|mm. Height:|mm. Höhe:|mm. Hoogte:
