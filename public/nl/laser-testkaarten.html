@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Testbibliotheek - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=f45af9e3"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=855813c1"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Eén kaartje per test, voor elk hout. Bewaar ze in hun doos en vind in één oogopslag de juiste instelling.">
 <link rel="canonical" href="https://laserfacile.com/nl/laser-testkaarten.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/bibliotheque-d-essais.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Testbibliotheek - Laser Facile"><meta property="og:description" content="Eén kaartje per test, voor elk hout. Bewaar ze in hun doos en vind in één oogopslag de juiste instelling."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/laser-testkaarten.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/bibliotheque-d-essais.html"],["en","English","../en/laser-test-library.html"],["de","Deutsch","../de/laser-testkarten.html"],["nl","Nederlands","../nl/laser-testkaarten.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=f45af9e3"></script><script src="../commun/clipper.js?v=f45af9e3"></script><script src="../commun/dessins.js?v=f45af9e3"></script><script src="../commun/polices.js?v=f45af9e3"></script><script src="../commun/earcut.js?v=f45af9e3"></script><script src="../commun/vue3d.js?v=f45af9e3"></script><script src="lasers.js?v=f45af9e3"></script><script src="matieres.js?v=f45af9e3"></script><script src="atelier.js?v=f45af9e3"></script>
+<script src="../commun/opentype.min.js?v=855813c1"></script><script src="../commun/clipper.js?v=855813c1"></script><script src="../commun/dessins.js?v=855813c1"></script><script src="../commun/polices.js?v=855813c1"></script><script src="../commun/earcut.js?v=855813c1"></script><script src="../commun/vue3d.js?v=855813c1"></script><script src="lasers.js?v=855813c1"></script><script src="matieres.js?v=855813c1"></script><script src="atelier.js?v=855813c1"></script>
 <script>
 {
 const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
@@ -51,6 +51,6 @@ faire(v,m){const L=100,H=64,al=[],la=A.laser(),nomM=v.nm.trim()||A.nm(m),teG=A.t
   const T=Array.from({length:Math.max(1,Math.round(v.ex||1))},()=>C).flat(),S=[];for(let i=0;i<T.length;i+=nc*nl){const q=T.slice(i,i+nc*nl),h=Math.ceil(q.length/nc);S.push(q.map((c,k)=>({c,x:k%nc*(L+3),y:(h-1-Math.floor(k/nc))*(H+3)})))}
   if(niv<2&&S.some(l=>cles(l)>BASE-(l.some(q=>q.c.ou.length)?1:0)))continue;parts=S.map((l,i)=>feuille(l,S.length>1?"Plaat "+(i+1):"Alle kaarten op één plaat",''));break}
  const V=C.map((c,i)=>{const col=i%2,li=Math.floor(i/2);return{n:c.n,cut:diff(c.co,[circ(6.4,H-6.4,2.4,24)]),open:c.ou,eng:[...A.eo(c.lab),...c.tests.flatMap(t=>t.r)],t:m.t,ec:[0,0,.2],fn:PL([col*(L+8),-li*(H+8),m.t],EX,EY)}});
- return{parts,trois:V.length?V:undefined,fichiers:true,groupe:gr,montage:false,alertes:al,info:`${C.length} kaarten van ${L} × ${H} mm. `+(!gr?"Eén bestand per kaart.":parts.length>1?`${parts.length} platen, één bestand per plaat.`:"Eén plaat, één bestand."),nom:'essai-'+A.fichier(nomM),vue:parts[0]?svg(bb(parts[0].box),draw(parts[0])):''}}});
+ return{parts,nbp:C.length,trois:V.length?V:undefined,fichiers:true,groupe:gr,montage:false,alertes:al,info:`${C.length} kaarten van ${L} × ${H} mm. `+(!gr?"Eén bestand per kaart.":parts.length>1?`${parts.length} platen, één bestand per plaat.`:"Eén plaat, één bestand."),nom:'essai-'+A.fichier(nomM),vue:parts[0]?svg(bb(parts[0].box),draw(parts[0])):''}}});
 }
 </script></body></html>

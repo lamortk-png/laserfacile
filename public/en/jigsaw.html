@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Personalised jigsaw - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=f45af9e3"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=855813c1"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="A photo or a name, and as many pieces as you like.">
 <link rel="canonical" href="https://laserfacile.com/en/jigsaw.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/puzzle.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Personalised jigsaw - Laser Facile"><meta property="og:description" content="A photo or a name, and as many pieces as you like."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/jigsaw.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/puzzle.html"],["en","English","../en/jigsaw.html"],["de","Deutsch","../de/puzzle.html"],["nl","Nederlands","../nl/puzzel.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=f45af9e3"></script><script src="../commun/clipper.js?v=f45af9e3"></script><script src="../commun/dessins.js?v=f45af9e3"></script><script src="../commun/polices.js?v=f45af9e3"></script><script src="../commun/earcut.js?v=f45af9e3"></script><script src="../commun/vue3d.js?v=f45af9e3"></script><script src="lasers.js?v=f45af9e3"></script><script src="matieres.js?v=f45af9e3"></script><script src="atelier.js?v=f45af9e3"></script>
+<script src="../commun/opentype.min.js?v=855813c1"></script><script src="../commun/clipper.js?v=855813c1"></script><script src="../commun/dessins.js?v=855813c1"></script><script src="../commun/polices.js?v=855813c1"></script><script src="../commun/earcut.js?v=855813c1"></script><script src="../commun/vue3d.js?v=855813c1"></script><script src="lasers.js?v=855813c1"></script><script src="matieres.js?v=855813c1"></script><script src="atelier.js?v=855813c1"></script>
 <script>
 {
 const{rr,rect,text,dessin,diff,draw,svg}=A,ph=A.photo(),si=v=>v.sujet==='photo';
@@ -27,6 +27,6 @@ faire(v,m){const W=v.l,H=v.h,nx=Math.round(v.nx),ny=Math.round(v.ny),R=alea(v.g*
  const p={n:"Jigsaw",cut:[rr(0,0,W,H,5)],open};if(v.sujet==='photo')p.img=ph.rend(v,W,H);else{const ic=v.des!=='aucun',hi=ic?H*.56:0;p.eng=[...(ic?dessin(v.des,0,H*.43-hi/2,hi,W*.8):[]),...text(v.nom,v.pol,0,ic?-H*.3:0,W*.84,H*(ic?.24:.6))]}
  const parts=[p];if(v.cadre){const w=W+24,h=H+24;parts.push({n:"Frame",cut:diff([rr(0,0,w,h,8)],[rr(0,0,W+1,H+1,5)])},{n:"Base",cut:[rr(0,0,w,h,8)]})}
  const pl=(y,o)=>({...o,fn:VUE3D.plan([0,y,0],[1,0,0],[0,0,1])});
- return{parts,trois:v.cadre?[pl(0,{...p,ec:[0,-1,0]}),pl(0,{...parts[1],co:'#c99c62'}),pl(m.t,{...parts[2],co:'#b98a52',ec:[0,1,0]})]:null,nom:'puzzle-'+(v.sujet==='photo'?'photo':A.fichier(v.nom)),alertes:[...(si(v)&&!ph.st.img?["Sample picture: choose your photo."]:[]),...(k<18?["Very small pieces: they may break."]:[])],vue:v.cadre?svg(A.bb(parts[2].cut),draw(parts[2],'#b98a52')+draw(p)+draw(parts[1],'#c99c62')):''}}});
+ return{parts,nbp:nx*ny+(v.cadre?2:0),trois:v.cadre?[pl(0,{...p,ec:[0,-1,0]}),pl(0,{...parts[1],co:'#c99c62'}),pl(m.t,{...parts[2],co:'#b98a52',ec:[0,1,0]})]:null,nom:'puzzle-'+(v.sujet==='photo'?'photo':A.fichier(v.nom)),alertes:[...(si(v)&&!ph.st.img?["Sample picture: choose your photo."]:[]),...(k<18?["Very small pieces: they may break."]:[])],vue:v.cadre?svg(A.bb(parts[2].cut),draw(parts[2],'#b98a52')+draw(p)+draw(parts[1],'#c99c62')):''}}});
 }
 </script></body></html>

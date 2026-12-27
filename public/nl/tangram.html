@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Reuzentangram - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=f45af9e3"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=855813c1"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Zeven stukken in hun kader en duizend figuren om te bedenken. Een makkelijk eerste project met een kind.">
 <link rel="canonical" href="https://laserfacile.com/nl/tangram.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/tangram.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Reuzentangram - Laser Facile"><meta property="og:description" content="Zeven stukken in hun kader en duizend figuren om te bedenken. Een makkelijk eerste project met een kind."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/tangram.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/tangram.html"],["en","English","../en/tangram.html"],["de","Deutsch","../de/tangram.html"],["nl","Nederlands","../nl/tangram.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=f45af9e3"></script><script src="../commun/clipper.js?v=f45af9e3"></script><script src="../commun/dessins.js?v=f45af9e3"></script><script src="../commun/polices.js?v=f45af9e3"></script><script src="../commun/earcut.js?v=f45af9e3"></script><script src="../commun/vue3d.js?v=f45af9e3"></script><script src="lasers.js?v=f45af9e3"></script><script src="matieres.js?v=f45af9e3"></script><script src="atelier.js?v=f45af9e3"></script>
+<script src="../commun/opentype.min.js?v=855813c1"></script><script src="../commun/clipper.js?v=855813c1"></script><script src="../commun/dessins.js?v=855813c1"></script><script src="../commun/polices.js?v=855813c1"></script><script src="../commun/earcut.js?v=855813c1"></script><script src="../commun/vue3d.js?v=855813c1"></script><script src="lasers.js?v=855813c1"></script><script src="matieres.js?v=855813c1"></script><script src="atelier.js?v=855813c1"></script>
 <script>
 {
 const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
@@ -21,6 +21,6 @@ champs:[{id:'txt',l:"Naam op de bodem van het kader",t:'text',v:"Lucas"},{id:'de
 aide:["Lijm het kader op de bodem. De zeven stukken blijven los.","De naam verschijnt als je de stukken eruit haalt.","Schuur de punten van de driehoeken voor je het spel aan een kind geeft.","Laat het kind de kleuren kiezen en bescherm ze met speelgoedvernis."],
 faire(v,m){const S=v.l,t=m.t,b=Math.max(10,S*.07),k=S/4,p=([x,y])=>[x*k-S/2,y*k-S/2],ext=[rr(0,0,S+2*b,S+2*b,8)],car=box2(-S/2,-S/2,S/2,S/2),fond={n:"Bodem",cut:ext,eng:(()=>{const T=A.tour.fait(v,[car],S*.05,v.txt,'');return A.eo([...T.serre(A.compose(T.a,'',v.des,v.pol,0,0,S*.8,S*.8,true).e),...T.eng])})()},cad={n:"Kader en stukken",cut:ext,open:[[...car,car[0]],...LI.map(l=>l.map(p))]};
  const V=[{...fond,ec:[0,0,-.8],fn:PL([0,0,t],EX,EY)},{n:"Kader",cut:diff(ext,[car]),fn:PL([0,0,2*t],EX,EY)},...Q.map((q,i)=>{const r=q.map(p),c=[r.reduce((s,a)=>s+a[0],0)/r.length,r.reduce((s,a)=>s+a[1],0)/r.length],a=[.22,-.3,.6,-.5,.35,-.2,.5][i];return{cut:offset([r],-.15,false),...(v.peint?{co:CO[i]}:{}),ec:[c[0]/S,c[1]/S,1.2],fn:PL([0,0,2*t],EX,EY,(z,s)=>{const x=z[0]-c[0],y=z[1]-c[1],g=a*s;return[c[0]*(1+s*1.5)+x*Math.cos(g)-y*Math.sin(g),c[1]*(1+s*1.5)+x*Math.sin(g)+y*Math.cos(g),z[2]+s*S*.16]})}})];
- return{parts:[fond,cad],trois:V,ouvrable:true,nom:'tangram-'+A.fichier(v.txt||'jeu')}},angle:[-.4,.85,1]});
+ return{parts:[fond,cad],nbp:9,trois:V,ouvrable:true,nom:'tangram-'+A.fichier(v.txt||'jeu')}},angle:[-.4,.85,1]});
 }
 </script></body></html>

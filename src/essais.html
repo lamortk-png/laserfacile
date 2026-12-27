@@ -41,6 +41,6 @@ faire(v,m){const L=100,H=64,al=[],la=A.laser(),nomM=v.nm.trim()||A.nm(m),teG=A.t
   const T=Array.from({length:Math.max(1,Math.round(v.ex||1))},()=>C).flat(),S=[];for(let i=0;i<T.length;i+=nc*nl){const q=T.slice(i,i+nc*nl),h=Math.ceil(q.length/nc);S.push(q.map((c,k)=>({c,x:k%nc*(L+3),y:(h-1-Math.floor(k/nc))*(H+3)})))}
   if(niv<2&&S.some(l=>cles(l)>BASE-(l.some(q=>q.c.ou.length)?1:0)))continue;parts=S.map((l,i)=>feuille(l,S.length>1?'Plaque '+(i+1):'Toutes les cartes sur une plaque',''));break}
  const V=C.map((c,i)=>{const col=i%2,li=Math.floor(i/2);return{n:c.n,cut:diff(c.co,[circ(6.4,H-6.4,2.4,24)]),open:c.ou,eng:[...A.eo(c.lab),...c.tests.flatMap(t=>t.r)],t:m.t,ec:[0,0,.2],fn:PL([col*(L+8),-li*(H+8),m.t],EX,EY)}});
- return{parts,trois:V.length?V:undefined,fichiers:true,groupe:gr,montage:false,alertes:al,info:`${C.length} cartes de ${L} × ${H} mm. `+(!gr?'Un fichier par carte.':parts.length>1?`${parts.length} plaques, un fichier par plaque.`:'Une seule plaque, un seul fichier.'),nom:'essai-'+A.fichier(nomM),vue:parts[0]?svg(bb(parts[0].box),draw(parts[0])):''}}});
+ return{parts,nbp:C.length,trois:V.length?V:undefined,fichiers:true,groupe:gr,montage:false,alertes:al,info:`${C.length} cartes de ${L} × ${H} mm. `+(!gr?'Un fichier par carte.':parts.length>1?`${parts.length} plaques, un fichier par plaque.`:'Une seule plaque, un seul fichier.'),nom:'essai-'+A.fichier(nomM),vue:parts[0]?svg(bb(parts[0].box),draw(parts[0])):''}}});
 }
 </script></body></html>

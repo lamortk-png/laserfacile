@@ -3623,3 +3623,5 @@ Sauvegarder mes projets dans un fichier|Back up my projects to a file|Meine Proj
 Ouvrir une sauvegarde|Open a backup|Sicherung öffnen|Open een back-up
 Projets retrouvés.|Projects restored.|Projekte wiederhergestellt.|Projecten teruggezet.
 Ce fichier n'est pas une sauvegarde de projets.|This file is not a project backup.|Diese Datei ist keine Projektsicherung.|Dit bestand is geen back-up van projecten.
+Prendre cette matière|Use this material|Dieses Material nehmen|Neem dit materiaal
+Essayez-le d'abord sur une chute.|Try it on an offcut first.|Testen Sie es zuerst auf einem Reststück.|Probeer het eerst op een restje.
