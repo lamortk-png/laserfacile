@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Zelf een kastje bouwen - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=51269ff9"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=b008214a"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Verdeel een leeg kastje in vakken en zet er lades, deuren of planken in. De verbindingen worden vanzelf gemaakt.">
 <link rel="canonical" href="https://laserfacile.com/nl/zelf-kastje-bouwen.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/construire-un-rangement.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Zelf een kastje bouwen - Laser Facile"><meta property="og:description" content="Verdeel een leeg kastje in vakken en zet er lades, deuren of planken in. De verbindingen worden vanzelf gemaakt."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/zelf-kastje-bouwen.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/construire-un-rangement.html"],["en","English","../en/build-your-own-storage.html"],["de","Deutsch","../de/regal-selbst-planen.html"],["nl","Nederlands","../nl/zelf-kastje-bouwen.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"gratis-downloads.html\">Gratis downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=51269ff9"></script><script src="../commun/clipper.js?v=51269ff9"></script><script src="../commun/dessins.js?v=51269ff9"></script><script src="../commun/polices.js?v=51269ff9"></script><script src="../commun/earcut.js?v=51269ff9"></script><script src="../commun/vue3d.js?v=51269ff9"></script><script src="lasers.js?v=51269ff9"></script><script src="matieres.js?v=51269ff9"></script><script src="atelier.js?v=51269ff9"></script>
+<script src="../commun/opentype.min.js?v=b008214a"></script><script src="../commun/clipper.js?v=b008214a"></script><script src="../commun/dessins.js?v=b008214a"></script><script src="../commun/polices.js?v=b008214a"></script><script src="../commun/earcut.js?v=b008214a"></script><script src="../commun/vue3d.js?v=b008214a"></script><script src="lasers.js?v=b008214a"></script><script src="matieres.js?v=b008214a"></script><script src="atelier.js?v=b008214a"></script>
 <script>
 {
 const{circ,rect,box2,heart,text,diff,union,inter,offset,area,bb,move,rot,DECO}=A,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1],neg=v=>v.map(x=>-x);
@@ -19,7 +19,7 @@ const{circ,rect,box2,heart,text,diff,union,inter,offset,area,bb,move,rot,DECO}=A
 const KS={vide:"Open",tiroir:"Lade",pg:"Deur, scharnier links",pd:"Deur, scharnier rechts",pp:"Twee deuren",reb:"Voorrand"},LET=i=>i<26?String.fromCharCode(65+i):String.fromCharCode(64+Math.floor(i/26))+String.fromCharCode(65+i%26);
 const cs=(k='vide',o={})=>({k,...o}),coupe=(s,r,e)=>({s,r:Array.isArray(r)?r:Array(e.length).fill(1),e}),gr=(c,l,k,o)=>{const f=()=>coupe('v',0,Array.from({length:c},()=>cs(k,o)));return l<2?f():coupe('h',0,Array.from({length:l},f))},cl=(v,a,b,d)=>{v=+v;return isFinite(v)?Math.min(b,Math.max(a,v)):d};
 // relit un projet, même abîmé ou venu d'un fichier
-function propre(p){let nb=0;const f=(n,q)=>{if(!n||typeof n!=='object')n={};const l=Array.isArray(n.e)?n.e.slice(0,12):[];if((n.s==='v'||n.s==='h')&&l.length>1&&q<9&&nb+l.length<=90){let r=l.map((_,i)=>cl(Array.isArray(n.r)?n.r[i]:1,.001,1e4,1));const t=r.reduce((a,b)=>a+b,0);r=r.map(x=>+(x/t).toFixed(5));const T=Array.isArray(n.tr)?n.tr:[],e=l.map(x=>f(x,q+1));return{s:n.s,r,e,...(n.s==='h'&&T.some(Boolean)?{tr:e.slice(1).map((_,i)=>T[i]&&typeof T[i]==='object'?{d:cl(T[i].d,2,90,8),n:Math.round(cl(T[i].n,1,30,5)),l:Math.round(cl(T[i].l,1,8,1))}:0)}:{})}}nb++;return{k:KS[n.k]?n.k:'vide',...(n.t?{t:String(n.t).slice(0,30)}:{}),...(A.ART[n.des]?{des:n.des}:{}),...(n.k==='reb'&&n.hr?{hr:cl(n.hr,5,300,20)}:{})}};return f(p&&p.arbre||p,0)}
+function propre(p){let nb=0;const f=(n,q)=>{if(!n||typeof n!=='object')n={};const l=Array.isArray(n.e)?n.e.slice(0,12):[];if((n.s==='v'||n.s==='h')&&l.length>1&&q<9&&nb+l.length<=90){let r=l.map((_,i)=>cl(Array.isArray(n.r)?n.r[i]:1,.001,1e4,1));const t=r.reduce((a,b)=>a+b,0);r=r.map(x=>+(x/t).toFixed(5));const T=Array.isArray(n.tr)?n.tr:[],e=l.map(x=>f(x,q+1));return{s:n.s,r,e,...(n.s==='h'&&T.some(Boolean)?{tr:e.slice(1).map((_,i)=>T[i]&&typeof T[i]==='object'?{d:cl(T[i].d,2,90,8),n:Math.round(cl(T[i].n,1,30,5)),l:Math.round(cl(T[i].l,1,8,1))}:0)}:{})}}nb++;return{k:KS[n.k]?n.k:'vide',...(n.t?{t:String(n.t).slice(0,30)}:{}),...(Object.hasOwn(A.ART,n.des)?{des:n.des}:{}),...(n.k==='reb'&&n.hr?{hr:cl(n.hr,5,300,20)}:{})}};return f(p&&p.arbre||p,0)}
 // place les cases et les séparations. w : panneau de chaque côté
 function plan(P,t,L,H){const F=[],D=[];const f=(n,x0,z0,x1,z1,w,q,ch)=>{if(!n.s){F.push({n,x0,z0,x1,z1,w,ch});return}const v=n.s==='v',N=n.e.length,tot=(v?x1-x0:z1-z0)-(N-1)*t,som=n.r.reduce((a,b)=>a+b,0);let p=v?x0:z0,av=v?w.g:w.b;const Z=[];n.r.forEach((r,i)=>{const a=p,b=p+r/som*tot,fin=i===N-1;p=b+t;let ap=v?w.d:w.h;if(!fin){const d={s:n.s,ch,i,q,w,tr:n.tr&&n.tr[i],...(v?{x0:b,x1:b+t,z0,z1}:{x0,x1,z0:b,z1:b+t})};d.id='s'+D.length;d.nom=LET(D.length);D.push(d);ap=d.id}Z.push([a,b,av,ap]);av=ap});Z.forEach(([a,b,g,h],i)=>v?f(n.e[i],a,z0,b,z1,{...w,g,d:h},q+1,ch+i+'.'):f(n.e[i],x0,a,x1,b,{...w,b:g,h},q+1,ch+i+'.'))};
  f(P,t,t,L-t,H-t,{g:'g',d:'d',b:'b',h:'h'},0,'');[...F].sort((a,b)=>Math.abs(a.z1-b.z1)>2?b.z1-a.z1:a.x0-b.x0).forEach((c,i)=>{c.num=i+1});return{F,D}}
@@ -85,6 +85,12 @@ outils:()=>[{...coupe('h',[1,.55,1.2],[gr(3,1,'tiroir'),cs(),cs()]),tr:[0,{d:9,n
 plateau:()=>[coupe('v',[1,1,1,1.3],[cs(),cs(),cs(),coupe('h',[1,2],[cs(),cs()])]),{L:340,H:280,P:60,pose:'plat'}],
 poupee:()=>[coupe('h',[1.1,1],[coupe('v',[1.4,1],[cs(),cs()]),coupe('v',[1,1.4],[cs(),cs()])]),{L:300,H:220,P:130,toit:'raide'}],
 vitrine:()=>[coupe('h',[1.3,1,1],[cs('pp',{des:'coeur'}),gr(3,1,'vide'),gr(5,1,'vide')]),{L:320,H:360,P:90,pied:14}]};
+Object.assign(MOD,{
+presentoir:()=>[coupe('h',[1,1,1],[cs('reb',{hr:22}),cs('reb',{hr:22}),cs('reb',{hr:22})]),{L:340,H:360,P:110,toit:'plat',pied:16}],
+peintures:()=>[{...coupe('h',[1,.4,1.5,.4,1.5],[cs('tiroir'),cs(),cs(),cs(),cs()]),tr:[0,{d:26,n:10,l:2},0,{d:26,n:10,l:2}]},{L:330,H:270,P:80}],
+the:()=>[gr(4,2,'vide'),{L:300,H:170,P:85,pose:'plat'}],
+revues:()=>[coupe('v',0,[cs(),cs(),cs(),cs()]),{L:360,H:270,P:210,main:1}],
+voitures:()=>[gr(4,7,'vide'),{L:360,H:330,P:50,mur:1}]});
 window.RANGE={KS,MOD,propre,plan,monter,LET,cs};
 }
 </script>

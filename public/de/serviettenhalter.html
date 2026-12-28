@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Serviettenhalter - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=51269ff9"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=b008214a"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Servietten hinten, Salz und Pfeffer vorne, mit Motiv und ein paar Worten.">
 <link rel="canonical" href="https://laserfacile.com/de/serviettenhalter.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/porte-serviettes.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Serviettenhalter - Laser Facile"><meta property="og:description" content="Servietten hinten, Salz und Pfeffer vorne, mit Motiv und ein paar Worten."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/serviettenhalter.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/porte-serviettes.html"],["en","English","../en/napkin-holder.html"],["de","Deutsch","../de/serviettenhalter.html"],["nl","Nederlands","../nl/servethouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"kostenlose-downloads.html\">Kostenlose Downloads<\/a><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=51269ff9"></script><script src="../commun/clipper.js?v=51269ff9"></script><script src="../commun/dessins.js?v=51269ff9"></script><script src="../commun/polices.js?v=51269ff9"></script><script src="../commun/earcut.js?v=51269ff9"></script><script src="../commun/vue3d.js?v=51269ff9"></script><script src="lasers.js?v=51269ff9"></script><script src="matieres.js?v=51269ff9"></script><script src="atelier.js?v=51269ff9"></script>
+<script src="../commun/opentype.min.js?v=b008214a"></script><script src="../commun/clipper.js?v=b008214a"></script><script src="../commun/dessins.js?v=b008214a"></script><script src="../commun/polices.js?v=b008214a"></script><script src="../commun/earcut.js?v=b008214a"></script><script src="../commun/vue3d.js?v=b008214a"></script><script src="lasers.js?v=b008214a"></script><script src="matieres.js?v=b008214a"></script><script src="atelier.js?v=b008214a"></script>
 <script>
 {
 const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
@@ -23,7 +23,7 @@ faire(v,m){const t=m.t,s=m.slot,W=v.w+4,al=[],C=v.peint?['#7a5236','#e3c89a']:[0
  const z0=6,av=n?dt+12:0,xA=n?av+t:t,zp=z0+t+22,x1=xA+v.ep+t,ha=Math.min(118,W*.62),T=[],tv=(nm,a,b,eng,o={},co=C[1],ec)=>{const q=A.traverse(a,b,W,t,s,o);T.push(...q.enc);const e=add(nm,q.cut,[],q.fn,co,ec);e.eng=eng?inter(A.eo(eng(q.l)),offset(q.cut,-.8)):[];return e};
  // profil : x vers l'arrière. Les faces gravées regardent devant
  tv("Boden",[t+.1,z0],[x1-t-.1,z0],0,{},C[1],[0,0,-.6]);
- const fr=tv("Vorderteil",[0,zp+13],[0,z0-3],l=>text(v.txt,v.pol,0,l*.5,W*.7,l*.42).map(r=>r.map(p=>[-p[0],l-p[1]])),{},C[1],[-.6,0,0]);
+ const fr=tv("Vorn",[0,zp+13],[0,z0-3],l=>text(v.txt,v.pol,0,l*.5,W*.7,l*.42).map(r=>r.map(p=>[-p[0],l-p[1]])),{},C[1],[-.6,0,0]);
  if(n){const p=tv("Lochplatte",[t+.1,zp],[xA-t-.1,zp],0,{},C[1],[0,0,.7]);p.cut=diff(p.cut,Array.from({length:n},(_,i)=>circ((i-(n-1)/2)*(W/n),(av)/2-0,dt/2,80)));const q=tv("Mitte",[xA-t,ha*.62],[xA-t,z0+t+.1],0,{},C[1],[0,0,1])}
  const h=ha-6,b=tv("Rückwand",[x1-t,ha*.8],[x1-t,z0-3],0,{q:[.35,.8],te:14},C[1],[.6,0,0]),L=ha*.8-z0+3,hx=v.bo==='droit'?[box2(-W/2,-ha*.2,W/2,.05)]:v.bo==='arche'?[[[-W/2,.05],...Array.from({length:41},(_,i)=>{const a=Math.PI+Math.PI*i/40;return[W/2*Math.cos(a),ha*.32*Math.sin(a)*1]}),[W/2,.05]]]:[[[-W/2,.05],...Array.from({length:61},(_,i)=>{const u=i/60;return[-W/2+W*u,-ha*.16-ha*.09*Math.cos(u*4*Math.PI)]}),[W/2,.05]]],up=hx.map(r=>area(r)<0?[...r].reverse():r);b.cut=union(b.cut,up);b.eng=inter(A.dessin(v.des,0,0,ha*.6,W*.7).map(r=>r.map(p=>[-p[0],ha*.17-p[1]])),offset(b.cut,-1));
  const pro=offset(offset([[[-5,0],[x1+5,0],[x1+5,ha*.8],[x1-t-6,ha*.8],[xA+6,ha*.62],[xA-t-6,ha*.6],[xA-t-9,zp+t+8],[-5,zp+t+(n?10:14)]]],-5),5),pf=union(pro,[box2(-5,0,16,8)],[box2(x1-14,0,x1+5,8)]),jo=diff(diff(pf,[rr((x1)/2,0,x1-36,6,3)]),T);

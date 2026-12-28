@@ -3773,3 +3773,93 @@ Profondeur utile :|Usable depth:|Nutzbare Tiefe:|Nuttige diepte:
 Que voulez-vous construire ?|What do you want to build?|Was möchten Sie bauen?|Wat wil je bouwen?
 Maison, château, village|House, castle, village|Haus, Burg, Dorf|Huis, kasteel, dorp
 Rangement et petit meuble|Storage and small furniture|Aufbewahrung und kleine Möbel|Opbergen en kleine meubels
+Composer un tableau en couches|Compose a layered picture|Schichtbild gestalten|Gelaagd schilderij maken
+Vos décors et vos dessins, empilés en relief|Your scenery and drawings, stacked in relief|Ihre Landschaften und Motive, als Relief gestapelt|Je decors en tekeningen, gestapeld in reliëf
+Construire, inventer, composer, tableau, couches, relief, 3D, paysage, montagne, mer, forêt, ville, enseigne, veilleuse, LED, multicouche, cadre, cadeau, éditeur|Build, invent, compose, picture, layers, relief, 3D, landscape, mountain, sea, forest, city, sign, night light, LED, multilayer, frame, gift, editor|Bauen, erfinden, gestalten, Bild, Schichten, Relief, 3D, Landschaft, Berg, Meer, Wald, Stadt, Schild, Nachtlicht, LED, mehrschichtig, Rahmen, Geschenk, Editor|Bouwen, bedenken, samenstellen, schilderij, lagen, reliëf, 3D, landschap, berg, zee, bos, stad, uithangbord, nachtlampje, LED, meerlaags, kader, cadeau, editor
+Tableau en couches|Layered picture|Schichtbild|Gelaagd schilderij
+Tableau vide|Empty picture|Leeres Bild|Leeg schilderij
+Montagne et forêt|Mountain and forest|Berg und Wald|Berg en bos
+Nuit étoilée, tableau rond|Starry night, round picture|Sternennacht, rundes Bild|Sterrennacht, rond schilderij
+Bord de mer|Seaside|Am Meer|Aan zee
+Ville la nuit, lumineuse|City at night, lit up|Stadt bei Nacht, beleuchtet|Stad bij nacht, verlicht
+Noël, forme de maison|Christmas, house shape|Weihnachten, Hausform|Kerst, in huisvorm
+Moto au soleil couchant|Motorbike at sunset|Motorrad im Sonnenuntergang|Motor bij zonsondergang
+Petit théâtre|Little theatre|Kleines Theater|Klein theater
+Enseigne avec un texte|Sign with a text|Schild mit Text|Uithangbord met tekst
+Plaque pleine|Full panel|Volle Platte|Volle plaat
+Cadre vide|Empty frame|Leerer Rahmen|Leeg kader
+Collines|Hills|Hügel|Heuvels
+Montagnes|Mountains|Berge|Bergen
+Forêt de sapins|Fir forest|Tannenwald|Dennenbos
+Vagues|Waves|Wellen|Golven
+Ville|City|Stadt|Stad
+Herbes hautes|Tall grass|Hohes Gras|Hoog gras
+Nuages en haut|Clouds at the top|Wolken oben|Wolken bovenaan
+Rideaux de scène|Stage curtains|Bühnenvorhang|Toneelgordijnen
+Lune|Moon|Mond|Maan
+Rond|Circle|Kreis|Cirkel
+Le cadre est trop large pour cette taille.|The frame is too wide for this size.|Der Rahmen ist für diese Größe zu breit.|Het kader is te breed voor deze maat.
+Couche|Layer|Schicht|Laag
+une partie ne tient que par un fil. Agrandissez-la ou rapprochez-la du décor.|one part hangs by a thread. Enlarge it or move it closer to the scenery.|Ein Teil hängt nur an einem dünnen Steg. Vergrößern Sie ihn oder rücken Sie ihn näher an die Landschaft.|een deel hangt maar aan een draadje. Maak het groter of zet het dichter bij het decor.
+un morceau ne touche rien et n'a pas assez de bois derrière lui. Rapprochez-le du décor.|one piece touches nothing and has too little wood behind it. Move it closer to the scenery.|Ein Stück berührt nichts und hat zu wenig Holz hinter sich. Rücken Sie es näher an die Landschaft.|een stuk raakt niets en heeft te weinig hout achter zich. Zet het dichter bij het decor.
+Pas de place pour le trou du mur : prenez un cadre d'au moins 18 mm.|No room for the wall hole: use a frame of at least 18 mm.|Kein Platz für das Wandloch: Nehmen Sie einen Rahmen von mindestens 18 mm.|Geen plaats voor het muurgat: neem een kader van minstens 18 mm.
+à coller|to glue on|zum Aufkleben|om op te lijmen
+Cadre avec encoche|Frame with notch|Rahmen mit Kerbe|Kader met inkeping
+Cadre de profondeur|Spacer frame|Abstandsrahmen|Afstandskader
+Un tableau sans bord droit en bas ne tient pas sur des pieds : accrochez-le au mur, ou prenez une autre forme.|A picture without a straight bottom edge cannot stand on feet: hang it on the wall or choose another shape.|Ein Bild ohne gerade Unterkante steht nicht auf Füßen: Hängen Sie es auf oder wählen Sie eine andere Form.|Een schilderij zonder rechte onderkant blijft niet op voetjes staan: hang het op of kies een andere vorm.
+Posez le fond à plat, face vers le haut.|Lay the back panel flat, face up.|Legen Sie die Rückplatte flach hin, Vorderseite nach oben.|Leg de achterplaat plat, met de voorkant naar boven.
+Collez ces cadres sur le fond, encoches en bas. Rangez la guirlande dedans et sortez le fil par l'encoche.|Glue these frames onto the back, notches at the bottom. Tuck the string lights inside and bring the wire out through the notch.|Kleben Sie diese Rahmen auf die Rückplatte, Kerben nach unten. Legen Sie die Lichterkette hinein und führen Sie das Kabel durch die Kerbe hinaus.|Lijm deze kaders op de achterplaat, inkepingen onderaan. Leg het lichtsnoer erin en leid de draad door de inkeping naar buiten.
+Collez cette couche, puis ses petits morceaux dans les contours gravés.|Glue this layer, then its small pieces inside the engraved outlines.|Kleben Sie diese Schicht auf, dann ihre kleinen Teile in die gravierten Umrisse.|Lijm deze laag en dan de kleine stukjes ervan in de gegraveerde omtrekken.
+Collez cette couche, bords bien alignés.|Glue this layer, edges well aligned.|Kleben Sie diese Schicht auf, Kanten genau bündig.|Lijm deze laag, met de randen mooi gelijk.
+Glissez le tableau dans les deux pieds. Sans colle, il se range à plat.|Slide the picture into the two feet. Without glue it stores flat.|Stecken Sie das Bild in die beiden Füße. Ohne Kleber lässt es sich flach verstauen.|Schuif het schilderij in de twee voetjes. Zonder lijm berg je het plat op.
+Couches :|Layers:|Schichten:|Lagen:
+Épaisseur totale :|Total thickness:|Gesamtstärke:|Totale dikte:
+Empilez des couches de bois : un décor sur chacune, puis vos dessins et vos textes par-dessus. Le relief se construit devant vous.|Stack layers of wood: scenery on each one, then your drawings and texts on top. The relief builds up before your eyes.|Stapeln Sie Holzschichten: auf jeder eine Landschaft, darauf Ihre Motive und Texte. Das Relief entsteht vor Ihren Augen.|Stapel lagen hout: op elke laag een decor, met daarop je tekeningen en teksten. Het reliëf ontstaat voor je ogen.
+Le tableau entier|The whole picture|Das ganze Bild|Het hele schilderij
+Il tient|It stands or hangs|Aufstellung|Hoe staat of hangt het
+Debout, sur deux pieds|Upright, on two feet|Stehend, auf zwei Füßen|Rechtop, op twee voetjes
+Au mur, avec un trou|On the wall, with a hole|An der Wand, mit einem Loch|Aan de muur, met een gat
+Sans rien|Nothing|Ohne|Zonder iets
+Place pour une guirlande LED derrière le décor|Room for LED string lights behind the scenery|Platz für eine LED-Lichterkette hinter der Landschaft|Plaats voor een ledsnoer achter het decor
+Voir le tableau peint|Show the picture painted|Bild bemalt zeigen|Schilderij geverfd tonen
+Peignez ou teintez chaque couche avant de coller : c'est beaucoup plus facile.|Paint or stain each layer before gluing: it is much easier.|Bemalen oder beizen Sie jede Schicht vor dem Kleben: Das ist viel einfacher.|Verf of beits elke laag voor je lijmt: dat is veel makkelijker.
+Pour un effet de brume, prenez des teintes claires au fond et sombres devant.|For a misty effect, use light shades at the back and dark ones in front.|Für einen Nebeleffekt nehmen Sie hinten helle und vorn dunkle Töne.|Voor een misteffect neem je achteraan lichte en vooraan donkere tinten.
+Étalez la colle en couche fine, loin des bords, et posez un poids pendant le séchage.|Spread the glue thinly, away from the edges, and put a weight on top while it dries.|Tragen Sie den Leim dünn und mit Abstand zum Rand auf und beschweren Sie alles beim Trocknen.|Smeer de lijm dun uit, weg van de randen, en leg er een gewicht op tijdens het drogen.
+Uniquement des LED à pile : jamais de bougie, ni d'ampoule qui chauffe.|Battery LEDs only: never a candle or a bulb that gets hot.|Nur LEDs mit Batterie: niemals Kerzen oder heiße Lampen.|Alleen leds op batterij: nooit een kaars of een lamp die warm wordt.
+Percez des trous dans une couche, ou choisissez des décors bas : c'est par là que passe la lumière.|Cut holes in a layer or choose low scenery: that is where the light comes through.|Schneiden Sie Löcher in eine Schicht oder wählen Sie niedrige Landschaften: Dort kommt das Licht durch.|Maak gaten in een laag of kies lage decors: daar komt het licht door.
+Au mur, prenez une vis à tête plate de 7 mm au plus.|On the wall, use a screw with a flat head of 7 mm at most.|Nehmen Sie für die Wand eine Schraube mit flachem Kopf von höchstens 7 mm.|Gebruik aan de muur een schroef met een platte kop van hoogstens 7 mm.
+Le tableau vu de face|The picture seen from the front|Das Bild von vorn|Het schilderij van voren gezien
+Ce dessin de style ancien se grave.|This old-style drawing is engraved.|Dieses Motiv im alten Stil wird graviert.|Deze tekening in oude stijl wordt gegraveerd.
+En relief|Raised|Als Relief|In reliëf
+Découpé à jour|Cut through|Durchbrochen|Opengewerkt
+Gravé|Engraved|Graviert|Gegraveerd
+Tourner|Rotate|Drehen|Draaien
+Taille|Size|Größe|Grootte
+Changer le dessin|Change the drawing|Motiv ändern|Tekening wijzigen
+Retourner|Mirror|Spiegeln|Spiegelen
+Fini|Done|Fertig|Klaar
+Décor|Scenery|Landschaft|Decor
+Couleur|Colour|Farbe|Kleur
+Ouverture|Opening|Öffnung|Opening
+Hauteur du décor|Scenery height|Höhe der Landschaft|Hoogte van het decor
+Dessin du décor|Scenery shape|Form der Landschaft|Vorm van het decor
+Un autre au hasard|Another at random|Zufällig eine andere|Willekeurig een andere
+Sur la couche du fond, le décor est gravé.|On the back layer, the scenery is engraved.|Auf der hintersten Schicht wird die Landschaft graviert.|Op de achterste laag wordt het decor gegraveerd.
+Poser sur cette couche|Place on this layer|Auf diese Schicht setzen|Op deze laag plaatsen
+Touchez un dessin pour le régler, glissez-le pour le déplacer, tirez le point pour l'agrandir.|Tap a drawing to adjust it, drag it to move it, pull the dot to resize it.|Tippen Sie auf ein Motiv, um es einzustellen, ziehen Sie es zum Verschieben, ziehen Sie den Punkt zum Vergrößern.|Tik op een tekening om ze in te stellen, sleep om ze te verplaatsen, trek aan de punt om ze te vergroten.
+Les couches, de l'avant vers le fond|Layers, from front to back|Die Schichten, von vorn nach hinten|De lagen, van voor naar achter
+Ajouter une couche|Add a layer|Schicht hinzufügen|Laag toevoegen
+Devant|Front|Vorn|Vooraan
+Au fond|Back|Hinten|Achteraan
+Avancer|Bring forward|Nach vorn|Naar voren
+Reculer|Send back|Nach hinten|Naar achteren
+Cacher les couches de devant pendant que je travaille|Hide the front layers while I work|Vordere Schichten beim Arbeiten ausblenden|De voorste lagen verbergen terwijl ik werk
+Ferme avec grange|Farm with barn|Bauernhof mit Scheune|Boerderij met schuur
+Gare|Train station|Bahnhof|Station
+Chalet de montagne|Mountain chalet|Berghütte|Bergchalet
+Village avec église|Village with church|Dorf mit Kirche|Dorp met kerk
+Présentoir de marché|Market display|Verkaufsaufsteller|Marktdisplay
+Range-peintures pour maquettes|Model paint rack|Farbenregal für Modellbau|Verfrek voor modelbouw
+Boîte à thé|Tea box|Teebox|Theedoos
+Range-revues|Magazine holder|Zeitschriftensammler|Tijdschriftenhouder
+Vitrine à petites voitures|Toy car display|Vitrine für Spielzeugautos|Vitrine voor speelgoedauto's

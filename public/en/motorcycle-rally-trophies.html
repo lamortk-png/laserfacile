@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Motorcycle rally trophies - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=51269ff9"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=b008214a"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="The whole set at once, from first to last, with a raised design and a name plate for the club.">
 <link rel="canonical" href="https://laserfacile.com/en/motorcycle-rally-trophies.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/trophees-de-concentration.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Motorcycle rally trophies - Laser Facile"><meta property="og:description" content="The whole set at once, from first to last, with a raised design and a name plate for the club."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/motorcycle-rally-trophies.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/trophees-de-concentration.html"],["en","English","../en/motorcycle-rally-trophies.html"],["de","Deutsch","../de/pokale-fuer-motorradtreffen.html"],["nl","Nederlands","../nl/trofeeen-voor-motortreffen.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"free-downloads.html\">Free downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=51269ff9"></script><script src="../commun/clipper.js?v=51269ff9"></script><script src="../commun/dessins.js?v=51269ff9"></script><script src="../commun/polices.js?v=51269ff9"></script><script src="../commun/earcut.js?v=51269ff9"></script><script src="../commun/vue3d.js?v=51269ff9"></script><script src="lasers.js?v=51269ff9"></script><script src="matieres.js?v=51269ff9"></script><script src="atelier.js?v=51269ff9"></script>
+<script src="../commun/opentype.min.js?v=b008214a"></script><script src="../commun/clipper.js?v=b008214a"></script><script src="../commun/dessins.js?v=b008214a"></script><script src="../commun/polices.js?v=b008214a"></script><script src="../commun/earcut.js?v=b008214a"></script><script src="../commun/vue3d.js?v=b008214a"></script><script src="lasers.js?v=b008214a"></script><script src="matieres.js?v=b008214a"></script><script src="atelier.js?v=b008214a"></script>
 <script>
 {
 const{rr,circ,ell,rect,box2,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
@@ -20,7 +20,7 @@ const IMG=A.images();
 // image de l'ordinateur, détourée, à la taille voulue
 const detour=(im,h,l)=>{const d=IMG.detoure(im),k=Math.min(h/100,l/d.l);return{cut:move(d.cut,0,0,k),eng:[],z:[],h:100*k,img:{x:d.box.x*k,y:d.box.y*k,w:d.box.w*k,h:d.box.h*k}}};
 // badge : l'image (ou le dessin) posée sur une forme régulière au lieu de suivre son contour. Une photo pleine remplit la forme, un logo détouré y tient en entier
-const BAD=[['suivre',"Follow the outline of the image"],['rond',"Round"],['ovale',"Oval"],['rect',"Rounded rectangle"],['ecusson',"Shield"],['hexagone',"Hexagon"]];
+const BAD=[['suivre',"Follow the outline of the image"],['rond',"Circle"],['ovale',"Oval"],['rect',"Rounded rectangle"],['ecusson',"Shield"],['hexagone',"Hexagon"]];
 const cercle=P=>{let x=0,y=0;for(const p of P){x+=p[0]/P.length;y+=p[1]/P.length}for(let i=1;i<=400;i++){let m=-1,q=P[0];for(const p of P){const d=Math.hypot(p[0]-x,p[1]-y);if(d>m){m=d;q=p}}x+=(q[0]-x)/(i+1);y+=(q[1]-y)/(i+1)}return[x,y,Math.max(...P.map(p=>Math.hypot(p[0]-x,p[1]-y)))]};
 function badge(s,ty,H,L,zoom,filet){const b=bb(s.cut),w=b[2]-b[0],h=b[3]-b[1],plein=s.img&&s.cut.reduce((q,r)=>q+area(r),0)>w*h*.93,P=s.cut.flat();let x=(b[0]+b[2])/2,y=(b[1]+b[3])/2,F;
  const tient=(f,pas)=>{let k=1;if(plein){const q=bb(f(1));k=Math.min(w/(q[2]-q[0]),h/(q[3]-q[1]));return f(k)}const c=move(s.cut,-x,-y);while(k<4&&diff(c,offset(f(k),-Math.max(w,h)*.02)).length)k*=1.02;return f(k)};
