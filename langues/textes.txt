@@ -3675,3 +3675,98 @@ L'image est réduite pour ne pas cacher le texte. Pour l'agrandir, diminuez la t
 Téléchargements gratuits|Free downloads|Kostenlose Downloads|Gratis downloads
 Réglages LightBurn, tests et motifs SVG|LightBurn settings, tests and SVG designs|LightBurn-Einstellungen, Tests und SVG-Motive|LightBurn-instellingen, tests en SVG-motieven
 Télécharger, gratuit, clb, bibliothèque de matériaux, réglage, vitesse, puissance, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, motif, alphabet|Download, free, clb, material library, settings, speed, power, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, design, alphabet|Download, kostenlos, clb, Materialbibliothek, Einstellung, Geschwindigkeit, Leistung, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, Motiv, Alphabet|Downloaden, gratis, clb, materiaalbibliotheek, instelling, snelheid, vermogen, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, motief, alfabet
+Construire un rangement|Build your own storage|Aufbewahrung selbst bauen|Zelf een kastje bouwen
+Étagères, tiroirs et portes, case par case|Shelves, drawers and doors, one compartment at a time|Böden, Schubladen und Türen, Fach für Fach|Planken, lades en deuren, vak per vak
+Construire, inventer, plan, dessiner, meuble, étagère, casier, tiroir, porte, armoire, commode, boîte à compartiments, vis, épices, figurines, outils, atelier, organiseur, maison de poupée, éditeur, 3D|Build, invent, plan, draw, furniture, shelf, pigeonhole, drawer, door, cabinet, chest of drawers, compartment box, screws, spices, figurines, tools, workshop, organiser, organizer, dollhouse, editor, 3D|Bauen, erfinden, Plan, zeichnen, Möbel, Regal, Fach, Schublade, Tür, Schrank, Kommode, Sortierkasten, Schrauben, Gewürze, Figuren, Werkzeug, Werkstatt, Organizer, Puppenhaus, Editor, 3D|Bouwen, bedenken, plan, tekenen, meubel, rek, vak, lade, deur, kast, commode, vakjesdoos, schroeven, kruiden, figuurtjes, gereedschap, atelier, organizer, poppenhuis, editor, 3D
+Ouvert|Open|Offen|Open
+Porte à gauche|Door, hinged left|Tür, Anschlag links|Deur, scharnier links
+Porte à droite|Door, hinged right|Tür, Anschlag rechts|Deur, scharnier rechts
+Deux portes|Two doors|Zwei Türen|Twee deuren
+Rangement trop petit pour cette épaisseur de bois : agrandissez-le.|Too small for this wood thickness: make it bigger.|Zu klein für diese Holzstärke: Vergrößern Sie das Möbel.|Te klein voor deze houtdikte: maak het groter.
+Une étagère est très longue pour cette épaisseur : elle pliera. Ajoutez une séparation ou prenez un bois plus épais.|A shelf is very long for this thickness: it will sag. Add a divider or use thicker wood.|Ein Boden ist für diese Stärke sehr lang: Er biegt sich durch. Fügen Sie eine Trennwand hinzu oder nehmen Sie dickeres Holz.|Een plank is erg lang voor deze dikte: ze zal doorbuigen. Voeg een tussenschot toe of neem dikker hout.
+Une case fait moins de 10 mm : élargissez-la ou enlevez une séparation.|One compartment is under 10 mm: widen it or remove a divider.|Ein Fach ist kleiner als 10 mm: Verbreitern Sie es oder entfernen Sie eine Trennwand.|Een vak is kleiner dan 10 mm: maak het breder of verwijder een tussenschot.
+Une case est trop petite pour un tiroir : elle reste ouverte.|One compartment is too small for a drawer: it stays open.|Ein Fach ist zu klein für eine Schublade: Es bleibt offen.|Een vak is te klein voor een lade: het blijft open.
+Une case est trop petite pour une porte : elle reste ouverte.|One compartment is too small for a door: it stays open.|Ein Fach ist zu klein für eine Tür: Es bleibt offen.|Een vak is te klein voor een deur: het blijft open.
+Deux portes ont leurs pivots trop près, de part et d'autre d'une étagère : changez le côté d'une charnière.|Two doors have their pivots too close, above and below a shelf: change the hinge side of one.|Zwei Türen haben ihre Drehzapfen über und unter einem Boden zu dicht beieinander: Wechseln Sie bei einer die Anschlagseite.|Twee deuren hebben hun draaipennen te dicht bij elkaar, boven en onder een plank: verander de scharnierkant van één deur.
+Pas de place pour une poignée sur les côtés.|No room for a handle in the sides.|Kein Platz für einen Griff in den Seiten.|Geen plaats voor een handvat in de zijkanten.
+Pas assez de place en haut du dos pour les deux trous de fixation.|Not enough room at the top of the back for the two mounting holes.|Oben in der Rückwand ist nicht genug Platz für die zwei Aufhängelöcher.|Niet genoeg plaats bovenaan de achterkant voor de twee ophanggaten.
+Les trous d'une étagère se touchent : mettez-en moins, ou plus petits.|The holes in a shelf touch each other: use fewer or smaller ones.|Die Löcher in einem Boden berühren sich: Nehmen Sie weniger oder kleinere.|De gaten in een plank raken elkaar: neem er minder of kleinere.
+Quelques trous tombent sur un assemblage : ils ne sont pas découpés.|A few holes fall on a joint: they are not cut.|Einige Löcher liegen auf einer Verbindung: Sie werden nicht geschnitten.|Enkele gaten vallen op een verbinding: ze worden niet gesneden.
+Emboîtez les séparations entre elles à blanc, sans colle, les plus petites d'abord. Le bord sans tenon va devant.|Dry-fit the dividers together without glue, smallest first. The edge without tabs goes to the front.|Stecken Sie die Trennwände zuerst ohne Leim zusammen, die kleinsten zuerst. Die Kante ohne Zapfen kommt nach vorn.|Steek de tussenschotten eerst zonder lijm in elkaar, de kleinste eerst. De rand zonder pennen komt vooraan.
+Glissez les deux côtés sur les tenons.|Slide both sides onto the tabs.|Schieben Sie die beiden Seiten auf die Zapfen.|Schuif de twee zijkanten op de pennen.
+Placez les portes avant de fermer : leurs petits pivots entrent dans les trous ronds, au-dessus et au-dessous. Une porte entre deux étagères se place avant les côtés. Pas de colle sur les pivots.|Fit the doors before closing: their small pivots go into the round holes above and below. A door between two shelves goes in before the sides. No glue on the pivots.|Setzen Sie die Türen vor dem Schließen ein: Ihre kleinen Drehzapfen kommen in die runden Löcher oben und unten. Eine Tür zwischen zwei Böden kommt vor den Seiten hinein. Kein Leim an die Zapfen.|Plaats de deuren voor je sluit: hun kleine draaipennen gaan in de ronde gaten boven en onder. Een deur tussen twee planken plaats je vóór de zijkanten. Geen lijm op de draaipennen.
+Fermez avec le fond et le dessus.|Close with the bottom and the top.|Schließen Sie mit Boden und Deckel.|Sluit met de bodem en de bovenkant.
+Emboîtez cette plaque en dernier : elle met tout d'équerre. Quand tout va bien, démontez, collez et serrez.|Fit this panel last: it squares everything up. When all is well, take it apart, glue and clamp.|Stecken Sie diese Platte zuletzt auf: Sie richtet alles rechtwinklig aus. Wenn alles passt, wieder zerlegen, leimen und spannen.|Plaats deze plaat als laatste: ze zet alles haaks. Als alles past, haal je het uit elkaar, lijm je het en klem je het vast.
+Tiroir, Fond|Drawer, Bottom|Schublade, Boden|Lade, Bodem
+Tiroir, Côté gauche|Drawer, Left side|Schublade, Linke Seite|Lade, Linkerkant
+Tiroir, Côté droit|Drawer, Right side|Schublade, Rechte Seite|Lade, Rechterkant
+Tiroir, Avant|Drawer, Front|Schublade, Vorne|Lade, Voorkant
+Tiroir, Arrière|Drawer, Back|Schublade, Hinten|Lade, Achterkant
+Assemblez chaque tiroir. Le numéro est celui de sa case.|Assemble each drawer. Its number is that of its compartment.|Bauen Sie jede Schublade zusammen. Die Nummer ist die ihres Fachs.|Zet elke lade in elkaar. Het nummer is dat van haar vak.
+Collez les rebords devant, et les butées juste derrière les portes.|Glue the front lips in place, and the stops just behind the doors.|Leimen Sie die Vorderkanten vorn an und die Anschläge direkt hinter die Türen.|Lijm de voorranden vooraan en de aanslagen vlak achter de deuren.
+Collez le pignon sur le dessus, au bord, puis les deux pans du toit.|Glue the gable on top, at the edge, then the two roof panels.|Leimen Sie den Giebel oben an die Kante, dann die beiden Dachflächen.|Lijm de gevel bovenaan op de rand en dan de twee dakvlakken.
+Coupez un meuble vide en cases, puis mettez-y des tiroirs, des portes ou des étagères. Les emboîtements se font tout seuls.|Divide an empty cabinet into compartments, then add drawers, doors or shelves. The joints are made for you.|Teilen Sie ein leeres Möbel in Fächer und setzen Sie Schubladen, Türen oder Böden ein. Die Steckverbindungen entstehen von selbst.|Verdeel een leeg kastje in vakken en zet er lades, deuren of planken in. De verbindingen worden vanzelf gemaakt.
+Si un tiroir force, montez à 0,8.|If a drawer sticks, go up to 0.8.|Wenn eine Schublade klemmt, gehen Sie auf 0,8.|Als een lade klemt, ga dan naar 0,8.
+Les mesures|Dimensions|Die Maße|De maten
+La forme|Shape|Die Form|De vorm
+Position|Position|Position|Stand
+Debout, ouvert devant|Upright, open at the front|Stehend, vorne offen|Rechtop, vooraan open
+À plat, ouvert dessus|Flat, open at the top|Liegend, oben offen|Plat, bovenaan open
+À plat : une boîte à compartiments ou un range-tiroir.|Flat: a compartment box or a drawer organiser.|Liegend: ein Sortierkasten oder ein Schubladeneinsatz.|Plat: een vakjesdoos of een lade-indeling.
+Le haut|The top|Oben|De bovenkant
+Toit de maison|House roof|Hausdach|Huisdak
+Toit de maison, plus bas|House roof, lower|Hausdach, flacher|Huisdak, lager
+Hauteur des pieds (mm)|Foot height (mm)|Höhe der Füße (mm)|Hoogte van de poten (mm)
+0 : sans pieds.|0: no feet.|0: ohne Füße.|0: zonder poten.
+Avec un dos|With a back panel|Mit Rückwand|Met een achterwand
+Trous pour l'accrocher au mur|Holes to hang it on the wall|Löcher zum Aufhängen an der Wand|Gaten om het aan de muur te hangen
+Poignées dans les côtés|Handles in the sides|Griffe in den Seiten|Handvatten in de zijkanten
+La décoration|Decoration|Die Verzierung|De versiering
+Prise des tiroirs et des portes|Pull for drawers and doors|Griff der Schubladen und Türen|Greep van lades en deuren
+Demi-lune|Half-moon|Halbmond|Halve maan
+Trou rond|Round hole|Rundes Loch|Rond gat
+Texte sur le côté droit|Text on the right side|Text auf der rechten Seite|Tekst op de rechterkant
+Découpez d'abord un essai d'emboîtement : ici, beaucoup de pièces entrent les unes dans les autres.|Cut a joint test first: here, many parts fit into one another.|Schneiden Sie zuerst einen Stecktest: Hier greifen viele Teile ineinander.|Snijd eerst een pastest: hier gaan veel onderdelen in elkaar.
+Montez tout une fois sans colle.|Assemble everything once without glue.|Bauen Sie alles einmal ohne Leim zusammen.|Zet alles één keer zonder lijm in elkaar.
+Le numéro des cases et la lettre des séparations sont les mêmes sur le plan, dans la vue 3D et sur la notice.|Compartment numbers and divider letters are the same on the plan, in the 3D view and in the instructions.|Die Nummern der Fächer und die Buchstaben der Trennwände sind im Plan, in der 3D-Ansicht und in der Anleitung gleich.|De nummers van de vakken en de letters van de tussenschotten zijn dezelfde op het plan, in de 3D-weergave en in de handleiding.
+Poncez les côtés des tiroirs et passez-y un peu de bougie : ils glisseront mieux.|Sand the drawer sides and rub them with a little candle wax: they will slide better.|Schleifen Sie die Seiten der Schubladen und reiben Sie sie mit etwas Kerzenwachs ein: So gleiten sie besser.|Schuur de zijkanten van de lades en wrijf er wat kaarsvet op: ze glijden dan beter.
+Au mur, prenez des vis et des chevilles adaptées. N'y mettez rien de lourd : c'est du bois mince et collé.|On the wall, use suitable screws and plugs. Put nothing heavy in it: this is thin, glued wood.|Nehmen Sie für die Wand passende Schrauben und Dübel. Stellen Sie nichts Schweres hinein: Es ist dünnes, geleimtes Holz.|Gebruik aan de muur geschikte schroeven en pluggen. Zet er niets zwaars in: het is dun, gelijmd hout.
+Sans dos, le meuble peut se mettre de travers : serrez-le bien d'équerre pendant le séchage.|Without a back it can lean out of square: clamp it square while the glue dries.|Ohne Rückwand kann sich das Möbel verziehen: Spannen Sie es beim Trocknen rechtwinklig.|Zonder achterwand kan het kastje scheef gaan staan: klem het haaks tijdens het drogen.
+Le meuble vu de face|The cabinet seen from the front|Das Möbel von vorn|Het kastje van voren gezien
+Touchez une case pour la remplir ou la couper. Glissez une séparation pour la déplacer.|Tap a compartment to fill it or divide it. Drag a divider to move it.|Tippen Sie auf ein Fach, um es zu füllen oder zu teilen. Ziehen Sie eine Trennwand, um sie zu verschieben.|Tik op een vak om het te vullen of te verdelen. Sleep een tussenschot om het te verplaatsen.
+Percer des trous dedans, pour ranger des outils ou des flacons|Cut holes in it, to hold tools or small bottles|Löcher hineinschneiden, für Werkzeug oder Fläschchen|Gaten erin maken, voor gereedschap of flesjes
+Diamètre (mm)|Diameter (mm)|Durchmesser (mm)|Diameter (mm)
+Trous par rang|Holes per row|Löcher pro Reihe|Gaten per rij
+Rangs|Rows|Reihen|Rijen
+Rendre les cases égales|Make the compartments equal|Fächer gleich groß machen|Vakken even groot maken
+Enlever|Remove|Entfernen|Verwijderen
+Case|Compartment|Fach|Vak
+Couper en colonnes|Split into columns|In Spalten teilen|In kolommen verdelen
+Couper côte à côte|Split side by side|Nebeneinander teilen|Naast elkaar verdelen
+Couper en rangées|Split into rows|In Reihen teilen|In rijen verdelen
+Couper en étages|Split into levels|Übereinander teilen|Boven elkaar verdelen
+Hauteur du rebord (mm)|Lip height (mm)|Höhe der Vorderkante (mm)|Hoogte van de voorrand (mm)
+Texte gravé|Engraved text|Gravierter Text|Gegraveerde tekst
+Choisir un dessin|Choose a design|Motiv wählen|Kies een tekening
+Enlever le dessin|Remove the design|Motiv entfernen|Tekening verwijderen
+Même contenu dans toute la rangée|Same content in the whole row|Gleicher Inhalt in der ganzen Reihe|Zelfde inhoud in de hele rij
+Meuble vide|Empty cabinet|Leeres Möbel|Leeg kastje
+Petit meuble de bureau|Small desk cabinet|Kleines Schreibtischmöbel|Bureaukastje
+Tiroirs à vis|Screw drawers|Schraubenschubladen|Schroevenlades
+Casier à figurines|Figurine display|Setzkasten für Figuren|Vakkenkastje voor figuurtjes
+Étagère à épices|Spice rack|Gewürzregal|Kruidenrek
+Porte-outils mural|Wall tool holder|Werkzeughalter für die Wand|Gereedschapsrek voor de muur
+Range-tiroir|Drawer organiser|Schubladeneinsatz|Lade-indeling
+Maison de poupée ouverte|Open dollhouse|Offenes Puppenhaus|Open poppenhuis
+Petite armoire|Small cupboard|Schränkchen|Kastje met deuren
+Vu de dessus.|Seen from above.|Von oben gesehen.|Van boven gezien.
+Vu de devant.|Seen from the front.|Von vorn gesehen.|Van voren gezien.
+Les mesures sont celles de l'intérieur, en mm.|Sizes are inside measurements, in mm.|Die Maße gelten innen, in mm.|De maten zijn binnenmaten, in mm.
+Construire plutôt une maison ou un château|Build a house or a castle instead|Lieber ein Haus oder eine Burg bauen|Liever een huis of een kasteel bouwen
+Construire plutôt un rangement|Build storage instead|Lieber eine Aufbewahrung bauen|Liever een opbergkastje bouwen
+Cette case est trop petite pour être coupée ainsi.|This compartment is too small to be split like that.|Dieses Fach ist zu klein, um so geteilt zu werden.|Dit vak is te klein om zo te verdelen.
+Vos bâtiments, meubles et boîtes, pièce par pièce|Your buildings, furniture and boxes, piece by piece|Ihre Gebäude, Möbel und Kästen, Teil für Teil|Je gebouwen, kastjes en dozen, stuk voor stuk
+Dessous|Underside|Unterseite|Onderkant
+Cases :|Compartments:|Fächer:|Vakken:
+Hauteur utile :|Usable height:|Nutzbare Höhe:|Nuttige hoogte:
+Profondeur utile :|Usable depth:|Nutzbare Tiefe:|Nuttige diepte:
