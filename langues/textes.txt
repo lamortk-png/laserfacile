@@ -3863,3 +3863,60 @@ Range-peintures pour maquettes|Model paint rack|Farbenregal für Modellbau|Verfr
 Boîte à thé|Tea box|Teebox|Theedoos
 Range-revues|Magazine holder|Zeitschriftensammler|Tijdschriftenhouder
 Vitrine à petites voitures|Toy car display|Vitrine für Spielzeugautos|Vitrine voor speelgoedauto's
+Assembler ses propres pièces|Build from your own flat parts|Eigene Teile zusammenstecken|Bouwen met je eigen onderdelen
+Des pièces plates qui s'emboîtent toutes seules|Flat parts that join on their own|Flache Teile, die von selbst ineinandergreifen|Platte onderdelen die vanzelf in elkaar passen
+Construire, inventer, dessiner, assembler, emboîter, puzzle 3D, support téléphone, table, chien, animal, avion, sapin, serre-livres, prototype, éditeur, 3D|Build, invent, draw, assemble, interlock, 3D puzzle, phone stand, table, dog, animal, plane, fir tree, bookends, prototype, editor, 3D|Bauen, erfinden, zeichnen, zusammenstecken, 3D-Puzzle, Handyhalter, Tisch, Hund, Tier, Flugzeug, Tanne, Buchstützen, Prototyp, Editor, 3D|Bouwen, bedenken, tekenen, monteren, 3D-puzzel, telefoonstandaard, tafel, hond, dier, vliegtuig, den, boekensteun, prototype, editor, 3D
+Assemblage libre|Free assembly|Freies Bauen|Vrij bouwen
+Rien du tout|Nothing at all|Ganz leer|Helemaal leeg
+Support de téléphone|Phone stand|Handyhalter|Telefoonstandaard
+Petite table|Small table|Kleiner Tisch|Tafeltje
+Sapin croisé|Slotted fir tree|Gesteckte Tanne|Gekruiste den
+Chien|Dog|Hund|Hond
+Avion|Plane|Flugzeug|Vliegtuig
+Bac à livres|Book tray|Bücherablage|Boekenbak
+Debout, de face|Upright, facing front|Stehend, von vorn|Rechtop, van voren
+Debout, de côté|Upright, sideways|Stehend, von der Seite|Rechtop, van opzij
+À plat|Flat|Liegend|Plat
+Tracé libre|Free outline|Freie Form|Vrije vorm
+Triangle|Triangle|Dreieck|Driehoek
+Deux emboîtements se touchent sur une même pièce : écartez un peu les pièces voisines.|Two joints touch on the same part: move the neighbouring parts a little apart.|Zwei Verbindungen berühren sich auf demselben Teil: Rücken Sie die Nachbarteile etwas auseinander.|Twee verbindingen raken elkaar op hetzelfde onderdeel: schuif de buren wat uit elkaar.
+Deux pièces occupent la même place : écartez-les (en rouge sur le plan).|Two parts take up the same space: move them apart (red on the plan).|Zwei Teile liegen am selben Platz: Rücken Sie sie auseinander (rot im Plan).|Twee onderdelen zitten op dezelfde plaats: schuif ze uit elkaar (rood op het plan).
+Une pièce est coupée en morceaux par ses fentes ou ses trous.|One part is cut into pieces by its slots or holes.|Ein Teil wird durch seine Schlitze oder Löcher in Stücke geteilt.|Een onderdeel wordt door zijn sleuven of gaten in stukken gesneden.
+Il n'y a pas encore de pièce : ajoutez-en une.|There is no part yet: add one.|Es gibt noch kein Teil: Fügen Sie eines hinzu.|Er is nog geen onderdeel: voeg er een toe.
+Une pièce ne touche aucune autre : rapprochez-la jusqu'à ce qu'elle s'accroche.|One part touches no other: move it closer until it snaps on.|Ein Teil berührt kein anderes: Schieben Sie es heran, bis es einrastet.|Een onderdeel raakt geen ander: schuif het dichterbij tot het vastklikt.
+Assemblez à blanc, sans colle. Commencez par les pièces du milieu, puis ajoutez celles qui les ferment. Collez quand tout est en place.|Dry-fit everything without glue. Start with the middle parts, then add those that close them in. Glue when all is in place.|Stecken Sie alles zuerst ohne Leim zusammen. Beginnen Sie mit den mittleren Teilen, dann kommen die, die sie einschließen. Leimen Sie, wenn alles sitzt.|Zet alles eerst zonder lijm in elkaar. Begin met de middelste onderdelen en voeg dan toe wat ze insluit. Lijm als alles op zijn plaats zit.
+Pièces :|Parts:|Teile:|Onderdelen:
+Taille :|Size:|Größe:|Grootte:
+D'après le calcul, il tient debout.|By calculation, it stands up.|Nach der Berechnung steht es stabil.|Volgens de berekening blijft het staan.
+D'après le calcul, il risque de basculer.|By calculation, it may tip over.|Nach der Berechnung kann es kippen.|Volgens de berekening kan het omvallen.
+De face|Front|Von vorn|Van voren
+De côté|Side|Von der Seite|Van opzij
+De dessus|Top|Von oben|Van boven
+Posez des pièces plates, debout ou à plat. Là où deux pièces se croisent ou se touchent, l'outil fait les fentes et les tenons.|Place flat parts, upright or lying down. Where two parts cross or touch, the tool makes the slots and tabs.|Setzen Sie flache Teile, stehend oder liegend. Wo sich zwei Teile kreuzen oder berühren, macht das Werkzeug Schlitze und Zapfen.|Plaats platte onderdelen, rechtop of liggend. Waar twee onderdelen elkaar kruisen of raken, maakt de tool sleuven en pennen.
+L'objet entier|The whole object|Das ganze Objekt|Het hele voorwerp
+Agrandir ou réduire (%)|Enlarge or reduce (%)|Vergrößern oder verkleinern (%)|Vergroten of verkleinen (%)
+Les fentes gardent la bonne largeur.|The slots keep the right width.|Die Schlitze behalten die richtige Breite.|De sleuven houden de juiste breedte.
+Une couleur par pièce|One colour per part|Eine Farbe pro Teil|Eén kleur per onderdeel
+Une pièce qui traverse l'autre fait une fente. Une pièce qui s'arrête contre l'autre fait des tenons.|A part that goes through another makes a slot. A part that stops against another makes tabs.|Ein Teil, das durch ein anderes geht, ergibt einen Schlitz. Ein Teil, das an einem anderen endet, ergibt Zapfen.|Een onderdeel dat door een ander gaat, maakt een sleuf. Een onderdeel dat tegen een ander stopt, maakt pennen.
+L'outil ne vérifie pas l'ordre de montage : cherchez-le dans votre tête, ou avec un essai en carton.|The tool does not check the assembly order: work it out in your head, or with a cardboard test.|Das Werkzeug prüft die Montagereihenfolge nicht: Überlegen Sie sie vorher oder testen Sie mit Karton.|De tool controleert de montagevolgorde niet: bedenk die zelf, of test met karton.
+Le calcul d'équilibre suppose un sol plat et un objet vide. Un téléphone ou un livre change tout.|The balance calculation assumes a flat surface and an empty object. A phone or a book changes everything.|Die Standberechnung gilt für ebenen Boden und ein leeres Objekt. Ein Handy oder Buch ändert alles.|De evenwichtsberekening gaat uit van een vlakke ondergrond en een leeg voorwerp. Een telefoon of een boek verandert alles.
+Le plan|The plan|Der Plan|Het plan
+Touchez une pièce pour la régler.|Tap a part to adjust it.|Tippen Sie auf ein Teil, um es einzustellen.|Tik op een onderdeel om het in te stellen.
+Pièce|Part|Teil|Onderdeel
+Gauche, droite|Left, right|Links, rechts|Links, rechts
+Avant, arrière|Front, back|Vorn, hinten|Voor, achter
+Bas, haut|Down, up|Unten, oben|Onder, boven
+Tourner (degrés)|Rotate (degrees)|Drehen (Grad)|Draaien (graden)
+Arrondi des coins (mm)|Corner rounding (mm)|Eckenrundung (mm)|Afronding van de hoeken (mm)
+Trou, largeur|Hole, width|Loch, Breite|Gat, breedte
+Trou, hauteur|Hole, height|Loch, Höhe|Gat, hoogte
+Enlever ce trou|Remove this hole|Dieses Loch entfernen|Dit gat verwijderen
+Trou rectangle|Rectangular hole|Rechteckiges Loch|Rechthoekig gat
+Copier en face|Copy to the opposite side|Gegenüber kopieren|Kopiëren naar de overkant
+Glissez un point pour changer la forme.|Drag a point to change the shape.|Ziehen Sie einen Punkt, um die Form zu ändern.|Sleep een punt om de vorm te veranderen.
+Touchez le plan pour poser les points du contour, l'un après l'autre. Touchez le premier point pour fermer.|Tap the plan to place the outline points one after another. Tap the first point to close.|Tippen Sie auf den Plan, um die Punkte der Form nacheinander zu setzen. Tippen Sie zum Schließen auf den ersten Punkt.|Tik op het plan om de punten van de omtrek één voor één te plaatsen. Tik op het eerste punt om te sluiten.
+Fermer le contour|Close the outline|Form schließen|Omtrek sluiten
+Enlever le dernier point|Remove the last point|Letzten Punkt entfernen|Laatste punt verwijderen
+Abandonner|Cancel|Abbrechen|Annuleren
+Glissez une pièce pour la déplacer : elle s'accroche aux autres. Changez de vue pour la placer dans l'autre sens.|Drag a part to move it: it snaps to the others. Change the view to place it in the other direction.|Ziehen Sie ein Teil, um es zu verschieben: Es rastet an den anderen ein. Wechseln Sie die Ansicht, um es in der anderen Richtung zu platzieren.|Sleep een onderdeel om het te verplaatsen: het klikt vast aan de andere. Verander van aanzicht om het in de andere richting te plaatsen.
+Ajouter une pièce dans cette vue|Add a part in this view|Teil in dieser Ansicht hinzufügen|Onderdeel toevoegen in dit aanzicht

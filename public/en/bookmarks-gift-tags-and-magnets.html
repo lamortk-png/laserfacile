@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Bookmarks, gift tags and magnets - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=b008214a"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=db485832"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Small pieces to make in batches: one per name, with a picture and a message.">
 <link rel="canonical" href="https://laserfacile.com/en/bookmarks-gift-tags-and-magnets.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/marque-pages-etiquettes-et-aimants.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Bookmarks, gift tags and magnets - Laser Facile"><meta property="og:description" content="Small pieces to make in batches: one per name, with a picture and a message."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/bookmarks-gift-tags-and-magnets.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/marque-pages-etiquettes-et-aimants.html"],["en","English","../en/bookmarks-gift-tags-and-magnets.html"],["de","Deutsch","../de/lesezeichen-anhaenger-und-magnete.html"],["nl","Nederlands","../nl/boekenleggers-labels-en-magneten.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"free-downloads.html\">Free downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=b008214a"></script><script src="../commun/clipper.js?v=b008214a"></script><script src="../commun/dessins.js?v=b008214a"></script><script src="../commun/polices.js?v=b008214a"></script><script src="../commun/earcut.js?v=b008214a"></script><script src="../commun/vue3d.js?v=b008214a"></script><script src="lasers.js?v=b008214a"></script><script src="matieres.js?v=b008214a"></script><script src="atelier.js?v=b008214a"></script>
+<script src="../commun/opentype.min.js?v=db485832"></script><script src="../commun/clipper.js?v=db485832"></script><script src="../commun/dessins.js?v=db485832"></script><script src="../commun/polices.js?v=db485832"></script><script src="../commun/earcut.js?v=db485832"></script><script src="../commun/vue3d.js?v=db485832"></script><script src="lasers.js?v=db485832"></script><script src="matieres.js?v=db485832"></script><script src="atelier.js?v=db485832"></script>
 <script>
 {
 const{rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,draw,svg}=A,PL=VUE3D.plan,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
@@ -22,7 +22,7 @@ faire(v,m){const t=m.t,L=v.l,T=v.ty,al=[],E=A.liste(v.li).slice(0,150),parts=[];
  for(const n of E){let c,e=[],tr=[];if(T==='page'){const w=L*.26,f=[rr(0,0,w,L,w*.2)];tr=[circ(0,L/2-w*.2,Math.max(1.8,w*.07),30)];const lt=L*.52;e=[...A.dessin(v.des,0,L*.3,w*.78,w*.78),...rot(text(n,v.pol,0,0,lt,w*.5),Math.PI/2).map(r=>r.map(p=>[p[0]-w*.06,p[1]-L*.08])),...text(v.msg,v.pol,0,-L*.44,w*.82,L*.028),...diff(offset(f,-w*.06),offset(f,-w*.06-.6))];c=f}
   else if(T==='cadeau'){const h=L*.56,p=[[-L/2+h*.28,-h/2],[L/2,-h/2],[L/2,h/2],[-L/2+h*.28,h/2],[-L/2,h*.2],[-L/2,-h*.2]],f=offset(offset([p],-2),2);tr=[circ(-L/2+h*.2,0,Math.max(1.8,h*.06),30)];const x=L*.07,ic=v.des!=='aucun'?h*.34:0;e=[...A.dessin(v.des,x,h*.27,ic,L*.4),...text(n,v.pol,x,ic?-h*.06:h*.08,L*.66,h*.27),...text(v.msg,v.pol,x,-h*.32,L*.62,h*.12),...diff(offset(f,-1.8),offset(f,-2.4))];c=f}
   else{const r=A.RATIO[v.fo]||1,h=L*r,f=A.forme(v.fo,L,h),z=A.ZONE[v.fo]||[.7,.6,0,1],s=A.sommet(f);if(T==='pend'){const q=Math.max(2.6,L*.085);c=union(f,[circ(0,s+q*.35,q,30)]);tr=[circ(0,s+q*.45,q*.5,24)]}else c=f;const ic=v.des!=='aucun'&&h*z[1]>L*.24,w=L*z[0],hh=h*z[1],y=h*z[2];e=[...(ic?A.dessin(v.des,0,y+hh*.27,hh*.42,w*.6):[]),...text(n,v.pol,0,y+(ic?-hh*.13:hh*.1),w,hh*(ic?.34:.5)),...(T==='aimant'?text(v.msg,v.pol,0,y-hh*.42,w*.8,hh*.14):[])]}
-  parts.push({n:"Piece",cut:diff(c,tr),eng:inter(diff(A.eo(e),offset(tr,1)),offset(c,-.5))})}
+  parts.push({n:"Part",cut:diff(c,tr),eng:inter(diff(A.eo(e),offset(tr,1)),offset(c,-.5))})}
  return{parts,montage:false,alertes:al,info:`${E.length} pieces.`,nom:{page:'marque-pages',cadeau:'etiquettes-cadeau',aimant:'aimants',pend:'pendentifs'}[T]}}});
 }
 </script></body></html>
