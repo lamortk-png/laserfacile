@@ -3666,3 +3666,8 @@ Sans nom|No name|Ohne Namen|Zonder naam
 Le dessin de chaque boule|The picture on each bauble|Das Motiv jeder Kugel|De tekening van elke kerstbal
 Cliquez sur une boule pour changer son dessin.|Click a bauble to change its picture.|Klicken Sie auf eine Kugel, um das Motiv zu ändern.|Klik op een kerstbal om de tekening te veranderen.
 Reprendre les dessins de la série|Go back to the series pictures|Motive der Serie wiederherstellen|Terug naar de tekeningen van de reeks
+Forme du badge|Badge shape|Form des Abzeichens|Vorm van de badge
+Suivre le contour de l'image|Follow the outline of the image|Umriss des Bildes folgen|Volg de omtrek van de afbeelding
+Image dans le badge (%)|Image inside the badge (%)|Bild im Abzeichen (%)|Afbeelding in de badge (%)
+Filet gravé autour du badge|Engraved line around the badge|Gravierte Linie um das Abzeichen|Gegraveerde lijn rond de badge
+Taille du badge ou de l'image (%)|Size of the badge or image (%)|Größe des Abzeichens oder Bildes (%)|Grootte van de badge of afbeelding (%)
