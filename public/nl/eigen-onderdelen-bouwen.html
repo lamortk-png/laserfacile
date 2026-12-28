@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Bouwen met je eigen onderdelen - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=f819bf76"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=5db13f88"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Plaats platte onderdelen, rechtop of liggend. Waar twee onderdelen elkaar kruisen of raken, maakt de tool sleuven en pennen.">
 <link rel="canonical" href="https://laserfacile.com/nl/eigen-onderdelen-bouwen.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/assembler-ses-pieces.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Bouwen met je eigen onderdelen - Laser Facile"><meta property="og:description" content="Plaats platte onderdelen, rechtop of liggend. Waar twee onderdelen elkaar kruisen of raken, maakt de tool sleuven en pennen."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/eigen-onderdelen-bouwen.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/assembler-ses-pieces.html"],["en","English","../en/build-from-flat-parts.html"],["de","Deutsch","../de/eigene-teile-stecken.html"],["nl","Nederlands","../nl/eigen-onderdelen-bouwen.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"gratis-downloads.html\">Gratis downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=f819bf76"></script><script src="../commun/clipper.js?v=f819bf76"></script><script src="../commun/dessins.js?v=f819bf76"></script><script src="../commun/polices.js?v=f819bf76"></script><script src="../commun/earcut.js?v=f819bf76"></script><script src="../commun/vue3d.js?v=f819bf76"></script><script src="lasers.js?v=f819bf76"></script><script src="matieres.js?v=f819bf76"></script><script src="atelier.js?v=f819bf76"></script>
+<script src="../commun/opentype.min.js?v=5db13f88"></script><script src="../commun/clipper.js?v=5db13f88"></script><script src="../commun/dessins.js?v=5db13f88"></script><script src="../commun/polices.js?v=5db13f88"></script><script src="../commun/earcut.js?v=5db13f88"></script><script src="../commun/vue3d.js?v=5db13f88"></script><script src="lasers.js?v=5db13f88"></script><script src="matieres.js?v=5db13f88"></script><script src="atelier.js?v=5db13f88"></script>
 <script>
 {
 const{rr,ell,box2,circ,diff,union,inter,offset,area,bb,move,rot}=A,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1];
@@ -97,8 +97,9 @@ const D2=Math.PI/180;let zc='',zb=0;const solM=()=>{const k=JSON.stringify([P,ec
  vire(t){const{r}=g4,c=Math.cos(t),s=Math.sin(t);return x=>{const d=x.map((v,i)=>v-r.c[i]),u=sca(d,r.a),v=sca(d,r.b),w=sca(d,r.n);return r.c.map((z,i)=>z+r.a[i]*(u*c-v*s)+r.b[i]*(u*s+v*c)+r.n[i]*w)}},
  bascule(t){const{r}=g4,h=1-r.X.x,c=Math.cos(-t),s=Math.sin(-t);return x=>{const u=x[h]-r.c[h],v=x[2]-r.c[2],o=[...x];o[h]=r.c[h]+u*c-v*s;o[2]=r.c[2]+u*s+v*c;return o}},
  lacheP(){g4=null;garde()},
- barre(){const q=cur();if(!q||tr)return'';return`<b>Onderdeel ${sel+1}</b><span class="gb">${Object.entries({f:"Van voren",c:"Van opzij",p:"Plat"}).map(([k,l])=>`<button type="button" data-g="o${k}" aria-pressed="${q.o===k}">${l}</button>`).join('')}</span><label>Draaien <output>${q.r}°</output><input type="range" data-gr="r" min="-180" max="180" value="${q.r}"></label><label>Kantelen <output>${q.i||0}°</output><input type="range" data-gr="i" min="-80" max="80" value="${q.i||0}"></label>`},
- regle(k,v){const q=cur();if(!g4)g4={k,r:rep3(q),o:{...q}};q[k]=cale(+v,k==='r'?45:15,2);return[q[k],k==='r'?this.vire((q.r-g4.o.r)*D2):this.bascule((q.i-(g4.o.i||0))*D2)]},
+ barre(){const q=cur();if(!q||tr)return'';return`<b>Onderdeel ${sel+1}</b><span class="gb">${Object.entries({f:"Van voren",c:"Van opzij",p:"Plat"}).map(([k,l])=>`<button type="button" data-g="o${k}" aria-pressed="${q.o===k}">${l}</button>`).join('')}</span>${A.cadran("Draaien",'r',q.r,-1,180)}${A.cadran("Kantelen",'i',q.i||0,1,80)}`},
+ angle:k=>cur()[k]||0,rond(k){const{X,c,a,b,k:e}=rep3(cur()),w=bb(X.S);return k==='i'?{c,a:X.x?[1,0,0]:[0,1,0],b:[0,0,1],R:Math.hypot(w[2]-w[0],w[3]-w[1])*.56,s:1}:{c,a:X.a===0?[1,0,0]:[0,1,0],b:X.b===1?[0,1,0]:[0,0,1],R:Math.hypot(w[2]-w[0],w[3]-w[1])*.56,s:-1,q:X.i?[a,b]:0}},
+ regle(k,v){const q=cur();if(!g4)g4={k,r:rep3(q),o:{...q}};q[k]=Math.round(+v);return[q[k],k==='r'?this.vire((q.r-g4.o.r)*D2):this.bascule((q.i-(g4.o.i||0))*D2)]},
  agit(k){const q=cur();if(!q)return;// change de sens en gardant le bas à la même hauteur
   const t=epr(),z0=borne3(pl(q),pl(q).S,t/2)[2];q.o=k[1];q.i=0;const z1=borne3(pl(q),pl(q).S,t/2)[2];q.z+=z0-z1;vu=q.o;garde()},
  fleche(d,n){const q=cur();if(!q)return false;const[,a,b]=VU['cfp'[n]];q[AX[a]]+=d[0];q[AX[b]]+=d[1];garde();return true}};

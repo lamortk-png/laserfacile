@@ -87,8 +87,9 @@ const D2=Math.PI/180;let zc='',zb=0;const solM=()=>{const k=JSON.stringify([P,ec
  vire(t){const{r}=g4,c=Math.cos(t),s=Math.sin(t);return x=>{const d=x.map((v,i)=>v-r.c[i]),u=sca(d,r.a),v=sca(d,r.b),w=sca(d,r.n);return r.c.map((z,i)=>z+r.a[i]*(u*c-v*s)+r.b[i]*(u*s+v*c)+r.n[i]*w)}},
  bascule(t){const{r}=g4,h=1-r.X.x,c=Math.cos(-t),s=Math.sin(-t);return x=>{const u=x[h]-r.c[h],v=x[2]-r.c[2],o=[...x];o[h]=r.c[h]+u*c-v*s;o[2]=r.c[2]+u*s+v*c;return o}},
  lacheP(){g4=null;garde()},
- barre(){const q=cur();if(!q||tr)return'';return`<b>Pièce ${sel+1}</b><span class="gb">${Object.entries({f:'De face',c:'De côté',p:'À plat'}).map(([k,l])=>`<button type="button" data-g="o${k}" aria-pressed="${q.o===k}">${l}</button>`).join('')}</span><label>Tourner <output>${q.r}°</output><input type="range" data-gr="r" min="-180" max="180" value="${q.r}"></label><label>Incliner <output>${q.i||0}°</output><input type="range" data-gr="i" min="-80" max="80" value="${q.i||0}"></label>`},
- regle(k,v){const q=cur();if(!g4)g4={k,r:rep3(q),o:{...q}};q[k]=cale(+v,k==='r'?45:15,2);return[q[k],k==='r'?this.vire((q.r-g4.o.r)*D2):this.bascule((q.i-(g4.o.i||0))*D2)]},
+ barre(){const q=cur();if(!q||tr)return'';return`<b>Pièce ${sel+1}</b><span class="gb">${Object.entries({f:'De face',c:'De côté',p:'À plat'}).map(([k,l])=>`<button type="button" data-g="o${k}" aria-pressed="${q.o===k}">${l}</button>`).join('')}</span>${A.cadran('Tourner','r',q.r,-1,180)}${A.cadran('Incliner','i',q.i||0,1,80)}`},
+ angle:k=>cur()[k]||0,rond(k){const{X,c,a,b,k:e}=rep3(cur()),w=bb(X.S);return k==='i'?{c,a:X.x?[1,0,0]:[0,1,0],b:[0,0,1],R:Math.hypot(w[2]-w[0],w[3]-w[1])*.56,s:1}:{c,a:X.a===0?[1,0,0]:[0,1,0],b:X.b===1?[0,1,0]:[0,0,1],R:Math.hypot(w[2]-w[0],w[3]-w[1])*.56,s:-1,q:X.i?[a,b]:0}},
+ regle(k,v){const q=cur();if(!g4)g4={k,r:rep3(q),o:{...q}};q[k]=Math.round(+v);return[q[k],k==='r'?this.vire((q.r-g4.o.r)*D2):this.bascule((q.i-(g4.o.i||0))*D2)]},
  agit(k){const q=cur();if(!q)return;// change de sens en gardant le bas à la même hauteur
   const t=epr(),z0=borne3(pl(q),pl(q).S,t/2)[2];q.o=k[1];q.i=0;const z1=borne3(pl(q),pl(q).S,t/2)[2];q.z+=z0-z1;vu=q.o;garde()},
  fleche(d,n){const q=cur();if(!q)return false;const[,a,b]=VU['cfp'[n]];q[AX[a]]+=d[0];q[AX[b]]+=d[1];garde();return true}};
