@@ -66,13 +66,16 @@ window.CALQUES={FO,KE,FM,MOD,PAL,propre,monter,couche,element,contour};
 <script>
 {
 const{FO,KE,FM,MOD,PAL,propre,monter,couche,element,contour}=CALQUES,$=A.$,NV={W:220,H:160,fo:'rect',cad:10,lumi:false,tenue:'pieds'},CH=[...Object.keys(NV),'pol','peint'],bb=A.bb,esc=A.esc;
-const dep=MOD.montagne(),depart=JSON.stringify(propre({c:dep[0]}));let P=null,cou=0,se=-1,passe=[],futur=[],seul=false,suit=0,vv={...NV,...dep[1],pol:'ronde',peint:true};
+const dep=MOD.montagne(),depart=JSON.stringify(propre({c:dep[0]}));let g3=null,P=null,cou=0,se=-1,passe=[],futur=[],seul=false,suit=0,vv={...NV,...dep[1],pol:'ronde',peint:true};
 const lire=t=>{try{return propre(JSON.parse(t))}catch{return propre({})}},suivre=()=>{suit=0;const v={...vv};for(const k of CH){const e=$(k);if(e)v[k]=e.type==='checkbox'?e.checked:e.type==='number'?Math.min(+e.max,Math.max(+e.min,+e.value||0)):e.value}const n=CH.some(k=>vv[k]!==v[k]);vv=v;if(n)peindre()};
 A.outil({id:'calques',coupe:true,neuf:true,dims:['W','H'],angle:[-.4,.16,1],titre:'Composer un tableau en couches',intro:'Empilez des couches de bois : un décor sur chacune, puis vos dessins et vos textes par-dessus. Le relief se construit devant vous.',
 champs:[{id:'plan',l:'Projet',t:'area',v:depart},{h:'Le tableau entier'},{id:'W',l:'Largeur (mm)',t:'num',min:60,max:800,v:240},{id:'H',l:'Hauteur (mm)',t:'num',min:60,max:800,v:180},{id:'fo',l:'Forme',t:'sel',v:'rect',o:FM},{id:'cad',l:'Largeur du cadre (mm)',t:'num',min:4,max:50,v:10},{id:'tenue',l:'Il tient',t:'sel',v:'pieds',o:[['pieds','Debout, sur deux pieds'],['mur','Au mur, avec un trou'],['rien','Sans rien']]},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'lumi',l:'Place pour une guirlande LED derrière le décor',t:'check',v:false},{id:'peint',l:'Voir le tableau peint',t:'check',v:true}],
 aide:v=>['Peignez ou teintez chaque couche avant de coller : c\'est beaucoup plus facile.','Pour un effet de brume, prenez des teintes claires au fond et sombres devant.','Étalez la colle en couche fine, loin des bords, et posez un poids pendant le séchage.',...(v.lumi?['Uniquement des LED à pile : jamais de bougie, ni d\'ampoule qui chauffe.','Percez des trous dans une couche, ou choisissez des décors bas : c\'est par là que passe la lumière.']:[]),...(v.tenue==='mur'?['Au mur, prenez une vis à tête plate de 7 mm au plus.']:[])],
 charge(){if(P){P=lire($('plan').value);der=JSON.stringify(P);passe=[];futur=[];cou=P.c.length-1;se=-1;peindre()}},
-clic(q){if(q.l==null||!P||!P.c[q.l])return;cou=q.l;se=-1;peindre()},
+clic(q,h){if(q.l==null||!P||!P.c[q.l])return;cou=q.l;se=h?trouve(q.l,h):-1;peindre()},
+tire:{plan:()=>JSON.stringify(P),debut(q,h){if(q.l==null||!P||!P.c[q.l])return null;const j=trouve(q.l,h);if(j<0)return null;g3={l:q.l,j};return{n:[1],vif:1}},
+ bouge(d){if(!g3.o){cou=g3.l;se=g3.j;g3.o={...elt()};peindre()}const e=elt();e.x=bo(g3.o.x+d[0]/vv.W,-.55,.55);e.y=bo(g3.o.y+d[2]/vv.H,-.55,.55);if(Math.abs(e.x)<.012)e.x=0;vite();return d},
+ fin(){g3=null;garde()},supprime:()=>supprime()},
 faire(v,m){if(P&&!suit)suit=setTimeout(suivre);return monter(lire(v.plan),v,m)}});
 P=lire($('plan').value);cou=P.c.length-1;const caché=$('plan').parentElement;caché.style.display='none';
 const ed=document.createElement('div');ed.id='ed';ed.className='full';caché.before(ed);A.sortes('calques',ed);
@@ -81,6 +84,8 @@ const st=document.createElement('style');st.textContent=`#ed{display:flex;flex-d
 // ---- garder, annuler, rétablir
 const ecrit=()=>{const e=$('plan');e.value=JSON.stringify(P);e.dispatchEvent(new Event('input'))};let der=JSON.stringify(P);
 const garde=()=>{P=propre(P);const n=JSON.stringify(P);if(n!==der){passe.push(der);if(passe.length>80)passe.shift();futur=[];der=n;ecrit()}peindre()},saute=(a,b)=>{if(!a.length)return;b.push(der);der=a.pop();P=lire(der);se=-1;ecrit();peindre()};
+// l'élément posé à l'endroit touché, dans une couche
+const trouve=(l,h)=>{const x=h[0],y=h[2]-vv.H/2,E=P.c[l].e;for(let j=E.length-1;j>=0;j--){const g=element(E[j],vv.W,vv.H,vv.pol),r=[...g.S,...g.E];if(!r.length)continue;const b=bb(r);if(x>b[0]-1&&x<b[2]+1&&y>b[1]-1&&y<b[3]+1)return j}return-1};
 const cur=()=>P.c[cou],elt=()=>cur().e[se],ops=(l,v)=>l.map(([k,t])=>`<option value="${k}"${String(k)===String(v)?' selected':''}>${t}</option>`).join(''),n2=x=>+x.toFixed(2),che=(rs)=>rs.map(r=>'M'+r.map(p=>n2(p[0])+' '+n2(-p[1])).join('L')+'Z').join('');
 // ---- le dessin, vu de face : les couches les unes sur les autres
 function dessin(){const{W,H}=vv,m=Math.max(W,H)*.03;let s='';P.c.forEach((c,i)=>{if(seul&&i>cou)return;const q=couche(c,vv,i),o=i===cou;s+=`<g data-l="${i}"><path d="${che(q.cut)}" transform="translate(${n2(m*.12)} ${n2(m*.16)})" fill="#000" fill-opacity=".25" fill-rule="evenodd"/><path d="${che(q.cut)}" fill="${c.co}" fill-rule="evenodd" stroke="${o?'#ff9d00':'#14263a'}" stroke-opacity="${o?1:.45}" stroke-width="${n2(m*(o?.14:.06))}"/><path d="${che(q.gv)}" fill="#2a1a10" fill-opacity=".75" fill-rule="evenodd"/></g>`;c.e.forEach((e,j)=>{const g=element(e,W,H,vv.pol),r=g.S.length?g.S:g.E;if(!r.length)return;const b=bb(r);s+=`<g class="p" data-e="${i}|${j}">${e.m==='grave'||e.k==='txt'?`<rect x="${n2(b[0])}" y="${n2(-b[3])}" width="${n2(b[2]-b[0])}" height="${n2(b[3]-b[1])}" fill="#fff" fill-opacity="0"/>`:`<path d="${che(r)}" fill="#fff" fill-opacity="0"/>`}</g>`})});

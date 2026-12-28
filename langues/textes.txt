@@ -3935,3 +3935,5 @@ Cette image a trop de détails. Changez la quantité de noir, ou prenez un dessi
 Rien à tracer : changez la quantité de noir.|Nothing to trace: change the amount of black.|Nichts zu erkennen: Ändern Sie den Schwarzanteil.|Niets om over te trekken: wijzig de hoeveelheid zwart.
 Vous avez déjà 30 images : supprimez-en une.|You already have 30 images: delete one.|Sie haben bereits 30 Bilder: Löschen Sie eines.|Je hebt al 30 afbeeldingen: verwijder er een.
 Confirmer|Confirm|Bestätigen|Bevestigen
+Déplacer les pièces à la souris|Move parts with the mouse|Teile mit der Maus verschieben|Onderdelen met de muis verplaatsen
+Glissez une pièce pour la déplacer, le vide pour tourner la vue. Face, Côté et Dessus changent le sens du déplacement.|Drag a part to move it, drag empty space to turn the view. Front, Side and Top change the direction of movement.|Ziehen Sie ein Teil, um es zu verschieben, und den leeren Raum, um die Ansicht zu drehen. Vorne, Seite und Oberseite ändern die Bewegungsrichtung.|Sleep een onderdeel om het te verplaatsen, sleep de lege ruimte om het beeld te draaien. Voor, Zijkant en Bovenkant veranderen de bewegingsrichting.
