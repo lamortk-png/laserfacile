@@ -3770,3 +3770,6 @@ Dessous|Underside|Unterseite|Onderkant
 Cases :|Compartments:|Fächer:|Vakken:
 Hauteur utile :|Usable height:|Nutzbare Höhe:|Nuttige hoogte:
 Profondeur utile :|Usable depth:|Nutzbare Tiefe:|Nuttige diepte:
+Que voulez-vous construire ?|What do you want to build?|Was möchten Sie bauen?|Wat wil je bouwen?
+Maison, château, village|House, castle, village|Haus, Burg, Dorf|Huis, kasteel, dorp
+Rangement et petit meuble|Storage and small furniture|Aufbewahrung und kleine Möbel|Opbergen en kleine meubels
