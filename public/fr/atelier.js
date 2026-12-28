@@ -302,6 +302,7 @@ const OUTILS=[['Offrir et décorer',[['maison',"maison-decoree.html",'Maison dé
 ['ajustement',"essai-d-emboitement.html",'Essai d\'emboîtement','Trouver la bonne largeur de fente',1,'Une chute de votre matière',0,'Jeu, encoche, serré, débuter'],
 ['etiquettes',"etiquettes-de-chutes.html",'Étiquettes de chutes','Matière, épaisseur et réglage qui a marché',1,'Une chute de votre matière',0,'Rangement, vitesse, puissance, panneau, atelier'],
 ['pochoir','pochoir.html','Pochoir réutilisable','Un mot ou un dessin à peindre',1,'MDF 2 à 3 mm',0,'Logo, prénom, caisse, colis, peinture, marquer'],
+['telechargements','telechargements.html','Téléchargements gratuits','Réglages LightBurn, tests et motifs SVG',0,'',0,'Télécharger, gratuit, clb, bibliothèque de matériaux, réglage, vitesse, puissance, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, motif, alphabet'],
 ['conseils','conseils.html','Conseils','Lumière, bois, colle, peinture, sécurité',0,'',0,'Aide, débuter, fumée, lunettes, vernis, LED']]]],NIV=['','Facile','Moyen','Avancé'];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};
 // recherche, collée en haut de chaque page : vide, elle montre tout ; sinon elle filtre par mots

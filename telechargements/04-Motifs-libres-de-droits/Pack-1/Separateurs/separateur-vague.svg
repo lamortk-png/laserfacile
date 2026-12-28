@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="24mm" viewBox="0 0 120 24">
+<g fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 5 12 Q 7.5 4 10 12 Q 12.5 20 15 12 Q 17.5 4 20 12 Q 22.5 20 25 12 Q 27.5 4 30 12 Q 32.5 20 35 12 Q 37.5 4 40 12 Q 42.5 20 45 12 Q 47.5 4 50 12 Q 52.5 20 55 12 Q 57.5 4 60 12 Q 62.5 20 65 12 Q 67.5 4 70 12 Q 72.5 20 75 12 Q 77.5 4 80 12 Q 82.5 20 85 12 Q 87.5 4 90 12 Q 92.5 20 95 12 Q 97.5 4 100 12 Q 102.5 20 105 12 Q 107.5 4 110 12 Q 112.5 20 115 12 "/>
+<circle cx="60" cy="12" r="1.5"/>
+</g>
+</svg>

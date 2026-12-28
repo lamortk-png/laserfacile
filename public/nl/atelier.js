@@ -302,6 +302,7 @@ const OUTILS=[["Cadeaus en decoratie",[['maison',"versierd-huisje.html","Versier
 ['ajustement',"pastest.html","Pastest","De juiste gleufbreedte vinden",1,"Een reststuk van je materiaal",0,"Gleuf, speling, strak, zaagsnede, beginner"],
 ['etiquettes',"reststuk-labels.html","Labels voor reststukken","Materiaal, dikte en de instelling die werkte",1,"Een reststuk van je materiaal",0,"Opbergen, snelheid, vermogen, plaat, atelier"],
 ['pochoir',"sjabloon.html","Herbruikbaar sjabloon","Een woord of tekening om te schilderen",1,"Mdf, 2 tot 3 mm",0,"Logo, naam, kist, pakje, verf, merken"],
+['telechargements',"gratis-downloads.html","Gratis downloads","LightBurn-instellingen, tests en SVG-motieven",0,'',0,"Downloaden, gratis, clb, materiaalbibliotheek, instelling, snelheid, vermogen, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, motief, alfabet"],
 ['conseils',"tips.html","Tips","Licht, hout, lijm, verf, veiligheid",0,'',0,"Hulp, beginner, rook, bril, vernis, led"]]]],NIV=['',"Makkelijk","Gemiddeld","Gevorderd"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};
 // recherche, collée en haut de chaque page : vide, elle montre tout ; sinon elle filtre par mots

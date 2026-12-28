@@ -1,0 +1,478 @@
+{
+"fr": {
+"t": "Téléchargements gratuits",
+"d": "Réglages LightBurn pour votre laser, fichiers de test et motifs SVG : gratuits, sans inscription, libres de droits.",
+"i": "Des fichiers prêts pour LightBurn. Gratuits, sans inscription.",
+"som": [
+"Réglages laser diode",
+"Réglages laser CO2",
+"Fichiers de test",
+"Motifs SVG",
+"Licence",
+"Sécurité"
+],
+"sec_t": "Avant de brûler quoi que ce soit",
+"sec": [
+"Jamais de PVC, vinyle, similicuir, polycarbonate, ABS, téflon, néoprène ni résine époxy. Jamais un plastique inconnu.",
+"Extraction des fumées obligatoire, surtout pour le MDF.",
+"Ne laissez jamais une découpe sans surveillance.",
+"Laser CO2 : lunettes prévues pour 10 600 nm. Les lunettes de laser diode, 450 nm, ne protègent pas."
+],
+"est_t": "Des points de départ, pas des réglages garantis",
+"est": "Ces réglages sont des estimations calculées d'après la puissance du laser. Ils n'ont pas été essayés machine par machine. Chaque ligne concernée porte la mention « (estimation) ». Validez toujours par une grille de test sur une chute avant un vrai projet.",
+"est_l": "Voir les fichiers de test",
+"clb_t": "Réglages pour laser diode",
+"clb_i": "Une bibliothèque de matériaux LightBurn pour votre machine : {modeles} modèles, {marques} marques.",
+"ma": "Marque",
+"mo": "Modèle",
+"ch": "Choisir…",
+"bois": "Bois, liège, carton",
+"bois_d": "{nb} réglages : MDF de 2 à 10 mm, contreplaqués, bambou, liège, carton, ardoise…",
+"plus": "Autres matières",
+"plus_d": "{np} réglages : cuir, acrylique, verre, miroir, aluminium anodisé, tissu…",
+"tel": "Télécharger",
+"f22": "Falcon2 22 W : les {ns} lignes sans la mention « (estimation) » viennent de la bibliothèque de l'atelier Laser Facile. Les autres sont des estimations.",
+"meme": "Deux lasers de même puissance ont les mêmes valeurs : elles sont calculées, pas mesurées.",
+"faible": "Laser de {w} W : les découpes épaisses sont très lentes et peuvent prendre feu. Commencez par 3 mm au plus.",
+"mir": "Miroir et verre renvoient le faisceau : gardez vos lunettes et fermez le capot si votre machine en a un.",
+"tout": "Tout le dossier (ZIP)",
+"ins_t": "Installer une bibliothèque",
+"ins": [
+"Dans LightBurn, ouvrez l'onglet « Bibliothèque de matériaux ».",
+"Cliquez sur « Gérer la bibliothèque », puis « Charger la bibliothèque ».",
+"Choisissez le fichier .clb de votre laser.",
+"Sélectionnez votre calque, puis la matière, l'épaisseur et l'opération.",
+"Cliquez sur « Assigner »."
+],
+"ins_n": "Le bouton « Assigner » reste gris sur un calque qui contient une image. Pour une photo, recopiez à la main la vitesse, la puissance et l'intervalle.",
+"co_t": "Réglages pour laser CO2",
+"co_i": "Trois bibliothèques pour des machines courantes. {nc} réglages chacune : acrylique, MDF, contreplaqué, cuir, verre, tissu, papier…",
+"co": [
+"CO2 40 W, type K40",
+"CO2 55 W, type xTool P2",
+"CO2 80 W, type OMTech"
+],
+"co_n": "Votre machine doit être pilotée par LightBurn. Les Glowforge ne le sont pas.",
+"te_t": "Fichiers de test",
+"te_i": "{nt} tests à graver sur une chute pour trouver vos vrais réglages. Ils sont réglés pour un laser de 22 W et du bois de 3 mm. Avec une autre machine, changez les puissances et les vitesses avant de lancer.",
+"te": {
+"decoupe-vitesses": [
+"Découpe, par vitesses",
+"Jusqu'à quelle vitesse le bois se coupe à 100 %."
+],
+"decoupe-puissances": [
+"Découpe, par puissances",
+"La puissance qui suffit à 300 mm/min."
+],
+"gravure-grille": [
+"Grille de gravure",
+"Vingt cases, du plus clair au plus foncé."
+],
+"kerf": [
+"Largeur du trait",
+"Le jeu à prévoir pour vos emboîtements."
+],
+"assemblage-croix": [
+"Assemblage en croix",
+"Six jeux différents, à emboîter à la main."
+],
+"photo-paliers": [
+"Photo, dix paliers",
+"La puissance qui donne de beaux gris."
+],
+"charniere-vivante": [
+"Charnière souple",
+"Du bois découpé qui se plie."
+]
+},
+"svg": "SVG",
+"te_n": "Le mode d'emploi de chaque test est dans le ZIP, en français.",
+"mt_t": "{nm} motifs SVG",
+"mt_i": "Des dessins simples, au trait, à la bonne taille en millimètres. Cliquez sur un motif pour le télécharger seul.",
+"mt_ins": "Pour les garder dans LightBurn : ouvrez l'onglet « Bibliothèque de dessins », cliquez sur « Nouveau », puis « Importer » et choisissez les fichiers SVG.",
+"li_t": "Gratuit et libre de droits, même pour vendre vos créations",
+"li": [
+"Utilisez les fichiers chez vous ou pour votre commerce.",
+"Vendez les objets que vous gravez ou découpez avec.",
+"Modifiez-les pour vos besoins.",
+"Pas besoin de nous citer."
+],
+"li_n": "Seule limite : ne revendez pas les fichiers eux-mêmes et ne les présentez pas comme votre création.",
+"li_o": "Tout est original, créé pour Laser Facile : aucune bibliothèque achetée, aucune marque, aucun personnage protégé. L'alphabet vient de la police libre DejaVu Sans.",
+"li_b": "Lire la licence complète",
+"pa": "Tout télécharger (ZIP)",
+"lang": "",
+"err": "Le téléchargement n'a pas marché. Vérifiez votre connexion et recommencez.",
+"band": "Gratuit : les réglages LightBurn de votre laser, des fichiers de test et {nm} motifs.",
+"band_b": "Voir les téléchargements",
+"ko": "Ko",
+"cat": {
+"cadres": "Cadres et étiquettes",
+"sep": "Séparateurs",
+"formes": "Formes",
+"noel": "Noël",
+"animaux": "Animaux",
+"nature": "Nature",
+"moto": "Moto et route",
+"objets": "Objets et fêtes",
+"alphabet": "Alphabet et chiffres"
+}
+},
+"en": {
+"t": "Free downloads",
+"d": "LightBurn settings for your laser, test files and SVG designs: free, no sign-up, royalty-free.",
+"i": "Files ready for LightBurn. Free, no sign-up.",
+"som": [
+"Diode laser settings",
+"CO2 laser settings",
+"Test files",
+"SVG designs",
+"Licence",
+"Safety"
+],
+"sec_t": "Before you burn anything",
+"sec": [
+"Never PVC, vinyl, faux leather, polycarbonate, ABS, Teflon, neoprene or epoxy resin. Never an unknown plastic.",
+"Fume extraction is a must, especially with MDF.",
+"Never leave a cut unattended.",
+"CO2 laser: goggles rated for 10,600 nm. Diode laser goggles, 450 nm, do not protect you."
+],
+"est_t": "Starting points, not guaranteed settings",
+"est": "These settings are estimates calculated from the laser power. They have not been tested machine by machine. Each line concerned is marked “(estimation)”. Always confirm with a test grid on an offcut before a real project.",
+"est_l": "See the test files",
+"clb_t": "Settings for diode lasers",
+"clb_i": "A LightBurn material library for your machine: {modeles} models, {marques} brands.",
+"ma": "Brand",
+"mo": "Model",
+"ch": "Choose…",
+"bois": "Wood, cork, cardboard",
+"bois_d": "{nb} settings: MDF from 2 to 10 mm, plywood, bamboo, cork, cardboard, slate…",
+"plus": "Other materials",
+"plus_d": "{np} settings: leather, acrylic, glass, mirror, anodised aluminium, fabric…",
+"tel": "Download",
+"f22": "Falcon2 22 W: the {ns} lines without “(estimation)” come from the Laser Facile workshop library. The others are estimates.",
+"meme": "Two lasers with the same power have the same values: they are calculated, not measured.",
+"faible": "{w} W laser: thick cuts are very slow and can catch fire. Start with 3 mm at most.",
+"mir": "Mirrors and glass reflect the beam: keep your goggles on and close the lid if your machine has one.",
+"tout": "The whole folder (ZIP)",
+"ins_t": "Install a library",
+"ins": [
+"In LightBurn, open the “Material Library” tab.",
+"Click “Manage Library”, then “Load Library”.",
+"Choose the .clb file for your laser.",
+"Select your layer, then the material, thickness and operation.",
+"Click “Assign”."
+],
+"ins_n": "The “Assign” button stays grey on a layer that holds an image. For a photo, type in the speed, power and interval by hand.",
+"co_t": "Settings for CO2 lasers",
+"co_i": "Three libraries for common machines. {nc} settings each: acrylic, MDF, plywood, leather, glass, fabric, paper…",
+"co": [
+"CO2 40 W, K40 type",
+"CO2 55 W, xTool P2 type",
+"CO2 80 W, OMTech type"
+],
+"co_n": "Your machine must be driven by LightBurn. Glowforge machines are not.",
+"te_t": "Test files",
+"te_i": "{nt} tests to run on an offcut to find your real settings. They are set for a 22 W laser and 3 mm wood. On another machine, change the powers and speeds before you start.",
+"te": {
+"decoupe-vitesses": [
+"Cutting, by speed",
+"How fast the wood still cuts at 100%."
+],
+"decoupe-puissances": [
+"Cutting, by power",
+"The power that is enough at 300 mm/min."
+],
+"gravure-grille": [
+"Engraving grid",
+"Twenty squares, from lightest to darkest."
+],
+"kerf": [
+"Kerf",
+"The play to allow for your joints."
+],
+"assemblage-croix": [
+"Cross joint",
+"Six different fits to try by hand."
+],
+"photo-paliers": [
+"Photo, ten steps",
+"The power that gives good greys."
+],
+"charniere-vivante": [
+"Living hinge",
+"Cut wood that bends."
+]
+},
+"svg": "SVG",
+"te_n": "The guide for each test is in the ZIP, in French.",
+"mt_t": "{nm} SVG designs",
+"mt_i": "Simple line drawings, at real size in millimetres. Click a design to download it on its own.",
+"mt_ins": "To keep them in LightBurn: open the “Art Library” tab, click “New”, then “Import” and choose the SVG files.",
+"li_t": "Free and royalty-free, even to sell what you make",
+"li": [
+"Use the files at home or for your business.",
+"Sell the objects you engrave or cut with them.",
+"Change them to suit your needs.",
+"No need to credit us."
+],
+"li_n": "The only limit: do not resell the files themselves or present them as your own work.",
+"li_o": "Everything is original, made for Laser Facile: no purchased library, no brand, no protected character. The alphabet comes from the free DejaVu Sans font.",
+"li_b": "Read the full licence (in French)",
+"pa": "Download everything (ZIP)",
+"lang": "The material names inside the LightBurn files are in French: “Découpe” means cut, “Gravure” engraving, “Tracé” scoring.",
+"err": "The download did not work. Check your connection and try again.",
+"band": "Free: LightBurn settings for your laser, test files and {nm} designs.",
+"band_b": "See the downloads",
+"ko": "KB",
+"cat": {
+"cadres": "Frames and labels",
+"sep": "Dividers",
+"formes": "Shapes",
+"noel": "Christmas",
+"animaux": "Animals",
+"nature": "Nature",
+"moto": "Motorbike and road",
+"objets": "Objects and celebrations",
+"alphabet": "Letters and numbers"
+}
+},
+"de": {
+"t": "Kostenlose Downloads",
+"d": "LightBurn-Einstellungen für Ihren Laser, Testdateien und SVG-Motive: kostenlos, ohne Anmeldung, lizenzfrei.",
+"i": "Fertige Dateien für LightBurn. Kostenlos, ohne Anmeldung.",
+"som": [
+"Einstellungen Diodenlaser",
+"Einstellungen CO2-Laser",
+"Testdateien",
+"SVG-Motive",
+"Lizenz",
+"Sicherheit"
+],
+"sec_t": "Bevor Sie etwas lasern",
+"sec": [
+"Niemals PVC, Vinyl, Kunstleder, Polycarbonat, ABS, Teflon, Neopren oder Epoxidharz. Niemals unbekannten Kunststoff.",
+"Absaugung ist Pflicht, vor allem bei MDF.",
+"Lassen Sie einen Schnitt nie unbeaufsichtigt.",
+"CO2-Laser: Schutzbrille für 10.600 nm. Brillen für Diodenlaser, 450 nm, schützen nicht."
+],
+"est_t": "Startwerte, keine garantierten Einstellungen",
+"est": "Diese Einstellungen sind Schätzungen, berechnet aus der Laserleistung. Sie wurden nicht auf jeder Maschine getestet. Jede betroffene Zeile trägt den Hinweis „(estimation)“. Prüfen Sie immer mit einem Testraster auf einem Reststück, bevor Sie ein echtes Projekt starten.",
+"est_l": "Zu den Testdateien",
+"clb_t": "Einstellungen für Diodenlaser",
+"clb_i": "Eine LightBurn-Materialbibliothek für Ihre Maschine: {modeles} Modelle, {marques} Marken.",
+"ma": "Marke",
+"mo": "Modell",
+"ch": "Wählen …",
+"bois": "Holz, Kork, Karton",
+"bois_d": "{nb} Einstellungen: MDF von 2 bis 10 mm, Sperrholz, Bambus, Kork, Karton, Schiefer …",
+"plus": "Andere Materialien",
+"plus_d": "{np} Einstellungen: Leder, Acryl, Glas, Spiegel, eloxiertes Aluminium, Stoff …",
+"tel": "Herunterladen",
+"f22": "Falcon2 22 W: Die {ns} Zeilen ohne „(estimation)“ stammen aus der Bibliothek der Laser-Facile-Werkstatt. Die anderen sind Schätzungen.",
+"meme": "Zwei Laser mit gleicher Leistung haben die gleichen Werte: Sie sind berechnet, nicht gemessen.",
+"faible": "Laser mit {w} W: Dicke Schnitte sind sehr langsam und können Feuer fangen. Beginnen Sie mit höchstens 3 mm.",
+"mir": "Spiegel und Glas werfen den Strahl zurück: Behalten Sie die Schutzbrille auf und schließen Sie den Deckel, falls vorhanden.",
+"tout": "Ganzer Ordner (ZIP)",
+"ins_t": "Eine Bibliothek installieren",
+"ins": [
+"Öffnen Sie in LightBurn den Reiter der Materialbibliothek („Material Library“).",
+"Klicken Sie auf „Manage Library“ (Bibliothek verwalten), dann „Load Library“ (laden).",
+"Wählen Sie die .clb-Datei für Ihren Laser.",
+"Wählen Sie Ihre Ebene, dann Material, Stärke und Vorgang.",
+"Klicken Sie auf „Assign“ (zuweisen)."
+],
+"ins_n": "Der Knopf zum Zuweisen bleibt grau, wenn die Ebene ein Bild enthält. Tragen Sie für ein Foto Geschwindigkeit, Leistung und Intervall von Hand ein.",
+"co_t": "Einstellungen für CO2-Laser",
+"co_i": "Drei Bibliotheken für gängige Maschinen. Je {nc} Einstellungen: Acryl, MDF, Sperrholz, Leder, Glas, Stoff, Papier …",
+"co": [
+"CO2 40 W, Typ K40",
+"CO2 55 W, Typ xTool P2",
+"CO2 80 W, Typ OMTech"
+],
+"co_n": "Ihre Maschine muss mit LightBurn laufen. Glowforge-Geräte tun das nicht.",
+"te_t": "Testdateien",
+"te_i": "{nt} Tests für ein Reststück, um Ihre echten Einstellungen zu finden. Sie sind für einen Laser mit 22 W und 3 mm Holz eingestellt. Ändern Sie bei einer anderen Maschine vor dem Start Leistung und Geschwindigkeit.",
+"te": {
+"decoupe-vitesses": [
+"Schneiden nach Geschwindigkeit",
+"Wie schnell das Holz bei 100 % noch durchtrennt wird."
+],
+"decoupe-puissances": [
+"Schneiden nach Leistung",
+"Welche Leistung bei 300 mm/min reicht."
+],
+"gravure-grille": [
+"Gravurraster",
+"Zwanzig Felder, von hell bis dunkel."
+],
+"kerf": [
+"Schnittbreite",
+"Das Spiel für Ihre Steckverbindungen."
+],
+"assemblage-croix": [
+"Kreuzverbindung",
+"Sechs Passungen zum Ausprobieren."
+],
+"photo-paliers": [
+"Foto, zehn Stufen",
+"Die Leistung für schöne Grautöne."
+],
+"charniere-vivante": [
+"Biegescharnier",
+"Geschnittenes Holz, das sich biegt."
+]
+},
+"svg": "SVG",
+"te_n": "Die Anleitung zu jedem Test liegt im ZIP, auf Französisch.",
+"mt_t": "{nm} SVG-Motive",
+"mt_i": "Einfache Strichzeichnungen in echter Größe in Millimetern. Klicken Sie auf ein Motiv, um es einzeln zu laden.",
+"mt_ins": "Um sie in LightBurn zu behalten: Öffnen Sie die Grafikbibliothek („Art Library“), klicken Sie auf „New“ (neu), dann „Import“ und wählen Sie die SVG-Dateien.",
+"li_t": "Kostenlos und lizenzfrei, auch zum Verkauf Ihrer Werke",
+"li": [
+"Nutzen Sie die Dateien privat oder gewerblich.",
+"Verkaufen Sie, was Sie damit gravieren oder schneiden.",
+"Passen Sie sie an Ihre Bedürfnisse an.",
+"Sie müssen uns nicht nennen."
+],
+"li_n": "Einzige Grenze: Verkaufen Sie nicht die Dateien selbst und geben Sie sie nicht als Ihr Werk aus.",
+"li_o": "Alles ist original und für Laser Facile erstellt: keine gekaufte Bibliothek, keine Marke, keine geschützte Figur. Das Alphabet stammt aus der freien Schrift DejaVu Sans.",
+"li_b": "Vollständige Lizenz lesen (auf Französisch)",
+"pa": "Alles herunterladen (ZIP)",
+"lang": "Die Materialnamen in den LightBurn-Dateien sind auf Französisch: „Découpe“ heißt Schneiden, „Gravure“ Gravieren, „Tracé“ Linie.",
+"err": "Der Download hat nicht geklappt. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+"band": "Kostenlos: LightBurn-Einstellungen für Ihren Laser, Testdateien und {nm} Motive.",
+"band_b": "Zu den Downloads",
+"ko": "KB",
+"cat": {
+"cadres": "Rahmen und Etiketten",
+"sep": "Trennlinien",
+"formes": "Formen",
+"noel": "Weihnachten",
+"animaux": "Tiere",
+"nature": "Natur",
+"moto": "Motorrad und Straße",
+"objets": "Gegenstände und Feste",
+"alphabet": "Buchstaben und Zahlen"
+}
+},
+"nl": {
+"t": "Gratis downloads",
+"d": "LightBurn-instellingen voor je laser, testbestanden en SVG-motieven: gratis, zonder registratie, rechtenvrij.",
+"i": "Bestanden klaar voor LightBurn. Gratis, zonder registratie.",
+"som": [
+"Instellingen diodelaser",
+"Instellingen CO2-laser",
+"Testbestanden",
+"SVG-motieven",
+"Licentie",
+"Veiligheid"
+],
+"sec_t": "Voor je iets lasert",
+"sec": [
+"Nooit pvc, vinyl, kunstleer, polycarbonaat, ABS, teflon, neopreen of epoxyhars. Nooit onbekend plastic.",
+"Rookafzuiging is verplicht, zeker bij MDF.",
+"Laat een snede nooit zonder toezicht.",
+"CO2-laser: bril voor 10.600 nm. Een bril voor diodelasers, 450 nm, beschermt niet."
+],
+"est_t": "Startpunten, geen gegarandeerde instellingen",
+"est": "Deze instellingen zijn schattingen, berekend op basis van het laservermogen. Ze zijn niet per machine getest. Bij elke betrokken regel staat “(estimation)”. Controleer altijd met een testraster op een restje voor je aan een echt project begint.",
+"est_l": "Naar de testbestanden",
+"clb_t": "Instellingen voor diodelasers",
+"clb_i": "Een LightBurn-materiaalbibliotheek voor jouw machine: {modeles} modellen, {marques} merken.",
+"ma": "Merk",
+"mo": "Model",
+"ch": "Kies…",
+"bois": "Hout, kurk, karton",
+"bois_d": "{nb} instellingen: MDF van 2 tot 10 mm, multiplex, bamboe, kurk, karton, leisteen…",
+"plus": "Andere materialen",
+"plus_d": "{np} instellingen: leer, acryl, glas, spiegel, geanodiseerd aluminium, stof…",
+"tel": "Downloaden",
+"f22": "Falcon2 22 W: de {ns} regels zonder “(estimation)” komen uit de bibliotheek van het Laser Facile-atelier. De andere zijn schattingen.",
+"meme": "Twee lasers met hetzelfde vermogen hebben dezelfde waarden: ze zijn berekend, niet gemeten.",
+"faible": "Laser van {w} W: dikke sneden gaan heel traag en kunnen vuur vatten. Begin met hoogstens 3 mm.",
+"mir": "Spiegel en glas kaatsen de straal terug: houd je bril op en sluit het deksel als je machine er een heeft.",
+"tout": "De hele map (ZIP)",
+"ins_t": "Een bibliotheek installeren",
+"ins": [
+"Open in LightBurn het tabblad van de materiaalbibliotheek (“Material Library”).",
+"Klik op “Manage Library” (bibliotheek beheren) en dan “Load Library” (laden).",
+"Kies het .clb-bestand van je laser.",
+"Selecteer je laag en dan het materiaal, de dikte en de bewerking.",
+"Klik op “Assign” (toewijzen)."
+],
+"ins_n": "De knop om toe te wijzen blijft grijs op een laag met een afbeelding. Neem voor een foto snelheid, vermogen en interval met de hand over.",
+"co_t": "Instellingen voor CO2-lasers",
+"co_i": "Drie bibliotheken voor gangbare machines. Elk {nc} instellingen: acryl, MDF, multiplex, leer, glas, stof, papier…",
+"co": [
+"CO2 40 W, type K40",
+"CO2 55 W, type xTool P2",
+"CO2 80 W, type OMTech"
+],
+"co_n": "Je machine moet met LightBurn werken. Glowforge-toestellen doen dat niet.",
+"te_t": "Testbestanden",
+"te_i": "{nt} tests voor op een restje, om je echte instellingen te vinden. Ze zijn ingesteld voor een laser van 22 W en hout van 3 mm. Pas bij een andere machine vermogen en snelheid aan voor je start.",
+"te": {
+"decoupe-vitesses": [
+"Snijden, per snelheid",
+"Hoe snel het hout nog doorsnijdt op 100%."
+],
+"decoupe-puissances": [
+"Snijden, per vermogen",
+"Het vermogen dat volstaat bij 300 mm/min."
+],
+"gravure-grille": [
+"Graveerraster",
+"Twintig vakjes, van licht naar donker."
+],
+"kerf": [
+"Snijbreedte",
+"De speling voor je verbindingen."
+],
+"assemblage-croix": [
+"Kruisverbinding",
+"Zes passingen om met de hand te proberen."
+],
+"photo-paliers": [
+"Foto, tien stappen",
+"Het vermogen dat mooie grijstinten geeft."
+],
+"charniere-vivante": [
+"Buigscharnier",
+"Gesneden hout dat buigt."
+]
+},
+"svg": "SVG",
+"te_n": "De uitleg bij elke test zit in de ZIP, in het Frans.",
+"mt_t": "{nm} SVG-motieven",
+"mt_i": "Eenvoudige lijntekeningen op ware grootte in millimeter. Klik op een motief om het apart te downloaden.",
+"mt_ins": "Om ze in LightBurn te bewaren: open de tekeningenbibliotheek (“Art Library”), klik op “New” (nieuw), dan “Import” en kies de SVG-bestanden.",
+"li_t": "Gratis en rechtenvrij, ook om je creaties te verkopen",
+"li": [
+"Gebruik de bestanden thuis of voor je zaak.",
+"Verkoop wat je ermee graveert of snijdt.",
+"Pas ze aan je noden aan.",
+"Je hoeft ons niet te vermelden."
+],
+"li_n": "De enige grens: verkoop de bestanden zelf niet door en stel ze niet voor als je eigen werk.",
+"li_o": "Alles is origineel en gemaakt voor Laser Facile: geen gekochte bibliotheek, geen merk, geen beschermd personage. Het alfabet komt van het vrije lettertype DejaVu Sans.",
+"li_b": "Lees de volledige licentie (in het Frans)",
+"pa": "Alles downloaden (ZIP)",
+"lang": "De materiaalnamen in de LightBurn-bestanden zijn in het Frans: “Découpe” is snijden, “Gravure” graveren, “Tracé” lijn.",
+"err": "Het downloaden is niet gelukt. Controleer je verbinding en probeer opnieuw.",
+"band": "Gratis: LightBurn-instellingen voor je laser, testbestanden en {nm} motieven.",
+"band_b": "Naar de downloads",
+"ko": "kB",
+"cat": {
+"cadres": "Kaders en labels",
+"sep": "Scheidingslijnen",
+"formes": "Vormen",
+"noel": "Kerst",
+"animaux": "Dieren",
+"nature": "Natuur",
+"moto": "Motor en weg",
+"objets": "Voorwerpen en feest",
+"alphabet": "Letters en cijfers"
+}
+}
+}

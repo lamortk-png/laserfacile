@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="60mm" height="58mm" viewBox="0 0 60 58">
+<g fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="42.00,7.00 45.06,15.79 54.36,15.98 46.95,21.61 49.64,30.52 42.00,25.20 34.36,30.52 37.05,21.61 29.64,15.98 38.94,15.79"/>
+<path d="M 33 27 C 24 34 14 40 4 44"/>
+<path d="M 38 32 C 30 40 20 47 10 52"/>
+<path d="M 30 22 C 22 26 14 29 6 31"/>
+</g>
+</svg>

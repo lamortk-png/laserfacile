@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="60mm" viewBox="0 0 100 60">
+<g fill="none" stroke="#000000" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="22" cy="44" r="11"/>
+<circle cx="78" cy="44" r="11"/>
+<circle cx="22" cy="44" r="2.5"/>
+<circle cx="78" cy="44" r="2.5"/>
+<path d="M 22 44 L 38 26 L 58 26 L 78 44"/>
+<path d="M 38 26 L 50 44 L 78 44"/>
+<path d="M 30 22 L 44 22"/>
+<path d="M 58 26 L 66 14 L 74 14"/>
+<path d="M 66 14 L 62 26"/>
+</g>
+</svg>

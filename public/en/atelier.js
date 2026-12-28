@@ -302,6 +302,7 @@ const OUTILS=[["Gifts and decoration",[['maison',"decorated-house.html","Decorat
 ['ajustement',"fit-test.html","Fit test","Find the right slot width",1,"A scrap of your material",0,"Slot, notch, tight, kerf, beginner"],
 ['etiquettes',"scrap-labels.html","Scrap labels","Material, thickness and the setting that worked",1,"A scrap of your material",0,"Storage, speed, power, sheet, workshop"],
 ['pochoir',"stencil.html","Reusable stencil","A word or a picture to paint",1,"MDF, 2 to 3 mm",0,"Logo, name, crate, parcel, paint, marking"],
+['telechargements',"free-downloads.html","Free downloads","LightBurn settings, tests and SVG designs",0,'',0,"Download, free, clb, material library, settings, speed, power, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, design, alphabet"],
 ['conseils',"tips.html","Tips","Light, wood, glue, paint, safety",0,'',0,"Help, beginner, smoke, goggles, varnish, LED"]]]],NIV=['',"Easy","Medium","Advanced"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};
 // recherche, collée en haut de chaque page : vide, elle montre tout ; sinon elle filtre par mots

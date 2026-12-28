@@ -302,6 +302,7 @@ const OUTILS=[["Schenken und dekorieren",[['maison',"dekohaus.html","Dekohaus","
 ['ajustement',"passungstest.html","Passungstest","Die richtige Schlitzbreite finden",1,"Ein Reststück Ihres Materials",0,"Schlitz, Spiel, fest, Schnittbreite, Anfänger"],
 ['etiquettes',"reststueck-etiketten.html","Etiketten für Reststücke","Material, Dicke und bewährte Einstellung",1,"Ein Reststück Ihres Materials",0,"Aufbewahrung, Geschwindigkeit, Leistung, Platte, Werkstatt"],
 ['pochoir',"schablone.html","Wiederverwendbare Schablone","Ein Wort oder Motiv zum Malen",1,"MDF, 2 bis 3 mm",0,"Logo, Name, Kiste, Paket, Farbe, markieren"],
+['telechargements',"kostenlose-downloads.html","Kostenlose Downloads","LightBurn-Einstellungen, Tests und SVG-Motive",0,'',0,"Download, kostenlos, clb, Materialbibliothek, Einstellung, Geschwindigkeit, Leistung, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, Motiv, Alphabet"],
 ['conseils',"tipps.html","Tipps","Licht, Holz, Leim, Farbe, Sicherheit",0,'',0,"Hilfe, Anfänger, Rauch, Schutzbrille, Lack, LED"]]]],NIV=['',"Leicht","Mittel","Anspruchsvoll"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};
 // recherche, collée en haut de chaque page : vide, elle montre tout ; sinon elle filtre par mots

@@ -1,0 +1,2723 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LightBurnLibrary DisplayName="Acmer P2 20W - Bois v2 (estimations)">
+  
+  
+  <Material name="MDF">
+    
+    
+    <Entry Thickness="2.0000" Desc="Découpe (estimation) — 410 mm/min · 100 % · 1 passe">
+      <CutSetting type="Cut">
+        <index Value="0" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="0" />
+        <speed Value="6.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="1" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="2.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="1" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="1" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="2.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="2" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="2" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="2.0000" Desc="Photo (estimation) — 6 000 mm/min · 50 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="3" />
+        
+        
+        <name Value="Photo (estimation)" />
+        
+        
+        <priority Value="3" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="50" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 270 mm/min · 100 % · 2 passes">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="4" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="4" />
+        
+        
+        <speed Value="4.5" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="2" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="5" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="5" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="6" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="6" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Photo (estimation) — 6 000 mm/min · 50 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="7" />
+        
+        
+        <name Value="Photo (estimation)" />
+        
+        
+        <priority Value="7" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="50" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="4.0000" Desc="Découpe (estimation) — 230 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="8" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="8" />
+        <speed Value="3.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="4.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="9" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="9" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="4.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="10" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="10" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="4.0000" Desc="Photo (estimation) — 6 000 mm/min · 50 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="11" />
+        
+        
+        <name Value="Photo (estimation)" />
+        
+        
+        <priority Value="11" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="50" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 200 mm/min · 100 % · 3 passes">
+      <CutSetting type="Cut">
+        <index Value="12" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="12" />
+        <speed Value="3.3333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="3" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="13" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="13" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="5.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="14" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="14" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="5.0000" Desc="Photo (estimation) — 6 000 mm/min · 50 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="15" />
+        
+        
+        <name Value="Photo (estimation)" />
+        
+        
+        <priority Value="15" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="50" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="6.0000" Desc="Découpe (estimation) — 160 mm/min · 100 % · 3 passes">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="16" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="16" />
+        
+        
+        <speed Value="2.6667" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="3" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="6.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="17" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="17" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="8.0000" Desc="Découpe (estimation) — 140 mm/min · 100 % · 4 passes">
+      <CutSetting type="Cut">
+        <index Value="18" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="18" />
+        <speed Value="2.3333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="4" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="8.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="19" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="19" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="8.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="20" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="20" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="8.0000" Desc="Photo (estimation) — 6 000 mm/min · 50 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="21" />
+        
+        
+        <name Value="Photo (estimation)" />
+        
+        
+        <priority Value="21" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="50" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="10.0000" Desc="Découpe (estimation) — 110 mm/min · 100 % · 5 passes">
+      <CutSetting type="Cut">
+        <index Value="22" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="22" />
+        <speed Value="1.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="5" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="10.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="23" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="23" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="10.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="24" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="24" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="10.0000" Desc="Photo (estimation) — 6 000 mm/min · 50 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="25" />
+        
+        
+        <name Value="Photo (estimation)" />
+        
+        
+        <priority Value="25" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="50" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+  </Material>
+  
+  
+  <Material name="Contreplaqué tilleul">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 500 mm/min · 100 % · 1 passe">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="26" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="26" />
+        
+        
+        <speed Value="8.3333" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="27" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="27" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="28" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="28" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="4.0000" Desc="Découpe (estimation) — 410 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="29" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="29" />
+        <speed Value="6.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="4.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="30" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="30" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="4.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="31" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="31" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 360 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="32" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="32" />
+        <speed Value="6" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="33" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="33" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="5.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="34" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="34" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="6.0000" Desc="Découpe (estimation) — 320 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="35" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="35" />
+        <speed Value="5.3333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="6.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="36" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="36" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="6.0000" Desc="Tracé gravé (estimation) — 3 000 mm/min · 33 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="37" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="37" />
+        
+        
+        <speed Value="50" />
+        
+        
+        <maxPower Value="33" />
+        
+        
+        <minPower Value="33" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Contreplaqué">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 350 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="38" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="38" />
+        <speed Value="5.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="39" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="39" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="4.0000" Desc="Découpe (estimation) — 310 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="40" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="40" />
+        <speed Value="5.1667" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="4.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="41" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="41" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 270 mm/min · 100 % · 2 passes">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="42" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="42" />
+        
+        
+        <speed Value="4.5" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="2" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="43" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="43" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="6.0000" Desc="Découpe (estimation) — 240 mm/min · 100 % · 3 passes">
+      <CutSetting type="Cut">
+        <index Value="44" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="44" />
+        <speed Value="4" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="3" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="6.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="45" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="45" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="8.0000" Desc="Découpe (estimation) — 180 mm/min · 100 % · 3 passes">
+      <CutSetting type="Cut">
+        <index Value="46" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="46" />
+        <speed Value="3" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="3" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="8.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="47" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="47" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Contreplaqué noyer">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 410 mm/min · 100 % · 1 passe">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="48" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="48" />
+        
+        
+        <speed Value="6.8333" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 39 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="49" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="49" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="39" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 290 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="50" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="50" />
+        <speed Value="4.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 39 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="51" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="51" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="39" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Bois massif fin">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 360 mm/min · 100 % · 2 passes">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="52" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="52" />
+        
+        
+        <speed Value="6" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="2" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="53" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="53" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 230 mm/min · 100 % · 3 passes">
+      <CutSetting type="Cut">
+        <index Value="54" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="54" />
+        <speed Value="3.8333" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="3" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="55" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="55" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Bambou">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 410 mm/min · 100 % · 1 passe">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="56" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="56" />
+        
+        
+        <speed Value="6.8333" />
+        
+        
+        <maxPower Value="100" />
+        
+        
+        <minPower Value="100" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="57" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="57" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 270 mm/min · 100 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="58" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="58" />
+        <speed Value="4.5" />
+        <maxPower Value="100" />
+        <minPower Value="100" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 44 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="59" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="59" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="44" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Liège">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe douce (estimation) — 730 mm/min · 66 % · 1 passe">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="60" />
+        
+        
+        <name Value="Découpe douce (estimation)" />
+        
+        
+        <priority Value="60" />
+        
+        
+        <speed Value="12.1667" />
+        
+        
+        <maxPower Value="66" />
+        
+        
+        <minPower Value="66" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure (estimation) — 6 000 mm/min · 28 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="61" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="61" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="28" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 550 mm/min · 88 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="62" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="62" />
+        <speed Value="9.1667" />
+        <maxPower Value="88" />
+        <minPower Value="88" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Gravure (estimation) — 6 000 mm/min · 28 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="63" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="63" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="28" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="6.0000" Desc="Découpe (estimation) — 450 mm/min · 88 % · 2 passes">
+      <CutSetting type="Cut">
+        <index Value="64" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="64" />
+        <speed Value="7.5" />
+        <maxPower Value="88" />
+        <minPower Value="88" />
+        <numPasses Value="2" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="6.0000" Desc="Gravure (estimation) — 6 000 mm/min · 28 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="65" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="65" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="28" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Carton ondulé">
+    
+    
+    <Entry Thickness="3.0000" Desc="Découpe (estimation) — 910 mm/min · 55 % · 1 passe">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="66" />
+        
+        
+        <name Value="Découpe (estimation)" />
+        
+        
+        <priority Value="66" />
+        
+        
+        <speed Value="15.1667" />
+        
+        
+        <maxPower Value="55" />
+        
+        
+        <minPower Value="55" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+    
+    <Entry Thickness="3.0000" Desc="Tracé gravé (estimation) — 4 000 mm/min · 22 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="67" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="67" />
+        
+        
+        <speed Value="66.6667" />
+        
+        
+        <maxPower Value="22" />
+        
+        
+        <minPower Value="22" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Découpe (estimation) — 640 mm/min · 77 % · 1 passe">
+      <CutSetting type="Cut">
+        <index Value="68" />
+        <name Value="Découpe (estimation)" />
+        <priority Value="68" />
+        <speed Value="10.6667" />
+        <maxPower Value="77" />
+        <minPower Value="77" />
+        <numPasses Value="1" />
+        <runBlower Value="1" />
+      </CutSetting>
+    </Entry>
+    <Entry Thickness="5.0000" Desc="Tracé gravé (estimation) — 4 000 mm/min · 22 %">
+      
+      
+      <CutSetting type="Cut">
+        
+        
+        <index Value="69" />
+        
+        
+        <name Value="Tracé gravé (estimation)" />
+        
+        
+        <priority Value="69" />
+        
+        
+        <speed Value="66.6667" />
+        
+        
+        <maxPower Value="22" />
+        
+        
+        <minPower Value="22" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Papier kraft">
+    
+    
+    <Entry Thickness="0.1500" Desc="Gravure (estimation) — 6 000 mm/min · 20 % · intervalle 0,1 mm · sans air assist">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="70" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="70" />
+        
+        
+        <speed Value="100" />
+        
+        
+        <maxPower Value="20" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="0" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Acrylique noir opaque">
+    
+    
+    <Entry Thickness="3.0000" Desc="Gravure seulement (estimation) — 4 000 mm/min · 55 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="71" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="71" />
+        
+        
+        <speed Value="66.6667" />
+        
+        
+        <maxPower Value="55" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+    <Entry Thickness="5.0000" Desc="Gravure seulement (estimation) — 4 000 mm/min · 55 % · intervalle 0,1 mm">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="72" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="72" />
+        
+        
+        <speed Value="66.6667" />
+        
+        
+        <maxPower Value="55" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+  
+  <Material name="Ardoise">
+    
+    
+    <Entry Thickness="-1.0000" Desc="Gravure (estimation) — 4 000 mm/min · 55 % · intervalle 0,1 mm" NoThickTitle="Gravure">
+      
+      
+      <CutSetting type="Scan">
+        
+        
+        <index Value="73" />
+        
+        
+        <name Value="Gravure (estimation)" />
+        
+        
+        <priority Value="73" />
+        
+        
+        <speed Value="66.6667" />
+        
+        
+        <maxPower Value="55" />
+        
+        
+        <minPower Value="0" />
+        
+        
+        <numPasses Value="1" />
+        
+        
+        <interval Value="0.1000" />
+        
+        
+        <bidir Value="1" />
+        
+        
+        <scanOpt Value="mergeAll" />
+        
+        
+        <angle Value="0" />
+        
+        
+        <runBlower Value="1" />
+        
+      
+      </CutSetting>
+      
+    
+    </Entry>
+    
+  
+  </Material>
+  
+
+</LightBurnLibrary>
