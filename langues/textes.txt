@@ -3920,3 +3920,18 @@ Enlever le dernier point|Remove the last point|Letzten Punkt entfernen|Laatste p
 Abandonner|Cancel|Abbrechen|Annuleren
 Glissez une pièce pour la déplacer : elle s'accroche aux autres. Changez de vue pour la placer dans l'autre sens.|Drag a part to move it: it snaps to the others. Change the view to place it in the other direction.|Ziehen Sie ein Teil, um es zu verschieben: Es rastet an den anderen ein. Wechseln Sie die Ansicht, um es in der anderen Richtung zu platzieren.|Sleep een onderdeel om het te verplaatsen: het klikt vast aan de andere. Verander van aanzicht om het in de andere richting te plaatsen.
 Ajouter une pièce dans cette vue|Add a part in this view|Teil in dieser Ansicht hinzufügen|Onderdeel toevoegen in dit aanzicht
+Mes images|My images|Meine Bilder|Mijn afbeeldingen
+Ajouter mon image|Add my own image|Eigenes Bild hinzufügen|Mijn afbeelding toevoegen
+Votre image|Your image|Ihr Bild|Je afbeelding
+Un logo ou un dessin au trait donne le meilleur résultat. Une photo passe mal ici : pour elle, prenez l'outil Photo.|A logo or a line drawing works best. A photo does not work well here: use the Photo tool for that.|Ein Logo oder eine Strichzeichnung ergibt das beste Ergebnis. Fotos eignen sich hier schlecht: Nehmen Sie dafür das Foto-Werkzeug.|Een logo of lijntekening geeft het beste resultaat. Een foto lukt hier slecht: gebruik daarvoor de fototool.
+Quantité de noir|Amount of black|Schwarzanteil|Hoeveelheid zwart
+Inverser le noir et le blanc|Swap black and white|Schwarz und Weiß tauschen|Zwart en wit omkeren
+Garder seulement la forme, sans rien graver dedans|Keep only the shape, with nothing engraved inside|Nur die Form behalten, ohne Gravur darin|Alleen de vorm houden, zonder gravure erin
+Son nom|Its name|Name|Naam
+L'image reste dans ce navigateur. Un lien de partage ne la contient pas. N'utilisez que des images que vous avez le droit d'utiliser.|The image stays in this browser. A share link does not include it. Only use images you have the right to use.|Das Bild bleibt in diesem Browser. Ein geteilter Link enthält es nicht. Verwenden Sie nur Bilder, an denen Sie die Rechte haben.|De afbeelding blijft in deze browser. Een deellink bevat ze niet. Gebruik alleen afbeeldingen die je mag gebruiken.
+Garder ce dessin|Keep this drawing|Dieses Motiv behalten|Deze tekening houden
+Retour aux dessins|Back to the drawings|Zurück zu den Motiven|Terug naar de tekeningen
+Cette image a trop de détails. Changez la quantité de noir, ou prenez un dessin plus simple.|This image has too much detail. Change the amount of black or use a simpler drawing.|Dieses Bild hat zu viele Details. Ändern Sie den Schwarzanteil oder nehmen Sie ein einfacheres Motiv.|Deze afbeelding heeft te veel details. Wijzig de hoeveelheid zwart of neem een eenvoudigere tekening.
+Rien à tracer : changez la quantité de noir.|Nothing to trace: change the amount of black.|Nichts zu erkennen: Ändern Sie den Schwarzanteil.|Niets om over te trekken: wijzig de hoeveelheid zwart.
+Vous avez déjà 30 images : supprimez-en une.|You already have 30 images: delete one.|Sie haben bereits 30 Bilder: Löschen Sie eines.|Je hebt al 30 afbeeldingen: verwijder er een.
+Confirmer|Confirm|Bestätigen|Bevestigen
