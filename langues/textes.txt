@@ -3661,3 +3661,8 @@ Réverbère trop petit pour cette épaisseur de bois : montez sa hauteur.|Street
 Un arbre, une clôture, un réverbère ou un personnage touche un bâtiment : écartez-le.|A tree, fence, street lamp or character touches a building: move it away.|Ein Baum, Zaun, eine Laterne oder Figur berührt ein Gebäude: Rücken Sie es weg.|Een boom, hek, lantaarnpaal of figuurtje raakt een gebouw: zet het verder weg.
 Pour le réverbère, prenez une LED de 3 ou 5 mm déjà câblée, avec ses fils et sa résistance. Les fils passent dans le mât et sortent derrière, en bas.|For the street lamp, use a pre-wired 3 or 5 mm LED with its resistor. The wires run through the post and come out at the back, at the bottom.|Für die Laterne nehmen Sie eine verkabelte 3- oder 5-mm-LED mit Vorwiderstand. Die Kabel laufen durch den Mast und kommen hinten unten heraus.|Neem voor de lantaarnpaal een bedrade led van 3 of 5 mm met weerstand. De draden lopen door de mast en komen onderaan achter naar buiten.
 Pied de|Foot of|Fuß von|Voet van
+Dessins choisis|Chosen pictures|Gewählte Motive|Gekozen tekeningen
+Sans nom|No name|Ohne Namen|Zonder naam
+Le dessin de chaque boule|The picture on each bauble|Das Motiv jeder Kugel|De tekening van elke kerstbal
+Cliquez sur une boule pour changer son dessin.|Click a bauble to change its picture.|Klicken Sie auf eine Kugel, um das Motiv zu ändern.|Klik op een kerstbal om de tekening te veranderen.
+Reprendre les dessins de la série|Go back to the series pictures|Motive der Serie wiederherstellen|Terug naar de tekeningen van de reeks
