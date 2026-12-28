@@ -3937,3 +3937,5 @@ Vous avez déjà 30 images : supprimez-en une.|You already have 30 images: delet
 Confirmer|Confirm|Bestätigen|Bevestigen
 Déplacer les pièces à la souris|Move parts with the mouse|Teile mit der Maus verschieben|Onderdelen met de muis verplaatsen
 Glissez une pièce pour la déplacer, le vide pour tourner la vue. Face, Côté et Dessus changent le sens du déplacement.|Drag a part to move it, drag empty space to turn the view. Front, Side and Top change the direction of movement.|Ziehen Sie ein Teil, um es zu verschieben, und den leeren Raum, um die Ansicht zu drehen. Vorne, Seite und Oberseite ändern die Bewegungsrichtung.|Sleep een onderdeel om het te verplaatsen, sleep de lege ruimte om het beeld te draaien. Voor, Zijkant en Bovenkant veranderen de bewegingsrichting.
+Montrer le petit plan|Show the small plan|Kleinen Plan zeigen|Klein plan tonen
+Glissez un dessin dans la grande vue, ou cliquez dessus.|Drag a drawing into the big view, or click it.|Ziehen Sie ein Motiv in die große Ansicht oder klicken Sie darauf.|Sleep een tekening naar het grote beeld, of klik erop.
