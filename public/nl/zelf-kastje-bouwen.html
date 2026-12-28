@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><title>Zelf een kastje bouwen - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../commun/atelier.css?v=96d12a3f"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<link rel="stylesheet" href="../commun/atelier.css?v=51269ff9"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
 <meta name="description" content="Verdeel een leeg kastje in vakken en zet er lades, deuren of planken in. De verbindingen worden vanzelf gemaakt.">
 <link rel="canonical" href="https://laserfacile.com/nl/zelf-kastje-bouwen.html">
 <link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/construire-un-rangement.html">
@@ -11,7 +11,7 @@
 <link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
 <meta property="og:title" content="Zelf een kastje bouwen - Laser Facile"><meta property="og:description" content="Verdeel een leeg kastje in vakken en zet er lades, deuren of planken in. De verbindingen worden vanzelf gemaakt."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/zelf-kastje-bouwen.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
 <script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/construire-un-rangement.html"],["en","English","../en/build-your-own-storage.html"],["de","Deutsch","../de/regal-selbst-planen.html"],["nl","Nederlands","../nl/zelf-kastje-bouwen.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"gratis-downloads.html\">Gratis downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><\/div>"}</script></head><body>
-<script src="../commun/opentype.min.js?v=96d12a3f"></script><script src="../commun/clipper.js?v=96d12a3f"></script><script src="../commun/dessins.js?v=96d12a3f"></script><script src="../commun/polices.js?v=96d12a3f"></script><script src="../commun/earcut.js?v=96d12a3f"></script><script src="../commun/vue3d.js?v=96d12a3f"></script><script src="lasers.js?v=96d12a3f"></script><script src="matieres.js?v=96d12a3f"></script><script src="atelier.js?v=96d12a3f"></script>
+<script src="../commun/opentype.min.js?v=51269ff9"></script><script src="../commun/clipper.js?v=51269ff9"></script><script src="../commun/dessins.js?v=51269ff9"></script><script src="../commun/polices.js?v=51269ff9"></script><script src="../commun/earcut.js?v=51269ff9"></script><script src="../commun/vue3d.js?v=51269ff9"></script><script src="lasers.js?v=51269ff9"></script><script src="matieres.js?v=51269ff9"></script><script src="atelier.js?v=51269ff9"></script>
 <script>
 {
 const{circ,rect,box2,heart,text,diff,union,inter,offset,area,bb,move,rot,DECO}=A,EX=[1,0,0],EY=[0,1,0],EZ=[0,0,1],neg=v=>v.map(x=>-x);
@@ -148,10 +148,10 @@ ed.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;
  else if(a==='egal'){const x=sel.t==='s'?n:m.n;x.r=x.r.map(()=>1);garde()}else if(a==='rang'){m.n.e.forEach(x=>{if(!x.s&&x!==n)remplace(x,{k:n.k,...(n.des?{des:n.des}:{}),...(n.hr?{hr:n.hr}:{})})});garde()}
  else if(a==='des')A.galerie(n.des||'coeur',k=>{if(!A.ART[k])return;cour().des=k;garde()});else if(a==='sans'){delete n.des;garde()}
  else if(a==='fic'){suivre();const o={};for(const k of CH)o[k]=vv[k];const u=URL.createObjectURL(new Blob([JSON.stringify({laserfacile:'rangement',v:1,arbre:P,mesures:o})],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='mon-rangement.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}else if(a==='ouv')$('ed-f').click()});
-ed.addEventListener('change',async e=>{const x=e.target,n=cour(),d=x.dataset;if(d.mod!=null){if(x.value.includes('#')){location.href=x.value;return}if(x.value)partir(x.value);return}
+ed.addEventListener('change',async e=>{const x=e.target,n=cour(),d=x.dataset;if(d.mod!=null){if(x.value)partir(x.value);return}
  if(x.id==='ed-f'){ed.dataset.p=1;try{const o=JSON.parse(await x.files[0].text());if(o.laserfacile!=='rangement')throw 0;P=propre(o);sel=null;const q=o.mesures||{},z={};for(const c of['L','H','P','jeu','pied'])if(isFinite(q[c]))z[c]=+q[c];for(const c of['mur','main','fond'])if(c in q)z[c]=q[c]===true;for(const c of['pose','toit','tu','poi','pol'])if([...$(c).options].some(y=>y.value===q[c]))z[c]=q[c];z.txt=String(q.txt??'').slice(0,60);mesures(z);garde();$('ed-m').textContent="Project geopend."}catch{$('ed-m').textContent="Dit bestand is geen project van deze pagina."}return}
  if(!n)return;if(d.x!=null){n.t=x.value;peindre.f=1;garde();peindre.f=0;return}if(d.t==='tr'){n.tr=n.tr||n.e.slice(1).map(()=>0);const q=lay().D.find(d=>d.ch===sel.ch&&d.i===sel.i);n.tr[sel.i]=x.checked?{d:8,n:Math.max(1,Math.min(8,Math.floor((q.x1-q.x0)/14))),l:1}:0;garde();return}
  if(d.n){const v=+x.value;if(!(v>0)){peindre();return}if(d.n==='w'||d.n==='h'){const m=axe(sel.ch,d.n==='w'?'v':'h');if(m)tail(m.ch,m.i,v)}else if(d.n==='hr')n.hr=v;else n.tr[sel.i][d.n[1]]=v;garde()}});
-suivre();peindre();{const k=A.depart();if(k)partir(k)}
+suivre();peindre();
 }
 </script></body></html>

@@ -224,8 +224,8 @@ ed.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;
  else if(a==='face'){const f={a:'r',r:'a',g:'d',d:'g'}[fa],L=long(b,fa),n=b.o.filter(e=>e.f===fa).map(e=>({...e,f,x:L-e.x-e.w}));b.o=[...b.o.filter(e=>e.f!==f),...n];fa=f;se=-1;garde()}
  else if(a==='vider'){b.o=b.o.filter(e=>e.f!==fa);se=-1;garde()}else if(a==='des')A.galerie(cour().des,k=>{if(!A.ART[k])return;cour().des=k;garde()});
  else if(a==='fic'){const u=URL.createObjectURL(new Blob([JSON.stringify({laserfacile:'construire',v:1,...P})],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='mon-projet.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}else if(a==='ouv')$('ed-f').click()});
-ed.addEventListener('change',async e=>{const x=e.target,b=batS();if(x.dataset.mod!=null){if(x.value.includes('#')){location.href=x.value;return}if(x.value)partir(x.value);return}if(x.id==='ed-f'){ed.dataset.p=1;try{const o=JSON.parse(await x.files[0].text());if(o.laserfacile!=='construire')throw 0;P=propre(o);sel=null;se=-1;garde();$('ed-m').textContent='Projet ouvert.'}catch{$('ed-m').textContent='Ce fichier n\'est pas un projet de cette page.'}return}
+ed.addEventListener('change',async e=>{const x=e.target,b=batS();if(x.dataset.mod!=null){if(x.value)partir(x.value);return}if(x.id==='ed-f'){ed.dataset.p=1;try{const o=JSON.parse(await x.files[0].text());if(o.laserfacile!=='construire')throw 0;P=propre(o);sel=null;se=-1;garde();$('ed-m').textContent='Projet ouvert.'}catch{$('ed-m').textContent='Ce fichier n\'est pas un projet de cette page.'}return}
  if(x.dataset.t!=null){b.o[se].t=x.value;garde();return}const c=x.dataset.c;if(c&&b){b[c]=x.type==='checkbox'?x.checked:c==='pe'?+x.value:x.value;garde()}});
-peindre();{const k=A.depart();if(k)partir(k)}
+peindre();
 }
 </script></body></html>

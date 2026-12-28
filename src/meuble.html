@@ -138,10 +138,10 @@ ed.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;
  else if(a==='egal'){const x=sel.t==='s'?n:m.n;x.r=x.r.map(()=>1);garde()}else if(a==='rang'){m.n.e.forEach(x=>{if(!x.s&&x!==n)remplace(x,{k:n.k,...(n.des?{des:n.des}:{}),...(n.hr?{hr:n.hr}:{})})});garde()}
  else if(a==='des')A.galerie(n.des||'coeur',k=>{if(!A.ART[k])return;cour().des=k;garde()});else if(a==='sans'){delete n.des;garde()}
  else if(a==='fic'){suivre();const o={};for(const k of CH)o[k]=vv[k];const u=URL.createObjectURL(new Blob([JSON.stringify({laserfacile:'rangement',v:1,arbre:P,mesures:o})],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='mon-rangement.json';l.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}else if(a==='ouv')$('ed-f').click()});
-ed.addEventListener('change',async e=>{const x=e.target,n=cour(),d=x.dataset;if(d.mod!=null){if(x.value.includes('#')){location.href=x.value;return}if(x.value)partir(x.value);return}
+ed.addEventListener('change',async e=>{const x=e.target,n=cour(),d=x.dataset;if(d.mod!=null){if(x.value)partir(x.value);return}
  if(x.id==='ed-f'){ed.dataset.p=1;try{const o=JSON.parse(await x.files[0].text());if(o.laserfacile!=='rangement')throw 0;P=propre(o);sel=null;const q=o.mesures||{},z={};for(const c of['L','H','P','jeu','pied'])if(isFinite(q[c]))z[c]=+q[c];for(const c of['mur','main','fond'])if(c in q)z[c]=q[c]===true;for(const c of['pose','toit','tu','poi','pol'])if([...$(c).options].some(y=>y.value===q[c]))z[c]=q[c];z.txt=String(q.txt??'').slice(0,60);mesures(z);garde();$('ed-m').textContent='Projet ouvert.'}catch{$('ed-m').textContent='Ce fichier n\'est pas un projet de cette page.'}return}
  if(!n)return;if(d.x!=null){n.t=x.value;peindre.f=1;garde();peindre.f=0;return}if(d.t==='tr'){n.tr=n.tr||n.e.slice(1).map(()=>0);const q=lay().D.find(d=>d.ch===sel.ch&&d.i===sel.i);n.tr[sel.i]=x.checked?{d:8,n:Math.max(1,Math.min(8,Math.floor((q.x1-q.x0)/14))),l:1}:0;garde();return}
  if(d.n){const v=+x.value;if(!(v>0)){peindre();return}if(d.n==='w'||d.n==='h'){const m=axe(sel.ch,d.n==='w'?'v':'h');if(m)tail(m.ch,m.i,v)}else if(d.n==='hr')n.hr=v;else n.tr[sel.i][d.n[1]]=v;garde()}});
-suivre();peindre();{const k=A.depart();if(k)partir(k)}
+suivre();peindre();
 }
 </script></body></html>
