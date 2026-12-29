@@ -4043,3 +4043,94 @@ Pont, phare, moulin, temple ou fort : partez d'un modèle, puis bâtissez le vô
 Un décor en couches, avec une place pour la guirlande LED derrière. Changez les couches, les dessins et la forme.|A layered scene with room for an LED string behind it. Change the layers, the drawings and the shape.|Eine Szene in Schichten mit Platz für eine LED-Kette dahinter. Ändern Sie Schichten, Motive und Form.|Een decor in lagen met plaats voor een ledsnoer erachter. Pas de lagen, de tekeningen en de vorm aan.
 Votre texte en relief, vos dessins autour, au mur ou sur pieds. Tout se déplace et se change.|Your raised text with your drawings around it, on the wall or on feet. Everything can be moved and changed.|Ihr Text im Relief, Ihre Motive drumherum, an der Wand oder auf Füßen. Alles lässt sich verschieben und ändern.|Je tekst in reliëf met je tekeningen eromheen, aan de muur of op voetjes. Alles kan verplaatst en aangepast worden.
 Changer|Change|Ändern|Wijzigen
+Beaux modèles à graver|Beautiful engraving designs|Schöne Gravurvorlagen|Mooie graveerontwerpen
+Mandalas, paysages, animaux, cadres, motifs|Mandalas, landscapes, animals, frames, patterns|Mandalas, Landschaften, Tiere, Rahmen, Muster|Mandala's, landschappen, dieren, kaders, patronen
+Bois clair, ardoise, cuir|Light wood, slate, leather|Helles Holz, Schiefer, Leder|Licht hout, leisteen, leer
+Graver, gravure, dessin, mandala, animal, cerf, paysage, montagne, cadre, texte, motif, arbre de vie, rose des vents, horloge, papillon, ardoise, planche, boîte, téléchargement|Engrave, engraving, drawing, mandala, animal, stag, landscape, mountain, frame, text, pattern, tree of life, compass rose, clock, butterfly, slate, board, box, download|Gravieren, Gravur, Motiv, Mandala, Tier, Hirsch, Landschaft, Berg, Rahmen, Text, Muster, Lebensbaum, Windrose, Uhr, Schmetterling, Schiefer, Brett, Kiste, Download|Graveren, gravure, tekening, mandala, dier, hert, landschap, berg, kader, tekst, patroon, levensboom, windroos, klok, vlinder, leisteen, plank, doos, download
+Mandalas|Mandalas|Mandalas|Mandala's
+Animaux ornés|Ornate animals|Verzierte Tiere|Versierde dieren
+Paysages|Landscapes|Landschaften|Landschappen
+Nature et fleurs|Nature and flowers|Natur und Blumen|Natuur en bloemen
+Voyage et temps|Travel and time|Reise und Zeit|Reizen en tijd
+Géométrie|Geometry|Geometrie|Geometrie
+Cadres pour un texte|Frames for a text|Rahmen für einen Text|Kaders voor een tekst
+Motifs répétés|Repeating patterns|Fortlaufende Muster|Herhalende patronen
+Mandala lotus|Lotus mandala|Lotus-Mandala|Lotusmandala
+Mandala soleil|Sun mandala|Sonnen-Mandala|Zonnemandala
+Mandala dentelle|Lace mandala|Spitzen-Mandala|Kantmandala
+Mandala de plumes|Feather mandala|Feder-Mandala|Verenmandala
+Mandala de cœurs|Heart mandala|Herz-Mandala|Hartenmandala
+Mandala de givre|Frost mandala|Frost-Mandala|IJsmandala
+Mandala de feuilles|Leaf mandala|Blätter-Mandala|Bladerenmandala
+Mandala étoile du berger|Morning star mandala|Morgenstern-Mandala|Morgenstermandala
+Fleur de vie|Flower of life|Blume des Lebens|Levensbloem
+Étoiles arabes|Arabic stars|Arabische Sterne|Arabische sterren
+Entrelacs celtique|Celtic knot|Keltischer Knoten|Keltische knoop
+Guilloché|Guilloche|Guilloche|Guilloche
+Spirale de tournesol|Sunflower spiral|Sonnenblumenspirale|Zonnebloemspiraal
+Cubes en relief|3D cubes|3D-Würfel|3D-kubussen
+Soleil Art déco|Art Deco sun|Art-déco-Sonne|Art-decozon
+Labyrinthe de cathédrale|Cathedral labyrinth|Kathedralen-Labyrinth|Kathedraallabyrint
+Lac de montagne|Mountain lake|Bergsee|Bergmeer
+Cerf dans la forêt|Stag in the forest|Hirsch im Wald|Hert in het bos
+Caravane au désert|Desert caravan|Wüstenkarawane|Woestijnkaravaan
+Phare dans la tempête|Lighthouse in the storm|Leuchtturm im Sturm|Vuurtoren in de storm
+Voilier au couchant|Sailing boat at sunset|Segelboot im Abendrot|Zeilboot bij zonsondergang
+Hibou au clair de lune|Owl in the moonlight|Eule im Mondschein|Uil in het maanlicht
+Route de montagne|Mountain road|Bergstraße|Bergweg
+Nuit au campement|Night at the camp|Nacht im Zeltlager|Nacht op de camping
+Arbre de vie|Tree of life|Lebensbaum|Levensboom
+Couronne de laurier|Laurel wreath|Lorbeerkranz|Lauwerkrans
+Couronne de fougères|Fern wreath|Farnkranz|Varenkrans
+Plume légère|Light feather|Leichte Feder|Lichte veer
+Papillon orné|Ornate butterfly|Verzierter Schmetterling|Versierde vlinder
+Lune fleurie|Flower moon|Blumenmond|Bloemenmaan
+Feuilles tropicales|Tropical leaves|Tropische Blätter|Tropische bladeren
+Pissenlit au vent|Dandelion in the wind|Pusteblume im Wind|Paardenbloem in de wind
+Éléphant orné|Ornate elephant|Verzierter Elefant|Versierde olifant
+Cheval orné|Ornate horse|Verziertes Pferd|Versierd paard
+Tortue ornée|Ornate turtle|Verzierte Schildkröte|Versierde schildpad
+Cygne orné|Ornate swan|Verzierter Schwan|Versierde zwaan
+Baleine ornée|Ornate whale|Verzierter Wal|Versierde walvis
+Tête de cerf ornée|Ornate stag head|Verzierter Hirschkopf|Versierde hertenkop
+Coq orné|Ornate rooster|Verzierter Hahn|Versierde haan
+Chat dormeur orné|Ornate sleeping cat|Verzierte schlafende Katze|Versierde slapende kat
+Rose des vents|Compass rose|Windrose|Windroos
+Courbes de niveau|Contour lines|Höhenlinien|Hoogtelijnen
+Carte du ciel boréal|Northern sky chart|Karte des Nordhimmels|Kaart van de noordelijke hemel
+Cadran d'horloge|Clock face|Zifferblatt|Wijzerplaat
+Cadre Art déco|Art Deco frame|Art-déco-Rahmen|Art-decokader
+Cadre de feuillage|Leafy frame|Blätterrahmen|Bladerkader
+Cadre à volutes|Scrollwork frame|Rahmen mit Schnörkeln|Kader met krullen
+Médaillon ovale|Oval medallion|Ovales Medaillon|Ovaal medaillon
+Étiquette ancienne|Vintage label|Altes Etikett|Oud etiket
+Napperon rond|Round doily|Rundes Deckchen|Rond kleedje
+Vagues japonaises|Japanese waves|Japanische Wellen|Japanse golven
+Étoiles de chanvre|Hemp leaf stars|Hanfblattsterne|Hennepsterren
+Carreaux marocains|Moroccan tiles|Marokkanische Fliesen|Marokkaanse tegels
+Cannage de chaise|Chair caning|Stuhlgeflecht|Stoelmatwerk
+Parquet à chevrons|Herringbone parquet|Fischgrätparkett|Visgraatparket
+Tapis de feuilles|Carpet of leaves|Blätterteppich|Bladertapijt
+Mandalas, paysages, animaux, cadres et motifs. Choisissez, donnez la taille, et prenez le fichier pour LightBurn ou un autre logiciel.|Mandalas, landscapes, animals, frames and patterns. Choose one, set the size, and take the file for LightBurn or another program.|Mandalas, Landschaften, Tiere, Rahmen und Muster. Wählen Sie aus, geben Sie die Größe ein und laden Sie die Datei für LightBurn oder ein anderes Programm.|Mandala's, landschappen, dieren, kaders en patronen. Kies er een, geef de maat op en neem het bestand voor LightBurn of een ander programma.
+Choisissez un modèle|Choose a design|Vorlage wählen|Kies een ontwerp
+Le modèle|The design|Die Vorlage|Het ontwerp
+Votre texte|Your text|Ihr Text|Je tekst
+Largeur du dessin (mm)|Drawing width (mm)|Breite des Motivs (mm)|Breedte van de tekening (mm)
+Découper autour|Cut around it|Rundherum ausschneiden|Eromheen uitsnijden
+Non, graver sur mon objet|No, engrave on my own item|Nein, auf meinen Gegenstand gravieren|Nee, op mijn voorwerp graveren
+Oui, en suivant le dessin|Yes, following the drawing|Ja, entlang des Motivs|Ja, langs de tekening
+Oui, un rond ou un ovale|Yes, a circle or an oval|Ja, rund oder oval|Ja, rond of ovaal
+Oui, un rectangle arrondi|Yes, a rounded rectangle|Ja, ein abgerundetes Rechteck|Ja, een afgeronde rechthoek
+Marge autour du dessin (mm)|Margin around the drawing (mm)|Rand um das Motiv (mm)|Marge rond de tekening (mm)
+Un trou pour l'accrocher|A hole to hang it|Ein Loch zum Aufhängen|Een gat om het op te hangen
+Inverser : graver le fond, garder le dessin clair|Invert: engrave the background, keep the drawing light|Umkehren: Hintergrund gravieren, Motiv hell lassen|Omkeren: achtergrond graveren, tekening licht laten
+Les traits très fins demandent un laser bien réglé en hauteur. Faites un petit essai sur une chute.|Very fine lines need a well-focused laser. Do a small test on a scrap.|Sehr feine Linien brauchen einen gut fokussierten Laser. Machen Sie einen kleinen Test auf einem Reststück.|Heel fijne lijnen vragen een goed scherpgestelde laser. Doe een kleine test op een restje.
+Pour graver un objet déjà fait, choisissez « Non, graver sur mon objet », puis placez le dessin avec « Cadrer » dans LightBurn.|To engrave a finished item, choose “No, engrave on my own item”, then position the drawing with “Frame” in LightBurn.|Um einen fertigen Gegenstand zu gravieren, wählen Sie „Nein, auf meinen Gegenstand gravieren“ und positionieren Sie das Motiv dann mit „Rahmen“ in LightBurn.|Kies voor een bestaand voorwerp “Nee, op mijn voorwerp graveren” en plaats de tekening daarna met “Kader” in LightBurn.
+Sur l'ardoise et le verre, la gravure ressort en clair : le dessin paraît inversé, c'est normal.|On slate and glass the engraving comes out light: the drawing looks inverted, which is normal.|Auf Schiefer und Glas wird die Gravur hell: Das Motiv wirkt umgekehrt, das ist normal.|Op leisteen en glas wordt de gravure licht: de tekening lijkt omgekeerd, dat is normaal.
+Les motifs répétés se posent bien sur un couvercle de boîte ou un dessous de plat.|Repeating patterns work well on a box lid or a trivet.|Fortlaufende Muster passen gut auf einen Kistendeckel oder einen Untersetzer.|Herhalende patronen staan mooi op een deksel van een doos of een onderzetter.
+Les silhouettes de plusieurs animaux et du palmier partent de la police libre Noto Emoji. Tout le reste est dessiné pour ce site.|The outlines of several animals and the palm tree come from the open font Noto Emoji. Everything else is drawn for this site.|Die Umrisse mehrerer Tiere und der Palme stammen aus der freien Schrift Noto Emoji. Alles andere ist für diese Seite gezeichnet.|De omtrekken van enkele dieren en de palmboom komen uit het vrije lettertype Noto Emoji. Al het andere is voor deze site getekend.
+Chargement du dessin…|Loading the drawing…|Motiv wird geladen…|Tekening wordt geladen…
+À cette taille, les traits les plus fins font|At this size, the finest lines are|In dieser Größe sind die feinsten Linien|Op deze maat zijn de fijnste lijnen
+mm. Agrandissez le dessin à|mm wide. Enlarge the drawing to at least|mm breit. Vergrößern Sie das Motiv auf mindestens|mm breed. Vergroot de tekening tot minstens
+Le milieu est libre pour votre texte.|The middle is free for your text.|Die Mitte ist frei für Ihren Text.|Het midden is vrij voor je tekst.
+Dessin de|Drawing of|Motiv von|Tekening van
