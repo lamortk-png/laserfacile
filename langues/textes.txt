@@ -3944,3 +3944,102 @@ Incliner (degrés)|Tilt (degrees)|Neigen (Grad)|Kantelen (graden)
 Agrandir|Enlarge|Vergrößern|Vergroten
 Une pièce inclinée en traverse une autre de biais : raccourcissez-la, elle ne peut que se coller contre l'autre.|A tilted part cuts through another at an angle: shorten it, it can only be glued against the other.|Ein geneigtes Teil geht schräg durch ein anderes: Kürzen Sie es, es kann nur angeleimt werden.|Een gekanteld onderdeel gaat schuin door een ander: maak het korter, het kan alleen tegen het andere gelijmd worden.
 Une pièce inclinée s'emboîte dans les pièces placées sur ses côtés, et les fentes suivent l'angle. Contre une pièce devant, derrière ou dessous, elle se colle.|A tilted part slots into the parts placed on its sides, and the slots follow the angle. Against a part in front, behind or below, it is glued.|Ein geneigtes Teil steckt in den Teilen an seinen Seiten, und die Schlitze folgen dem Winkel. An einem Teil davor, dahinter oder darunter wird es angeleimt.|Een gekanteld onderdeel past in de onderdelen aan zijn zijkanten, en de sleuven volgen de hoek. Tegen een onderdeel ervoor, erachter of eronder wordt het gelijmd.
+Sport|Sport|Sport|Sport
+Cuisine et gourmandises|Kitchen and treats|Küche und Leckereien|Keuken en lekkers
+Bricolage et métiers|DIY and trades|Handwerk und Berufe|Klussen en beroepen
+Mer et vacances|Sea and holidays|Meer und Urlaub|Zee en vakantie
+Le jardin|The garden|Der Garten|De tuin
+Je monte la garde|I am on guard|Hier wache ich|Hier waak ik
+La plage|The beach|Der Strand|Het strand
+Le chalet|The chalet|Die Hütte|Het chalet
+Fabriquer un support ou un présentoir|Make a stand or a display|Einen Ständer oder Aufsteller bauen|Een standaard of display maken
+Téléphone, casque, plante, bijoux, gâteaux|Phone, headphones, plant, jewellery, cakes|Handy, Kopfhörer, Pflanze, Schmuck, Kuchen|Telefoon, koptelefoon, plant, sieraden, taart
+Construire, support, téléphone, tablette, casque, plante, courrier, stylos, bijoux, bouteille, cartes, gâteau, livres, présentoir, bureau|Build, stand, phone, tablet, headphones, plant, letters, pens, jewellery, bottle, cards, cake, books, display, desk|Bauen, Ständer, Handy, Tablet, Kopfhörer, Pflanze, Post, Stifte, Schmuck, Flasche, Karten, Kuchen, Bücher, Aufsteller, Schreibtisch|Bouwen, standaard, telefoon, tablet, koptelefoon, plant, post, pennen, sieraden, fles, kaartjes, taart, boeken, display, bureau
+Construire un véhicule|Build a vehicle|Ein Fahrzeug bauen|Een voertuig bouwen
+Voiture, tracteur, train, avion, fusée|Car, tractor, train, plane, rocket|Auto, Traktor, Zug, Flugzeug, Rakete|Auto, tractor, trein, vliegtuig, raket
+Construire, voiture, camion, bus, tracteur, train, locomotive, avion, hélicoptère, fusée, bateau, voilier, jouet, enfant, roue|Build, car, lorry, truck, bus, tractor, train, locomotive, plane, helicopter, rocket, boat, sailing boat, toy, child, wheel|Bauen, Auto, Lastwagen, Bus, Traktor, Zug, Lokomotive, Flugzeug, Hubschrauber, Rakete, Boot, Segelboot, Spielzeug, Kind, Rad|Bouwen, auto, vrachtwagen, bus, tractor, trein, locomotief, vliegtuig, helikopter, raket, boot, zeilboot, speelgoed, kind, wiel
+Construire un animal|Build an animal|Ein Tier bauen|Een dier bouwen
+Chien, cheval, éléphant, dinosaure|Dog, horse, elephant, dinosaur|Hund, Pferd, Elefant, Dinosaurier|Hond, paard, olifant, dinosaurus
+Construire, animal, chien, chat, cheval, cochon, mouton, canard, hérisson, tortue, éléphant, girafe, dinosaure, ferme, savane, enfant|Build, animal, dog, cat, horse, pig, sheep, duck, hedgehog, tortoise, elephant, giraffe, dinosaur, farm, savanna, child|Bauen, Tier, Hund, Katze, Pferd, Schwein, Schaf, Ente, Igel, Schildkröte, Elefant, Giraffe, Dinosaurier, Bauernhof, Savanne, Kind|Bouwen, dier, hond, kat, paard, varken, schaap, eend, egel, schildpad, olifant, giraf, dinosaurus, boerderij, savanne, kind
+Construire un décor de fête|Build a party decoration|Eine Festdeko bauen|Een feestdecoratie bouwen
+Noël, Pâques, Halloween, anniversaire|Christmas, Easter, Halloween, birthday|Weihnachten, Ostern, Halloween, Geburtstag|Kerst, Pasen, Halloween, verjaardag
+Construire, Noël, sapin, renne, traîneau, étoile, bonhomme de neige, Pâques, Halloween, citrouille, anniversaire, table, fête|Build, Christmas, tree, reindeer, sleigh, star, snowman, Easter, Halloween, pumpkin, birthday, table, party|Bauen, Weihnachten, Tannenbaum, Rentier, Schlitten, Stern, Schneemann, Ostern, Halloween, Kürbis, Geburtstag, Tisch, Fest|Bouwen, Kerst, kerstboom, rendier, slee, ster, sneeuwpop, Pasen, Halloween, pompoen, verjaardag, tafel, feest
+Construire un meuble de poupée|Build dolls' house furniture|Ein Puppenmöbel bauen|Een poppenmeubel bouwen
+Chaise, lit, canapé, armoire, cheminée|Chair, bed, sofa, wardrobe, fireplace|Stuhl, Bett, Sofa, Schrank, Kamin|Stoel, bed, bank, kast, open haard
+Construire, poupée, meuble, chaise, table, lit, canapé, armoire, miniature, douzième, enfant, jouet|Build, doll, furniture, chair, table, bed, sofa, wardrobe, miniature, one-twelfth, child, toy|Bauen, Puppe, Möbel, Stuhl, Tisch, Bett, Sofa, Schrank, Miniatur, Zwölftel, Kind, Spielzeug|Bouwen, pop, meubel, stoel, tafel, bed, bank, kast, miniatuur, twaalfde, kind, speelgoed
+Construire un pont, une tour ou un monument|Build a bridge, a tower or a monument|Brücke, Turm oder Denkmal bauen|Een brug, een toren of een monument bouwen
+Pont, phare, moulin, temple, fort|Bridge, lighthouse, windmill, temple, fort|Brücke, Leuchtturm, Mühle, Tempel, Festung|Brug, vuurtoren, molen, tempel, fort
+Construire, maquette, pont, tour, phare, moulin, château, arc, temple, pyramide, puits, monument|Build, model, bridge, tower, lighthouse, windmill, castle, arch, temple, pyramid, well, monument|Bauen, Modell, Brücke, Turm, Leuchtturm, Mühle, Burg, Bogen, Tempel, Pyramide, Brunnen, Denkmal|Bouwen, model, brug, toren, vuurtoren, molen, kasteel, boog, tempel, piramide, put, monument
+Composer une veilleuse|Design a night light|Ein Nachtlicht gestalten|Een nachtlampje ontwerpen
+Un décor en couches et une guirlande LED|A layered scene and an LED string|Eine Szene in Schichten und eine LED-Kette|Een decor in lagen en een ledsnoer
+Construire, veilleuse, lumière, LED, guirlande, nuit, chambre, enfant, cerf, licorne, dinosaure, fusée, mer, couches|Build, night light, light, LED, string lights, night, bedroom, child, stag, unicorn, dinosaur, rocket, sea, layers|Bauen, Nachtlicht, Licht, LED, Lichterkette, Nacht, Kinderzimmer, Kind, Hirsch, Einhorn, Dinosaurier, Rakete, Meer, Schichten|Bouwen, nachtlampje, licht, led, lichtsnoer, nacht, kamer, kind, hert, eenhoorn, dinosaurus, raket, zee, lagen
+Composer une enseigne ou une plaque|Design a sign or a plaque|Ein Schild oder eine Tafel gestalten|Een uithangbord of naambord ontwerpen
+Votre texte en relief et vos dessins|Your raised text and your drawings|Ihr Text im Relief und Ihre Motive|Je tekst in reliëf en je tekeningen
+Construire, enseigne, plaque, texte, prénom, porte, chambre, garage, atelier, cuisine, jardin, café, bienvenue, mariage, bébé|Build, sign, plaque, text, name, door, bedroom, garage, workshop, kitchen, garden, café, welcome, wedding, baby|Bauen, Schild, Tafel, Text, Name, Tür, Zimmer, Garage, Werkstatt, Küche, Garten, Café, willkommen, Hochzeit, Baby|Bouwen, uithangbord, naambord, tekst, naam, deur, kamer, garage, werkplaats, keuken, tuin, café, welkom, huwelijk, baby
+Savane|Savanna|Savanne|Savanne
+Fond de la mer|Under the sea|Unter Wasser|Onder water
+Dinosaures|Dinosaurs|Dinosaurier|Dinosaurussen
+Fusée dans l'espace|Rocket in space|Rakete im Weltall|Raket in de ruimte
+Printemps|Spring|Frühling|Lente
+Cerf au clair de lune|Stag in the moonlight|Hirsch im Mondschein|Hert in het maanlicht
+Cygne dans un cœur|Swan in a heart|Schwan im Herz|Zwaan in een hart
+Village en hiver|Winter village|Winterdorf|Winterdorp
+Fête foraine|Funfair|Jahrmarkt|Kermis
+À la ferme|On the farm|Auf dem Bauernhof|Op de boerderij
+Support et présentoir|Stand and display|Ständer und Aufsteller|Standaard en display
+Support de tablette|Tablet stand|Tablet-Ständer|Tabletstandaard
+Porte-casque audio|Headphone stand|Kopfhörerständer|Koptelefoonstandaard
+Porte-photo|Photo stand|Fotoständer|Fotostandaard
+Support de plante|Plant stand|Pflanzenständer|Plantenstandaard
+Porte-courrier|Letter rack|Briefständer|Brievenstandaard
+Porte-stylos|Pen holder|Stifthalter|Pennenhouder
+Arbre à bijoux|Jewellery tree|Schmuckbaum|Sieradenboom
+Repose-bouteille|Bottle rest|Flaschenablage|Flessenhouder
+Présentoir à cartes|Card display|Kartenaufsteller|Kaartjeshouder
+Présentoir à gâteaux|Cake stand|Kuchenständer|Taartstandaard
+Chariot|Wagon|Bollerwagen|Bolderkar
+Canard|Duck|Ente|Eend
+Stégosaure|Stegosaurus|Stegosaurus|Stegosaurus
+Décor de fête|Party decoration|Festdeko|Feestdecoratie
+Forêt de Noël|Christmas forest|Weihnachtswald|Kerstbos
+Traîneau|Sleigh|Schlitten|Slee
+Étoile sur pied|Standing star|Stern mit Fuß|Ster op voet
+Scène de Pâques|Easter scene|Osterszene|Paastafereel
+Scène d'Halloween|Halloween scene|Halloween-Szene|Halloweentafereel
+Meuble de poupée|Dolls' house furniture|Puppenmöbel|Poppenmeubel
+Chaise|Chair|Stuhl|Stoel
+Tabouret|Stool|Hocker|Kruk
+Banc|Bench|Bank|Bankje
+Canapé|Sofa|Sofa|Zitbank
+Lit|Bed|Bett|Bed
+Berceau à bascule|Rocking cradle|Schaukelwiege|Schommelwieg
+Bureau|Desk|Schreibtisch|Bureau
+Bibliothèque|Bookcase|Bücherregal|Boekenkast
+Armoire|Wardrobe|Kleiderschrank|Kleerkast
+Pont, tour et monument|Bridge, tower and monument|Brücke, Turm und Denkmal|Brug, toren en monument
+Pont en arc|Arched bridge|Bogenbrücke|Boogbrug
+Tour effilée|Slender tower|Schlanker Turm|Slanke toren
+Moulin à vent|Windmill|Windmühle|Windmolen
+Fort à créneaux|Fort with battlements|Festung mit Zinnen|Fort met kantelen
+Arc de triomphe|Triumphal arch|Triumphbogen|Triomfboog
+Temple antique|Ancient temple|Antiker Tempel|Antieke tempel
+Pyramide|Pyramid|Pyramide|Piramide
+Obélisque|Obelisk|Obelisk|Obelisk
+Puits|Well|Brunnen|Waterput
+Veilleuse|Night light|Nachtlicht|Nachtlampje
+Enseigne et plaque|Sign and plaque|Schild und Tafel|Uithangbord en naambord
+Prénom de bébé|Baby's name|Babyname|Babynaam
+Cuisine|Kitchen|Küche|Keuken
+Jardin|Garden|Garten|Tuin
+Chien de garde|Guard dog|Wachhund|Waakhond
+Chalet|Chalet|Hütte|Chalet
+Mariage|Wedding|Hochzeit|Huwelijk
+Partez d'un support prêt à découper, puis changez les mesures, les pièces et les dessins. Les fentes et les tenons suivent.|Start from a stand that is ready to cut, then change the sizes, the parts and the drawings. The slots and tabs follow.|Beginnen Sie mit einem fertigen Ständer und ändern Sie dann Maße, Teile und Motive. Schlitze und Zapfen passen sich an.|Begin met een standaard die klaar is om te snijden en pas daarna de maten, onderdelen en tekeningen aan. De sleuven en pennen volgen.
+Voiture, tracteur, train ou fusée : partez d'un modèle, puis ajoutez, déplacez ou inclinez les pièces. Les fentes se font toutes seules.|Car, tractor, train or rocket: start from a model, then add, move or tilt the parts. The slots are made for you.|Auto, Traktor, Zug oder Rakete: Beginnen Sie mit einem Modell und fügen Sie Teile hinzu, verschieben oder neigen Sie sie. Die Schlitze entstehen von selbst.|Auto, tractor, trein of raket: begin met een model en voeg onderdelen toe, verplaats of kantel ze. De sleuven komen er vanzelf.
+Un corps, des pattes qui s'emboîtent : partez d'un animal, puis changez sa taille, ses pièces et ses couleurs.|A body and legs that slot together: start from an animal, then change its size, its parts and its colours.|Ein Körper und Beine zum Zusammenstecken: Beginnen Sie mit einem Tier und ändern Sie Größe, Teile und Farben.|Een lijf en poten die in elkaar passen: begin met een dier en pas de grootte, de onderdelen en de kleuren aan.
+Noël, Pâques, Halloween ou anniversaire : posez vos dessins debout sur un socle, ou partez d'un objet en relief.|Christmas, Easter, Halloween or a birthday: stand your drawings on a base, or start from a 3D object.|Weihnachten, Ostern, Halloween oder Geburtstag: Stellen Sie Ihre Motive auf einen Sockel, oder beginnen Sie mit einem 3D-Objekt.|Kerst, Pasen, Halloween of een verjaardag: zet je tekeningen rechtop op een voet, of begin met een 3D-voorwerp.
+Des petits meubles au douzième, à emboîter. Changez les mesures pour les adapter à votre maison de poupée.|Small one-twelfth scale furniture that slots together. Change the sizes to fit your dolls' house.|Kleine Möbel im Maßstab 1:12 zum Zusammenstecken. Ändern Sie die Maße passend zu Ihrem Puppenhaus.|Kleine meubels op schaal 1:12 die in elkaar passen. Pas de maten aan je poppenhuis aan.
+Pont, phare, moulin, temple ou fort : partez d'un modèle, puis bâtissez le vôtre avec des pièces qui s'emboîtent.|Bridge, lighthouse, windmill, temple or fort: start from a model, then build your own with parts that slot together.|Brücke, Leuchtturm, Mühle, Tempel oder Festung: Beginnen Sie mit einem Modell und bauen Sie dann Ihr eigenes mit Steckteilen.|Brug, vuurtoren, molen, tempel of fort: begin met een model en bouw daarna je eigen met onderdelen die in elkaar passen.
+Un décor en couches, avec une place pour la guirlande LED derrière. Changez les couches, les dessins et la forme.|A layered scene with room for an LED string behind it. Change the layers, the drawings and the shape.|Eine Szene in Schichten mit Platz für eine LED-Kette dahinter. Ändern Sie Schichten, Motive und Form.|Een decor in lagen met plaats voor een ledsnoer erachter. Pas de lagen, de tekeningen en de vorm aan.
+Votre texte en relief, vos dessins autour, au mur ou sur pieds. Tout se déplace et se change.|Your raised text with your drawings around it, on the wall or on feet. Everything can be moved and changed.|Ihr Text im Relief, Ihre Motive drumherum, an der Wand oder auf Füßen. Alles lässt sich verschieben und ändern.|Je tekst in reliëf met je tekeningen eromheen, aan de muur of op voetjes. Alles kan verplaatst en aangepast worden.
+Changer|Change|Ändern|Wijzigen

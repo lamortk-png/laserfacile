@@ -1,0 +1,241 @@
+Bougie|Candle|Kerze|Kaars
+Chaussettes|Socks|Socken|Sokken
+Gants|Gloves|Handschuhe|Handschoenen
+Écharpe|Scarf|Schal|Sjaal
+Luge|Sledge|Schlitten|Slee
+Patin à glace|Ice skate|Schlittschuh|Schaats
+Cerf|Stag|Hirsch|Hert
+Biscuit|Biscuit|Keks|Koekje
+Bûche|Log|Holzscheit|Houtblok
+Bonhomme sous la neige|Snowman in the snow|Schneemann im Schnee|Sneeuwpop in de sneeuw
+Étoile brillante|Shining star|Strahlender Stern|Stralende ster
+Clochette|Small bell|Glöckchen|Klokje
+Nœud|Bow|Schleife|Strik
+Poussin qui éclot|Hatching chick|Schlüpfendes Küken|Uitkomend kuiken
+Lapin assis|Sitting rabbit|Sitzender Hase|Zittend konijn
+Tête de lapin|Rabbit head|Hasenkopf|Konijnenkop
+Tulipe|Tulip|Tulpe|Tulp
+Chocolat|Chocolate|Schokolade|Chocolade
+Poule|Hen|Henne|Kip
+Coq|Rooster|Hahn|Haan
+Nid|Nest|Nest|Nest
+Marguerite|Daisy|Margerite|Margriet
+Jacinthe|Hyacinth|Hyazinthe|Hyacint
+Brebis|Ewe|Schaf|Schaap
+Corbeille|Basket|Korb|Mand
+Toile d'araignée|Spider web|Spinnennetz|Spinnenweb
+Grosse araignée|Big spider|Große Spinne|Grote spin
+Crâne|Skull|Schädel|Schedel
+Vampire|Vampire|Vampir|Vampier
+Zombie|Zombie|Zombie|Zombie
+Mage|Wizard|Zauberer|Tovenaar
+Tombe|Gravestone|Grabstein|Grafsteen
+Cercueil|Coffin|Sarg|Doodskist
+Bonbon|Sweet|Bonbon|Snoepje
+Sucette|Lollipop|Lutscher|Lolly
+Balai|Broom|Besen|Bezem
+Croissant de lune|Crescent moon|Mondsichel|Maansikkel
+Cœur et flèche|Heart and arrow|Herz mit Pfeil|Hart met pijl
+Cœur et ruban|Heart and ribbon|Herz mit Schleife|Hart met strik
+Lettre d'amour|Love letter|Liebesbrief|Liefdesbrief
+Bague|Ring|Ring|Ring
+Rose à tige|Long-stemmed rose|Rose mit Stiel|Roos met steel
+Coupes de fête|Clinking glasses|Sektgläser|Champagneglazen
+Église du mariage|Wedding church|Hochzeitskirche|Trouwkerk
+Cadenas|Padlock|Vorhängeschloss|Hangslot
+Clé ancienne|Old key|Alter Schlüssel|Oude sleutel
+Cœurs qui tournent|Revolving hearts|Kreisende Herzen|Draaiende harten
+Bébé|Baby|Baby|Baby
+Petits pas|Little footprints|Kleine Fußspuren|Voetstapjes
+Nounours|Teddy bear|Teddybär|Teddybeer
+Épingle à nourrice|Safety pin|Sicherheitsnadel|Veiligheidsspeld
+Arc-en-ciel|Rainbow|Regenbogen|Regenboog
+Cheval de manège|Carousel horse|Karussellpferd|Draaimolenpaard
+Licorne|Unicorn|Einhorn|Eenhoorn
+Yoyo|Yo-yo|Jo-Jo|Jojo
+Nuage|Cloud|Wolke|Wolk
+Cotillons|Party popper|Konfetti|Feestknaller
+Petit gâteau|Cupcake|Törtchen|Cupcake
+Part de gâteau|Slice of cake|Tortenstück|Taartpunt
+Bouteille de champagne|Champagne bottle|Sektflasche|Champagnefles
+Couronne|Crown|Krone|Kroon
+Masques de théâtre|Theatre masks|Theatermasken|Theatermaskers
+Boule à facettes|Disco ball|Discokugel|Discobal
+Micro|Microphone|Mikrofon|Microfoon
+Chapeau de magicien|Top hat|Zylinder|Hoge hoed
+Baguette magique|Magic wand|Zauberstab|Toverstaf
+Grande roue|Ferris wheel|Riesenrad|Reuzenrad
+Chapiteau|Circus tent|Zirkuszelt|Circustent
+Clown|Clown|Clown|Clown
+Médaille|Medal|Medaille|Medaille
+Maison|House|Haus|Huis
+Famille|Family|Familie|Gezin
+Cartable|School bag|Schulranzen|Schooltas
+Crayon|Pencil|Bleistift|Potlood
+Chapeau de diplômé|Graduation cap|Doktorhut|Afstudeerhoed
+Pile de livres|Stack of books|Bücherstapel|Stapel boeken
+Palette de peintre|Artist's palette|Malerpalette|Schilderspalet
+Microscope|Microscope|Mikroskop|Microscoop
+Globe|Globe|Weltkugel|Wereldbol
+Pomme|Apple|Apfel|Appel
+Lunettes|Glasses|Brille|Bril
+Plante en pot|Potted plant|Topfpflanze|Plant in pot
+Pelote de laine|Ball of yarn|Wollknäuel|Bol wol
+Pièce de puzzle|Jigsaw piece|Puzzleteil|Puzzelstuk
+Pendule|Mantel clock|Kaminuhr|Pendule
+Cheval au galop|Galloping horse|Galoppierendes Pferd|Galopperend paard
+Tête de cheval|Horse head|Pferdekopf|Paardenhoofd
+Vache|Cow|Kuh|Koe
+Cochon|Pig|Schwein|Varken
+Chèvre|Goat|Ziege|Geit
+Lion|Lion|Löwe|Leeuw
+Tigre|Tiger|Tiger|Tijger
+Éléphant|Elephant|Elefant|Olifant
+Girafe|Giraffe|Giraffe|Giraf
+Zèbre|Zebra|Zebra|Zebra
+Tortue|Turtle|Schildkröte|Schildpad
+Perroquet|Parrot|Papagei|Papegaai
+Flamant rose|Flamingo|Flamingo|Flamingo
+Paon|Peacock|Pfau|Pauw
+Cygne|Swan|Schwan|Zwaan
+Aigle|Eagle|Adler|Arend
+Hérisson|Hedgehog|Igel|Egel
+Écureuil|Squirrel|Eichhörnchen|Eekhoorn
+Abeille|Bee|Biene|Bij
+Coccinelle|Ladybird|Marienkäfer|Lieveheersbeestje
+Escargot|Snail|Schnecke|Slak
+Grenouille|Frog|Frosch|Kikker
+Loup|Wolf|Wolf|Wolf
+Panda|Panda|Panda|Panda
+Koala|Koala|Koala|Koala
+Singe|Monkey|Affe|Aap
+Kangourou|Kangaroo|Känguru|Kangoeroe
+Paresseux|Sloth|Faultier|Luiaard
+Serpent|Snake|Schlange|Slang
+Lézard|Lizard|Eidechse|Hagedis
+Crocodile|Crocodile|Krokodil|Krokodil
+Diplodocus|Diplodocus|Diplodocus|Diplodocus
+Tyrannosaure|Tyrannosaur|Tyrannosaurus|Tyrannosaurus
+Dragon|Dragon|Drache|Draak
+Chameau|Camel|Kamel|Kameel
+Dromadaire|Dromedary|Dromedar|Dromedaris
+Petite église|Little church|Kleine Kirche|Kerkje
+Palmier|Palm tree|Palme|Palmboom
+Feu|Fire|Feuer|Vuur
+Mains jointes|Folded hands|Gefaltete Hände|Gevouwen handen
+Arbre|Tree|Baum|Boom
+Épicéa|Spruce|Fichte|Spar
+Cactus|Cactus|Kaktus|Cactus
+Tournesol|Sunflower|Sonnenblume|Zonnebloem
+Fleur de cerisier|Cherry blossom|Kirschblüte|Kersenbloesem
+Hibiscus|Hibiscus|Hibiskus|Hibiscus
+Lotus|Lotus|Lotus|Lotus
+Feuille d'érable|Maple leaf|Ahornblatt|Esdoornblad
+Feuilles mortes|Fallen leaves|Herbstlaub|Herfstbladeren
+Brin de verdure|Green sprig|Grüner Zweig|Groen takje
+Épi de blé|Ear of wheat|Ähre|Korenaar
+Châtaigne|Chestnut|Kastanie|Kastanje
+Grande vague|Big wave|Große Welle|Grote golf
+Volcan|Volcano|Vulkan|Vulkaan
+Parapluie|Umbrella|Regenschirm|Paraplu
+Locomotive|Steam engine|Dampflok|Locomotief
+Tracteur|Tractor|Traktor|Tractor
+Camion de pompiers|Fire engine|Feuerwehrauto|Brandweerwagen
+Petite auto|Little car|Kleines Auto|Autootje
+Camion|Lorry|Lastwagen|Vrachtwagen
+Autobus|Bus|Bus|Bus
+Vélo|Bicycle|Fahrrad|Fiets
+Scooter|Scooter|Roller|Scooter
+Hélicoptère|Helicopter|Hubschrauber|Helikopter
+Fusée|Rocket|Rakete|Raket
+Voiture de course|Racing car|Rennwagen|Raceauto
+Guitare|Guitar|Gitarre|Gitaar
+Tambour|Drum|Trommel|Trommel
+Saxophone|Saxophone|Saxofon|Saxofoon
+Trompette|Trumpet|Trompete|Trompet
+Violon|Violin|Geige|Viool
+Clavier de piano|Piano keys|Klaviertasten|Pianotoetsen
+Accordéon|Accordion|Akkordeon|Accordeon
+Manette de jeu|Game controller|Spielecontroller|Spelcontroller
+Dé|Die|Würfel|Dobbelsteen
+Appareil photo|Camera|Kamera|Fototoestel
+Pêche|Fishing|Angeln|Vissen
+Tente|Tent|Zelt|Tent
+Cible|Target|Zielscheibe|Schietschijf
+Ballon de football|Football|Fußball|Voetbal
+Ballon de basket|Basketball|Basketball|Basketbal
+Tennis|Tennis|Tennis|Tennis
+Ballon de volley|Volleyball|Volleyball|Volleybal
+Ballon de rugby|Rugby ball|Rugbyball|Rugbybal
+Bowling|Bowling|Bowling|Bowling
+Tennis de table|Table tennis|Tischtennis|Tafeltennis
+Badminton|Badminton|Badminton|Badminton
+Golf|Golf|Golf|Golf
+Gant de boxe|Boxing glove|Boxhandschuh|Bokshandschoen
+Kimono de judo|Judo suit|Judoanzug|Judopak
+Skieur|Skier|Skifahrer|Skiër
+Surfeur|Surfer|Surfer|Surfer
+Cycliste|Cyclist|Radfahrer|Wielrenner
+Nageur|Swimmer|Schwimmer|Zwemmer
+Cavalier|Horse rider|Reiter|Ruiter
+Arc et flèche|Bow and arrow|Pfeil und Bogen|Pijl en boog
+Coureur|Runner|Läufer|Hardloper
+Haltérophile|Weightlifter|Gewichtheber|Gewichtheffer
+Planche à roulettes|Skateboard|Skateboard|Skateboard
+Café|Coffee|Kaffee|Koffie
+Théière|Teapot|Teekanne|Theepot
+Pizza|Pizza|Pizza|Pizza
+Hamburger|Hamburger|Hamburger|Hamburger
+Verre de vin|Glass of wine|Weinglas|Glas wijn
+Chope de bière|Beer mug|Bierkrug|Bierpul
+Croissant|Croissant|Croissant|Croissant
+Fromage|Cheese|Käse|Kaas
+Œuf au plat|Fried egg|Spiegelei|Spiegelei
+Couverts|Cutlery|Besteck|Bestek
+Bretzel|Pretzel|Brezel|Pretzel
+Glace|Ice cream|Eis|IJsje
+Citron|Lemon|Zitrone|Citroen
+Carotte|Carrot|Karotte|Wortel
+Maïs|Sweetcorn|Mais|Mais
+Pain|Bread|Brot|Brood
+Fraise|Strawberry|Erdbeere|Aardbei
+Cerises|Cherries|Kirschen|Kersen
+Raisin|Grapes|Weintrauben|Druiven
+Ananas|Pineapple|Ananas|Ananas
+Marmite|Stew pot|Eintopf|Stoofpot
+Pot de miel|Honey pot|Honigtopf|Honingpot
+Marteau|Hammer|Hammer|Hamer
+Clé plate|Spanner|Schraubenschlüssel|Steeksleutel
+Scie|Saw|Säge|Zaag
+Tournevis|Screwdriver|Schraubendreher|Schroevendraaier
+Engrenage|Gear|Zahnrad|Tandwiel
+Boîte à outils|Toolbox|Werkzeugkasten|Gereedschapskist
+Échelle|Ladder|Leiter|Ladder
+Hache|Axe|Axt|Bijl
+Ampoule|Light bulb|Glühbirne|Gloeilamp
+Marteau et pioche|Hammer and pick|Hammer und Hacke|Hamer en houweel
+Briques|Bricks|Ziegel|Bakstenen
+Ciseaux|Scissors|Schere|Schaar
+Bobine de fil|Spool of thread|Garnrolle|Klos garen
+Stéthoscope|Stethoscope|Stethoskop|Stethoscoop
+Aimant|Magnet|Magnet|Magneet
+Grue|Crane|Kran|Hijskraan
+Ordinateur|Laptop|Laptop|Laptop
+Ancre|Anchor|Anker|Anker
+Coquillage|Seashell|Muschel|Schelp
+Dauphin|Dolphin|Delfin|Dolfijn
+Baleine|Whale|Wal|Walvis
+Crabe|Crab|Krebs|Krab
+Pieuvre|Octopus|Krake|Octopus
+Requin|Shark|Hai|Haai
+Poisson tropical|Tropical fish|Tropenfisch|Tropische vis
+Homard|Lobster|Hummer|Kreeft
+Phoque|Seal|Robbe|Zeehond
+Voilier|Sailing boat|Segelboot|Zeilboot
+Paquebot|Ocean liner|Ozeandampfer|Oceaanstomer
+Plage|Beach|Strand|Strand
+Boussole|Compass|Kompass|Kompas
+Valise|Suitcase|Koffer|Koffer
+Bouée|Lifebuoy|Rettungsring|Reddingsboei
+Tong|Flip-flop|Badelatsche|Teenslipper
+Île|Island|Insel|Eiland
