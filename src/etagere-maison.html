@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Étagère maison</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="rangements.js"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'etagere-maison',titre:'Étagère maison',intro:'Une petite maison à accrocher au mur, pour les figurines, les livres ou les plantes.',dims:['w','p'],txt:'Chez nous',pol:'main',des:'chat',cote:'dessin',ens:true,co:['#5f7f8f','#ead9b4'],nom:'etagere-maison',
+champs:[{id:'w',l:'Largeur utile (mm)',t:'num',min:150,max:380,v:270},{id:'r',l:'Nombre d\'étages',t:'num',min:2,max:4,step:1,v:3},{id:'e',l:'Hauteur d\'un étage (mm)',t:'num',min:55,max:150,v:92},{id:'p',l:'Profondeur (mm)',t:'num',min:50,max:160,v:82}],
+aide:['Accrochez-la par les deux trous du dos, dans des chevilles adaptées à votre mur.','Le dernier étage est sous le toit : gardez-y les objets les plus hauts.'],
+plan(v,K){const{t,s}=K;const vis=(w,l)=>[-1,1].map(g=>union([circ(g*(w/2-22),l-16,3.6,30)],[box2(g*(w/2-22)-2,l-16,g*(w/2-22)+2,l-8.5)]).filter(r=>area(r)>0)[0]).map(pos);const W=v.w,D=v.p+t,z=6+t,e=v.e+t,H=z+(v.r-1)*e,hw=H+v.e*.45,hg=Math.min(W*.42,110),F=[];if(hw+hg>392)K.al.push('Trop haut pour une plaque de 40 cm : enlevez un étage ou diminuez sa hauteur.');for(let i=0;i<v.r;i++)F.push(K.sol(i?'Étage':'Plancher',t,D,z+i*e,{ec:[0,0,.2*i]}));
+ const fe=(x,y,w,h)=>[...diff([rr(x,y,w,h,2)],[rr(x,y,w-3,h-3,1)]),box2(x-.8,y-h/2,x+.8,y+h/2),box2(x-w/2,y-.8,x+w/2,y+.8)];
+ K.dos('Dos',0,hw,{q:{q:[.14,.5,.84],te:16},plus:(w,l)=>union([pos([[-w/2,l-4],[w/2,l-4],[w/2,l+2.3],[w/2+t,l+2.3],[w/2+t,l+3],[0,l+hg],[-w/2-t,l+3],[-w/2-t,l+2.3],[-w/2,l+2.3]])],[box2(w*.2,l+hg*.3,w*.32,l+hg*.92)]),moins:(w,l)=>[...[-1,1].map(g=>pos(circ(g*w*.2,l+hg*.16,2.6,24))),pos(heart(0,l+hg*.56,hg*.26,hg*.24))],eng:(w,l)=>{const o=[...text(v.txt,v.pol,0,l+hg*.16,w*.3,hg*.13)];for(let i=0;i<v.r-1;i++)for(const g of[-1,1])if((i+(g>0?1:0))%2)o.push(...fe(g*w*.25,z+i*e+v.e*.56,Math.min(44,w*.17),Math.min(52,v.e*.5)));const p=[[-w/2,l+3],[0,l+hg-3],[w/2,l+3]];o.push(...trait(p.map(([x,y])=>[x,y-5]),1),...trait(p.map(([x,y])=>[x*.98,y-8]),.7));return o}});
+ for(let i=0;i<v.r-1;i++){const y=(i%2?-1:1)*W*.12;K.sep(y,[box2(t+.1,z+i*e,D-3,z+(i+1)*e-t-.1)],{sol:F[i]})}
+ const pl=(x,y,a)=>{K.cyl(x,y,a,13,22,'#c0714a');K.cyl(x,y,a+22,11,3,'#4a3226');for(let i=0;i<6;i++){const q=i*1.05;K.cyl(x+Math.cos(q)*9,y+Math.sin(q)*9,a+25+i%3*7,8,3,i%2?'#5d8a4a':'#7fb25a')}},li=(x,y,a,n)=>{const c=['#b8433a','#3f6f8f','#d9a441','#5d7f4e','#7a5a86'];for(let i=0;i<n;i++)K.bloc(x,y+i*10,a,D*.55,9,v.e*(.6+.07*(i*3%4)),c[i%5],.6)};li(D*.45,-W*.42,z+.2,Math.floor(W*.045));pl(D*.5,W*.33,z+.2);if(v.r>2){pl(D*.5,-W*.33,z+e+.2);li(D*.45,W*.05,z+e+.2,Math.floor(W*.035))}pl(D*.5,W*.3,H+.2);K.bloc(D*.5,-W*.24,H+.2,30,54,12,'#e6dcc6',3);K.cyl(D*.5,-W*.24,H+12.4,13,26,'#b8433a');
+ return{W,D,H:hw+hg,pro:doux([[-4,-1],[D+5,-1],[D+5,H+10],[D*.6,hw-6],[t+8,hw+2],[-4,hw+2]],4),zd:[D*.5,z+e*.5,D*.6,e*.5],fin:[]}}});
+}
+</script></body></html>

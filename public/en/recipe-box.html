@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Recipe box - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="For your recipe cards, with an engraved divider for each chapter.">
+<link rel="canonical" href="https://laserfacile.com/en/recipe-box.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/boite-a-recettes.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/recipe-box.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/rezeptbox.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/receptendoos.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/recipe-box.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Recipe box - Laser Facile"><meta property="og:description" content="For your recipe cards, with an engraved divider for each chapter."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/recipe-box.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/boite-a-recettes.html"],["en","English","../en/recipe-box.html"],["de","Deutsch","../de/rezeptbox.html"],["nl","Nederlands","../nl/receptendoos.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"free-downloads.html\">Free downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'recettes',titre:"Recipe box",intro:"For your recipe cards, with an engraved divider for each chapter.",dims:['w','p'],txt:"Recipes",pol:'main',des:'n_marmite',cote:'dessin',co:['#b06a4a','#ead9b4'],nom:'boite-a-recettes',
+champs:[{id:'li',l:"Dividers, one per line",t:'area',v:"Starters\nMains\nDesserts\nCakes"},{id:'w',l:"Card width (mm)",t:'num',min:70,max:220,v:150},{id:'h',l:"Card height (mm)",t:'num',min:50,max:220,v:105},{id:'p',l:"Usable depth (mm)",t:'num',min:40,max:250,v:110},{id:'cv',l:"Text on the lid",t:'text',v:"Family recipes"}],
+aide:["Standard A6 cards are 105 × 148 mm.","A food-safe varnish protects the box from splashes."],
+plan(v,K){const{t,s}=K;const L=A.liste(v.li).slice(0,12),W=v.w+4,D=v.p+2*t,z=t+5,H=z+v.h+16+t;K.sol("Base",0,D,z);K.dos("Back",z,H);K.avant("Front",D,z,H,{eng:(w,l)=>compose(v.txt,'',v.des,v.pol,0,l/2,w*.8,Math.min(l*.5,46)).e});
+ const o=Math.min(v.w/3,52),I=L.map((e,i)=>{const k=L.length>1?i%3-1:0,x=k*(v.w-o)/2.02,cut=union([rr(0,v.h/2,v.w,v.h,2)],[rr(x,v.h+3,o,20,4)]);return{n:"Divider",cut:inter(cut,[box2(-v.w/2,0,v.w/2,v.h+14)]),eng:text(e,v.pol,x,v.h+5.5,o*.84,8),fn:PL([D-t-5-(i+.3)*(D-3*t-6)/L.length,0,z],EY,EZ),ec:[0,0,1.3],co:'#c98a5a'}});
+ for(let i=0;i<L.length;i++)for(let q=1;q<3;q++)K.vu([box2(-v.w/2+1,0,v.w/2-1,v.h-2)],1,'#f7f3e8',PL([D-t-5-(i+.3+q*.28)*(D-3*t-6)/L.length-t*.4,0,z],EY,EZ));
+ return{W,D,H:H+t,pro:[box2(-5,0,D+5,H)],zd:[D/2,H/2,D*.55,H*.45],ouvre:1,fin:[finC,...(I.length?[[["Divider"],"Put the dividers in the box, without glue."]]:[])],plus:[...couvercle(K,v,W,D,H,(w,h)=>compose(v.cv,'',v.des,v.pol,0,0,w*.86,h*.8,1).e),...I]}}});
+}
+</script></body></html>

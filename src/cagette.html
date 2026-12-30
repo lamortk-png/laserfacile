@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Caisse à lattes</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="rangements.js"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'cagette',titre:'Caisse à lattes',intro:'La caisse de verger, pour les jouets, les pommes, les plaids ou les légumes.',dims:['w','p'],txt:'Jardin',pol:'affiche',des:'n_pomme',co:['#b98a52','#d8b27a'],nom:'caisse-a-lattes',
+champs:[{id:'w',l:'Longueur (mm)',t:'num',min:150,max:385,v:310},{id:'p',l:'Largeur (mm)',t:'num',min:110,max:340,v:210},{id:'h',l:'Hauteur (mm)',t:'num',min:80,max:280,v:165},{id:'n',l:'Lattes par côté',t:'num',min:2,max:5,step:1,v:3}],
+aide:['Poncez bien les bords des lattes : on y met souvent les mains.','Deux caisses de même taille se posent l\'une sur l\'autre.'],
+plan(v,K){const{t,s}=K;const W=v.w,D=v.p,z=t+7,H=v.h,n=v.n,e=(H-z-6)/n,hl=e*.76,mi=Math.floor((n-1)/2),nf=Math.max(2,Math.round(D/52)),lf=D/nf;for(let i=0;i<nf;i++)K.sol('Latte du fond',i*lf+4,(i+1)*lf-4,z,{ec:[0,0,-.8]});for(let i=0;i<n;i++){const a=z+4+i*e;K.dos('Latte de derrière',a,a+hl);K.avant(i===mi?'Latte à texte':'Latte de devant',D,a,a+hl,i===mi?{eng:(w,l)=>compose(v.txt,'',v.des,v.pol,0,l/2,w*.8,l*.7).e}:{})}
+ const c=['#b8433a','#d9a441','#7fa05a'],al=(g=>()=>(g=(g*16807)%2147483647)/2147483647)(7);for(let i=0;i<34;i++){const r=17+al()*5,x=t+r+al()*(D-2*t-2*r),y=(al()-.5)*(W-2*r),h=z+al()*(H-z-r*1.6);for(const[k,q]of[[0,.75],[.25,.95],[.5,1],[.75,.93],[1,.7]])K.cyl(x,y,h+k*r*1.5,r*q,r*.4,c[i%3])}
+ const m=D/2;return{W,D,pro:doux([[-6,0],[D+6,0],[D+6,H],[m+D*.27,H],[m+D*.2,H+16],[m-D*.2,H+16],[m-D*.27,H],[-6,H]],6),vides:[rr(m,H-14,Math.min(96,D*.42),24,12)],pris:[rr(m,H-14,Math.min(96,D*.42)+6,30,14)],H:H+16,zd:[m,H*.42,D*.5,H*.42]}}});
+}
+</script></body></html>

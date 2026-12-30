@@ -40,7 +40,7 @@ function conseils(c,d){const P=CO[c],sec=([id,t,i,k,l])=>`<section id="${id}"${k
 // images des résultats et temps estimés : écrits par outils/vues.py
 const DU=fs.existsSync('vues/duree.json')?JSON.parse(fs.readFileSync('vues/duree.json')):{};
 for(const c of L){const d=B+'/'+c;fs.mkdirSync(d);if(fs.existsSync('vues/'+c)){fs.mkdirSync(d+'/vues');for(const f of fs.readdirSync('vues/'+c))fs.copyFileSync('vues/'+c+'/'+f,d+'/vues/'+f)}
- for(const f of['atelier.js','matieres.js','lasers.js','scenes.js']){let s=script(fs.readFileSync('src/'+f,'utf8'),c,f);if(f==='matieres.js')s+=`\nwindow.NOMS=${JSON.stringify(NOMS(c))};window.DES=${JSON.stringify(DES(c))};window.DUREE=${JSON.stringify(DU)};window.VERSION='${V}';window.FICH=${JSON.stringify(c==='fr'?[]:C.fichiers.map(x=>[x[0],x[L.indexOf(c)]]))};\n`;fs.writeFileSync(d+'/'+f,s)}
+ for(const f of['atelier.js','matieres.js','lasers.js','scenes.js','rangements.js']){let s=script(fs.readFileSync('src/'+f,'utf8'),c,f);if(f==='matieres.js')s+=`\nwindow.NOMS=${JSON.stringify(NOMS(c))};window.DES=${JSON.stringify(DES(c))};window.DUREE=${JSON.stringify(DU)};window.VERSION='${V}';window.FICH=${JSON.stringify(c==='fr'?[]:C.fichiers.map(x=>[x[0],x[L.indexOf(c)]]))};\n`;fs.writeFileSync(d+'/'+f,s)}
  for(const f of [...fs.readdirSync('src').filter(f=>f.endsWith('.html')),...VAR.map(q=>q.id+'.html')]){const p=f.slice(0,-5);let h=lire(f);
   // scripts et textes traités séparément
   h=h.split(/(<script>[\s\S]*?<\/script>|<style>[\s\S]*?<\/style>)/).map(x=>x.startsWith('<script>')?'<script>'+script(x.slice(8,-9),c,f)+'</script>':x.startsWith('<style>')?x:texte(x,c,f)).join('');
@@ -48,7 +48,7 @@ for(const c of L){const d=B+'/'+c;fs.mkdirSync(d);if(fs.existsSync('vues/'+c)){f
   const src=lire(f),intro=(src.match(/intro:'((?:\\.|[^'])*)'/)||[])[1],t0=src.match(/<title>(.*?)( - Laser Facile)?<\/title>/)[1];
   const nom=p==='index'?I[c].titre:(D[c].get(t0)||t0)+' - Laser Facile',de=p==='index'?I[c].d:intro?D[c].get(intro.replace(/\\'/g,"'"))||intro:I[c].d;
   h=h.replace(/<title>.*?<\/title>/,()=>`<title>${esc(nom)}</title>`).replace('</head>',()=>tete(c,p,nom,de)+`<script>window.SITE=${JSON.stringify(p==='index'?{...site(c,p),dl:[TE[c].band.replace('{nm}',DL.nombres.nm),TE[c].band_b,C.pages.telechargements[c]+'.html']}:site(c,p)).replace(/<\//g,'<\\/')}</script></head>`);
-  h=h.replace(/(src|href)="(\.\.\/commun\/[^"]+\.(?:js|css)|atelier\.js|matieres\.js|lasers\.js|scenes\.js)"/g,`$1="$2?v=${V}"`);
+  h=h.replace(/(src|href)="(\.\.\/commun\/[^"]+\.(?:js|css)|atelier\.js|matieres\.js|lasers\.js|scenes\.js|rangements\.js)"/g,`$1="$2?v=${V}"`);
   h=h.replace('<script src="atelier.js',()=>'<script src="../commun/catalogue.js"></script><script src="atelier.js');
   fs.writeFileSync(`${d}/${C.pages[p][c]}.html`,h)}
  conseils(c,d);

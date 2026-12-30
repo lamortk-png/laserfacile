@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Organiseur de tiroir</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="rangements.js"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'organiseur',titre:'Organiseur de tiroir',intro:'Des cases exactement à la taille de votre tiroir : cuisine, bureau ou atelier.',dims:['x','y'],cote:'non',co:['#8a6a4a','#ead9b4'],nom:'organiseur-de-tiroir',
+champs:[{id:'x',l:'Largeur dans le tiroir (mm)',t:'num',min:80,max:390,v:300,note:'Retirez 3 mm à la mesure de votre tiroir.'},{id:'y',l:'Profondeur dans le tiroir (mm)',t:'num',min:80,max:390,v:260},{id:'h',l:'Hauteur (mm)',t:'num',min:25,max:140,v:55},{id:'n',l:'Cases en largeur',t:'num',min:1,max:8,step:1,v:4},{id:'r',l:'Rangées',t:'num',min:1,max:6,step:1,v:2},{id:'gr',l:'Première rangée',t:'sel',v:'large',o:[['egale','Comme les autres'],['large','Plus profonde']]}],
+aide:['Mesurez le tiroir en trois endroits et gardez la plus petite mesure.','Pour un très grand tiroir, faites deux organiseurs côte à côte.'],
+plan(v,K){const{t,s}=K;const W=v.x-2*t,D=v.y-8,z=t+3,H=v.h,n=v.n,r=v.r,f=K.sol('Fond',0,D,z);if(H<z+15)K.al.push('Trop bas pour cette épaisseur de bois.');K.dos('Dos',z,H-2);K.avant('Devant',D,z,H-2);const u=D-2*t-(r-1)*t,g=v.gr==='large'&&r>1?1.8:1,q=u/(r-1+g),X=[];let x=D-t;for(let j=0;j<r;j++){x-=q*(j?1:g);X.push(x);if(j<r-1){x-=0}x-=t}
+ const cr=X.slice(0,-1).map(x=>K.avant('Séparation longue',x,z,H-4)),w=(W-(n-1)*t)/n;for(let i=1;i<n;i++)K.sep(-W/2+i*(w+t)-t/2,[box2(t+.1,z,D-t-.1,H-4)],{sol:f,v:cr,xs:[D-t-q*g/2,...(r>1?[t+q/2]:[])]});
+ const c=['#c9ced4','#b9bfc6'],b=q*g;for(let i=0;i<n;i++)for(let k=0;k<3;k++){const y=-W/2+i*(w+t)+w/2+(k-1)*w*.24,l=b*.86;K.vu(union([rr(0,-l*.2,w*.07,l*.6,2)],[i%2?rr(0,l*.3,w*.12,l*.38,3):ell(0,l*.3,w*.09,l*.17,30)]),2,c[k%2],PL([D-t-b/2,y,z+3+k*.5],EY,[-1,0,0]))}
+ return{W,D,pro:[box2(-4,0,D+4,H)],zd:[D/2,H*.52,D*.4,H*.5]}}});
+}
+</script></body></html>

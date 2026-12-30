@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Porte-brosses à dents - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Une place par personne, avec son prénom juste devant.">
+<link rel="canonical" href="https://laserfacile.com/fr/porte-brosses-a-dents.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/porte-brosses-a-dents.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/toothbrush-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/zahnbuerstenhalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/tandenborstelhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/toothbrush-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Porte-brosses à dents - Laser Facile"><meta property="og:description" content="Une place par personne, avec son prénom juste devant."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/porte-brosses-a-dents.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/porte-brosses-a-dents.html"],["en","English","../en/toothbrush-holder.html"],["de","Deutsch","../de/zahnbuerstenhalter.html"],["nl","Nederlands","../nl/tandenborstelhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"telechargements.html\">Téléchargements gratuits<\/a><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'brosses',titre:'Porte-brosses à dents',intro:'Une place par personne, avec son prénom juste devant.',dims:['d'],des:'n_dauphin',co:['#4f8f9a','#f0e4c8'],cote:'dessin',pol:'ronde',nom:'porte-brosses-a-dents',
+champs:[{id:'li',l:'Prénoms, un par ligne',t:'area',v:'Papa\nMaman\nEmma\nLucas'},{id:'w',l:'Largeur par personne (mm)',t:'num',min:30,max:80,v:46},{id:'d',l:'Diamètre des trous (mm)',t:'num',min:12,max:34,step:0.5,v:18},{id:'tu',l:'Place pour le dentifrice',t:'check',v:true}],
+aide:['Mettez trois couches de vernis marin, aussi dans les trous et sur la tranche.','Les fentes du fond laissent passer l\'eau : posez l\'objet sur une soucoupe.'],
+plan(v,K){const{t,s}=K;const L=A.liste(v.li).slice(0,8),n=Math.max(1,L.length),tu=v.tu?54:0,W=Math.max(70,n*v.w+tu),D=62,z=9,H=92,f=K.sol('Fond',0,D,z,{moins:(w,l)=>rangee(Math.max(2,Math.floor(w/24)),24,l/2,(y,q)=>rr(y,q,5,l*.42,2.5))}),y0=i=>-W/2+(i+.5)*(W-tu)/n;K.sol('Tablette',0,D-t,H,{moins:(w,l)=>[...L.map((_,i)=>circ(y0(i),l/2,v.d/2,48)),...(tu?[rr(W/2-tu/2,l/2,42,30,10)]:[])],ec:[0,0,.9]});K.avant('Devant',D,H-34,H,{eng:(w,l)=>{const T=L.map(e=>text(e,v.pol,0,0,1e4,10)),k=Math.min(l*.045,...T.filter(q=>q.length).map(q=>{const b=bb(q);return(W-tu)/n*.82/(b[2]-b[0])}));return T.flatMap((q,i)=>move(q,y0(i),l/2,k))},ec:[1,0,0]});K.dos('Dos',H-40,H-t);
+ const c=['#2f8fb0','#c0392b','#e67e22','#7fb23c','#6a3f9a','#c04f8a','#1f8a5b','#f1c40f'];L.forEach((_,i)=>{const y=y0(i),x=(D-t)/2;K.bloc(x,y,z+.2,8,11,160,c[i%8],3.5);K.bloc(x+3,y,z+160,14,11,26,'#f4f6f7',3)});if(tu){K.bloc((D-t)/2,W/2-tu/2,z+.2,24,32,22,'#f4f4f2',8);K.vu([[[-17,0],[17,0],[21,96],[-21,96]]],16,'#5fb0c4',PL([(D-t)/2+8,W/2-tu/2,z+22],EY,EZ))}
+ return{W,D,pro:doux([[-5,0],[D+5,0],[D+5,H+6],[-5,H+6]],9),zd:[D/2,40,D*.55,40]}}});
+}
+</script></body></html>

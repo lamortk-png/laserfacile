@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Schallplattenkiste - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Eine Kiste für Ihre LPs, zum Blättern wie im Plattenladen.">
+<link rel="canonical" href="https://laserfacile.com/de/schallplattenkiste.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/bac-a-vinyles.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/vinyl-record-crate.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/schallplattenkiste.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/platenbak.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/vinyl-record-crate.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Schallplattenkiste - Laser Facile"><meta property="og:description" content="Eine Kiste für Ihre LPs, zum Blättern wie im Plattenladen."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/schallplattenkiste.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/bac-a-vinyles.html"],["en","English","../en/vinyl-record-crate.html"],["de","Deutsch","../de/schallplattenkiste.html"],["nl","Nederlands","../nl/platenbak.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"kostenlose-downloads.html\">Kostenlose Downloads<\/a><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><a href=\"mailto:contact@laserfacile.com\">Kontakt<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'vinyles',titre:"Schallplattenkiste",intro:"Eine Kiste für Ihre LPs, zum Blättern wie im Plattenladen.",dims:['w','p'],txt:'33 tours',cote:'ronds',des:'note',co:['#7c4a3a','#e6d2a8'],nom:'bac-a-vinyles',
+champs:[{id:'w',l:"Nutzbare Breite (mm)",t:'num',min:180,max:350,v:325,note:"Eine LP braucht 320 mm, eine Single 185 mm."},{id:'p',l:"Tiefe (mm)",t:'num',min:90,max:340,v:190,note:"Rechnen Sie 4 mm pro Platte."},{id:'hb',l:"Höhe hinten (mm)",t:'num',min:90,max:300,v:235},{id:'hf',l:"Höhe vorne (mm)",t:'num',min:60,max:240,v:130}],
+aide:["Ein Meter Schallplatten wiegt etwa 35 Kilo: Nehmen Sie für eine große volle Kiste Sperrholz mit 5 oder 6 mm.","Stellen Sie die Platten recht eng und gerade, damit sie sich nicht verziehen."],
+plan(v,K){const{t,s}=K;const g=(b='')=>(w,l)=>compose(v.txt,b,'aucun',v.pol,0,l/2,w*.8,Math.min(l*.62,46)).e;const W=v.w,D=v.p+2*t,z=10,hb=Math.max(v.hb,v.hf),c=['#b8433a','#22262b','#3f6f8f','#d9a441','#5d7f4e','#e6dcc6','#7a5a86'],r=Math.min(312,W-8);
+ K.sol("Boden",0,D,z,{q:{q:[.2,.8]}});K.dos("Rückwand",z,hb,{jour:1});K.avant("Vorn",D,z,v.hf,{eng:(w,l)=>compose(v.txt,'',v.des,v.pol,0,l/2,w*.82,Math.min(l*.55,60)).e});
+ for(let i=0;i<11;i++)K.vu([box2(-r/2,0,r/2,r)],2.6,c[i%7],PL([t+10+i*(D-30)/11,0,z],EY,EZ));{const x=t+10+10*(D-30)/11+.6,q=(r1,r2,co)=>K.vu(diff([circ(0,r*.5,r1,80)],r2?[circ(0,r*.5,r2,60)]:[]),1,co,PL([x,0,z],EY,EZ));q(r*.4,0,'#22262b');q(r*.14,0,'#d9a441');q(r*.015,0,'#22262b');K.vu([circ(0,r*.5,r*.14,60)],.8,'#d9a441',PL([x+.6,0,z],EY,EZ))}
+ return{W,D,pro:doux([[-5,0],[D+5,0],[D+5,v.hf+5],...pente(D+5,v.hf+5,-5,hb+5)],6),zd:[D*.45,v.hf*.55,D*.6,v.hf*.6]}}});
+}
+</script></body></html>

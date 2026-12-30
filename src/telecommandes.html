@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Range-télécommandes</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="rangements.js"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'telecommandes',titre:'Range-télécommandes',intro:'Une case par télécommande, et les lunettes trouvent aussi leur place.',dims:['w','p'],txt:'Télécommandes',des:'etoile',co:['#4f7382','#ead9b4'],nom:'range-telecommandes',
+champs:[{id:'n',l:'Nombre de cases',t:'num',min:2,max:7,step:1,v:4},{id:'w',l:'Largeur d\'une case (mm)',t:'num',min:35,max:120,v:56},{id:'p',l:'Profondeur (mm)',t:'num',min:50,max:160,v:78},{id:'hb',l:'Hauteur derrière (mm)',t:'num',min:90,max:260,v:150},{id:'hf',l:'Hauteur devant (mm)',t:'num',min:40,max:180,v:80}],
+aide:['Mesurez votre télécommande la plus large et ajoutez 6 mm.','Collez un rond de feutre sous chaque coin : la boîte glisse sans rayer.'],
+plan(v,K){const{t,s}=K;const g=(b='')=>(w,l)=>compose(v.txt,b,'aucun',v.pol,0,l/2,w*.8,Math.min(l*.62,46)).e;const n=v.n,W=n*v.w+(n-1)*t,D=v.p+2*t,z=10,hb=Math.max(v.hb,v.hf),c=['#2b2f36','#4a5058','#23272d','#5a3f36'],pf=(e,m)=>[[e,m],[D-e,m],[D-e,v.hf-(e>0?8:-5)],...pente(D-e,v.hf-(e>0?8:-5),e,hb-(e>0?8:-5))];
+ const f=K.sol('Fond',0,D,z);K.dos('Dos',z,hb);K.avant('Devant',D,z,v.hf,{eng:g()});for(let i=1;i<n;i++)K.sep(-W/2+i*(v.w+t)-t/2,doux(pf(t+.1,z),2),{sol:f});
+ for(let i=0;i<n;i++){const h=Math.min(190,hb+18-i%3*12),y=-W/2+i*(v.w+t)+v.w/2;K.bloc(D*.42,y,z,18,Math.min(42,v.w-8),h,c[i%4],4);for(let j=0;j<4;j++)for(const q of[-1,0,1])if(z+h-14-j*11>v.hf)K.cyl(D*.42,y+q*9,z+h-.4,0.01,.1,'#fff')}
+ return{W,D,pro:doux([[-5,0],[D+5,0],[D+5,v.hf+5],...pente(D+5,v.hf+5,-5,hb+5)],4),zd:[D*.42,v.hf*.62,D*.6,v.hf*.62]}}});
+}
+</script></body></html>

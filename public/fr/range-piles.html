@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Range-piles - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Les piles neuves debout, bien triées, et plus jamais au fond du tiroir.">
+<link rel="canonical" href="https://laserfacile.com/fr/range-piles.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/range-piles.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/battery-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/batteriehalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/batterijhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/battery-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Range-piles - Laser Facile"><meta property="og:description" content="Les piles neuves debout, bien triées, et plus jamais au fond du tiroir."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/range-piles.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/range-piles.html"],["en","English","../en/battery-holder.html"],["de","Deutsch","../de/batteriehalter.html"],["nl","Nederlands","../nl/batterijhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"telechargements.html\">Téléchargements gratuits<\/a><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'piles',titre:'Range-piles',intro:'Les piles neuves debout, bien triées, et plus jamais au fond du tiroir.',txt:'Piles neuves',des:'etoile',co:['#5f7f5a','#ead9b4'],cote:'ronds',nom:'range-piles',
+champs:[{id:'a',l:'Piles AA par rangée',t:'num',min:2,max:14,step:1,v:8},{id:'b',l:'Piles AAA par rangée',t:'num',min:2,max:18,step:1,v:10},{id:'c',l:'Piles 9 volts',t:'num',min:0,max:8,step:1,v:4},{id:'je',l:'Jeu dans les trous (mm)',t:'num',min:0.3,max:1.5,step:0.1,v:0.7}],
+aide:['Rangez toutes les piles dans le même sens, le plus en haut.','Gardez les piles usées à part, et rapportez-les au magasin.'],
+plan(v,K){const{t,s}=K;const da=14.5+v.je,db=10.5+v.je,W=Math.max(v.a*(da+5),v.b*(db+5),v.c*34)+6,pa=(W-6)/v.a,pb=(W-6)/v.b,pc=(W-6)/Math.max(1,v.c),M=[{p:2*(da+5)+t,z:84,prof:26+t,trous:[...rangee(v.a,pa,da/2+3,(y,q)=>circ(y,q,da/2,40)),...rangee(v.a,pa,da*1.5+8,(y,q)=>circ(y,q,da/2,40))]},{p:2*(db+5)+t,z:58,prof:24+t,trous:[...rangee(v.b,pb,db/2+3,(y,q)=>circ(y,q,db/2,36)),...rangee(v.b,pb,db*1.5+8,(y,q)=>circ(y,q,db/2,36))]}];if(v.c)M.push({p:26+t,z:34,prof:20+t,trous:rangee(v.c,pc,13,(y,q)=>rr(y,q,26.5+v.je,17.5+v.je,1.5))});M[M.length-1].av=(w,l)=>compose(v.txt,'','aucun',v.pol,0,l/2,w*.8,Math.min(l*.62,24)).e;
+ const G=gradins(K,M,3);for(let r=0;r<2;r++){for(let i=0;i<v.a;i++){const y=(i-(v.a-1)/2)*pa,x=M[0].x1-t-(r?da*1.5+8:da/2+3),z=M[0].z-M[0].prof+.2;K.cyl(x,y,z,da/2-.6,34,'#2b2f36');K.cyl(x,y,z+34,da/2-.6,15,'#c9893a');K.cyl(x,y,z+49,2.6,1.4,'#d8dade')}for(let i=0;i<v.b;i++){const y=(i-(v.b-1)/2)*pb,x=M[1].x1-t-(r?db*1.5+8:db/2+3),z=M[1].z-M[1].prof+.2;K.cyl(x,y,z,db/2-.6,30,'#2f6f9f');K.cyl(x,y,z+30,db/2-.6,13,'#d8dade');K.cyl(x,y,z+43,1.8,1.2,'#aeb6bd')}}if(v.c)for(let i=0;i<v.c;i++){const y=(i-(v.c-1)/2)*pc,z=M[2].z-M[2].prof+.2;K.bloc(M[2].x1-t-13,y,z,17,26,46,'#b8433a',2);for(const q of[-6,6])K.cyl(M[2].x1-t-13,y+q,z+46,3,2,'#d8dade')}
+ return{W,...G,zd:[G.D*.3,36,G.D*.36,40],info:`${2*v.a} AA, ${2*v.b} AAA`+(v.c?`, ${v.c} de 9 V.`:'.')}}});
+}
+</script></body></html>

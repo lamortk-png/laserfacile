@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Houder voor boren en bits - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Elke boor in zijn gat, met de maat ernaast gegraveerd.">
+<link rel="canonical" href="https://laserfacile.com/nl/borenhouder.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/support-forets-embouts.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/drill-bit-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/bohrerhalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/borenhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/drill-bit-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Houder voor boren en bits - Laser Facile"><meta property="og:description" content="Elke boor in zijn gat, met de maat ernaast gegraveerd."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/nl/borenhouder.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Taal kiezen","l":[["fr","Français","../fr/support-forets-embouts.html"],["en","English","../en/drill-bit-holder.html"],["de","Deutsch","../de/bohrerhalter.html"],["nl","Nederlands","../nl/borenhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"gratis-downloads.html\">Gratis downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"info.html\">Over deze site en privacy<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'forets',titre:"Houder voor boren en bits",intro:"Elke boor in zijn gat, met de maat ernaast gegraveerd.",txt:"Boren",pol:'classique',des:'n_tournevis',cote:'non',co:['#44586a','#ead9b4'],nom:'support-forets-embouts',
+champs:[{id:'li',l:"Diameters van de boren (mm)",t:'text',v:'2 3 4 5 6 7 8 10'},{id:'nb',l:"Schroefbits per rij",t:'num',min:4,max:24,step:1,v:14},{id:'rb',l:"Rijen voor bits",t:'num',min:0,max:3,step:1,v:2},{id:'je',l:"Speling in de gaten (mm)",t:'num',min:0.1,max:1,step:0.1,v:0.4}],
+aide:["Schroefbits zijn zeskantig, 6,35 mm: in het ronde gat van 7,5 mm draaien ze vrij en haal je ze er makkelijk uit.","Probeer het met één boor voordat je alles snijdt."],
+plan(v,K){const{t,s}=K;const L=(String(v.li).replace(/(\d),(\d)/g,'$1.$2').match(/\d+(\.\d+)?/g)||[]).map(Number).filter(d=>d>0&&d<=20).slice(0,16).sort((a,b)=>a-b);if(!L.length)K.al.push("Vul minstens één diameter in, bijvoorbeeld 5.");const S=L.reduce((a,d)=>a+Math.max(13,d+9),0),W=Math.max(120,S+8,v.nb*13+8),k=(W-8)/Math.max(1,S),X=[];let x=-W/2+4;for(const d of L){const l=Math.max(13,d+9)*k;X.push(x+l/2);x+=l}
+ const M=[{p:36+t,z:62,prof:36,trous:L.map((d,i)=>circ(X[i],23,(d+v.je)/2,40)),eng:L.flatMap((d,i)=>text(String(d).replace('.',','),'classique',X[i],7.5,11,6.5))}];for(let i=0;i<v.rb;i++)M.push({p:16+t,z:42-i*0-(i?i*15:0),prof:14+t,trous:rangee(v.nb,(W-8)/v.nb,8,(y,q)=>circ(y,q,3.75,30))});if(M.length<2)M[0].z=48;const n=M.length-1;M[n].av=(w,l)=>l>9?compose(v.txt,'','aucun',v.pol,0,l/2,w*.8,Math.min(l*.62,16)).e:[];M.forEach((g,i)=>{if(g.z<g.prof+t+4)g.prof=Math.max(0,g.z-t-4)});if(n>=0&&M[n].z<16)M[n].prof=0;
+ const G=gradins(K,M,3);L.forEach((d,i)=>{const h=40+d*9;K.cyl(M[0].x1-t-23,X[i],M[0].z-M[0].prof+.2,d/2,h,'#9aa3ab');K.cyl(M[0].x1-t-23,X[i],M[0].z-M[0].prof+h*.45,d/2+.25,h*.5,'#c9a24a')});for(let i=1;i<M.length;i++)for(let j=0;j<v.nb;j++){const y=(j-(v.nb-1)/2)*(W-8)/v.nb,z=M[i].z-M[i].prof+.2;K.cyl(M[i].x1-t-8,y,z,3.2,25,'#8a939b');K.cyl(M[i].x1-t-8,y,z+16,3.4,2,['#c0392b','#2f6f9f','#e0a020'][j%3])}
+ return{W,...G,zd:[G.D*.32,30,G.D*.4,34]}}});
+}
+</script></body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Range-clés USB et cartes mémoire - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Clés, cartes de l'appareil photo et petites cartes : plus rien ne se perd.">
+<link rel="canonical" href="https://laserfacile.com/fr/range-cles-usb.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/range-cles-usb.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/usb-stick-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/usb-stick-halter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/usb-stickhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/usb-stick-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Range-clés USB et cartes mémoire - Laser Facile"><meta property="og:description" content="Clés, cartes de l'appareil photo et petites cartes : plus rien ne se perd."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/range-cles-usb.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/range-cles-usb.html"],["en","English","../en/usb-stick-holder.html"],["de","Deutsch","../de/usb-stick-halter.html"],["nl","Nederlands","../nl/usb-stickhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"telechargements.html\">Téléchargements gratuits<\/a><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'usb',titre:'Range-clés USB et cartes mémoire',intro:'Clés, cartes de l\'appareil photo et petites cartes : plus rien ne se perd.',txt:'Photos et clés',des:'etoile',co:['#4a4f6a','#ead9b4'],cote:'dessin',nom:'range-cles-usb',
+champs:[{id:'a',l:'Clés USB',t:'num',min:2,max:16,step:1,v:8},{id:'b',l:'Grandes cartes SD',t:'num',min:0,max:12,step:1,v:6},{id:'c',l:'Petites cartes microSD',t:'num',min:0,max:16,step:1,v:8}],
+aide:['Les fentes des cartes ont 0,5 mm de jeu : essayez d\'abord sur une chute.','Collez une petite étiquette de couleur sur chaque clé.'],
+plan(v,K){const{t,s}=K;const W=Math.max(v.a*18,v.b*31,v.c*18,90)+6,pa=(W-6)/v.a,pb=(W-6)/Math.max(1,v.b),pc=(W-6)/Math.max(1,v.c),M=[{p:26+t,z:52,prof:14+t,trous:rangee(v.a,pa,13,(y,q)=>rr(y,q,12.6,5.1,.6))}];if(v.b)M.push({p:22+t,z:36,prof:14+t,trous:rangee(v.b,pb,11,(y,q)=>rr(y,q,24.6,2.7,.5))});if(v.c)M.push({p:20+t,z:20,prof:8+t,trous:rangee(v.c,pc,10,(y,q)=>rr(y,q,11.6,1.5,.4))});M[M.length-1].av=(w,l)=>l>14?compose(v.txt,'','aucun',v.pol,0,l/2,w*.8,Math.min(l*.62,18)).e:[];
+ const G=gradins(K,M,2),c=['#b8433a','#2f6f9f','#2b2f36','#5d7f4e','#d9a441'];for(let i=0;i<v.a;i++){const y=(i-(v.a-1)/2)*pa,z=M[0].z-12;K.bloc(M[0].x1-t-13,y,z,4.4,12,12,'#c9ced4',.5);K.bloc(M[0].x1-t-13,y,z+12.2,8,15,30,c[i%5],2)}let q=1;if(v.b){for(let i=0;i<v.b;i++)K.bloc(M[q].x1-t-11,(i-(v.b-1)/2)*pb,M[q].z-13.8,2.1,24,32,i%2?'#2b2f36':'#3f6f8f',.6);q++}if(v.c)for(let i=0;i<v.c;i++)K.bloc(M[q].x1-t-10,(i-(v.c-1)/2)*pc,M[q].z-7.8,1,11,15,i%2?'#b8433a':'#2b2f36',.4);
+ return{W,...G,zd:[G.D*.3,24,G.D*.4,28]}}});
+}
+</script></body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Présentoir à lunettes</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="rangements.js"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'lunettes',titre:'Présentoir à lunettes',intro:'Chaque paire pose sur son nez de bois. Fini les verres rayés.',dims:['w'],txt:'Mes lunettes',pol:'main',des:'etoile',cote:'ronds',co:['#7a5a86','#ead9b4'],nom:'presentoir-a-lunettes',
+champs:[{id:'n',l:'Paires de lunettes',t:'num',min:1,max:6,step:1,v:4},{id:'w',l:'Largeur utile (mm)',t:'num',min:140,max:220,v:158},{id:'e',l:'Écart entre deux paires (mm)',t:'num',min:45,max:90,v:58}],
+aide:['Collez un peu de feutre sur les nez : les lunettes ne glissent plus.','Les branches se posent ouvertes, vers l\'arrière.'],
+plan(v,K){const{t,s}=K;const n=v.n,W=v.w,z=8,hb=z+(n-1)*34+52,D=(n-1)*v.e+70,M=[];K.sol('Fond',0,D,z+t);for(let i=0;i<n;i++){const x=D-8-i*v.e,h=z+t+38+i*34;M.push([x,h]);K.avant('Barre à nez',x,Math.max(z+t+4,h-36),h-8,{plus:(w,l)=>doux([[-17,l-1],[17,l-1],[9,l+13],[6,l+22],[-6,l+22],[-9,l+13]],4),eng:i?null:(w,l)=>compose(v.txt,'','aucun',v.pol,0,l*.5,w*.7,l*.6).e,ec:[.5,0,.2*i]})}
+ const c=['#22262b','#8a3a2a','#2f5a7a','#b8862a','#5a3f6a','#3f6a4a'];M.forEach(([x,h],i)=>{const k=c[i%6],y=h+1;K.vu(union(...[-1,1].map(g=>diff([ell(g*33,y-3,25,19,50)],[ell(g*33,y-3,21.5,15.5,50)])),[rr(0,y+6,22,4,2)]),3,k,PL([x+4.5,0,0],EY,EZ));K.vu([-1,1].map(g=>ell(g*33,y-3,21.4,15.4,50)),.8,i%2?'#9fb8c4':'#5a5f66',PL([x+3.4,0,0],EY,EZ));for(const g of[-1,1])K.vu([box2(Math.max(-40,x-105),y+2,x+3,y+5.5)],2.2,k,PL([0,g*58.5-1.1,0],EX,EZ))});
+ const p=[[-5,0],[D+5,0]];M.forEach(([x,h],i)=>{p.push([x+6,Math.max(16,(i?M[i-1][1]-20:20))],[x+6,h-2])});p.push([M[n-1][0]-t-9,M[n-1][1]-2],[-5,Math.max(24,M[n-1][1]*.35)]);return{W,D,H:M[n-1][1]+20,pro:doux(p,3),zd:[D*.42,M[n-1][1]*.24,D*.3,M[n-1][1]*.3]}}});
+}
+</script></body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Étagère à épices</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="rangements.js"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'epices',titre:'Étagère à épices',intro:'Au mur ou sur le plan de travail, avec une barre qui retient les bocaux.',dims:['w','h'],txt:'Épices',pol:'main',des:'n_tulipe',cote:'coeurs',ens:true,co:['#7c5a3a','#ead9b4'],nom:'etagere-a-epices',
+champs:[{id:'r',l:'Nombre d\'étages',t:'num',min:1,max:5,step:1,v:3},{id:'w',l:'Largeur utile (mm)',t:'num',min:120,max:380,v:290},{id:'h',l:'Hauteur d\'un bocal (mm)',t:'num',min:50,max:180,v:95},{id:'d',l:'Diamètre d\'un bocal (mm)',t:'num',min:30,max:100,v:46}],
+aide:['Fixez-la avec deux vis à tête ronde et des chevilles adaptées au mur.','Loin de la plaque de cuisson : la chaleur et la vapeur abîment les épices.'],
+plan(v,K){const{t,s}=K;const vis=(w,l)=>[-1,1].map(g=>union([circ(g*(w/2-22),l-16,3.6,30)],[box2(g*(w/2-22)-2,l-16,g*(w/2-22)+2,l-8.5)]).filter(r=>area(r)>0)[0]).map(pos);const W=v.w,D=v.d+2*t+5,z=6+t,e=v.h+t+12,H=z+(v.r-1)*e+v.h*.72,ro=26;for(let i=0;i<v.r;i++){const a=z+i*e;K.sol('Étage',t,D,a,{ec:[0,0,.2]});K.avant('Barre',D,a+v.h*.16,a+v.h*.16+18,{eng:i===v.r-1?(w,l)=>text(v.txt,v.pol,0,l/2,w*.7,l*.66):null})}if(H+ro+40>390)K.al.push('Trop haut pour une plaque de 40 cm : enlevez un étage.');
+ K.dos('Dos',0,H+ro,{q:{q:v.r>1?[.12,.5,.88]:[.3,.7],te:15},plus:(w,l)=>doux([[-w/2,l-1],[w/2,l-1],[w*.3,l+6],[w*.13,l+30],[-w*.13,l+30],[-w*.3,l+6]],6),moins:(w,l)=>[...vis(w,l),pos(heart(0,l+12,20,18))],jour:0});const n=Math.max(1,Math.floor(W/(v.d+3))),c=['#c0392b','#d9a441','#7fa05a','#8a5a3a','#e67e22','#5d3a2a','#b9b27a'];for(let i=0;i<v.r;i++)for(let j=0;j<n;j++){const y=(j-(n-1)/2)*(W/n),a=z+i*e+.2,x=t+2+v.d/2;K.cyl(x,y,a,v.d/2-1,v.h*.62,c[(i*3+j)%7]);K.cyl(x,y,a+v.h*.62,v.d/2-1,v.h*.16,'#e9eef0');K.cyl(x,y,a+v.h*.78,v.d/2-.5,v.h*.2,'#3a3f45')}
+ return{W,D,H:H+ro+30,pro:doux([[-4,-1],[D*.7,-1],[D+5,8],[D+5,H-12],[D*.62,H+4],[t+9,H+ro],[-4,H+ro]],5),zd:[D*.5,H*.5,D*.62,H*.2]}}});
+}
+</script></body></html>

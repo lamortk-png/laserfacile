@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Fernbedienungshalter - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Ein Fach pro Fernbedienung, und auch die Brille findet Platz.">
+<link rel="canonical" href="https://laserfacile.com/de/fernbedienungshalter.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/range-telecommandes.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/remote-control-holder.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/fernbedienungshalter.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/afstandsbedieningenhouder.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/remote-control-holder.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Fernbedienungshalter - Laser Facile"><meta property="og:description" content="Ein Fach pro Fernbedienung, und auch die Brille findet Platz."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/de/fernbedienungshalter.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Sprache wählen","l":[["fr","Français","../fr/range-telecommandes.html"],["en","English","../en/remote-control-holder.html"],["de","Deutsch","../de/fernbedienungshalter.html"],["nl","Nederlands","../nl/afstandsbedieningenhouder.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"kostenlose-downloads.html\">Kostenlose Downloads<\/a><a href=\"tipps.html\">Tipps<\/a><a href=\"infos.html\">Über uns und Datenschutz<\/a><a href=\"mailto:contact@laserfacile.com\">Kontakt<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'telecommandes',titre:"Fernbedienungshalter",intro:"Ein Fach pro Fernbedienung, und auch die Brille findet Platz.",dims:['w','p'],txt:"Fernbedienungen",des:'etoile',co:['#4f7382','#ead9b4'],nom:'range-telecommandes',
+champs:[{id:'n',l:"Anzahl der Fächer",t:'num',min:2,max:7,step:1,v:4},{id:'w',l:"Breite eines Fachs (mm)",t:'num',min:35,max:120,v:56},{id:'p',l:"Tiefe (mm)",t:'num',min:50,max:160,v:78},{id:'hb',l:"Höhe hinten (mm)",t:'num',min:90,max:260,v:150},{id:'hf',l:"Höhe vorne (mm)",t:'num',min:40,max:180,v:80}],
+aide:["Messen Sie Ihre breiteste Fernbedienung und geben Sie 6 mm dazu.","Kleben Sie Filzgleiter unter jede Ecke: So kratzt die Box nicht."],
+plan(v,K){const{t,s}=K;const g=(b='')=>(w,l)=>compose(v.txt,b,'aucun',v.pol,0,l/2,w*.8,Math.min(l*.62,46)).e;const n=v.n,W=n*v.w+(n-1)*t,D=v.p+2*t,z=10,hb=Math.max(v.hb,v.hf),c=['#2b2f36','#4a5058','#23272d','#5a3f36'],pf=(e,m)=>[[e,m],[D-e,m],[D-e,v.hf-(e>0?8:-5)],...pente(D-e,v.hf-(e>0?8:-5),e,hb-(e>0?8:-5))];
+ const f=K.sol("Boden",0,D,z);K.dos("Rückwand",z,hb);K.avant("Vorn",D,z,v.hf,{eng:g()});for(let i=1;i<n;i++)K.sep(-W/2+i*(v.w+t)-t/2,doux(pf(t+.1,z),2),{sol:f});
+ for(let i=0;i<n;i++){const h=Math.min(190,hb+18-i%3*12),y=-W/2+i*(v.w+t)+v.w/2;K.bloc(D*.42,y,z,18,Math.min(42,v.w-8),h,c[i%4],4);for(let j=0;j<4;j++)for(const q of[-1,0,1])if(z+h-14-j*11>v.hf)K.cyl(D*.42,y+q*9,z+h-.4,0.01,.1,'#fff')}
+ return{W,D,pro:doux([[-5,0],[D+5,0],[D+5,v.hf+5],...pente(D+5,v.hf+5,-5,hb+5)],4),zd:[D*.42,v.hf*.62,D*.6,v.hf*.62]}}});
+}
+</script></body></html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Présentoir à pots de peinture - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Tous les petits pots visibles d'un coup d'œil, avec une place pour les pinceaux.">
+<link rel="canonical" href="https://laserfacile.com/fr/presentoir-pots-de-peinture.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/presentoir-pots-de-peinture.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/paint-pot-rack.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/farbenregal.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/verfpotjesrek.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/paint-pot-rack.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Présentoir à pots de peinture - Laser Facile"><meta property="og:description" content="Tous les petits pots visibles d'un coup d'œil, avec une place pour les pinceaux."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/fr/presentoir-pots-de-peinture.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choisir la langue","l":[["fr","Français","../fr/presentoir-pots-de-peinture.html"],["en","English","../en/paint-pot-rack.html"],["de","Deutsch","../de/farbenregal.html"],["nl","Nederlands","../nl/verfpotjesrek.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"telechargements.html\">Téléchargements gratuits<\/a><a href=\"conseils.html\">Conseils<\/a><a href=\"infos.html\">À propos et confidentialité<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'peintures',titre:'Présentoir à pots de peinture',intro:'Tous les petits pots visibles d\'un coup d\'œil, avec une place pour les pinceaux.',dims:['d'],txt:'Mes couleurs',pol:'main',des:'n_palette',co:['#4f7382','#ead9b4'],nom:'presentoir-pots-de-peinture',
+champs:[{id:'n',l:'Pots par rangée',t:'num',min:3,max:14,step:1,v:8},{id:'r',l:'Nombre d\'étages',t:'num',min:1,max:6,step:1,v:4},{id:'d',l:'Diamètre d\'un pot (mm)',t:'num',min:14,max:60,step:0.5,v:26,note:'Mesurez votre pot et ajoutez 1 mm.'},{id:'f',l:'Profondeur des trous (mm)',t:'num',min:12,max:45,v:20}],
+aide:['Écrivez la couleur sur le bouchon : on la voit d\'en haut.','Les pinceaux se rangent poils vers le haut, dans les petits trous de l\'étage du fond.'],
+plan(v,K){const{t,s}=K;const e=v.d+7,W=v.n*e+4,hz=v.f+t+4,M=[],np=Math.floor(W/16),c=['#c0392b','#e67e22','#f1c40f','#7fb23c','#1f8a5b','#2f8fb0','#2f4f9f','#6a3f9a','#c04f8a','#7a4a2a','#8a9096','#22262b','#f2ede0'];for(let i=0;i<v.r;i++)M.push({p:e+t+2+(i?0:13),z:hz+7+(v.r-1-i)*Math.max(20,v.f*.95+3),prof:v.f+t,trous:[...rangee(v.n,e,(e+2)/2,(y,q)=>circ(y,q,v.d/2,60)),...(i?[]:rangee(np,16,e+8,(y,q)=>circ(y,q,4.2,30)))],av:i===v.r-1?(w,l)=>compose(v.txt,'','aucun',v.pol,0,l/2,w*.8,l*.62).e:null});const G=gradins(K,M,6);M.forEach((g,i)=>{for(let j=0;j<v.n;j++){const y=(j-(v.n-1)/2)*e,x=g.x1-t-(e+2)/2,k=c[(i*v.n+j)%13],z=g.z-g.prof+.2;K.cyl(x,y,z,v.d/2-.8,v.d*1.35+4,k);K.cyl(x,y,z+v.d*1.35+4,v.d*.3,v.d*.55,'#f4f4f2')}if(!i)for(let j=0;j<np;j+=2){const y=(j-(np-1)/2)*16,x=g.x+5.4,z=g.z-g.prof+.2;K.cyl(x,y,z,2.6,120,j%4?'#3f6f8f':'#b8433a');K.cyl(x,y,z+120,3,12,'#c9ced4');K.cyl(x,y,z+132,2.4,13,'#6b4a3a')}});
+ return{W,...G,zd:[G.D*.3,M[0].z*.42,G.D*.36,M[0].z*.42],info:`${v.n*v.r} pots.`}}});
+}
+</script></body></html>

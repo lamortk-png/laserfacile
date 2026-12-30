@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Make-up organiser - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=75dcfdab"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Lipsticks at the front, brushes and pencils at the back.">
+<link rel="canonical" href="https://laserfacile.com/en/makeup-organiser.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/rangement-maquillage.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/makeup-organiser.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/schminkbox.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/make-up-organizer.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/makeup-organiser.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Make-up organiser - Laser Facile"><meta property="og:description" content="Lipsticks at the front, brushes and pencils at the back."><meta property="og:image" content="https://laserfacile.com/commun/partage.png"><meta property="og:url" content="https://laserfacile.com/en/makeup-organiser.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"choix":"Choose language","l":[["fr","Français","../fr/rangement-maquillage.html"],["en","English","../en/makeup-organiser.html"],["de","Deutsch","../de/schminkbox.html"],["nl","Nederlands","../nl/make-up-organizer.html"]],"pied":"<div><span>© 2026 Laser Facile<\/span><a href=\"free-downloads.html\">Free downloads<\/a><a href=\"tips.html\">Tips<\/a><a href=\"about.html\">About and privacy<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=75dcfdab"></script><script src="../commun/clipper.js?v=75dcfdab"></script><script src="../commun/dessins.js?v=75dcfdab"></script><script src="../commun/motifs.js?v=75dcfdab"></script><script src="../commun/polices.js?v=75dcfdab"></script><script src="../commun/earcut.js?v=75dcfdab"></script><script src="../commun/vue3d.js?v=75dcfdab"></script><script src="lasers.js?v=75dcfdab"></script><script src="matieres.js?v=75dcfdab"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=75dcfdab"></script><script src="rangements.js?v=75dcfdab"></script>
+<script>
+{
+const{doux,pente,couvercle,finC,gradins,rangee,PL,EX,EY,EZ,pos,rr,circ,ell,rect,box2,heart,star,text,diff,union,inter,offset,trait,area,bb,move,rot,compose}=RANGE;
+RANGE.outil({id:'maquillage',titre:"Make-up organiser",intro:"Lipsticks at the front, brushes and pencils at the back.",dims:['w','h'],txt:"Lovely day",pol:'elegante',des:'n_marguerite',cote:'coeurs',co:['#c78f94','#f3e6d0'],nom:'rangement-maquillage',
+champs:[{id:'n',l:"Compartments at the back",t:'num',min:1,max:6,step:1,v:3},{id:'r',l:"Lipsticks per row",t:'num',min:3,max:12,step:1,v:7},{id:'d',l:"Hole diameter (mm)",t:'num',min:14,max:34,step:0.5,v:21},{id:'w',l:"Usable width (mm)",t:'num',min:120,max:360,v:210},{id:'h',l:"Height at the back (mm)",t:'num',min:70,max:180,v:120}],
+aide:["Choose the width so that your largest palette fits in a compartment.","A clear varnish makes the wood easy to clean."],
+plan(v,K){const{t,s}=K;const W=Math.max(v.w,v.r*(v.d+5)+4),e=v.d+6,p1=68,D=p1+2*e+t+3,z=9,H=v.h,hz=46,f=K.sol("Base",0,D,z);K.dos("Back",z,H);const mi=K.avant("Long divider",p1,z,H-24);K.sol("Shelf",p1,D-t,hz,{moins:(w,l)=>[l*.27,l*.73].flatMap(q=>rangee(v.r,(W-4)/v.r,q,(y,x)=>circ(y,x,v.d/2,48))),ec:[.3,0,.8]});K.avant("Front",D,z,hz,{eng:(w,l)=>compose(v.txt,'','aucun',v.pol,0,l/2,w*.8,l*.64).e});const w=(W-(v.n-1)*t)/v.n;for(let i=1;i<v.n;i++)K.sep(-W/2+i*(w+t)-t/2,doux([[t+.1,z],[p1-t-.1,z],[p1-t-.1,H-30],[t+.1,H-10]],2),{sol:f});
+ const c=['#b3203a','#d0506a','#8a2038','#e07a7a','#c0392b','#a04060'],l=D-t-p1;for(const q of[.27,.73])for(let j=0;j<v.r;j++){const x=D-t-l*q,y=(j-(v.r-1)/2)*(W-4)/v.r;K.cyl(x,y,z+.2,v.d/2-1.2,44,'#22262b');K.cyl(x,y,z+44,v.d/2-1.6,6,'#c9a24a');K.cyl(x,y,z+50,v.d*.33,14,c[(j+(q>.5?2:0))%6])}for(let i=0;i<v.n;i++)for(let j=0;j<5;j++){const y=-W/2+i*(w+t)+w*(.18+.16*j),x=t+18+j%2*22,h=118+j%3*16;K.cyl(x,y,z+.2,2.6,h,'#22262b');K.cyl(x,y,z+h,3.2,14,'#c9a24a');K.cyl(x,y,z+h+14,6.5,17,j%2?'#e0b8a8':'#7a4a3a')}
+ return{W,D,pro:doux([[-5,0],[D+5,0],[D+5,hz+6],...pente(D+5,hz+6,p1*.55,H+5),[-5,H+5]],5),zd:[D*.4,36,D*.45,40]}}});
+}
+</script></body></html>
