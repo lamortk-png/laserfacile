@@ -7443,3 +7443,182 @@ Le boîtier à piles ou la prise USB reste derrière. Les quatorze bougies sont 
 Bougies LED longues, de 20 à 22 mm de large.|Tall LED candles, 20 to 22 mm wide.|Lange LED-Kerzen, 20 bis 22 mm breit.|Lange ledkaarsen, 20 tot 22 mm breed.
 Bougies LED larges, de 48 à 50 mm.|Wide LED candles, 48 to 50 mm.|Breite LED-Kerzen, 48 bis 50 mm.|Brede ledkaarsen, 48 tot 50 mm.
 Posez la bougie LED sur la table, puis le modèle par-dessus : elle entre dans le trou du dessous.|Put the LED candle on the table, then the model over it: it fits into the hole underneath.|Stellen Sie die LED-Kerze auf den Tisch und das Modell darüber: Sie passt in das Loch im Boden.|Zet het ledkaarsje op tafel en het model erover: het past in het gat onderaan.
+Maisonnette de pierre|Stone cottage|Steinhäuschen|Stenen huisje
+Pierres, porche et bacs fleuris|Stones, porch and flower boxes|Steine, Vordach und Blumenkästen|Stenen, portaal en bloembakken
+Maison, pierre, cottage, porche, barrière, fleurs, jardin, lumière, LED|House, stone, cottage, porch, fence, flowers, garden, light, LED|Haus, Stein, Cottage, Vordach, Zaun, Blumen, Garten, Licht, LED|Huis, steen, cottage, portaal, hek, bloemen, tuin, licht, led
+Maison à la verrière|Bay window house|Haus mit Erker|Huis met erker
+Verrière, balcon et banc|Bay window, balcony and bench|Erker, Balkon und Bank|Erker, balkon en bank
+Maison, verrière, baie, balcon, volets, véranda, lumière, LED|House, bay window, balcony, shutters, conservatory, light, LED|Haus, Erker, Balkon, Fensterläden, Wintergarten, Licht, LED|Huis, erker, balkon, luiken, veranda, licht, led
+Roulotte fleurie|Flower wagon|Blumiger Holzwagen|Woonwagen met bloemen
+Toit bombé, terrasse et grandes roues|Curved roof, porch and big wheels|Rundes Dach, Terrasse und große Räder|Bol dak, terras en grote wielen
+Roulotte, caravane, chariot, bohème, roues, fleurs, jardin, lumière|Wagon, caravan, cart, bohemian, wheels, flowers, garden, light|Wohnwagen, Wagen, Karren, Boho, Räder, Blumen, Garten, Licht|Woonwagen, caravan, kar, boho, wielen, bloemen, tuin, licht
+Place du grand sapin|Christmas tree square|Platz mit großem Weihnachtsbaum|Plein met de grote kerstboom
+Un socle rond qui s'éclaire|A round base that lights up|Ein runder Sockel, der leuchtet|Een ronde sokkel die oplicht
+Noël, sapin, place, village, socle lumineux, réverbère, banc, LED|Christmas, tree, square, village, light-up base, street lamp, bench, LED|Weihnachten, Baum, Platz, Dorf, Leuchtsockel, Laterne, Bank, LED|Kerst, kerstboom, plein, dorp, lichtsokkel, lantaarn, bank, led
+Village du clocher|Church village|Dorf mit Kirchturm|Dorp met kerktoren
+Église, maisons et socle lumineux|Church, houses and light-up base|Kirche, Häuser und Leuchtsockel|Kerk, huizen en lichtsokkel
+Noël, village, église, clocher, maisons, sapins, socle lumineux, LED|Christmas, village, church, steeple, houses, trees, light-up base, LED|Weihnachten, Dorf, Kirche, Kirchturm, Häuser, Tannen, Leuchtsockel, LED|Kerst, dorp, kerk, kerktoren, huizen, dennen, lichtsokkel, led
+Petites maisons de la rue|Little street houses|Kleine Häuser der Straße|Kleine huisjes van de straat
+Huit maisons à collectionner|Eight houses to collect|Acht Häuser zum Sammeln|Acht huisjes om te verzamelen
+Noël, village, maisons, épicerie, chapelle, grange, mairie, chalet, atelier, LED|Christmas, village, houses, grocery, chapel, barn, town hall, chalet, workshop, LED|Weihnachten, Dorf, Häuser, Laden, Kapelle, Scheune, Rathaus, Chalet, Werkstatt, LED|Kerst, dorp, huisjes, kruidenier, kapel, schuur, gemeentehuis, chalet, atelier, led
+Manoir de la forêt|Forest manor|Waldschlösschen|Bosmanoir
+Tour, ruisseau, pont et sapins|Tower, stream, bridge and fir trees|Turm, Bach, Brücke und Tannen|Toren, beekje, brug en dennen
+Manoir, château, forêt, pont, tour, sapins, conte, lumière, LED|Manor, castle, forest, bridge, tower, fir trees, fairy tale, light, LED|Schloss, Burg, Wald, Brücke, Turm, Tannen, Märchen, Licht, LED|Landhuis, kasteel, bos, brug, toren, dennen, sprookje, licht, led
+Des pierres d'angle, un porche, des bacs fleuris et un toit à rangs de tuiles, sur un socle en vagues.|Corner stones, a porch, flower boxes and a roof with rows of tiles, on a wavy base.|Ecksteine, ein Vordach, Blumenkästen und ein Dach mit Ziegelreihen, auf einem geschwungenen Sockel.|Hoekstenen, een portaal, bloembakken en een dak met rijen pannen, op een golvende sokkel.
+Mon petit nid|My little nest|Mein kleines Nest|Mijn kleine nest
+Taille (%)|Size (%)|Größe (%)|Grootte (%)
+Barrière autour du jardin|Fence around the garden|Zaun um den Garten|Hekje rond de tuin
+Buissons et sapin|Bushes and fir tree|Büsche und Tanne|Struiken en den
+Collez les murs d'abord, puis les cadres, les pierres et les fleurs, une couche après l'autre.|Glue the walls first, then the frames, stones and flowers, one layer after another.|Kleben Sie zuerst die Wände, dann Rahmen, Steine und Blumen, eine Schicht nach der anderen.|Lijm eerst de muren, daarna de kaders, de stenen en de bloemen, laag na laag.
+Peignez ou teintez les petites pièces avant de les coller : le relief ressort beaucoup mieux.|Paint or stain the small parts before gluing: the layers stand out much better.|Bemalen oder beizen Sie die kleinen Teile vor dem Kleben: So kommt das Relief viel besser heraus.|Verf of beits de kleine stukken voor je ze lijmt: het reliëf komt dan veel beter uit.
+Une pince à épiler et une colle à bois en petite pointe aident bien pour les fleurs et les ferrures.|Tweezers and a fine-tip wood glue bottle help with the flowers and hinges.|Eine Pinzette und Holzleim mit feiner Spitze helfen bei Blumen und Beschlägen.|Een pincet en houtlijm met een fijne tuit helpen bij de bloemen en het beslag.
+Pierres d'angle|Corner stones|Ecksteine|Hoekstenen
+Cadre de fenêtre|Window frame|Fensterrahmen|Raamkader
+Bac à fleurs|Flower box|Blumenkasten|Bloembak
+Tour de porte|Door surround|Türeinfassung|Deuromlijsting
+Ferrure|Hinge strap|Beschlag|Deurbeslag
+Cadre de porte|Door frame|Türrahmen|Deurkader
+Mur de droite|Right wall|Rechte Wand|Rechtermuur
+Mur de gauche|Left wall|Linke Wand|Linkermuur
+Rang de tuiles|Tile row|Ziegelreihe|Rij dakpannen
+Rive de toit|Roof trim|Giebelleiste|Dakrand
+Cœur de rive|Trim heart|Herz der Giebelleiste|Hart van de dakrand
+Couronne de cheminée|Chimney cap|Schornsteinkranz|Schoorsteenkroon
+Arche du porche|Porch arch|Bogen des Vordachs|Boog van het portaal
+Toit du porche|Porch roof|Dach des Vordachs|Dak van het portaal
+Rive du porche|Porch trim|Leiste des Vordachs|Rand van het portaal
+Couche du socle|Base layer|Sockelschicht|Laag van de sokkel
+Côté du banc|Bench side|Seite der Bank|Zijkant van de bank
+Assise du banc|Bench seat|Sitz der Bank|Zitting van de bank
+Dossier du banc|Bench back|Lehne der Bank|Rugleuning van de bank
+Mur de la tour|Tower wall|Turmwand|Muur van de toren
+Corniche de la tour|Tower cornice|Turmgesims|Kroonlijst van de toren
+Étage de la flèche|Spire layer|Schicht der Turmspitze|Laag van de torenspits
+Mât du sapin|Tree post|Baumstamm|Stam van de kerstboom
+Étage du sapin|Tree layer|Baumetage|Laag van de kerstboom
+Étoile du sapin|Tree star|Baumstern|Ster van de kerstboom
+Côté du pont|Bridge side|Seite der Brücke|Zijkant van de brug
+Planche du pont|Bridge plank|Brückenbohle|Plank van de brug
+Rangée de sapins|Row of fir trees|Tannenreihe|Rij dennen
+Bois trop épais pour ces petites pièces : prenez du 3 mm.|Wood too thick for these small parts: use 3 mm.|Holz zu dick für diese kleinen Teile: Nehmen Sie 3 mm.|Hout te dik voor deze kleine stukken: neem 3 mm.
+Buisson|Bush|Busch|Struik
+Plantez les deux murs dans la façade.|Push the two walls into the front.|Stecken Sie die beiden Wände in die Fassade.|Steek de twee muren in de voorgevel.
+Posez l'arrière sur les tenons et collez.|Fit the back onto the tabs and glue.|Setzen Sie die Rückseite auf die Zapfen und kleben Sie.|Zet de achterkant op de lipjes en lijm.
+Plantez la maison dans le dessus du socle.|Push the house into the top of the base.|Stecken Sie das Haus in die Oberseite des Sockels.|Steek het huis in de bovenkant van de sokkel.
+Collez les autres couches dessous, la plus grande en bas.|Glue the other layers underneath, the largest at the bottom.|Kleben Sie die anderen Schichten darunter, die größte ganz unten.|Lijm de andere lagen eronder, de grootste onderaan.
+Posez les deux pans du toit, puis la rive devant.|Fit the two roof panels, then the trim at the front.|Setzen Sie die beiden Dachflächen auf, dann vorne die Giebelleiste.|Plaats de twee dakvlakken en daarna de dakrand vooraan.
+Collez les rangs de tuiles, du plus grand au plus petit.|Glue the tile rows, from largest to smallest.|Kleben Sie die Ziegelreihen auf, von der größten zur kleinsten.|Lijm de rijen dakpannen, van groot naar klein.
+Collez les pierres, les cadres et la porte sur les murs.|Glue the stones, the frames and the door onto the walls.|Kleben Sie Steine, Rahmen und Tür auf die Wände.|Lijm de stenen, de kaders en de deur op de muren.
+Ajoutez les fleurs, puis les bacs et les ferrures.|Add the flowers, then the boxes and hinge straps.|Fügen Sie die Blumen hinzu, dann Kästen und Beschläge.|Voeg de bloemen toe, daarna de bakken en het beslag.
+Montez le porche contre la façade.|Assemble the porch against the front.|Bauen Sie das Vordach an die Fassade.|Bouw het portaal tegen de voorgevel.
+Collez la cheminée dans son trou, puis ses deux couronnes.|Glue the chimney into its hole, then its two caps.|Kleben Sie den Schornstein in seine Öffnung, dann die beiden Kränze.|Lijm de schoorsteen in zijn opening en daarna de twee kronen.
+pièces. Socle :|parts. Base:|Teile. Sockel:|stukken. Sokkel:
+mm de large environ.|mm wide, approximately.|mm breit, ungefähr.|mm breed, ongeveer.
+Une grande verrière à trois pans, un balcon, un banc et un toit en écailles.|A large three-sided bay window, a balcony, a bench and a scalloped roof.|Ein großer dreiseitiger Erker, ein Balkon, eine Bank und ein Schuppendach.|Een grote driezijdige erker, een balkon, een bank en een schubbendak.
+Villa des Roses|Rose Villa|Villa Rosengarten|Villa Rozenhof
+Buissons et sapins|Bushes and fir trees|Büsche und Tannen|Struiken en dennen
+Montez les trois pans de la verrière à sec, avec le plancher du balcon dessus, avant de coller.|Test-fit the three bay window panels with the balcony floor on top before gluing.|Stecken Sie die drei Erkerflächen mit dem Balkonboden zuerst ohne Leim zusammen.|Zet de drie delen van de erker met de balkonvloer erop eerst droog in elkaar.
+Pan de verrière|Bay window panel|Erkerfläche|Deel van de erker
+Guirlande de feuilles|Leaf garland|Blättergirlande|Bladerslinger
+Montez la verrière contre la façade : les trois pans, le plancher, puis la balustrade.|Assemble the bay window against the front: the three panels, the floor, then the balustrade.|Bauen Sie den Erker an die Fassade: die drei Flächen, den Boden, dann die Brüstung.|Bouw de erker tegen de voorgevel: de drie delen, de vloer en dan de balustrade.
+Collez la guirlande sur le pan du milieu.|Glue the garland onto the middle panel.|Kleben Sie die Girlande auf die mittlere Fläche.|Lijm de slinger op het middelste deel.
+Plantez les arbres, la barrière et le mobilier dans leurs fentes.|Push the trees, the fence and the furniture into their slots.|Stecken Sie Bäume, Zaun und Möbel in ihre Schlitze.|Steek de bomen, het hekje en het meubilair in hun gleuven.
+Huit petites maisons lumineuses à collectionner : épicerie, pignon à gradins, chapelle, grange, mairie, chalet...|Eight little light-up houses to collect: grocery, stepped gable, chapel, barn, town hall, chalet...|Acht kleine Lichthäuser zum Sammeln: Laden, Treppengiebel, Kapelle, Scheune, Rathaus, Chalet...|Acht kleine lichthuisjes om te verzamelen: kruidenier, trapgevel, kapel, schuur, gemeentehuis, chalet...
+Une rue de quatre maisons|A street of four houses|Eine Straße mit vier Häusern|Een straat met vier huizen
+Les quatre autres maisons|The other four houses|Die vier anderen Häuser|De vier andere huizen
+Épicerie|Grocery|Kaufladen|Kruidenier
+Maison à gradins|Stepped gable house|Haus mit Treppengiebel|Huis met trapgevel
+Chapelle|Chapel|Kapelle|Kapel
+Grange|Barn|Scheune|Schuur
+Mairie|Town hall|Rathaus|Gemeentehuis
+Maison fleurie|Flower house|Blumenhaus|Bloemenhuis
+Toits|Roofs|Dächer|Daken
+Blancs, sous la neige|White, covered in snow|Weiß, mit Schnee|Wit, onder de sneeuw
+Bois, tuiles rousses|Wood, russet tiles|Holz, rötliche Ziegel|Hout, rossige pannen
+Texte sous la maison|Text below the house|Text unter dem Haus|Tekst onder het huis
+Chaque maison a son trou pour une bougie LED. Faites-en une nouvelle chaque hiver.|Each house has its own hole for an LED candle. Make a new one every winter.|Jedes Haus hat eine Öffnung für eine LED-Kerze. Bauen Sie jeden Winter ein neues.|Elk huisje heeft een gat voor een ledkaarsje. Maak er elke winter een nieuw bij.
+Porte de grange|Barn door|Scheunentor|Schuurdeur
+Linteau|Lintel|Türsturz|Latei
+Montez le clocher, puis empilez sa flèche dans l'ordre.|Assemble the steeple, then stack its spire in order.|Bauen Sie den Kirchturm und stapeln Sie dann die Spitze der Reihe nach.|Bouw de kerktoren en stapel dan de spits in volgorde.
+Plantez chaque maison dans son socle et collez la couche du dessous.|Push each house into its base and glue the layer underneath.|Stecken Sie jedes Haus in seinen Sockel und kleben Sie die untere Schicht an.|Steek elk huis in zijn sokkel en lijm de onderste laag.
+Collez les toits, les rives, les tuiles et la cheminée.|Glue the roofs, trims, tiles and chimney.|Kleben Sie Dächer, Leisten, Ziegel und Schornstein an.|Lijm de daken, de randen, de pannen en de schoorsteen.
+Collez les pierres, les cadres et les portes sur les murs.|Glue the stones, frames and doors onto the walls.|Kleben Sie Steine, Rahmen und Türen auf die Wände.|Lijm de stenen, de kaders en de deuren op de muren.
+Un manoir et sa tour au bord d'un ruisseau, un petit pont et une forêt de sapins derrière.|A manor and its tower beside a stream, a small bridge and a fir forest behind.|Ein Schlösschen mit Turm am Bach, eine kleine Brücke und dahinter ein Tannenwald.|Een landhuis met toren aan een beekje, een bruggetje en een dennenbos erachter.
+La forêt enchantée|The enchanted forest|Der Zauberwald|Het betoverde bos
+Sur la rive gauche|On the left bank|Am linken Ufer|Op de linkeroever
+Sur la rive droite|On the right bank|Am rechten Ufer|Op de rechteroever
+Collez les rangées de sapins en dernier : le manoir se monte plus facilement sans elles.|Glue the rows of fir trees last: the manor is easier to build without them.|Kleben Sie die Tannenreihen zuletzt: Ohne sie lässt sich das Schlösschen leichter bauen.|Lijm de rijen dennen het laatst: zonder die rijen bouw je het landhuis gemakkelijker.
+Montez les quatre murs de la tour, puis posez la corniche.|Assemble the four tower walls, then fit the cornice.|Bauen Sie die vier Turmwände auf und setzen Sie das Gesims darauf.|Zet de vier muren van de toren in elkaar en plaats de kroonlijst.
+Plantez le manoir et la tour dans le dessus du socle.|Push the manor and the tower into the top of the base.|Stecken Sie Schlösschen und Turm in die Oberseite des Sockels.|Steek het landhuis en de toren in de bovenkant van de sokkel.
+Empilez les étages de la flèche dans l'ordre et finissez par l'étoile.|Stack the spire layers in order and finish with the star.|Stapeln Sie die Schichten der Spitze der Reihe nach und setzen Sie zuletzt den Stern auf.|Stapel de lagen van de spits in volgorde en eindig met de ster.
+Plantez les planches entre les deux côtés du pont, puis posez-le sur le ruisseau.|Fit the planks between the two bridge sides, then place it over the stream.|Stecken Sie die Bohlen zwischen die beiden Brückenseiten und setzen Sie die Brücke über den Bach.|Steek de planken tussen de twee zijkanten van de brug en zet ze over het beekje.
+Plantez les rangées de sapins derrière le manoir.|Push the rows of fir trees in behind the manor.|Stecken Sie die Tannenreihen hinter dem Schlösschen ein.|Steek de rijen dennen achter het landhuis.
+Un grand sapin en étages, trois maisons, des réverbères et un socle rond percé d'étoiles qui s'éclaire.|A large layered tree, three houses, street lamps and a round base with star cut-outs that lights up.|Ein großer Baum in Etagen, drei Häuser, Laternen und ein runder Sockel mit Sternen, der leuchtet.|Een grote kerstboom in lagen, drie huisjes, lantaarns en een ronde sokkel met sterren die oplicht.
+Texte sur la place|Text on the square|Text auf dem Platz|Tekst op het plein
+À gauche du banc|Left of the bench|Links von der Bank|Links van de bank
+À droite du banc|Right of the bench|Rechts von der Bank|Rechts van de bank
+Passez la guirlande LED dans le socle avant de coller le dessous.|Run the LED string through the base before closing the bottom.|Legen Sie die LED-Lichterkette in den Sockel, bevor Sie die Unterseite schließen.|Leg de ledslinger in de sokkel voor je de onderkant sluit.
+Enfilez les étages du sapin du plus grand au plus petit.|Slide on the tree layers from largest to smallest.|Stecken Sie die Baumetagen von der größten zur kleinsten auf.|Schuif de lagen van de kerstboom erop, van groot naar klein.
+Posez tous les côtés sur le dessus du socle, retourné sur la table.|Turn the base top upside down on the table and fit all the sides.|Legen Sie die Oberseite umgedreht auf den Tisch und setzen Sie alle Seiten ein.|Leg de bovenkant omgekeerd op tafel en plaats alle zijkanten.
+Vérifiez que chaque côté est bien enfoncé, puis remettez-le à l'endroit.|Check that every side is pushed in fully, then turn it the right way up.|Prüfen Sie, dass jede Seite fest sitzt, und drehen Sie alles wieder um.|Controleer of elke zijkant goed vastzit en draai alles weer om.
+Collez les rives, les tuiles et la cheminée.|Glue the trims, tiles and chimney.|Kleben Sie Leisten, Ziegel und Schornstein an.|Lijm de randen, de pannen en de schoorsteen.
+Collez les portes et les cadres sur les murs.|Glue the doors and frames onto the walls.|Kleben Sie Türen und Rahmen auf die Wände.|Lijm de deuren en de kaders op de muren.
+Croisez les deux mâts et plantez-les au milieu de la place.|Slot the two posts together and push them into the middle of the square.|Stecken Sie die beiden Stämme ineinander und dann in die Mitte des Platzes.|Schuif de twee stammen in elkaar en steek ze in het midden van het plein.
+Enfilez les étages dans l'ordre, puis collez l'étoile en haut.|Slide on the layers in order, then glue the star on top.|Stecken Sie die Etagen der Reihe nach auf und kleben Sie oben den Stern an.|Schuif de lagen er in volgorde op en lijm de ster bovenaan.
+Placez la guirlande, puis posez le dessous sans le coller.|Place the light string, then fit the bottom without gluing it.|Legen Sie die Lichterkette ein und setzen Sie die Unterseite ohne Leim auf.|Leg de slinger erin en plaats de onderkant zonder te lijmen.
+pièces. Diamètre :|parts. Diameter:|Teile. Durchmesser:|stukken. Diameter:
+Une roulotte au toit bombé, sa terrasse, ses grandes roues et ses fenêtres fleuries.|A wagon with a curved roof, a porch, big wheels and flowery windows.|Ein Wagen mit rundem Dach, Terrasse, großen Rädern und Blumenfenstern.|Een woonwagen met bol dak, terras, grote wielen en bloemen aan de ramen.
+La Vagabonde|The Wanderer|Die Wanderlust|De Zwerver
+Herbes et buissons|Grasses and bushes|Gräser und Büsche|Grassen en struiken
+Collez les lamelles du toit une par une, du bord vers le haut.|Glue the roof slats one by one, from the edge upwards.|Kleben Sie die Dachlamellen einzeln, vom Rand nach oben.|Lijm de daklatjes een voor een, van de rand naar boven.
+Les roues sont collées : la roulotte ne roule pas.|The wheels are glued: the wagon does not roll.|Die Räder sind festgeklebt: Der Wagen rollt nicht.|De wielen zijn vastgelijmd: de woonwagen rijdt niet.
+Cadre de la baie|Side window frame|Rahmen des Seitenfensters|Kader van het zijraam
+Lamelle du toit|Roof slat|Dachlamelle|Daklatje
+Fond de la roulotte|Back of the wagon|Rückwand des Wagens|Achterwand van de woonwagen
+Frise de l'arche|Arch trim|Bogenfries|Fries van de boog
+Entretoise de roue|Wheel spacer|Radabstandshalter|Afstandhouder van het wiel
+Anneau de cheminée|Chimney ring|Schornsteinring|Ring van de schoorsteen
+Herbes|Grass|Gräser|Gras
+Couchez l'arche avant à plat.|Lay the front arch flat.|Legen Sie den vorderen Bogen flach hin.|Leg de voorste boog plat.
+Plantez le plancher, les longerons et les deux côtés, puis glissez la cloison.|Push in the floor, the side bars and the two sides, then slide in the divider.|Stecken Sie Boden, Längsträger und beide Seiten ein und schieben Sie dann die Trennwand hinein.|Steek de vloer, de langsliggers en de twee zijkanten vast en schuif dan het tussenschot erin.
+Posez le fond de la roulotte sur tous les tenons.|Fit the back of the wagon onto all the tabs.|Setzen Sie die Rückwand des Wagens auf alle Zapfen.|Zet de achterwand van de woonwagen op alle lipjes.
+Glissez les lamelles du toit une par une.|Slide in the roof slats one by one.|Schieben Sie die Dachlamellen einzeln ein.|Schuif de daklatjes er een voor een in.
+Plantez la roulotte dans le socle et collez les couches dessous.|Push the wagon into the base and glue the layers underneath.|Stecken Sie den Wagen in den Sockel und kleben Sie die Schichten darunter.|Steek de woonwagen in de sokkel en lijm de lagen eronder.
+Collez deux entretoises, la roue, sa jante et son moyeu.|Glue two spacers, the wheel, its rim and its hub.|Kleben Sie zwei Abstandshalter, das Rad, die Felge und die Nabe an.|Lijm twee afstandhouders, het wiel, de velg en de naaf.
+Collez la porte, les cadres et la frise.|Glue the door, the frames and the trim.|Kleben Sie Tür, Rahmen und Fries an.|Lijm de deur, de kaders en de fries.
+Ajoutez les fleurs, puis les bacs.|Add the flowers, then the boxes.|Fügen Sie die Blumen hinzu, dann die Kästen.|Voeg de bloemen toe, daarna de bakken.
+Montez le petit escalier devant la terrasse.|Assemble the small steps in front of the porch.|Bauen Sie die kleine Treppe vor der Terrasse auf.|Zet het trapje voor het terras in elkaar.
+Empilez les anneaux de la cheminée sur le toit.|Stack the chimney rings on the roof.|Stapeln Sie die Schornsteinringe auf dem Dach.|Stapel de ringen van de schoorsteen op het dak.
+Une église et son clocher, trois maisons, des sapins et un grand socle percé qui s'éclaire.|A church and its steeple, three houses, fir trees and a large cut-out base that lights up.|Eine Kirche mit Turm, drei Häuser, Tannen und ein großer durchbrochener Sockel, der leuchtet.|Een kerk met toren, drie huizen, dennen en een grote opengewerkte sokkel die oplicht.
+Nom du village|Name of the village|Name des Dorfes|Naam van het dorp
+Une petite boucle de guirlande monte dans chaque maison par son trou.|A small loop of the light string goes up into each house through its hole.|Eine kleine Schlaufe der Lichterkette geht durch die Öffnung in jedes Haus.|Een kleine lus van de slinger gaat door het gat naar boven in elk huis.
+Montez l'église : les murs, l'arrière, puis le toit.|Assemble the church: the walls, the back, then the roof.|Bauen Sie die Kirche: die Wände, die Rückseite, dann das Dach.|Bouw de kerk: de muren, de achterkant en dan het dak.
+Montez la tour devant l'église, puis posez la corniche.|Assemble the tower in front of the church, then fit the cornice.|Bauen Sie den Turm vor der Kirche auf und setzen Sie das Gesims darauf.|Zet de toren voor de kerk in elkaar en plaats de kroonlijst.
+Rang de tuiles 1|Tile row 1|Ziegelreihe 1|Rij dakpannen 1
+Rang de tuiles 2|Tile row 2|Ziegelreihe 2|Rij dakpannen 2
+Façade 1|Front 1|Fassade 1|Voorgevel 1
+Mur de droite 1|Right wall 1|Rechte Wand 1|Rechtermuur 1
+Mur de gauche 1|Left wall 1|Linke Wand 1|Linkermuur 1
+Arrière 1|Back 1|Rückseite 1|Achterkant 1
+Pan de toit 1|Roof panel 1|Dachfläche 1|Dakvlak 1
+Montez la maison 1 : les murs, l'arrière, puis le toit.|Assemble house 1: the walls, the back, then the roof.|Bauen Sie Haus 1: die Wände, die Rückseite, dann das Dach.|Bouw huis 1: de muren, de achterkant en dan het dak.
+Façade 2|Front 2|Fassade 2|Voorgevel 2
+Mur de droite 2|Right wall 2|Rechte Wand 2|Rechtermuur 2
+Mur de gauche 2|Left wall 2|Linke Wand 2|Linkermuur 2
+Arrière 2|Back 2|Rückseite 2|Achterkant 2
+Pan de toit 2|Roof panel 2|Dachfläche 2|Dakvlak 2
+Montez la maison 2 : les murs, l'arrière, puis le toit.|Assemble house 2: the walls, the back, then the roof.|Bauen Sie Haus 2: die Wände, die Rückseite, dann das Dach.|Bouw huis 2: de muren, de achterkant en dan het dak.
+Façade 3|Front 3|Fassade 3|Voorgevel 3
+Mur de droite 3|Right wall 3|Rechte Wand 3|Rechtermuur 3
+Mur de gauche 3|Left wall 3|Linke Wand 3|Linkermuur 3
+Arrière 3|Back 3|Rückseite 3|Achterkant 3
+Pan de toit 3|Roof panel 3|Dachfläche 3|Dakvlak 3
+Montez la maison 3 : les murs, l'arrière, puis le toit.|Assemble house 3: the walls, the back, then the roof.|Bauen Sie Haus 3: die Wände, die Rückseite, dann das Dach.|Bouw huis 3: de muren, de achterkant en dan het dak.
+Façade 4|Front 4|Fassade 4|Voorgevel 4
+Mur de droite 4|Right wall 4|Rechte Wand 4|Rechtermuur 4
+Mur de gauche 4|Left wall 4|Linke Wand 4|Linkermuur 4
+Arrière 4|Back 4|Rückseite 4|Achterkant 4
+Pan de toit 4|Roof panel 4|Dachfläche 4|Dakvlak 4
+Montez la maison 4 : les murs, l'arrière, puis le toit.|Assemble house 4: the walls, the back, then the roof.|Bauen Sie Haus 4: die Wände, die Rückseite, dann das Dach.|Bouw huis 4: de muren, de achterkant en dan het dak.
+Collez les ferrures sur la porte.|Glue the hinge straps onto the door.|Kleben Sie die Beschläge auf die Tür.|Lijm het beslag op de deur.
+mm environ.|mm, approximately.|mm, ungefähr.|mm, ongeveer.

@@ -1288,6 +1288,26 @@
 "ronde"
 ]
 },
+"maison-pierre": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"maison-verriere": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"maisons-rue": {
+"d": [],
+"p": [
+"ronde"
+]
+},
 "mandala": {
 "d": [],
 "p": [
@@ -1307,6 +1327,16 @@
 "d": [],
 "p": [
 "main",
+"ronde"
+]
+},
+"manoir-foret": {
+"d": [
+"hibou",
+"renard"
+],
+"p": [
+"elegante",
 "ronde"
 ]
 },
@@ -1694,6 +1724,16 @@
 "ronde"
 ]
 },
+"place-sapin": {
+"d": [
+"lutinep",
+"noelp"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
 "plaque-course": {
 "d": [],
 "p": [
@@ -1958,6 +1998,13 @@
 "roue-horloge": {
 "d": [],
 "p": [
+"ronde"
+]
+},
+"roulotte": {
+"d": [],
+"p": [
+"elegante",
 "ronde"
 ]
 },
@@ -2300,6 +2347,16 @@
 "village": {
 "d": [],
 "p": [
+"ronde"
+]
+},
+"village-clocher": {
+"d": [
+"lutinp",
+"neige"
+],
+"p": [
+"noel",
 "ronde"
 ]
 },
