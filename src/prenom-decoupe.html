@@ -17,7 +17,7 @@ faire(v,m){let g=text(v.nom,v.pol,0,0,1e6,v.h);if(!g.length)return{parts:[],aler
  if(v.pose==='porte'){const c=bb(fond),r=2.2;cut=union(cut,[circ(c[0]-3,0,6.5)],[circ(c[2]+3,0,6.5)],[rc(c[0]+3,0,12,9)],[rc(c[2]-3,0,12,9)]);cut=diff(cut.filter(r=>area(r)>0),[circ(c[0]-3.5,0,r),circ(c[2]+3.5,0,r)])}
  const F={n:'Fond',cut,...(v.style==='une'?{eng:g}:{line:g.map(r=>[...r,r[0]])})};parts.push(F);
  if(v.style==='deux')for(const r of g.filter(r=>area(r)>0)){const tr=g.filter(q=>area(q)<0&&A.inter([r],[[...q].reverse()]).length);parts.push({n:'Lettre',cut:[r,...tr]})}
- let S=null;if(v.pose==='socle'){S={n:'Socle',cut:diff([rr(0,0,Math.max(w*.92,60),Math.max(40,v.h*.6),8)],[-1,1].map(s=>rect(s*tx,0,tl+.2,f)))};parts.push(S)}
+ let S=null;if(v.pose==='socle'){S={n:'Socle',cut:diff([rr(0,0,Math.max(w*.92,60),Math.max(40,v.h*.6),8)],[-1,1].map(s=>rect(s*tx,0,tl,f)))};parts.push(S)}
  const c=bb(cut),sb=S?bb(S.cut):[0,0,0,0];
  const pl=VUE3D.plan,D3=[{...F,...(v.style==='deux'?{line:[]}:{}),fn:pl([0,0,0],[1,0,0],[0,0,1])},...parts.filter(p=>p.n==='Lettre').map(p=>({...p,co:'#f3ddb4',ec:[0,-1,0],fn:pl([0,-t,0],[1,0,0],[0,0,1])})),...(S?[{...S,ec:[0,0,-1],fn:pl([0,t/2,bas],[1,0,0],[0,1,0])}]:[])];
  return{parts,trois:D3,nom:'prenom-'+A.fichier(v.nom),alertes:A.haut(g)&&w>A.util()[0]?['Le prénom dépasse la plaque : baissez la hauteur.']:[],vue:svg([Math.min(c[0],sb[0]),c[1]-(S?16:0),Math.max(c[2],sb[2]),c[3]],(S?`<g transform="translate(0 ${-bas+6}) scale(1 .32)">${draw(S)}</g>`:'')+draw({...F,line:[]})+(v.style==='deux'?`<path fill="#0003" transform="translate(1.2 1.4)" fill-rule="evenodd" d="${A.pth(g)}"/>`+draw({cut:g},'#f3ddb4'):''))}}});
