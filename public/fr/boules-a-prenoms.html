@@ -62,7 +62,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 <label>Diamètre (mm)<input id="dia" type="number" min="50" max="140" step="5"></label><label style="display:flex;gap:9px;align-items:center;align-self:end;min-height:44px"><input id="dosg" type="checkbox" style="width:auto">Graver aussi le dos</label>
 </div><h3 style="font:700 19px/1.2 LFTitre,sans-serif;margin:4px 0 10px">La matière</h3><div class="opts" id="bois">
 </div>
-<p id="warn" role="status"></p>
+<div id="dc" hidden style="margin:0 0 14px"></div><p id="warn" role="status"></p>
 <button id="go" class="go" type="button">Créer le fichier LightBurn</button> <span id="msg" role="status"></span>
 </div></div></div></div>
 <style>
@@ -84,7 +84,7 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Découpe, passages<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>Dans LightBurn</h2><ol><li>Passez par Fichier &gt; Ouvrir, pas Importer.</li><li>Placez la plaque au coin d'origine du laser (en bas à gauche) et utilisez Cadrer.</li><li>Gravez une seule boule sur une chute avant toute la plaque.</li><li>Lunettes, aération, et restez à côté du laser.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=d282b2d4"></script><script src="../commun/clipper.js?v=d282b2d4"></script><script src="../commun/dessins.js?v=d282b2d4"></script><script src="../commun/motifs.js?v=d282b2d4"></script><script src="../commun/polices.js?v=d282b2d4"></script><script src="lasers.js?v=d282b2d4"></script><script src="matieres.js?v=d282b2d4"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=d282b2d4"></script>
+<script src="../commun/opentype.min.js?v=fda863e4"></script><script src="../commun/clipper.js?v=fda863e4"></script><script src="../commun/dessins.js?v=fda863e4"></script><script src="../commun/motifs.js?v=fda863e4"></script><script src="../commun/polices.js?v=fda863e4"></script><script src="lasers.js?v=fda863e4"></script><script src="matieres.js?v=fda863e4"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=fda863e4"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
@@ -187,6 +187,7 @@ $('go').onclick=async()=>{const y=layout(),fm=A.format(),files=await Promise.all
  if($('dosg').checked){const it=y.out.map(q=>q.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k])),p={n:'Boule',eng:z(orient([...o.b.head,...o.b.txt])),cut:A.eo(z([...o.b.cuts,...o.b.body]))},d=A.dosDe(p,'lisible');return{x:o.x,y:o.y,p:{...p,dos:d.eng,dosl:[]}}}));files.push(...(await A.verso(it,S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel','Boules')).F)}
 
  await A.save(files);say($('dosg').checked?'Fichiers dans vos Téléchargements. Pour le dos : laissez la plaque découpée en place, retournez chaque pièce dans son trou, puis lancez le fichier « dos » de cette plaque.':'Fichier dans vos Téléchargements.')};
+$('dosg').addEventListener('change',()=>{const d=$('dc');d.hidden=!$('dosg').checked;d.innerHTML=d.hidden?'':A.deuxCotes({out:[[{p:{cut:[A.circ(0,0,10,60)],dos:[1]}}]]})});
 $('add').onclick=()=>add(S.rows.length,['']);$('vb').onclick=()=>{S.paint=false;render()};$('vp').onclick=()=>{S.paint=true;render()};
 function start(){const o=load()||{};if(o.rows&&!Array.isArray(o.rows))delete o.rows;S={...JSON.parse(DEF0),...o};$('font').innerHTML=A.POL.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');const lit=()=>{for(const k of RG)S[k]=A.mat()[k]};lit();
  for(const f of FIELDS){$(f).value=S[f];$(f).oninput=()=>{S[f]=$(f).value;if(RG.includes(f)&&+S[f]>0){A.mat()[f]=+S[f];A.saveR()}render()}}const an=t=>t+' '+(new Date().getFullYear()+(t==='Noël'?new Date().getMonth()===11&&new Date().getDate()>25:new Date().getMonth()>3?1:0));
