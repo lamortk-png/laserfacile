@@ -7622,3 +7622,7 @@ Pan de toit 4|Roof panel 4|Dachfläche 4|Dakvlak 4
 Montez la maison 4 : les murs, l'arrière, puis le toit.|Assemble house 4: the walls, the back, then the roof.|Bauen Sie Haus 4: die Wände, die Rückseite, dann das Dach.|Bouw huis 4: de muren, de achterkant en dan het dak.
 Collez les ferrures sur la porte.|Glue the hinge straps onto the door.|Kleben Sie die Beschläge auf die Tür.|Lijm het beslag op de deur.
 mm environ.|mm, approximately.|mm, ungefähr.|mm, ongeveer.
+Agrandir la photo|Enlarge the photo|Foto vergrößern|Foto vergroten
+Essayé en vrai.</b> Ce modèle a déjà été découpé et monté.|Tested for real.</b> This model has already been cut and assembled.|In echt getestet.</b> Dieses Modell wurde schon geschnitten und zusammengebaut.|Echt getest.</b> Dit model is al gesneden en in elkaar gezet.
+Ce modèle a déjà été découpé et monté.|This model has already been cut and assembled.|Dieses Modell wurde schon geschnitten und zusammengebaut.|Dit model is al gesneden en in elkaar gezet.
+Photos|Photos|Fotos|Foto's
