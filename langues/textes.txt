@@ -5440,3 +5440,8 @@ blocs de|blocks of|Blöcke mit|blokjes van
 Ce trait est très large : vérifiez votre mesure et la mise au point.|This cut is very wide: check your measurement and the focus.|Diese Schnittbreite ist sehr groß: Prüfen Sie Ihr Maß und den Fokus.|Deze snede is erg breed: controleer je meting en de focus.
 mm. Pour une pièce de 20 mm juste, dessinez|mm. For a part of exactly 20 mm, draw|mm. Für ein Teil von genau 20 mm zeichnen Sie|mm. Teken voor een deel van precies 20 mm
 mm. Pour un trou de 20 mm juste, dessinez|mm. For a hole of exactly 20 mm, draw|mm. Für ein Loch von genau 20 mm zeichnen Sie|mm. Teken voor een gat van precies 20 mm
+Essayé en vrai.|Tested for real.|Wirklich ausprobiert.|Echt uitgeprobeerd.
+Découpé et gravé dans du MDF de 3 mm, avec un laser diode de 22 watts.|Cut and engraved in 3 mm MDF with a 22-watt diode laser.|Aus 3 mm MDF geschnitten und graviert, mit einem Diodenlaser mit 22 Watt.|Gesneden en gegraveerd in mdf van 3 mm, met een diodelaser van 22 watt.
+La réglette et sa languette, découpées dans du MDF|The test strip and its tab, cut from MDF|Der Teststreifen und seine Zunge, aus MDF geschnitten|De teststrook en het lipje, uit mdf gesneden
+La languette glissée dans la fente de 3 mm|The tab pushed into the 3 mm slot|Die Zunge im 3-mm-Schlitz|Het lipje in de gleuf van 3 mm
+Une boule de Noël gravée et découpée dans du MDF|A Christmas bauble engraved and cut from MDF|Eine Weihnachtskugel, aus MDF graviert und geschnitten|Een kerstbal, gegraveerd en gesneden uit mdf
