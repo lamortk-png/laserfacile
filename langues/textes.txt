@@ -4715,3 +4715,9 @@ Maison 1,|House 1,|Haus 1,|Huisje 1,
 Maison 2,|House 2,|Haus 2,|Huisje 2,
 Maison 3,|House 3,|Haus 3,|Huisje 3,
 Église,|Church,|Kirche,|Kerk,
+Nos ajouts|Our additions|Unsere Ergänzungen|Onze toevoegingen
+Fichier LightBurn|LightBurn file|LightBurn-Datei|LightBurn-bestand
+Fichier SVG|SVG file|SVG-Datei|SVG-bestand
+Fichier DXF|DXF file|DXF-Datei|DXF-bestand
+Fichier|File|Datei|Bestand
+Vérifiez les réglages pour votre laser, et faites un essai sur une chute.|Check the settings for your laser and test on a scrap first.|Prüfen Sie die Einstellungen für Ihren Laser und testen Sie zuerst an einem Reststück.|Controleer de instellingen voor je laser en test eerst op een reststuk.

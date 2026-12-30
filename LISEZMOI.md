@@ -19,3 +19,11 @@ Site de modèles à graver et à découper au laser : https://laserfacile.com (f
 4. Publier sur la branche `main` : le serveur prend la nouvelle version dans les cinq minutes.
 
 Retour arrière sur le serveur : `sudo bash installer-docker.sh --retour`.
+
+## Page d'administration
+
+`admin/` donne `public/admin.html`. Elle écrit avec une clé GitHub (droit « Contents » sur ce dépôt seulement) dans `catalogue/` et, en même temps, dans `public/`, parce que le serveur ne construit rien.
+
+- `catalogue/catalogue.json` : modèles cachés, ordre des catégories, modèles ajoutés. `catalogue/ajouts/` : leurs fichiers.
+- Toujours faire `git pull --rebase` avant `node construire.js` : des changements ont pu arriver depuis la page d'administration.
+- Un fichier LightBurn est rangé en `.xml` et un DXF en `.txt`, car le serveur refuse les autres extensions. Le visiteur le reçoit sous son vrai nom.
