@@ -12,7 +12,7 @@ const url=(c,p)=>C.adresse+'/'+c+'/'+(p==='index'?'':C.pages[p][c]+'.html');
 const reste={};const manque=(c,x,f)=>{if(c!=='fr')(reste[x]=reste[x]||new Set).add(f)};
 const FR=/[éèêàçùîôœ]|\b(le|la|les|un|une|des|du|de|et|ou|votre|vos|pour|sur|avec|dans|plaque|pièce|choisir)\b/i;
 function un(x,c,f){ // un segment de texte, espaces conservés
- const t=x.trim();if(!t)return x;if(D[c].has(t)){vus.add(t);return x.replace(t,()=>D[c].get(t))}if(process.env.TOUT&&c==='en'&&/^[A-ZÀ-Ý][a-zà-ÿ]{2}/.test(t)&&!/[{}=;]/.test(t))manque(c,t,f+' ??');else if(FR.test(t)&&/\s|[éèêàçùîôœ]/.test(t)&&!/[{}=;]/.test(t))manque(c,t,f);return x}
+ const t=x.trim();if(!t)return x;if(D[c].has(t)){vus.add(t);return x.replace(t,()=>D[c].get(t))}if(process.env.TOUT&&c==='en'&&/^[A-ZÀ-Ý][a-zà-ÿ]{2}/.test(t)&&!/[{}=;]/.test(t))manque(c,t,f+' ??');else if(FR.test(t)&&!/^[a-z0-9]+(-[a-z0-9]+)*( [a-z0-9]+(-[a-z0-9]+)*){3,}$/.test(t)&&/\s|[éèêàçùîôœ]/.test(t)&&!/[{}=;]/.test(t))manque(c,t,f);return x}
 function texte(s,c,f){if(!/[<>]/.test(s))return un(s,c,f);if(D[c].has(s.trim()))return un(s,c,f);
  s=s.replace(/(placeholder|aria-label|title|alt)="([^"]*)"/g,(m,a,x)=>`${a}="${un(x,c,f).replace(/"/g,'&quot;')}"`);
  return s.split(/(<[^>]*>|^[^<]*?>|<[^>]*$)/).map((x,i)=>i%2?x:un(x,c,f)).join('')}

@@ -6158,3 +6158,360 @@ Attachez les tiges avec un lien souple, sans serrer.|Tie the stems loosely with 
 Treillis|Trellis|Rankgitter|Klimrek
 À enfoncer de|Push in by|Einstecktiefe:|Insteekdiepte:
 Un cache-pot à cinq, six ou huit faces ajourées, avec des feuilles, des fleurs ou des alvéoles.|A plant pot cover with five, six or eight cut-out faces: leaves, flowers or honeycomb.|Ein Übertopf mit fünf, sechs oder acht durchbrochenen Seiten: Blätter, Blüten oder Waben.|Een sierpot met vijf, zes of acht opengewerkte zijden: bladeren, bloemen of honingraat.
+Pied pour casque|Helmet stand|Helmständer|Helmstandaard
+Un dôme aéré sur un socle|A vented dome on a base|Eine luftige Kuppel auf einem Sockel|Een luchtige koepel op een voet
+Casque, support, moto, vestiaire, séchage, garage|Helmet, stand, motorcycle, cloakroom, drying, garage|Helm, Halter, Motorrad, Garderobe, Trocknen, Garage|Helm, standaard, motor, garderobe, drogen, garage
+Sèche-gants|Glove drying stand|Handschuhtrockner|Handschoendroger
+Deux mains ajourées sur un socle|Two cut-out hands on a base|Zwei durchbrochene Hände auf einem Sockel|Twee opengewerkte handen op een voet
+Gants, séchage, moto, vestiaire, main, hiver|Gloves, drying, motorcycle, cloakroom, hand, winter|Handschuhe, Trocknen, Motorrad, Garderobe, Hand, Winter|Handschoenen, drogen, motor, garderobe, hand, winter
+Vitrine à maquette|Model display case|Modellvitrine|Modelvitrine
+Un décor pour votre plus belle maquette|A setting for your finest model|Eine Kulisse für Ihr schönstes Modell|Een decor voor je mooiste model
+Maquette, collection, présentoir, moto, miniature|Model, collection, display, motorcycle, miniature|Modell, Sammlung, Schaukasten, Motorrad, Miniatur|Model, verzameling, vitrine, motor, miniatuur
+Borne de col|Mountain pass milestone|Passstein|Bergpaspaaltje
+Le nom du col et son altitude|The name of the pass and its altitude|Name und Höhe des Passes|De naam en de hoogte van de pas
+Col, montagne, altitude, route, souvenir, kilomètre|Pass, mountain, altitude, road, souvenir, kilometre|Pass, Berg, Höhe, Straße, Andenken, Kilometer|Pas, berg, hoogte, weg, souvenir, kilometer
+Poteau de directions|Destination signpost|Wegweiser|Wegwijzer
+Vos destinations et leur distance|Your destinations and their distance|Ihre Ziele und ihre Entfernung|Je bestemmingen en hun afstand
+Panneau, flèche, kilomètres, voyage, ville, route|Sign, arrow, kilometres, travel, city, road|Schild, Pfeil, Kilometer, Reise, Stadt, Straße|Bord, pijl, kilometers, reis, stad, weg
+Pompe à essence rétro|Retro petrol pump|Retro-Zapfsäule|Retro benzinepomp
+Années cinquante, et tirelire|Fifties style, and a money box|Fünfzigerjahre-Stil und Spardose|Jaren vijftig, en spaarpot
+Essence, tirelire, garage, rétro, station-service|Petrol, money box, garage, retro, filling station|Benzin, Spardose, Garage, retro, Tankstelle|Benzine, spaarpot, garage, retro, tankstation
+Feu tricolore lumineux|Traffic light lamp|Ampel-Lampe|Verkeerslichtlamp
+Trois couleurs, avec ses visières|Three colours, with its hoods|Drei Farben, mit Blenden|Drie kleuren, met kapjes
+Lampe, feu rouge, route, garage, enfant, LED|Lamp, traffic light, road, garage, child, LED|Lampe, Ampel, Straße, Garage, Kind, LED|Lamp, verkeerslicht, weg, garage, kind, led
+Compteur de l'année|Yearly mileage gauge|Jahreskilometer-Tacho|Jaarkilometerteller
+Une aiguille pour vos kilomètres|A needle for your kilometres|Eine Nadel für Ihre Kilometer|Een naald voor je kilometers
+Kilomètres, compteur, année, balade, objectif|Kilometres, gauge, year, ride, goal|Kilometer, Tacho, Jahr, Tour, Ziel|Kilometers, teller, jaar, rit, doel
+Horloge roue de moto|Motorcycle wheel clock|Motorradrad-Uhr|Motorwielklok
+Pneu, jante et disque de frein|Tyre, rim and brake disc|Reifen, Felge und Bremsscheibe|Band, velg en remschijf
+Horloge, pendule, heure, pneu, jante, garage|Clock, time, tyre, rim, garage|Uhr, Zeit, Reifen, Felge, Garage|Klok, uur, band, velg, garage
+Dessous de plat disque de frein|Brake disc trivet|Bremsscheiben-Untersetzer|Remschijfonderzetter
+Percé et ondulé, pour les plats|Drilled and wavy, for hot dishes|Gelocht und gewellt, für Töpfe|Geperforeerd en gegolfd, voor schotels
+Dessous de plat, cuisine, table, frein, moto|Trivet, kitchen, table, brake, motorcycle|Untersetzer, Küche, Tisch, Bremse, Motorrad|Onderzetter, keuken, tafel, rem, motor
+Moteur en relief|Layered engine|Motor in Schichten|Motor in lagen
+Deux cylindres en V, couche par couche|A V-twin, layer by layer|V-Zweizylinder, Schicht für Schicht|V-twin, laag voor laag
+Moteur, cylindre, mécanique, garage, tableau, bicylindre|Engine, cylinder, mechanics, garage, picture, V-twin|Motor, Zylinder, Mechanik, Garage, Bild, Zweizylinder|Motor, cilinder, mechaniek, garage, schilderij, tweecilinder
+Casque en relief|Layered helmet|Helm in Schichten|Helm in lagen
+De profil, avec votre numéro|Side view, with your number|Von der Seite, mit Ihrer Nummer|Van opzij, met je nummer
+Casque, numéro, pilote, course, trophée, garage|Helmet, number, rider, race, trophy, garage|Helm, Nummer, Fahrer, Rennen, Trophäe, Garage|Helm, nummer, piloot, race, trofee, garage
+Tableau virage en montagne|Mountain bend picture|Bergkurven-Bild|Schilderij met bergbocht
+Cinq plans de montagne et une moto|Five mountain layers and a motorcycle|Fünf Bergebenen und ein Motorrad|Vijf berglagen en een motor
+Montagne, lacets, route, tableau, paysage, LED|Mountain, hairpins, road, picture, landscape, LED|Berg, Serpentinen, Straße, Bild, Landschaft, LED|Berg, haarspeldbochten, weg, schilderij, landschap, led
+Rose des vents murale|Wall compass rose|Windrose für die Wand|Windroos voor de muur
+Une grande boussole en couches|A large layered compass|Ein großer Kompass in Schichten|Een groot kompas in lagen
+Boussole, nord, voyage, étoile, mur, navigation|Compass, north, travel, star, wall, navigation|Kompass, Norden, Reise, Stern, Wand, Navigation|Kompas, noorden, reis, ster, muur, navigatie
+Range-douilles|Socket organiser|Stecknusshalter|Doppenhouder
+Les tailles gravées, avec une poignée|Engraved sizes, with a handle|Gravierte Größen, mit Griff|Gegraveerde maten, met handvat
+Outils, clé, douille, atelier, garage, cliquet|Tools, spanner, socket, workshop, garage, ratchet|Werkzeug, Schlüssel, Stecknuss, Werkstatt, Garage, Ratsche|Gereedschap, sleutel, dop, werkplaats, garage, ratel
+Pupitre pour carte routière|Road map stand|Kartenpult|Kaartenstandaard
+La carte reste ouverte et inclinée|The map stays open and tilted|Die Karte bleibt offen und geneigt|De kaart blijft open en schuin
+Carte, livre, tablette, voyage, lecture, cuisine|Map, book, tablet, travel, reading, kitchen|Karte, Buch, Tablet, Reise, Lesen, Küche|Kaart, boek, tablet, reis, lezen, keuken
+Serre-livres moto|Motorcycle bookends|Motorrad-Buchstützen|Motorboekensteunen
+Deux équerres et leurs silhouettes|Two brackets with silhouettes|Zwei Winkel mit Silhouetten|Twee hoeken met silhouetten
+Livres, guides, étagère, bibliothèque, moto|Books, guides, shelf, bookcase, motorcycle|Bücher, Reiseführer, Regal, Motorrad|Boeken, gidsen, rek, boekenkast, motor
+Vide-poche réservoir|Fuel tank tray|Tank-Ablageschale|Benzinetankschaaltje
+Un réservoir et son bouchon|A tank and its cap|Ein Tank mit Deckel|Een tank met dop
+Clés, monnaie, entrée, réservoir, vide-poche|Keys, coins, hallway, tank, tray|Schlüssel, Kleingeld, Flur, Tank, Schale|Sleutels, kleingeld, hal, tank, schaaltje
+Plaque de course|Racing number plate|Startnummernschild|Racenummerplaat
+Votre numéro en grand et en relief|Your number, large and raised|Ihre Nummer, groß und erhaben|Je nummer, groot en in reliëf
+Numéro, course, garage, plaque, ancienne, pilote|Number, race, garage, plate, vintage, rider|Nummer, Rennen, Garage, Schild, Oldtimer, Fahrer|Nummer, race, garage, plaat, oldtimer, piloot
+Tableau des cols|Mountain pass board|Pässe-Tafel|Bergpassenbord
+Un jeton à poser par col gravi|One token for each pass climbed|Ein Plättchen pro bezwungenem Pass|Eén fiche per beklommen pas
+Col, montagne, liste, défi, objectif, jeton|Pass, mountain, list, challenge, goal, token|Pass, Berg, Liste, Herausforderung, Ziel, Plättchen|Pas, berg, lijst, uitdaging, doel, fiche
+Cadre photos de voyage|Travel photo frame|Reise-Bilderrahmen|Reisfotolijst
+Trois photos le long d'une route|Three photos along a road|Drei Fotos entlang einer Straße|Drie foto's langs een weg
+Photo, vacances, souvenir, route, voyage, cadre|Photo, holiday, souvenir, road, travel, frame|Foto, Urlaub, Andenken, Straße, Reise, Rahmen|Foto, vakantie, souvenir, weg, reis, lijst
+Tirelire valise|Suitcase money box|Koffer-Spardose|Kofferspaarpot
+Un hublot pour voir la cagnotte|A porthole to watch your savings|Ein Bullauge mit Blick aufs Ersparte|Een patrijspoort om het spaargeld te zien
+Tirelire, argent, épargne, vacances, valise, voyage|Money box, money, savings, holiday, suitcase, travel|Spardose, Geld, Sparen, Urlaub, Koffer, Reise|Spaarpot, geld, sparen, vakantie, koffer, reis
+La borne du bord de route, avec le nom du col et son altitude. En petit, sur votre bureau.|The roadside milestone with the name and altitude of the pass. Small, on your desk.|Der Stein vom Straßenrand mit Name und Höhe des Passes. Klein, auf Ihrem Schreibtisch.|Het paaltje langs de weg, met de naam en de hoogte van de pas. In het klein, op je bureau.
+Nom du col|Name of the pass|Name des Passes|Naam van de pas
+Altitude|Altitude|Höhe über dem Meer|Hoogte boven zee
+Juillet 2026|July 2026|Juli 2026|Juli 2026
+Couleur du haut|Colour of the top|Farbe des Oberteils|Kleur van de bovenkant
+Peignez le haut en couleur et le bas en blanc avant de coller.|Paint the top in colour and the bottom white before gluing.|Bemalen Sie vor dem Kleben oben farbig und unten weiß.|Schilder de bovenkant in kleur en de onderkant wit voor je lijmt.
+Une borne par col, alignées sur une étagère : la collection se voit de loin.|One milestone per pass, lined up on a shelf: a collection that stands out.|Ein Stein pro Pass, aufgereiht im Regal: So fällt die Sammlung auf.|Eén paaltje per pas, op een rij op een plank: de verzameling valt op.
+Laissez le dessous ouvert : on peut y cacher un souvenir.|The bottom is open: you can hide a souvenir inside.|Unten ist er offen: Man kann ein Andenken darin verstecken.|De onderkant is open: je kunt er een souvenir in verstoppen.
+Borne trop basse pour cette largeur : augmentez la hauteur.|Too low for this width: increase the height.|Zu niedrig für diese Breite: Erhöhen Sie die Höhe.|Te laag voor deze breedte: maak het hoger.
+Lamelle du haut|Top slat|Obere Lamelle|Bovenste lamel
+Couchez la face à plat.|Lay the front flat.|Legen Sie die Vorderseite flach hin.|Leg de voorkant plat.
+Plantez les côtés, puis les lamelles du haut l'une après l'autre.|Insert the sides, then the top slats one after the other.|Stecken Sie die Seiten ein, dann nacheinander die oberen Lamellen.|Steek de zijkanten erin en dan één voor één de bovenste lamellen.
+Posez le dos sur les tenons et collez.|Place the back on the tabs and glue.|Setzen Sie die Rückwand auf die Zapfen und kleben Sie sie fest.|Leg de achterkant op de pennen en lijm vast.
+Trois photos posées le long d'une route sinueuse, avec la date et le lieu.|Three photos along a winding road, with the date and place.|Drei Fotos entlang einer kurvigen Straße, mit Datum und Ort.|Drie foto's langs een bochtige weg, met de datum en de plaats.
+Les Dolomites|The Dolomites|Die Dolomiten|De Dolomieten
+Été 2026|Summer 2026|Sommer 2026|Zomer 2026
+Diamètre des photos (mm)|Diameter of the photos (mm)|Durchmesser der Fotos (mm)|Diameter van de foto's (mm)
+Imprimez vos photos un centimètre plus grandes que les ronds.|Print your photos one centimetre larger than the circles.|Drucken Sie Ihre Fotos einen Zentimeter größer als die Kreise.|Druk je foto's een centimeter groter af dan de cirkels.
+Glissez-les par le haut, entre le dos et la face.|Slide them in from the top, between the back and the front.|Schieben Sie sie von oben zwischen Rückwand und Vorderseite.|Schuif ze er langs boven in, tussen de achterkant en de voorkant.
+Deux petits pieds se plantent dans le dos.|Two small feet slot into the back.|Zwei kleine Füße werden in die Rückwand gesteckt.|Twee kleine voetjes steken in de achterkant.
+Photos réduites pour tenir dans le cadre.|Photos made smaller to fit the frame.|Fotos verkleinert, damit sie in den Rahmen passen.|Foto's verkleind om in de lijst te passen.
+Logement des photos|Photo slot layer|Fotofächer|Fotovakken
+Collez la face par-dessus, sans mettre de colle dans les logements.|Glue the front on top, without getting glue in the slots.|Kleben Sie die Vorderseite darauf, ohne Kleber in den Fächern.|Lijm de voorkant erbovenop, zonder lijm in de vakken.
+Plantez les deux pieds dans le dos.|Insert the two feet into the back.|Stecken Sie die beiden Füße in die Rückwand.|Steek de twee voetjes in de achterkant.
+Trois photos rondes de|Three round photos of|Drei runde Fotos:|Drie ronde foto's van
+Un casque de profil en couches, avec votre numéro. À poser sur l'étagère du garage.|A layered helmet in profile, with your number. For the garage shelf.|Ein Helm im Profil aus Schichten, mit Ihrer Nummer. Für das Garagenregal.|Een helm in profiel, in lagen, met je nummer. Voor op het rek in de garage.
+Numéro ou initiales|Number or initials|Nummer oder Initialen|Nummer of initialen
+Nom sur le socle|Name on the base|Name auf dem Sockel|Naam op de voet
+Rouge et blanc|Red and white|Rot und Weiß|Rood en wit
+Noir et or|Black and gold|Schwarz und Gold|Zwart en goud
+Vert et crème|Green and cream|Grün und Creme|Groen en crème
+Intégral|Full-face|Integralhelm|Integraalhelm
+Rétro, à lunettes|Retro, with goggles|Retro, mit Brille|Retro, met bril
+Peignez chaque couche avant de coller.|Paint each layer before gluing.|Bemalen Sie jede Schicht vor dem Kleben.|Schilder elke laag voor je lijmt.
+Pour la visière, une plaque acrylique fumée fait beaucoup d'effet.|For the visor, smoked acrylic looks stunning.|Für das Visier wirkt getöntes Acryl besonders gut.|Voor het vizier geeft getint acrylaat een mooi effect.
+Coque|Shell|Schale|Schaal
+Bande|Stripe|Streifen|Streep
+Mentonnière|Chin guard|Kinnteil|Kinstuk
+Aération|Vent|Belüftung|Ventilatie
+Pivot|Pivot|Drehpunkt|Draaipunt
+Sangle|Strap|Riemen|Riem
+Rond du numéro|Number circle|Nummernkreis|Nummercirkel
+Collez la coque.|Glue the shell.|Kleben Sie die Schale auf.|Lijm de schaal.
+Collez les petites pièces.|Glue the small pieces.|Kleben Sie die kleinen Teile auf.|Lijm de kleine stukjes.
+Collez les socles et plantez le casque.|Glue the bases and insert the helmet.|Kleben Sie die Sockel zusammen und stecken Sie den Helm ein.|Lijm de voetplaten en zet de helm erin.
+Un compteur de moto pour suivre vos kilomètres : on avance l'aiguille après chaque sortie.|A motorcycle gauge to track your kilometres: move the needle after each ride.|Ein Motorradtacho für Ihre Kilometer: Nach jeder Tour rückt die Nadel vor.|Een motorteller om je kilometers te volgen: na elke rit zet je de naald verder.
+Mes balades 2027|My rides 2027|Meine Touren 2027|Mijn ritten 2027
+Kilomètres au maximum|Maximum kilometres|Höchstzahl an Kilometern|Maximum aantal kilometers
+L'aiguille tient avec une vis de 4 mm, deux rondelles et un écrou : serrez pour qu'elle freine un peu.|The needle is held by a 4 mm screw, two washers and a nut: tighten until it drags slightly.|Die Nadel hält mit einer 4-mm-Schraube, zwei Unterlegscheiben und einer Mutter: So fest anziehen, dass sie leicht bremst.|De naald zit vast met een schroef van 4 mm, twee sluitringen en een moer: span aan tot ze licht remt.
+Choisissez un maximum un peu plus grand que votre record.|Choose a maximum slightly above your record.|Wählen Sie ein Maximum etwas über Ihrem Rekord.|Kies een maximum net boven je record.
+Il se pose sur son pied ou s'accroche au mur par le trou du dos.|It stands on its foot or hangs on the wall by the hole in the back.|Er steht auf seinem Fuß oder hängt am Loch in der Rückwand.|Hij staat op zijn voet of hangt aan de muur met het gat achteraan.
+Lunette|Bezel|Zierring|Sierring
+Deuxième lunette|Second bezel|Zweiter Zierring|Tweede sierring
+Collez le cadran sur le dos.|Glue the dial onto the back.|Kleben Sie das Zifferblatt auf die Rückwand.|Lijm de wijzerplaat op de achterkant.
+Collez les deux lunettes par-dessus.|Glue the two bezels on top.|Kleben Sie die beiden Zierringe darauf.|Lijm de twee sierringen erbovenop.
+Vissez l'aiguille au milieu.|Screw the needle in the middle.|Schrauben Sie die Nadel in die Mitte.|Schroef de naald in het midden.
+Plantez le pied dans la fente du dos.|Insert the foot into the slot in the back.|Stecken Sie den Fuß in den Schlitz der Rückwand.|Steek de voet in de gleuf van de achterkant.
+De 0 à|From 0 to|Von 0 bis|Van 0 tot
+Un disque de frein percé, à poser sous les plats chauds.|A drilled brake disc to place under hot dishes.|Eine gelochte Bremsscheibe als Untersetzer für heiße Töpfe.|Een geperforeerde remschijf om onder warme schotels te leggen.
+Nombre de branches|Number of spokes|Anzahl der Speichen|Aantal spaken
+Texte au centre|Text in the centre|Text in der Mitte|Tekst in het midden
+Le bois brunit sous un plat brûlant : ne posez rien qui sorte directement du four.|Wood turns brown under a scorching dish: do not put anything straight from the oven on it.|Holz wird unter einem glühend heißen Topf braun: Stellen Sie nichts direkt aus dem Ofen darauf.|Hout wordt bruin onder een gloeiend hete schotel: zet er niets op dat recht uit de oven komt.
+Une couche d'huile alimentaire protège des taches.|A coat of food-safe oil protects against stains.|Eine Schicht lebensmittelechtes Öl schützt vor Flecken.|Een laag voedselveilige olie beschermt tegen vlekken.
+Collez quatre patins en liège dessous.|Stick four cork pads underneath.|Kleben Sie vier Korkfüße darunter.|Kleef er vier kurken dopjes onder.
+Disque du bas|Bottom disc|Untere Scheibe|Onderste schijf
+Disque percé|Drilled disc|Gelochte Scheibe|Geperforeerde schijf
+Un vrai petit feu de route, avec ses visières et ses trois couleurs.|A real little traffic light, with its hoods and three colours.|Eine echte kleine Ampel mit Blenden und drei Farben.|Een echt klein verkeerslicht, met kapjes en drie kleuren.
+Diamètre d'un feu (mm)|Diameter of a light (mm)|Durchmesser eines Lichts (mm)|Diameter van een licht (mm)
+Longueur des visières, en épaisseurs|Length of the hoods, in layers|Länge der Blenden, in Schichten|Lengte van de kapjes, in lagen
+Garage de Papa|Dad's garage|Papas Garage|Papa's garage
+Collez derrière chaque trou un disque de calque ou de plexiglas : rouge, orange et vert.|Stick a disc of tracing paper or acrylic behind each hole: red, orange and green.|Kleben Sie hinter jedes Loch eine Scheibe aus Transparentpapier oder Plexiglas: Rot, Orange und Grün.|Kleef achter elk gat een schijf kalkpapier of plexiglas: rood, oranje en groen.
+N'utilisez que des bougies ou des guirlandes LED, jamais de vraie flamme.|Use only LED candles or LED string lights, never a real flame.|Verwenden Sie nur LED-Kerzen oder LED-Lichterketten, niemals eine echte Flamme.|Gebruik alleen ledkaarsen of ledslingers, nooit een echte vlam.
+Pour l'accrocher au mur, percez deux trous dans le dos avant le montage.|To hang it on the wall, drill two holes in the back before assembly.|Zum Aufhängen bohren Sie vor dem Zusammenbau zwei Löcher in die Rückwand.|Om het aan de muur te hangen, boor je voor de montage twee gaten in de achterkant.
+Trop haut pour une plaque de 390 mm.|Too tall for a 390 mm sheet.|Zu hoch für eine 390-mm-Platte.|Te hoog voor een plaat van 390 mm.
+Plantez le dessous, le dessus et les côtés.|Insert the bottom, the top and the sides.|Stecken Sie Boden, Deckel und Seiten ein.|Steek de onderkant, de bovenkant en de zijkanten erin.
+Posez le dos sans le coller : vous pourrez changer les piles.|Add the back without gluing it: you will be able to change the batteries.|Setzen Sie die Rückwand ohne Kleber auf: So können Sie die Batterien wechseln.|Leg de achterkant erop zonder te lijmen: zo kun je de batterijen vervangen.
+Empilez et collez les visières au-dessus de chaque feu.|Stack and glue the hoods above each light.|Stapeln und kleben Sie die Blenden über jedes Licht.|Stapel en lijm de kapjes boven elk licht.
+Collez les deux socles sous le feu.|Glue the two bases under the light.|Kleben Sie die beiden Sockel unter die Ampel.|Lijm de twee voetplaten onder het verkeerslicht.
+Un moteur à deux cylindres en V, en couches collées, à poser ou à accrocher.|A V-twin engine in glued layers, to stand or hang.|Ein V-Zweizylinder aus geklebten Schichten, zum Hinstellen oder Aufhängen.|Een V-twin in gelijmde lagen, om neer te zetten of op te hangen.
+Angle entre les cylindres (degrés)|Angle between the cylinders (degrees)|Winkel zwischen den Zylindern (Grad)|Hoek tussen de cilinders (graden)
+Deux cylindres, un cœur|Two cylinders, one heart|Zwei Zylinder, ein Herz|Twee cilinders, één hart
+Peignez les ailettes en gris clair et le reste en noir : le relief ressort tout seul.|Paint the fins light grey and the rest black: the relief stands out by itself.|Bemalen Sie die Kühlrippen hellgrau und den Rest schwarz: Das Relief kommt von selbst zur Geltung.|Schilder de koelribben lichtgrijs en de rest zwart: het reliëf komt vanzelf naar voren.
+Montez toutes les couches à plat, avec des poids dessus.|Assemble all the layers flat, with weights on top.|Kleben Sie alle Schichten flach liegend und beschweren Sie sie.|Monteer alle lagen plat, met gewichten erop.
+C'est un moteur inventé : il ne copie aucune marque.|It is an invented engine: it does not copy any brand.|Der Motor ist erfunden: Er kopiert keine Marke.|Het is een verzonnen motor: hij kopieert geen enkel merk.
+Ailettes|Cooling fins|Kühlrippen|Koelribben
+Culasse|Cylinder head|Zylinderkopf|Cilinderkop
+Cache de culasse|Rocker cover|Ventildeckel|Klepdeksel
+Ailettes du dessus|Upper fins|Obere Kühlrippen|Bovenste koelribben
+Carter|Crankcase|Kurbelgehäuse|Carter
+Couvercle rond|Round cover|Runder Deckel|Rond deksel
+Couvercle de boîte|Gearbox cover|Getriebedeckel|Deksel van de versnellingsbak
+Moyeu|Hub|Nabe|Naaf
+Plaque du bas|Bottom plate|Untere Platte|Onderste plaat
+Socle de devant|Front base strip|Vordere Sockelleiste|Voorste voetstrook
+Posez le fond à plat : tout se colle dessus.|Lay the background flat: everything is glued onto it.|Legen Sie den Hintergrund flach hin: Alles wird darauf geklebt.|Leg de achtergrond plat: alles wordt erop gelijmd.
+Collez les pièces du dessus sur les cylindres.|Glue the upper pieces onto the cylinders.|Kleben Sie die oberen Teile auf die Zylinder.|Lijm de bovenste stukken op de cilinders.
+Collez le carter à la place du milieu.|Glue the crankcase in the middle.|Kleben Sie das Kurbelgehäuse in die Mitte.|Lijm het carter in het midden.
+Finissez par les couvercles et le moyeu.|Finish with the covers and the hub.|Zum Schluss kommen die Deckel und die Nabe.|Eindig met de deksels en de naaf.
+Collez une bande devant et une derrière : le moteur tient debout.|Glue one strip in front and one behind: the engine stands up.|Kleben Sie eine Leiste vorne und eine hinten an: So steht der Motor.|Lijm één strook vooraan en één achteraan: zo blijft de motor staan.
+Le casque se pose sur un dôme aéré : il sèche et garde sa forme.|The helmet sits on a vented dome: it dries and keeps its shape.|Der Helm sitzt auf einer luftigen Kuppel: Er trocknet und behält seine Form.|De helm rust op een luchtige koepel: hij droogt en houdt zijn vorm.
+Largeur du dôme (mm)|Width of the dome (mm)|Breite der Kuppel (mm)|Breedte van de koepel (mm)
+Bonne route|Ride safe|Gute Fahrt|Goede rit
+Pour un casque intégral, prenez du bois de 5 mm : il est plus lourd qu'il n'en a l'air.|For a full-face helmet, use 5 mm wood: it is heavier than it looks.|Für einen Integralhelm nehmen Sie 5 mm dickes Holz: Er ist schwerer, als er aussieht.|Gebruik voor een integraalhelm hout van 5 mm: hij is zwaarder dan hij lijkt.
+Collez un peu de feutrine sur le dôme pour protéger la doublure.|Stick some felt on the dome to protect the lining.|Kleben Sie etwas Filz auf die Kuppel, um das Futter zu schützen.|Kleef wat vilt op de koepel om de voering te beschermen.
+Laissez sécher la colle une nuit avant d'y poser le casque.|Let the glue dry overnight before placing the helmet on it.|Lassen Sie den Kleber über Nacht trocknen, bevor Sie den Helm daraufsetzen.|Laat de lijm een nacht drogen voor je de helm erop zet.
+Montant|Upright|Strebe|Stijl
+Montant croisé|Crossed upright|Kreuzstrebe|Gekruiste stijl
+Glissez les deux montants l'un dans l'autre.|Slide the two uprights into each other.|Schieben Sie die beiden Streben ineinander.|Schuif de twee stijlen in elkaar.
+Dôme de|Dome of|Kuppel:|Koepel van
+Une plaque ovale à l'ancienne avec votre grand numéro en relief.|A vintage oval plate with your large raised number.|Ein ovales Schild im alten Stil mit Ihrer großen erhabenen Nummer.|Een ouderwetse ovale plaat met je grote nummer in reliëf.
+Depuis 1985|Since 1985|Seit 1985|Sinds 1985
+Jaune et noir|Yellow and black|Gelb und Schwarz|Geel en zwart
+Blanc et rouge|White and red|Weiß und Rot|Wit en rood
+Vert et blanc|Green and white|Grün und Weiß|Groen en wit
+Deux trous sont prévus pour la visser au mur du garage.|There are two holes for screwing it to the garage wall.|Zwei Löcher sind zum Anschrauben an die Garagenwand vorgesehen.|Er zijn twee gaten om ze aan de garagemuur te schroeven.
+Peignez les chiffres avant de les coller.|Paint the digits before gluing them.|Bemalen Sie die Ziffern vor dem Kleben.|Schilder de cijfers voor je ze lijmt.
+Chiffre|Digit|Ziffer|Cijfer
+Dessus du chiffre|Top of digit|Oberteil der Ziffer|Bovenkant van cijfer
+Collez le bord sur le fond.|Glue the edge onto the background.|Kleben Sie den Rand auf den Hintergrund.|Lijm de rand op de achtergrond.
+Placez les chiffres à sec, puis collez-les.|Position the digits dry, then glue them.|Legen Sie die Ziffern trocken auf und kleben Sie sie dann.|Leg de cijfers eerst droog en lijm ze dan.
+Une pompe des années cinquante qui sert de tirelire pour la prochaine balade.|A fifties pump that doubles as a money box for the next ride.|Eine Zapfsäule aus den Fünfzigern als Spardose für die nächste Tour.|Een pomp uit de jaren vijftig die dient als spaarpot voor de volgende rit.
+Enseigne|Sign|Schild|Uithangbord
+Pour la balade|For the next ride|Für die nächste Tour|Voor de volgende rit
+Fente pour les pièces|Coin slot|Münzschlitz|Muntgleuf
+Prenez un cordon noir de 5 mm pour le tuyau, collé dans le trou du côté.|Use a 5 mm black cord for the hose, glued into the hole in the side.|Nehmen Sie eine schwarze 5-mm-Schnur als Schlauch und kleben Sie sie in das Loch an der Seite.|Gebruik een zwart koord van 5 mm als slang, gelijmd in het gat aan de zijkant.
+Le dos se visse : c'est par là qu'on récupère les pièces.|The back is screwed on: that is how you get the coins out.|Die Rückwand wird angeschraubt: Dort holen Sie die Münzen heraus.|De achterkant wordt vastgeschroefd: langs daar haal je de munten eruit.
+Pour l'éclairer, imprimez le cadran sur du calque et glissez une lampe LED dedans.|To light it up, print the dial on tracing paper and slip an LED light inside.|Zum Beleuchten drucken Sie das Zifferblatt auf Transparentpapier und legen eine LED-Lampe hinein.|Om hem te verlichten, druk je de wijzerplaat op kalkpapier en leg je er een ledlampje in.
+Cercle du cadran|Dial ring|Zifferblattring|Ring van de wijzerplaat
+Plaque de l'enseigne|Sign plate|Schildplatte|Plaat van het uithangbord
+Globe|Globe|Leuchtkugel|Bol
+Pistolet|Nozzle|Zapfpistole|Tankpistool
+Plantez le plancher, les côtés et le dessus.|Insert the floor, the sides and the top.|Stecken Sie Boden, Seiten und Deckel ein.|Steek de bodem, de zijkanten en de bovenkant erin.
+Collez le cadran derrière le grand trou.|Glue the dial behind the large hole.|Kleben Sie das Zifferblatt hinter das große Loch.|Lijm de wijzerplaat achter het grote gat.
+Posez le dos : deux petites vis suffisent.|Add the back: two small screws are enough.|Setzen Sie die Rückwand auf: Zwei kleine Schrauben genügen.|Leg de achterkant erop: twee kleine schroeven volstaan.
+Collez le cercle et la plaque sur la façade.|Glue the ring and the plate onto the front.|Kleben Sie Ring und Platte auf die Fassade.|Lijm de ring en de plaat op de voorkant.
+Plantez le globe, collez le socle et accrochez le pistolet.|Insert the globe, glue the base and attach the nozzle.|Stecken Sie die Leuchtkugel ein, kleben Sie den Sockel und bringen Sie die Zapfpistole an.|Steek de bol erin, lijm de voet en hang het tankpistool op.
+Vos plus belles destinations sur des flèches, avec leur distance.|Your favourite destinations on arrows, with their distance.|Ihre schönsten Ziele auf Pfeilen, mit Entfernung.|Je mooiste bestemmingen op pijlen, met hun afstand.
+Les destinations, séparées par des virgules|The destinations, separated by commas|Die Ziele, durch Kommas getrennt|De bestemmingen, gescheiden door komma's
+Stelvio 780 km, Vosges 310 km, Cap Nord 2900 km, Alpes 850 km, Maison 0 km|Stelvio 780 km, Vosges 310 km, North Cape 2900 km, Alps 850 km, Home 0 km|Stelvio 780 km, Vogesen 310 km, Nordkap 2900 km, Alpen 850 km, Zuhause 0 km|Stelvio 780 km, Vogezen 310 km, Noordkaap 2900 km, Alpen 850 km, Thuis 0 km
+De une à neuf flèches.|One to nine arrows.|Ein bis neun Pfeile.|Eén tot negen pijlen.
+Longueur des flèches (mm)|Length of the arrows (mm)|Länge der Pfeile (mm)|Lengte van de pijlen (mm)
+Mesurez vos distances sur une carte, à vol d'oiseau ou par la route.|Measure your distances on a map, as the crow flies or by road.|Messen Sie die Entfernungen auf einer Karte, Luftlinie oder Straße.|Meet je afstanden op een kaart, in vogelvlucht of over de weg.
+Collez les flèches un peu de travers : le poteau aura l'air d'avoir voyagé.|Glue the arrows slightly crooked: the post will look well travelled.|Kleben Sie die Pfeile etwas schief: So wirkt der Wegweiser weit gereist.|Lijm de pijlen een beetje scheef: zo lijkt de wegwijzer bereisd.
+Ajoutez une flèche après chaque voyage.|Add an arrow after each trip.|Fügen Sie nach jeder Reise einen Pfeil hinzu.|Voeg na elke reis een pijl toe.
+Flèches très basses : augmentez la hauteur ou enlevez une destination.|Very narrow arrows: increase the height or remove a destination.|Sehr schmale Pfeile: Erhöhen Sie die Höhe oder nehmen Sie ein Ziel weg.|Heel smalle pijlen: maak het hoger of haal een bestemming weg.
+Croisez le poteau et son pied.|Cross the post and its foot.|Stecken Sie Pfosten und Fuß über Kreuz.|Kruis de paal en zijn voet.
+Enfilez les deux socles et collez.|Fit the two bases and glue.|Stecken Sie die beiden Sockel auf und kleben Sie sie.|Schuif de twee voetplaten erop en lijm vast.
+Collez les flèches de haut en bas.|Glue the arrows from top to bottom.|Kleben Sie die Pfeile von oben nach unten an.|Lijm de pijlen van boven naar onder.
+La carte ou le carnet de route reste ouvert et bien incliné sur la table.|Your map or road book stays open and nicely tilted on the table.|Karte oder Roadbook bleiben offen und schön geneigt auf dem Tisch.|De kaart of het roadbook blijft open en mooi schuin op tafel.
+Hauteur du plateau (mm)|Height of the board (mm)|Höhe der Platte (mm)|Hoogte van het blad (mm)
+Profondeur du rebord (mm)|Depth of the ledge (mm)|Tiefe der Leiste (mm)|Diepte van de rand (mm)
+Où va-t-on demain ?|Where to tomorrow?|Wohin geht es morgen?|Waar gaan we morgen heen?
+Texte sur le rebord|Text on the ledge|Text auf der Leiste|Tekst op de rand
+Il porte aussi une tablette ou un livre de cuisine.|It also holds a tablet or a cookbook.|Es trägt auch ein Tablet oder ein Kochbuch.|Hij draagt ook een tablet of een kookboek.
+Collez deux patins antidérapants sous les côtés.|Stick two non-slip pads under the sides.|Kleben Sie zwei rutschfeste Streifen unter die Seiten.|Kleef twee antislipdopjes onder de zijkanten.
+Barre arrière|Rear bar|Hintere Leiste|Achterste lat
+Plantez le plateau, le rebord et la barre arrière.|Insert the board, the ledge and the rear bar.|Stecken Sie Platte, Leiste und hintere Leiste ein.|Steek het blad, de rand en de achterste lat erin.
+Chaque douille à sa place, avec sa taille gravée. On voit tout de suite celle qui manque.|Every socket in its place, with its size engraved. You see at once which one is missing.|Jede Nuss an ihrem Platz, mit gravierter Größe. Man sieht sofort, welche fehlt.|Elke dop op zijn plaats, met zijn maat gegraveerd. Je ziet meteen welke ontbreekt.
+Tailles, séparées par des virgules|Sizes, separated by commas|Größen, durch Kommas getrennt|Maten, gescheiden door komma's
+Carré des douilles|Socket drive|Vierkant der Nüsse|Vierkant van de doppen
+1/4 de pouce|1/4 inch|1/4 Zoll|1/4 duim
+3/8 de pouce|3/8 inch|3/8 Zoll|3/8 duim
+1/2 pouce|1/2 inch|1/2 Zoll|1/2 duim
+Les diamètres varient d'une marque à l'autre : mesurez votre plus grosse douille avant de découper.|Diameters vary between brands: measure your largest socket before cutting.|Die Durchmesser unterscheiden sich je nach Marke: Messen Sie vor dem Schneiden Ihre größte Nuss.|De diameters verschillen per merk: meet je grootste dop voor je snijdt.
+Peignez le fond en rouge : une place vide saute aux yeux.|Paint the bottom red: an empty spot is obvious.|Bemalen Sie den Boden rot: Ein leerer Platz fällt sofort auf.|Schilder de bodem rood: een lege plaats springt in het oog.
+La poignée permet d'emmener le tout près de la moto.|The handle lets you carry it all next to the bike.|Mit dem Griff tragen Sie alles direkt ans Motorrad.|Met het handvat neem je alles mee tot bij de motor.
+Écrivez au moins une taille, par exemple 10.|Enter at least one size, for example 10.|Geben Sie mindestens eine Größe ein, zum Beispiel 10.|Vul minstens één maat in, bijvoorbeeld 10.
+Trop long : ajoutez une rangée.|Too long: add a row.|Zu lang: Fügen Sie eine Reihe hinzu.|Te lang: voeg een rij toe.
+Empilez et collez les plaques, trous bien alignés.|Stack and glue the layers, with the holes lined up.|Stapeln und kleben Sie die Platten, die Löcher genau übereinander.|Stapel en lijm de platen, met de gaten precies boven elkaar.
+douilles.|sockets.|Nüsse.|doppen.
+Une grande boussole en couches, pour le bureau ou le garage.|A large layered compass for the office or garage.|Ein großer Kompass in Schichten, fürs Büro oder die Garage.|Een groot kompas in lagen, voor het bureau of de garage.
+Toutes les routes mènent quelque part|Every road leads somewhere|Jeder Weg führt irgendwohin|Elke weg leidt ergens heen
+Nuit et or|Night and gold|Nacht und Gold|Nacht en goud
+Peignez une moitié de chaque pointe plus foncée : l'effet de relief est immédiat.|Paint one half of each point darker: the 3D effect is immediate.|Bemalen Sie eine Hälfte jeder Spitze dunkler: Der Relief-Effekt ist sofort da.|Schilder één helft van elke punt donkerder: het reliëf is er meteen.
+Au mur, le N se place en haut. Posée à plat, tournez-la vers le nord.|On the wall, the N simply points up; laid flat, turn it to face north.|An der Wand zeigt das N nach oben; flach hingelegt richten Sie es nach Norden aus.|Aan de muur wijst de N naar boven; plat gelegd draai je hem naar het noorden.
+Petites pointes|Small points|Kleine Spitzen|Kleine punten
+Pointes du milieu|Middle points|Mittlere Spitzen|Middelste punten
+Grandes pointes|Large points|Große Spitzen|Grote punten
+Bouton du centre|Centre knob|Mittelknopf|Middenknop
+Bandeau du texte|Text banner|Textband|Tekstbanner
+Collez l'anneau et les petites pointes sur le fond.|Glue the ring and the small points onto the background.|Kleben Sie Ring und kleine Spitzen auf den Hintergrund.|Lijm de ring en de kleine punten op de achtergrond.
+Collez les pointes du milieu, puis les grandes.|Glue the middle points, then the large ones.|Kleben Sie die mittleren, dann die großen Spitzen auf.|Lijm de middelste punten en dan de grote.
+Finissez par le bouton, les lettres et le bandeau.|Finish with the knob, the letters and the banner.|Zum Schluss kommen Knopf, Buchstaben und Textband.|Eindig met de knop, de letters en de banner.
+Un pneu, une jante à rayons et un disque de frein, en vraies couches de bois.|A tyre, a rim and a brake disc in real layers of wood.|Reifen, Felge und Bremsscheibe aus echten Holzschichten.|Een band, een velg en een remschijf in echte lagen hout.
+Jante|Rim|Felge|Velg
+À bâtons|Straight spokes|Gussspeichen|Rechte spaken
+À rayons croisés|Crossed spokes|Gekreuzte Speichen|Gekruiste spaken
+12, 3, 6 et 9|12, 3, 6 and 9|12, 3, 6 und 9|12, 3, 6 en 9
+Sans chiffres|No numbers|Ohne Ziffern|Zonder cijfers
+Achetez un mécanisme à quartz dont l'axe dépasse de 12 mm au moins.|Buy a quartz movement with a shaft at least 12 mm long.|Kaufen Sie ein Quarzuhrwerk mit einer mindestens 12 mm langen Welle.|Koop een kwartsuurwerk met een as van minstens 12 mm.
+Peignez le pneu en noir mat et la jante en gris avant de coller.|Paint the tyre matt black and the rim grey before gluing.|Bemalen Sie vor dem Kleben den Reifen mattschwarz und die Felge grau.|Schilder de band matzwart en de velg grijs voor je lijmt.
+Accrochez l'horloge par l'attache du mécanisme.|Hang the clock by the hook on the movement.|Hängen Sie die Uhr an der Öse des Uhrwerks auf.|Hang de klok op met het haakje van het uurwerk.
+Fond du pneu|Tyre back|Reifenrückseite|Achterkant van de band
+Flanc du pneu|Tyre sidewall|Reifenflanke|Zijkant van de band
+Disque de frein|Brake disc|Bremsscheibe|Remschijf
+Pastille|Number disc|Zifferplättchen|Cijferschijfje
+Collez le flanc sur le fond du pneu.|Glue the sidewall onto the tyre back.|Kleben Sie die Flanke auf die Reifenrückseite.|Lijm de zijkant op de achterkant van de band.
+Collez la jante, bien centrée sur le trou.|Glue the rim, centred on the hole.|Kleben Sie die Felge genau mittig über das Loch.|Lijm de velg, precies gecentreerd op het gat.
+Collez le disque de frein.|Glue the brake disc.|Kleben Sie die Bremsscheibe auf.|Lijm de remschijf.
+Collez les pastilles sur le pneu, puis montez le mécanisme.|Glue the number discs onto the tyre, then fit the movement.|Kleben Sie die Zifferplättchen auf den Reifen und bauen Sie das Uhrwerk ein.|Lijm de cijferschijfjes op de band en monteer het uurwerk.
+Épaisseur au centre :|Thickness at the centre:|Dicke in der Mitte:|Dikte in het midden:
+Deux mains ajourées qui gardent les gants ouverts : ils sèchent sans se déformer.|Two cut-out hands that keep gloves open: they dry without losing their shape.|Zwei durchbrochene Hände, die Handschuhe offen halten: Sie trocknen, ohne sich zu verformen.|Twee opengewerkte handen die handschoenen openhouden: ze drogen zonder te vervormen.
+Hauteur des mains (mm)|Height of the hands (mm)|Höhe der Hände (mm)|Hoogte van de handen (mm)
+Largeur de la paume (mm)|Width of the palm (mm)|Breite der Handfläche (mm)|Breedte van de handpalm (mm)
+Gants au sec|Dry gloves|Trockene Handschuhe|Droge handschoenen
+Laissez les gants sécher à l'air, loin d'un radiateur : la chaleur durcit le cuir.|Let gloves dry in the air, away from a radiator: heat hardens leather.|Lassen Sie Handschuhe an der Luft trocknen, nicht am Heizkörper: Hitze macht Leder hart.|Laat handschoenen aan de lucht drogen, ver van een radiator: warmte maakt leer hard.
+Poncez bien le bord des doigts pour ne pas accrocher la doublure.|Sand the edges of the fingers so they do not snag the lining.|Schleifen Sie die Fingerkanten, damit das Futter nicht hängen bleibt.|Schuur de randen van de vingers zodat de voering niet blijft haken.
+Main droite|Right hand|Rechte Hand|Rechterhand
+Main gauche|Left hand|Linke Hand|Linkerhand
+Renfort de main|Hand brace|Handstütze|Handsteun
+Collez les deux socles, fentes bien alignées.|Glue the two bases, with the slots lined up.|Kleben Sie die beiden Sockel, die Schlitze genau übereinander.|Lijm de twee voetplaten, met de gleuven precies boven elkaar.
+Plantez les deux mains dans le socle.|Insert the two hands into the base.|Stecken Sie die beiden Hände in den Sockel.|Steek de twee handen in de voet.
+Collez un renfort derrière chaque main.|Glue a brace behind each hand.|Kleben Sie hinter jede Hand eine Stütze.|Lijm een steun achter elke hand.
+Paume de|Palm of|Handfläche:|Handpalm van
+Deux équerres et leurs motos, pour garder les guides et les cartes debout.|Two brackets with motorcycles, to keep guides and maps upright.|Zwei Winkel mit Motorrädern, damit Reiseführer und Karten stehen bleiben.|Twee hoeken met motoren, om gidsen en kaarten rechtop te houden.
+Dessin de gauche|Left design|Linkes Motiv|Linkertekening
+Dessin de droite|Right design|Rechtes Motiv|Rechtertekening
+Longueur du pied (mm)|Length of the foot (mm)|Länge des Fußes (mm)|Lengte van de voet (mm)
+Tournez les pieds vers l'extérieur : ils retiennent la poussée des livres.|Turn the feet outwards: they resist the push of the books.|Drehen Sie die Füße nach außen: Sie halten dem Druck der Bücher stand.|Draai de voeten naar buiten: ze vangen de druk van de boeken op.
+Collez une feuille de caoutchouc fin dessous.|Stick a sheet of thin rubber underneath.|Kleben Sie eine dünne Gummimatte darunter.|Kleef er een dun rubberen vel onder.
+Pied gauche|Left foot|Linker Fuß|Linkervoet
+Pied droit|Right foot|Rechter Fuß|Rechtervoet
+Posez les deux pieds à plat.|Lay the two feet flat.|Legen Sie die beiden Füße flach hin.|Leg de twee voeten plat.
+Dossier gauche|Left backboard|Linke Rückwand|Linker rugplaat
+Dossier droit|Right backboard|Rechte Rückwand|Rechter rugplaat
+Plantez les dossiers.|Insert the backboards.|Stecken Sie die Rückwände ein.|Steek de rugplaten erin.
+Équerre gauche|Left bracket|Linker Winkel|Linkerhoeksteun
+Équerre droite|Right bracket|Rechter Winkel|Rechterhoeksteun
+Plantez les équerres : elles tiennent l'angle bien droit.|Insert the brackets: they keep the corner square.|Stecken Sie die Winkel ein: Sie halten die Ecke rechtwinklig.|Steek de hoeksteunen erin: ze houden de hoek haaks.
+Silhouette gauche|Left silhouette|Linke Silhouette|Linkersilhouet
+Silhouette droite|Right silhouette|Rechte Silhouette|Rechtersilhouet
+Plantez les silhouettes devant.|Insert the silhouettes in front.|Stecken Sie die Silhouetten vorne ein.|Steek de silhouetten vooraan erin.
+La liste des cols à gravir, avec un jeton à poser quand c'est fait.|The list of passes to climb, with a token to place when done.|Die Liste der Pässe, mit einem Plättchen für jeden bezwungenen.|De lijst met passen, met een fiche om te leggen als het gelukt is.
+Les cols, séparés par des virgules|The passes, separated by commas|Die Pässe, durch Kommas getrennt|De passen, gescheiden door komma's
+Stelvio, Galibier, Iseran, Ventoux, Furka, Grossglockner, Izoard, Tourmalet|Stelvio, Galibier, Iseran, Ventoux, Furka, Grossglockner, Izoard, Tourmalet|Stelvio, Galibier, Iseran, Ventoux, Furka, Großglockner, Izoard, Tourmalet|Stelvio, Galibier, Iseran, Ventoux, Furka, Grossglockner, Izoard, Tourmalet
+De un à douze cols.|One to twelve passes.|Ein bis zwölf Pässe.|Eén tot twaalf passen.
+Mes cols|My passes|Meine Pässe|Mijn passen
+Les jetons se retournent : une face vide, une face avec la montagne.|The tokens can be turned over: one plain side, one side with the mountain.|Die Plättchen lassen sich wenden: eine leere Seite, eine mit dem Berg.|De fiches kun je omdraaien: één lege kant en één kant met de berg.
+Accrochez le tableau par les deux trous du haut.|Hang the board by the two holes at the top.|Hängen Sie die Tafel an den beiden oberen Löchern auf.|Hang het bord op met de twee gaten bovenaan.
+Un nouveau col à ajouter ? Refaites le tableau et gardez vos jetons.|A new pass to add? Just make a new board and keep your tokens.|Ein neuer Pass? Machen Sie einfach eine neue Tafel und behalten Sie die Plättchen.|Een nieuwe pas erbij? Maak gewoon een nieuw bord en hou je fiches.
+Lignes très serrées : augmentez la hauteur ou enlevez un col.|Very tight lines: increase the height or remove a pass.|Sehr enge Zeilen: Erhöhen Sie die Höhe oder nehmen Sie einen Pass weg.|Heel krappe regels: maak het hoger of haal een pas weg.
+Jeton|Token|Plättchen|Fiche
+Collez la face sur le dos.|Glue the front onto the back.|Kleben Sie die Vorderseite auf die Rückwand.|Lijm de voorkant op de achterkant.
+Posez un jeton dans chaque trou, sans colle.|Place a token in each hole, without glue.|Legen Sie in jedes Loch ein Plättchen, ohne Kleber.|Leg een fiche in elk gat, zonder lijm.
+Une petite valise à hublot : on voit la cagnotte du prochain voyage monter.|A little suitcase with a porthole: watch the savings for your next trip grow.|Ein kleiner Koffer mit Bullauge: So sieht man das Ersparte für die nächste Reise wachsen.|Een koffertje met een patrijspoort: zo zie je het spaargeld voor de volgende reis groeien.
+Destination|Destination|Reiseziel|Bestemming
+Écosse|Scotland|Schottland|Schotland
+Départ en juin|Leaving in June|Abfahrt im Juni|Vertrek in juni
+Collez un disque de plexiglas de 2 mm derrière le hublot.|Glue a 2 mm acrylic disc behind the porthole.|Kleben Sie eine 2-mm-Plexiglasscheibe hinter das Bullauge.|Lijm een schijf plexiglas van 2 mm achter de patrijspoort.
+Le dos se visse avec deux petites vis : la valise resservira pour le voyage suivant.|The back is held by two small screws: the suitcase can be used again for the next trip.|Die Rückwand hält mit zwei kleinen Schrauben: So dient der Koffer auch für die nächste Reise.|De achterkant zit vast met twee kleine schroeven: zo gebruik je de koffer opnieuw voor de volgende reis.
+Des étiquettes de voyage dessinées sur du papier font très bien dessus.|Travel stickers drawn on paper look great on it.|Selbst gemalte Reiseaufkleber machen sich gut darauf.|Zelfgetekende reisstickers staan er heel mooi op.
+Cercle du hublot|Porthole ring|Bullaugenring|Ring van de patrijspoort
+Coin|Corner|Ecke|Hoek
+Collez les coins, le cercle et la poignée sur la façade.|Glue the corners, the ring and the handle onto the front.|Kleben Sie Ecken, Ring und Griff auf die Vorderseite.|Lijm de hoeken, de ring en het handvat op de voorkant.
+Un vide-poche en forme de réservoir, avec un bouchon qui cache une petite boîte.|A tray shaped like a fuel tank, with a cap that hides a little box.|Eine Ablageschale in Tankform, mit einem Deckel, der ein Fach verbirgt.|Een schaaltje in de vorm van een tank, met een dop die een doosje verbergt.
+Hauteur, en épaisseurs de bois|Height, in layers of wood|Höhe, in Holzschichten|Hoogte, in lagen hout
+Texte dans le fond|Text in the bottom|Text auf dem Boden|Tekst op de bodem
+Clés, gants, casque, en route !|Keys, gloves, helmet, let's go!|Schlüssel, Handschuhe, Helm, los!|Sleutels, handschoenen, helm, weg!
+Collez les anneaux un par un, en alignant bien les bords.|Glue the rings one by one, lining up the edges.|Kleben Sie die Ringe einzeln und achten Sie auf bündige Kanten.|Lijm de ringen één voor één, met de randen precies gelijk.
+Poncez le bord extérieur après le collage : il devient tout lisse.|Sand the outer edge after gluing: it becomes perfectly smooth.|Schleifen Sie die Außenkante nach dem Kleben: Sie wird ganz glatt.|Schuur de buitenrand na het lijmen: hij wordt mooi glad.
+Une feuille de feutrine au fond évite de rayer les clés.|A sheet of felt in the bottom prevents scratches.|Ein Stück Filz auf dem Boden verhindert Kratzer.|Een stukje vilt op de bodem voorkomt krassen.
+Anneau du dessus|Top ring|Oberster Ring|Bovenste ring
+Bas du bouchon|Cap plug|Deckelzapfen|Onderkant van de dop
+Bouchon|Cap|Tankdeckel|Dop
+Prise du bouchon|Cap grip|Deckelgriff|Greep van de dop
+Empilez et collez les anneaux sur le fond.|Stack and glue the rings onto the bottom.|Stapeln und kleben Sie die Ringe auf den Boden.|Stapel en lijm de ringen op de bodem.
+Collez les trois pièces du bouchon.|Glue the three cap pieces together.|Kleben Sie die drei Teile des Tankdeckels zusammen.|Lijm de drie delen van de dop.
+Une moto dans une route en lacets, avec cinq plans de montagne en relief.|A motorcycle on a winding road, with five mountain layers in relief.|Ein Motorrad auf einer Serpentinenstraße, mit fünf Bergebenen im Relief.|Een motor op een bochtige weg, met vijf berglagen in reliëf.
+Premier plan|Foreground|Vordergrund|Voorgrond
+La route est belle|The road is beautiful|Die Straße ist schön|De weg is mooi
+Peignez du plus clair au fond au plus foncé devant.|Paint from lightest at the back to darkest at the front.|Malen Sie hinten am hellsten und vorne am dunkelsten.|Schilder van het lichtst achteraan naar het donkerst vooraan.
+Un ruban LED collé dans le cadre éclaire toute la montagne.|An LED strip inside the frame lights up the whole mountain.|Ein LED-Streifen im Rahmen beleuchtet den ganzen Berg.|Een ledstrip in de lijst verlicht de hele berg.
+Montez les plans un par un : chaque cadre se colle sur le précédent.|Assemble the layers one by one: each frame is glued to the one before.|Bauen Sie Ebene für Ebene auf: Jeder Rahmen wird auf den vorigen geklebt.|Monteer laag per laag: elk kader wordt op het vorige gelijmd.
+Ciel|Sky|Himmel|Lucht
+Sommets|Peaks|Gipfel|Toppen
+Montagnes|Mountains|Berge|Bergen
+Collez les sommets sur le ciel.|Glue the peaks onto the sky.|Kleben Sie die Gipfel auf den Himmel.|Lijm de toppen op de lucht.
+Collez un cadre, les montagnes, un cadre, puis la route.|Glue a frame, the mountains, a frame, then the road.|Kleben Sie einen Rahmen, die Berge, einen Rahmen und dann die Straße auf.|Lijm een kader, de bergen, een kader en dan de weg.
+Collez un cadre, puis le premier plan.|Glue a frame, then the foreground.|Kleben Sie einen Rahmen und dann den Vordergrund auf.|Lijm een kader en dan de voorgrond.
+Finissez par le cadre de devant.|Finish with the front frame.|Zum Schluss kommt der vordere Rahmen.|Eindig met het voorste kader.
+Un décor de montagne et un toit pour votre plus belle maquette de moto.|A mountain backdrop and a roof for your finest model motorcycle.|Eine Bergkulisse und ein Dach für Ihr schönstes Motorradmodell.|Een bergdecor en een dak voor je mooiste modelmotor.
+Ma première moto|My first motorcycle|Mein erstes Motorrad|Mijn eerste motor
+Décor du fond|Backdrop|Hintergrundmotiv|Achtergronddecor
+Uni|Plain|Schlicht|Effen
+Mesurez la maquette avec ses rétroviseurs et ajoutez 2 cm de chaque côté.|Measure the model with its mirrors and add 2 cm on each side.|Messen Sie das Modell mit Spiegeln und geben Sie auf jeder Seite 2 cm dazu.|Meet het model met spiegels en tel aan elke kant 2 cm bij.
+Une plaque de plexiglas de 2 mm se pose devant, contre la poussière.|A 2 mm acrylic sheet can go in front to keep out dust.|Eine 2-mm-Plexiglasscheibe davor schützt vor Staub.|Een plaat plexiglas van 2 mm ervoor houdt stof tegen.
+Un petit ruban LED se cache bien derrière le bord du haut.|A small LED strip hides nicely behind the top edge.|Ein kleiner LED-Streifen lässt sich gut hinter der Oberkante verstecken.|Een kleine ledstrip verberg je makkelijk achter de bovenrand.
+Fond de la vitrine|Case back|Vitrinenrückwand|Achterwand van de vitrine
+Plaque du nom|Name plate|Namensschild|Naamplaatje
+Plantez le plancher, le toit, le fond et la plaque.|Insert the floor, the roof, the back and the name plate.|Stecken Sie Boden, Dach, Rückwand und Namensschild ein.|Steek de bodem, het dak, de achterwand en het naamplaatje erin.
+Marco|Marco|Marco|Marco
