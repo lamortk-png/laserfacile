@@ -2297,7 +2297,6 @@ Sapin, devant|Tree, front|Baum, vorne|Boom, vooraan
 Sapin, derrière|Tree, back|Baum, hinten|Boom, achteraan
 Village|Village|Dorf|Dorp
 Les étages du haut sont trop petits pour un village : ils restent pleins.|The top floors are too small for a village: they stay solid.|Die oberen Etagen sind zu klein für ein Dorf: Sie bleiben geschlossen.|De bovenste verdiepingen zijn te klein voor een dorp: ze blijven dicht.
-
 mm. Largeur :|mm. Width:|mm. Breite:|mm. Breedte:
 mm. Hauteur :|mm. Height:|mm. Höhe:|mm. Hoogte:
 Filtrer les modèles|Filter the models|Modelle filtern|Modellen filteren
@@ -4330,3 +4329,389 @@ Grand Théâtre|Grand Theatre|Großes Theater|Groot Theater
 Le théâtre des enfants|The children's theatre|Das Theater der Kinder|Het kindertheater
 Que cherchez-vous ?|What are you looking for?|Was suchen Sie?|Wat zoek je?
 Mur du fond|Back wall|Rückwand|Achterwand
+Photophore à lames|Slatted candle holder|Lamellen-Windlicht|Lamellen-windlicht
+Huit formes, de fines ombres sur la table|Eight shapes, delicate shadows on the table|Acht Formen, feine Schatten auf dem Tisch|Acht vormen, fijne schaduwen op tafel
+Photophore, bougie, LED, lumière, table, lamelles, flamme, tulipe, goutte, ombre, ambiance, cadeau|Candle holder, tealight, LED, light, table, slats, flame, tulip, drop, shadow, mood, gift|Windlicht, Teelicht, Kerze, LED, Licht, Tisch, Lamellen, Flamme, Tulpe, Tropfen, Schatten, Stimmung, Geschenk|Windlicht, waxinelicht, kaars, led, licht, tafel, lamellen, vlam, tulp, druppel, schaduw, sfeer, cadeau
+Lampe colonne ajourée|Fretwork column lamp|Durchbrochene Säulenlampe|Opengewerkte zuillamp
+Quatre panneaux, douze motifs au choix|Four panels, twelve patterns to choose from|Vier Platten, zwölf Muster zur Wahl|Vier panelen, twaalf patronen naar keuze
+Lampe, lumière, ajouré, dentelle, motif, salon, chevet, ombre, LED, cadeau|Lamp, light, fretwork, lace, pattern, living room, bedside, shadow, LED, gift|Lampe, Licht, durchbrochen, Spitze, Muster, Wohnzimmer, Nachttisch, Schatten, LED, Geschenk|Lamp, licht, opengewerkt, kant, patroon, woonkamer, nachtkastje, schaduw, led, cadeau
+Cercle lumineux|Light circle|Leuchtkreis|Lichtcirkel
+Bonsaï, cerf, moto ou voilier dans un anneau|Bonsai, stag, motorbike or sailing boat in a ring|Bonsai, Hirsch, Motorrad oder Segelboot im Ring|Bonsai, hert, motor of zeilboot in een ring
+Bonsaï, zen, anneau, lampe, LED, japonais, cerf, lune, moto, montagne, voilier, chat, cygnes, amour|Bonsai, zen, ring, lamp, LED, Japanese, stag, moon, motorbike, mountain, sailing boat, cat, swans, love|Bonsai, Zen, Ring, Lampe, LED, japanisch, Hirsch, Mond, Motorrad, Berg, Segelboot, Katze, Schwäne, Liebe|Bonsai, zen, ring, lamp, led, Japans, hert, maan, motor, berg, zeilboot, kat, zwanen, liefde
+Mécanismes en bois|Wooden mechanisms|Mechanik aus Holz|Houten mechanismen
+Neuf machines qui bougent vraiment|Nine machines that really move|Neun Maschinen, die sich wirklich bewegen|Negen machines die echt bewegen
+Moteur, piston, engrenage, planétaire, came, bielle, crémaillère, cliquet, croix de Malte, école, technique, science, enfant|Engine, piston, gear, planetary, cam, connecting rod, rack, ratchet, Geneva drive, school, engineering, science, child|Motor, Kolben, Zahnrad, Planetengetriebe, Nocken, Pleuel, Zahnstange, Ratsche, Malteserkreuz, Schule, Technik, Wissenschaft, Kind|Motor, zuiger, tandwiel, planetair, nok, drijfstang, tandheugel, ratel, malteserkruis, school, techniek, wetenschap, kind
+Carte du monde en bois|Wooden world map|Weltkarte aus Holz|Houten wereldkaart
+Pays par pays, en relief, au mur|Country by country, raised, on the wall|Land für Land, als Relief an der Wand|Land voor land, in reliëf aan de muur
+Monde, mappemonde, planisphère, pays, continent, Europe, Afrique, voyage, mur, géographie, décoration, classe|World, globe, map, country, continent, Europe, Africa, travel, wall, geography, decoration, classroom|Welt, Weltkarte, Landkarte, Land, Kontinent, Europa, Afrika, Reise, Wand, Erdkunde, Deko, Klasse|Wereld, wereldkaart, landkaart, land, continent, Europa, Afrika, reis, muur, aardrijkskunde, decoratie, klas
+Phare du bout du monde|Lighthouse at the end of the world|Leuchtturm am Ende der Welt|Vuurtoren aan het einde van de wereld
+La tour, sa lanterne et la maison du gardien|The tower, its lantern and the keeper's house|Der Turm, die Laterne und das Wärterhaus|De toren, de lantaarn en het huisje van de wachter
+Phare, mer, rocher, bateau, vacances, lumière, LED, veilleuse, maquette, Bretagne, plage|Lighthouse, sea, rock, boat, holiday, light, LED, night light, model, coast, beach|Leuchtturm, Meer, Fels, Boot, Urlaub, Licht, LED, Nachtlicht, Modell, Küste, Strand|Vuurtoren, zee, rots, boot, vakantie, licht, led, nachtlampje, model, kust, strand
+Village de montagne|Mountain village|Bergdorf|Bergdorp
+Trois étages, une église et un petit train|Three levels, a church and a little train|Drei Ebenen, eine Kirche und ein kleiner Zug|Drie niveaus, een kerk en een treintje
+Montagne, village, train, église, hiver, neige, Noël, sapin, chalet, lumière, LED, maquette|Mountain, village, train, church, winter, snow, Christmas, fir tree, chalet, light, LED, model|Berg, Dorf, Zug, Kirche, Winter, Schnee, Weihnachten, Tanne, Chalet, Licht, LED, Modell|Berg, dorp, trein, kerk, winter, sneeuw, Kerstmis, dennenboom, chalet, licht, led, model
+Dessous du toit|Roof underside|Dachunterseite|Onderkant van het dak
+Bonsaï sur la falaise|Bonsai on the cliff|Bonsai auf der Klippe|Bonsai op de klif
+Petit pont japonais|Little Japanese bridge|Kleine japanische Brücke|Japans bruggetje
+Cerf sous la lune|Stag under the moon|Hirsch im Mondschein|Hert onder de maan
+Moto au col|Motorbike on the mountain pass|Motorrad auf dem Pass|Motor op de bergpas
+Forêt et montagne|Forest and mountain|Wald und Berge|Bos en bergen
+Voilier au large|Sailing boat at sea|Segelboot auf See|Zeilboot op zee
+Chat à la fenêtre|Cat at the window|Katze am Fenster|Kat voor het raam
+Un paysage dans un grand cercle, avec un ruban LED caché dans l'épaisseur. Bonsaï, cerf, moto ou voilier.|A landscape in a large ring, with an LED strip hidden inside. Bonsai, stag, motorbike or sailing boat.|Eine Landschaft in einem großen Ring, mit einem LED-Band, das im Rand versteckt ist. Bonsai, Hirsch, Motorrad oder Segelboot.|Een landschap in een grote ring, met een ledstrip verstopt in de rand. Bonsai, hert, motor of zeilboot.
+Voir en deux teintes de bois|Show in two wood tones|In zwei Holztönen anzeigen|In twee houttinten tonen
+L'anneau du milieu est plus étroit : il laisse une rainure tout autour. Collez-y un ruban LED de 5 volts, tourné vers le centre.|The middle ring is narrower, which leaves a groove all the way round. Stick a 5-volt LED strip in it, facing the centre.|Der mittlere Ring ist schmaler: So bleibt rundum eine Rille. Kleben Sie dort ein LED-Band mit 5 Volt ein, zur Mitte gerichtet.|De middelste ring is smaller, zodat er rondom een groef blijft. Kleef daar een ledstrip van 5 volt in, gericht naar het midden.
+Le fil sort derrière, par le petit trou en bas de l'anneau.|The wire comes out at the back, through the small hole at the bottom of the ring.|Das Kabel tritt hinten durch das kleine Loch unten im Ring aus.|De draad komt er achteraan uit, door het kleine gat onderaan de ring.
+Deux bois de couleurs différentes donnent beaucoup de relief : clair pour l'anneau, foncé pour l'arbre.|Two different wood colours give a lot of depth: light for the ring, dark for the tree.|Zwei verschiedene Holzfarben geben viel Tiefe: hell für den Ring, dunkel für den Baum.|Twee verschillende houtkleuren geven veel diepte: licht voor de ring, donker voor de boom.
+Collez les reliefs en vous aidant des traits gravés.|Glue on the raised parts, using the engraved lines as a guide.|Kleben Sie die Reliefteile auf, die gravierten Linien helfen dabei.|Lijm de reliëfdelen op, de gegraveerde lijnen helpen je daarbij.
+Feuillage, dessous|Foliage, lower layer|Laub, untere Schicht|Bladeren, onderste laag
+Feuillage, dessus|Foliage, upper layer|Laub, obere Schicht|Bladeren, bovenste laag
+Rochers|Rocks|Felsen|Rotsen
+Plante|Plant|Pflanze|Plant
+Anneau arrière|Back ring|Hinterer Ring|Achterste ring
+Anneau de la lumière|Light ring|Lichtring|Lichtring
+Collez l'anneau étroit sur l'anneau arrière, bords alignés. Collez le ruban LED dans la rainure.|Glue the narrow ring onto the back ring, with the outer edges lined up. Stick the LED strip in the groove.|Kleben Sie den schmalen Ring bündig auf den hinteren Ring. Kleben Sie das LED-Band in die Rille.|Lijm de smalle ring op de achterste ring, met de randen gelijk. Kleef de ledstrip in de groef.
+Collez le paysage devant.|Glue the landscape on the front.|Kleben Sie die Landschaft vorne auf.|Lijm het landschap vooraan.
+Collez les premiers reliefs.|Glue on the first raised parts.|Kleben Sie die ersten Reliefteile auf.|Lijm de eerste reliëfdelen op.
+Collez les derniers reliefs par-dessus.|Glue the last raised parts on top.|Kleben Sie die letzten Reliefteile darüber.|Lijm de laatste reliëfdelen erbovenop.
+Collez les deux socles l'un sur l'autre, puis plantez le cercle dedans.|Glue the two stand pieces together, then push the ring into them.|Kleben Sie die beiden Sockelteile aufeinander und stecken Sie den Kreis hinein.|Lijm de twee voetstukken op elkaar en steek de cirkel erin.
+mm. Longueur du ruban LED : environ|mm. Length of the LED strip: about|mm. Länge des LED-Bands: etwa|mm. Lengte van de ledstrip: ongeveer
+Une lampe de table à quatre panneaux ajourés, douze motifs au choix. Du papier calque dedans, et toute la pièce s'habille d'ombres.|A table lamp with four cut-out panels and twelve patterns to choose from. Line it with tracing paper for a soft glow that fills the room.|Eine Tischlampe mit vier durchbrochenen Platten und zwölf Mustern zur Wahl. Mit Transparentpapier innen füllt sich der Raum mit sanftem Licht.|Een tafellamp met vier opengewerkte panelen en twaalf patronen naar keuze. Met kalkpapier aan de binnenkant vult zacht licht de hele kamer.
+Bois entre les trous (mm)|Wood between the holes (mm)|Holz zwischen den Löchern (mm)|Hout tussen de gaten (mm)
+Ouvert, avec un cadre|Open, with a frame|Offen, mit Rahmen|Open, met een kader
+Texte en bas de la face avant|Text at the bottom of the front|Text unten auf der Vorderseite|Tekst onderaan de voorkant
+Voir la lampe teintée|Show the lamp stained|Lampe gebeizt anzeigen|De lamp gebeitst tonen
+Collez du papier calque ou du papier de riz à l'intérieur, avant de fermer la boîte.|Glue tracing paper or rice paper inside before closing the box.|Kleben Sie innen Transparentpapier oder Reispapier ein, bevor Sie den Kasten schließen.|Lijm kalkpapier of rijstpapier aan de binnenkant voordat je de kast sluit.
+Ne collez pas le fond : il s'enlève pour changer la lumière.|Do not glue the base: it comes off so you can change the light.|Kleben Sie den Boden nicht an: Er lässt sich abnehmen, um das Licht zu wechseln.|Lijm de bodem niet vast: je haalt hem eraf om de lamp te vervangen.
+Prenez une ampoule LED ou une guirlande LED, qui ne chauffent presque pas. Le fil sort par le trou du fond.|Use an LED bulb or an LED string light, which hardly get warm. The wire comes out through the hole in the base.|Nehmen Sie eine LED-Lampe oder eine LED-Lichterkette, die kaum warm werden. Das Kabel tritt durch das Loch im Boden aus.|Gebruik een ledlamp of een ledsnoer, die worden bijna niet warm. De draad komt door het gat in de bodem naar buiten.
+Pour une vraie douille électrique, achetez un ensemble déjà câblé et certifié.|For a real electric socket, buy a certified, ready-wired set.|Für eine echte Lampenfassung kaufen Sie ein fertig verkabeltes und geprüftes Set.|Wil je een echte lampfitting, koop dan een gekeurde set die al bedraad is.
+Collez deux côtés d'équerre.|Glue two sides together at a right angle.|Kleben Sie zwei Seiten im rechten Winkel zusammen.|Lijm twee zijkanten haaks aan elkaar.
+Fermez avec les deux autres côtés.|Close it with the other two sides.|Schließen Sie mit den beiden anderen Seiten.|Sluit af met de twee andere zijkanten.
+Collez le dessus sur les tenons.|Glue the top onto the tabs.|Kleben Sie die Oberseite auf die Zapfen.|Lijm de bovenkant op de lipjes.
+Collez la cale au milieu du fond, puis posez la lampe dessus, sans colle.|Glue the spacer in the middle of the base, then set the lamp on it without glue.|Kleben Sie das Zwischenstück mitten auf den Boden und setzen Sie die Lampe ohne Leim darauf.|Lijm het tussenstuk midden op de bodem en zet de lamp erop, zonder lijm.
+Des lames fines tout autour d'une lumière : flamme, goutte, tulipe ou cristal. Les ombres dansent sur la table.|Slim slats all around a light: flame, drop, tulip or crystal. The shadows dance on the table.|Schmale Lamellen rund um ein Licht: Flamme, Tropfen, Tulpe oder Kristall. Die Schatten tanzen auf dem Tisch.|Smalle lamellen rond een lichtje: vlam, druppel, tulp of kristal. De schaduwen dansen op tafel.
+Espace entre les anneaux (mm)|Gap between the rings (mm)|Abstand zwischen den Ringen (mm)|Ruimte tussen de ringen (mm)
+Alignez les anneaux dans l'ordre des numéros gravés, puis poussez les montants depuis l'intérieur.|Line up the rings in the order of the engraved numbers, then push the uprights in from the inside.|Legen Sie die Ringe in der Reihenfolge der gravierten Nummern an und drücken Sie die Stützen von innen ein.|Leg de ringen in de volgorde van de gegraveerde nummers en druk de staanders er van binnenuit in.
+Chaque lame porte un numéro. Glissez-les une à une dans les deux anneaux, du dehors vers le centre.|Each slat has a number. Slide them one by one into the two rings, from the outside towards the centre.|Jede Lamelle hat eine Nummer. Schieben Sie sie einzeln von außen zur Mitte in die beiden Ringe.|Elke lamel heeft een nummer. Schuif ze een voor een in de twee ringen, van buiten naar het midden.
+Ne collez qu'à la fin, avec une goutte de colle dans chaque fente.|Only glue at the end, with a drop of glue in each slot.|Kleben Sie erst am Schluss, mit einem Tropfen Leim in jedem Schlitz.|Lijm pas op het einde, met een druppel lijm in elke gleuf.
+Uniquement une bougie LED : une vraie flamme mettrait le feu aux lames.|LED candles only: a real flame would set the slats on fire.|Nur mit LED-Kerze: Eine echte Flamme würde die Lamellen in Brand setzen.|Alleen een ledkaars: een echte vlam zou de lamellen in brand steken.
+Pour une teinte plus chaude, huilez les lames avant le montage.|For a warmer tone, oil the slats before assembly.|Für einen wärmeren Ton ölen Sie die Lamellen vor dem Zusammenbau.|Voor een warmere tint olie je de lamellen voor de montage.
+Trop étroit pour loger la bougie : augmentez le diamètre.|Too narrow for the candle: increase the diameter.|Zu eng für die Kerze: Vergrößern Sie den Durchmesser.|Te smal voor de kaars: vergroot de diameter.
+Empilez les anneaux dans l'ordre, avec des cales de la même hauteur.|Stack the rings in order, using spacers of equal height.|Stapeln Sie die Ringe der Reihe nach, mit gleich hohen Abstandsstücken.|Stapel de ringen op volgorde, met even hoge blokjes ertussen.
+Poussez les quatre montants depuis l'intérieur, dans les encoches des anneaux.|Push the four uprights from the inside into the notches of the rings.|Drücken Sie die vier Stützen von innen in die Kerben der Ringe.|Druk de vier staanders van binnenuit in de inkepingen van de ringen.
+Posez le fond sur les tenons des montants.|Fit the base onto the tabs of the uprights.|Setzen Sie den Boden auf die Zapfen der Stützen.|Zet de bodem op de lipjes van de staanders.
+mm. Prévoyez une bougie LED de 38 mm.|mm. You will need a 38 mm LED tealight.|mm. Sie brauchen ein LED-Teelicht mit 38 mm.|mm. Je hebt een ledwaxinelichtje van 38 mm nodig.
+Lames trop serrées :|Slats too close together:|Lamellen zu eng:|Lamellen te dicht op elkaar:
+au plus avec ce bois.|at most with this wood.|höchstens mit diesem Holz.|hoogstens met dit hout.
+Repérez les anneaux : le plateau plein va en bas.|Sort the rings: the solid tray goes at the bottom.|Sortieren Sie die Ringe: Die volle Platte kommt nach unten.|Sorteer de ringen: het volle plaatje komt onderaan.
+Glissez les lames dans l'ordre des numéros, du dehors vers le centre. La lame 1 est devant.|Slide in the slats in number order, from the outside towards the centre. Slat 1 is at the front.|Schieben Sie die Lamellen der Nummer nach von außen zur Mitte ein. Lamelle 1 ist vorne.|Schuif de lamellen op nummer in, van buiten naar het midden. Lamel 1 zit vooraan.
+lames. Prévoyez une bougie LED de 38 mm.|slats. You will need a 38 mm LED tealight.|Lamellen. Sie brauchen ein LED-Teelicht mit 38 mm.|lamellen. Je hebt een ledwaxinelichtje van 38 mm nodig.
+Éclats de verre|Broken glass|Glassplitter|Glasscherven
+Cellules|Cells|Zellen|Cellen
+Nid d'abeille|Honeycomb|Bienenwabe|Honingraat
+Vannerie|Basketwork|Korbgeflecht|Vlechtwerk
+Épis|Ears of wheat|Ähren|Korenaren
+Volutes|Scrolls|Schnörkel|Krullen
+Étoiles orientales|Oriental stars|Orientalische Sterne|Oosterse sterren
+Rayons|Rays|Strahlen|Stralen
+Carrés emboîtés|Nested squares|Verschachtelte Quadrate|Vierkanten in elkaar
+Motif|Pattern|Muster|Patroon
+Motif des côtés|Pattern on the sides|Muster der Seiten|Patroon op de zijkanten
+Le même partout|The same all round|Überall gleich|Overal hetzelfde
+Variante du motif|Pattern variation|Mustervariante|Variant van het patroon
+Couvercle ajouré|Cut-out lid|Durchbrochener Deckel|Opengewerkt deksel
+Fond amovible|Removable base|Abnehmbarer Boden|Uitneembare bodem
+Flamme|Flame|Flamme|Vlam
+Goutte d'eau|Water drop|Wassertropfen|Waterdruppel
+Cristal|Crystal|Kristall|Kristal
+Sablier|Hourglass|Sanduhr|Zandloper
+Vase ondulé|Wavy vase|Geschwungene Vase|Golvende vaas
+Galets empilés|Stacked pebbles|Gestapelte Kiesel|Gestapelde keien
+Ruche empilée|Stacked beehive|Gestapelter Bienenkorb|Gestapelde bijenkorf
+Nombre de lames|Number of slats|Anzahl der Lamellen|Aantal lamellen
+Montant|Upright|Stütze|Staander
+Lame|Slat|Lamelle|Lamel
+Plateau de la bougie|Candle tray|Kerzenplatte|Kaarsplaatje
+Anneau du milieu|Middle ring|Mittlerer Ring|Middelste ring
+Moteur bicylindre en V|V-twin engine|V-Zweizylindermotor|V-twinmotor
+Le vilebrequin tourne, les pistons montent et descendent.|The crankshaft turns and the pistons go up and down.|Die Kurbelwelle dreht sich, die Kolben gehen auf und ab.|De krukas draait, de zuigers gaan op en neer.
+Trois satellites tournent autour du soleil, comme dans une boîte automatique.|Three planet gears turn around the sun gear, as in an automatic gearbox.|Drei Planetenräder drehen sich um das Sonnenrad, wie in einem Automatikgetriebe.|Drie planeetwielen draaien rond het zonnewiel, zoals in een automatische versnellingsbak.
+Trois roues : le sens et la vitesse changent.|Three wheels: the direction and speed change.|Drei Räder: Richtung und Geschwindigkeit ändern sich.|Drie wielen: de richting en de snelheid veranderen.
+Un tour de manivelle, un quart de tour de croix. Le secret des projecteurs de cinéma.|One turn of the crank, a quarter turn of the cross. The secret of film projectors.|Eine Kurbelumdrehung, eine Vierteldrehung des Kreuzes. Das Geheimnis der Filmprojektoren.|Eén slag met de zwengel, een kwartslag van het kruis. Het geheim van filmprojectoren.
+Pignon et crémaillère|Rack and pinion|Zahnstange und Ritzel|Rondsel en tandheugel
+La rotation devient une ligne droite, comme dans une direction de voiture.|Rotation becomes a straight line, as in a car's steering.|Aus der Drehung wird eine gerade Bewegung, wie bei einer Autolenkung.|Draaien wordt een rechte beweging, zoals bij het stuur van een auto.
+La came soulève la tige, comme les soupapes d'un moteur.|The cam lifts the rod, like the valves in an engine.|Der Nocken hebt die Stange an, wie die Ventile in einem Motor.|De nok tilt de stang op, zoals de kleppen van een motor.
+La manivelle fait un tour, le balancier va et vient.|The crank goes round and the rocker swings to and fro.|Die Kurbel macht eine Umdrehung, die Schwinge geht hin und her.|De zwengel draait rond, de schommelarm gaat heen en weer.
+Un va-et-vient parfaitement régulier.|A perfectly even back-and-forth movement.|Ein vollkommen gleichmäßiges Hin und Her.|Een volmaakt gelijkmatige heen-en-weerbeweging.
+Elle tourne dans un sens, jamais dans l'autre. Comme une clé à cliquet.|It turns one way and never the other, like a ratchet spanner.|Es dreht sich in eine Richtung, nie in die andere. Wie eine Ratsche.|Het draait de ene kant op, nooit de andere. Net als een ratelsleutel.
+Neuf mécanismes qui bougent vraiment, à monter avec quelques vis : moteur en V, train planétaire, croix de Malte et plus encore.|Nine mechanisms that really move, put together with a few screws: V engine, planetary gear, Geneva drive and more.|Neun Mechanismen, die sich wirklich bewegen, mit wenigen Schrauben gebaut: V-Motor, Planetengetriebe, Malteserkreuz und mehr.|Negen mechanismen die echt bewegen, met een paar schroeven te bouwen: V-motor, planetair stelsel, malteserkruis en meer.
+Largeur du panneau (mm)|Panel width (mm)|Breite der Platte (mm)|Breedte van het paneel (mm)
+Vide : le nom du mécanisme.|Empty: the name of the mechanism.|Leer: der Name des Mechanismus.|Leeg: de naam van het mechanisme.
+Axes fixes : passez la vis par l'arrière du panneau, avec un écrou freiné devant. Serrez à peine : tout doit tourner librement.|Fixed axles: put the screw through from the back of the panel, with a lock nut at the front. Barely tighten it: everything must turn freely.|Feste Achsen: Stecken Sie die Schraube von hinten durch die Platte, mit einer Sicherungsmutter vorne. Ziehen Sie kaum an: Alles muss sich frei drehen.|Vaste assen: steek de schroef van achteren door het paneel, met een borgmoer vooraan. Draai nauwelijks aan: alles moet vrij draaien.
+Entre deux pièces mobiles, vissez depuis l'avant. Le trou du dessous est plus étroit : la vis mord dans le bois, avec une goutte de colle, et rien ne dépasse derrière.|Between two moving parts, screw from the front. The hole underneath is tighter: the screw bites into the wood, with a drop of glue, and nothing sticks out at the back.|Zwischen zwei beweglichen Teilen schrauben Sie von vorne. Das untere Loch ist enger: Die Schraube greift mit einem Tropfen Leim ins Holz, und hinten steht nichts über.|Tussen twee bewegende delen schroef je van voren. Het onderste gat is krapper: de schroef bijt in het hout, met een druppel lijm, en achteraan steekt niets uit.
+Poncez les dents et les faces qui frottent, puis passez une bougie ou de la mine de crayon. Jamais de vernis à cet endroit.|Sand the teeth and the faces that rub, then go over them with a candle or pencil lead. Never varnish these areas.|Schleifen Sie die Zähne und die Reibflächen und reiben Sie sie mit einer Kerze oder Bleistiftmine ein. Dort nie lackieren.|Schuur de tanden en de vlakken die wrijven en ga er dan over met een kaars of potloodstift. Lak deze plaatsen nooit.
+Les pièces marquées d'un petit rond gravé se collent entre elles, bien centrées.|Parts marked with a small engraved circle are glued together, well centred.|Teile mit einem kleinen gravierten Kreis werden genau mittig aufeinandergeklebt.|Delen met een klein gegraveerd rondje lijm je op elkaar, netjes gecentreerd.
+Plantez et collez le panneau et l'étiquette dans le socle.|Push the panel and the label into the stand and glue them.|Stecken und kleben Sie die Platte und das Schild in den Sockel.|Steek het paneel en het label in de voet en lijm ze vast.
+Collez les pièces fixes sur le panneau. Attendez que la colle prenne avant de monter les pièces mobiles.|Glue the fixed parts onto the panel. Wait for the glue to set before fitting the moving parts.|Kleben Sie die festen Teile auf die Platte. Warten Sie, bis der Leim hält, bevor Sie die beweglichen Teile montieren.|Lijm de vaste delen op het paneel. Wacht tot de lijm houdt voordat je de bewegende delen monteert.
+Posez les pièces mobiles sur leurs vis, sans colle.|Fit the moving parts onto their screws, without glue.|Setzen Sie die beweglichen Teile ohne Leim auf ihre Schrauben.|Zet de bewegende delen op hun schroeven, zonder lijm.
+Ajoutez les bielles et les pièces du dessus.|Add the connecting rods and the upper parts.|Fügen Sie die Pleuel und die oberen Teile hinzu.|Voeg de drijfstangen en de bovenste delen toe.
+Collez les couvre-guides : ils empêchent les pièces de sortir.|Glue on the guide covers: they stop the parts from coming out.|Kleben Sie die Deckel der Führungen auf: Sie halten die Teile an ihrem Platz.|Lijm de deksels van de geleiders erop: ze houden de delen op hun plaats.
+Finissez par la manivelle et son bouton.|Finish with the crank and its knob.|Zum Schluss kommen die Kurbel und ihr Knauf.|Eindig met de zwengel en de knop.
+mm avec écrou freiné. Pièces mobiles :|mm with a lock nut. Moving parts:|mm mit Sicherungsmutter. Bewegliche Teile:|mm met borgmoer. Bewegende delen:
+Axes fixes :|Fixed axles:|Feste Achsen:|Vaste assen:
+Train planétaire|Planetary gear|Planetengetriebe|Planetair stelsel
+Train d'engrenages|Gear train|Zahnradgetriebe|Tandwieltrein
+Croix de Malte|Geneva drive|Malteserkreuz|Malteserkruis
+Came et poussoir|Cam and follower|Nocken und Stößel|Nok en stoter
+Quatre barres|Four-bar linkage|Viergelenk|Vierstangenmechanisme
+Coulisse à fente|Scotch yoke|Kurbelschlaufe|Kruisschuif
+Roue à cliquet|Ratchet and pawl|Sperrrad mit Klinke|Palrad met pal
+Mécanisme|Mechanism|Mechanismus|Mechanisme
+Vis pour les axes|Screws for the axles|Schrauben für die Achsen|Schroeven voor de assen
+Nom sur l'étiquette|Name on the label|Name auf dem Schild|Naam op het label
+Vis|Screw|Schraube|Schroef
+Crémaillère|Rack|Zahnstange|Tandheugel
+Couvre-guide|Cover for the guide|Deckel der Führung|Deksel van de geleider
+Couvre-cylindre|Cover for the cylinder|Deckel des Zylinders|Deksel van de cilinder
+Roue de|Wheel with|Rad mit|Wiel met
+Satellite|Planet gear|Planetenrad|Planeetwiel
+Porte-satellites|Planet carrier|Planetenträger|Planeetdrager
+Disque moteur|Disc, driving|Scheibe, Antrieb|Schijf, aandrijving
+Disque de blocage|Disc, locking|Scheibe, Sperre|Schijf, blokkering
+Disque manivelle|Disc, crank|Scheibe, Kurbel|Schijf, zwengel
+Bielle|Connecting rod|Pleuel|Drijfstang
+Balancier|Rocker|Schwinge|Schommelarm
+Coulisse|Slide|Schieber|Schuif
+Cale du guide|Guide spacer|Führungsleiste|Geleiderstuk
+Roue à rochet|Ratchet wheel|Sperrrad|Palrad
+Cliquet|Pawl|Klinke|Pal
+Vilebrequin|Crankshaft|Kurbelwelle|Krukas
+Piston|Piston|Kolben|Zuiger
+Paroi du cylindre|Cylinder wall|Zylinderwand|Cilinderwand
+Culasse|Cylinder head|Zylinderkopf|Cilinderkop
+Le monde sur votre mur, pays par pays et en relief, ou seulement votre continent. Les grandes pièces se coupent toutes seules à la taille de votre plaque.|The world on your wall, country by country and raised, or just your continent. Large pieces are split automatically to fit your sheet.|Die Welt an Ihrer Wand, Land für Land und als Relief, oder nur Ihr Kontinent. Große Teile werden automatisch passend zu Ihrer Platte geteilt.|De wereld aan je muur, land voor land en in reliëf, of alleen je continent. Grote delen worden vanzelf opgedeeld op maat van je plaat.
+Au mur, chaque continent sur sa base|On the wall, each continent on its own base|An der Wand, jeder Kontinent auf seiner Grundplatte|Aan de muur, elk continent op zijn eigen basis
+Sur un panneau, avec le dessin gravé|On a panel, with the outline engraved|Auf einer Platte, mit gravierten Umrissen|Op een paneel, met de omtrek gegraveerd
+Une seule couche, frontières gravées|A single layer, borders engraved|Nur eine Schicht, Grenzen graviert|Eén laag, grenzen gegraveerd
+Noms des pays gravés|Country names engraved|Ländernamen graviert|Namen van de landen gegraveerd
+Titre, sur une plaque à part|Title, on a separate plate|Titel, auf einem eigenen Schild|Titel, op een apart plaatje
+Voir en trois teintes de bois|Show in three wood tones|In drei Holztönen anzeigen|In drie houttinten tonen
+Assemblez les morceaux du panneau, puis collez chaque pays sur son dessin gravé.|Join the panel pieces, then glue each country onto its engraved outline.|Fügen Sie die Teile der Platte zusammen und kleben Sie jedes Land auf seinen gravierten Umriss.|Voeg de delen van het paneel samen en lijm elk land op zijn gegraveerde omtrek.
+Collez les morceaux d'un même continent bord à bord, sur du papier, avant de les poser au mur.|Glue the pieces of each continent edge to edge on paper before hanging them on the wall.|Kleben Sie die Teile eines Kontinents auf Papier Kante an Kante zusammen, bevor Sie sie an die Wand bringen.|Lijm de delen van een continent rand aan rand op papier voordat je ze aan de muur hangt.
+Collez les pays sur leur base, à plat sur la table, puis fixez chaque continent au mur.|Glue the countries onto their base flat on a table, then fix each continent to the wall.|Kleben Sie die Länder flach auf dem Tisch auf ihre Grundplatte und befestigen Sie dann jeden Kontinent an der Wand.|Lijm de landen plat op tafel op hun basis en bevestig daarna elk continent aan de muur.
+Commencez par les plus grands pays. Les plus petits sont seulement gravés sur la base.|Start with the largest countries. The smallest are only engraved on the base.|Beginnen Sie mit den größten Ländern. Die kleinsten sind nur auf der Grundplatte graviert.|Begin met de grootste landen. De kleinste zijn alleen op de basis gegraveerd.
+Teintez les pièces avant le collage : trois teintes suffisent pour que deux voisins se distinguent.|Stain the pieces before gluing: three tones are enough to tell neighbours apart.|Beizen Sie die Teile vor dem Kleben: Drei Töne genügen, damit sich Nachbarländer unterscheiden.|Beits de delen voor het lijmen: drie tinten zijn genoeg om buurlanden te onderscheiden.
+Au mur, de l'adhésif double face épais tient bien et laisse une ombre autour de la carte.|On the wall, thick double-sided tape holds well and leaves a shadow around the map.|An der Wand hält dickes doppelseitiges Klebeband gut und lässt einen Schatten um die Karte.|Aan de muur houdt dikke dubbelzijdige tape goed en geeft hij een schaduw rond de kaart.
+Les frontières sont simplifiées, d'après les données libres Natural Earth. Elles n'ont pas de valeur officielle.|The borders are simplified, based on the free Natural Earth data. They have no official value.|Die Grenzen sind vereinfacht, nach den freien Daten von Natural Earth. Sie sind nicht amtlich.|De grenzen zijn vereenvoudigd, op basis van de vrije gegevens van Natural Earth. Ze hebben geen officiële waarde.
+La carte n'a pas pu être chargée.|The map could not be loaded.|Die Karte konnte nicht geladen werden.|De kaart kon niet worden geladen.
+Posez les bases à plat, dans l'ordre de la carte.|Lay the bases flat, in map order.|Legen Sie die Grundplatten flach hin, so wie auf der Karte.|Leg de basisdelen plat, zoals op de kaart.
+Collez les pays, en commençant par les plus grands.|Glue on the countries, starting with the largest.|Kleben Sie die Länder auf und beginnen Sie mit den größten.|Lijm de landen op en begin met de grootste.
+Ajoutez la rose des vents et le titre.|Add the compass rose and the title.|Fügen Sie die Windrose und den Titel hinzu.|Voeg de windroos en de titel toe.
+Le monde entier|The whole world|Die ganze Welt|De hele wereld
+Europe|Europe|Europa|Europa
+Afrique|Africa|Afrika|Afrika
+Asie|Asia|Asien|Azië
+Amérique du Nord|North America|Nordamerika|Noord-Amerika
+Amérique du Sud|South America|Südamerika|Zuid-Amerika
+Océanie|Oceania|Ozeanien|Oceanië
+Région|Region|Region|Regio
+Montage|Mounting|Aufbau|Opbouw
+Terre|Land|Landfläche|Landmassa
+Pays|Country|Land|Land
+Carte :|Map:|Karte:|Kaart:
+Un village à trois étages au-dessus d'un petit train. Les flocons du socle et les fenêtres s'allument avec une guirlande LED.|A village on three levels above a little train. The snowflakes in the stand and the windows light up with an LED string light.|Ein Dorf auf drei Ebenen über einem kleinen Zug. Die Schneeflocken im Sockel und die Fenster leuchten mit einer LED-Lichterkette.|Een dorp op drie niveaus boven een treintje. De sneeuwvlokken in de voet en de ramen lichten op met een ledsnoer.
+Diamètre du socle (mm)|Stand diameter (mm)|Durchmesser des Sockels (mm)|Diameter van de voet (mm)
+Sur la place, à gauche|On the square, left|Auf dem Platz, links|Op het plein, links
+Sur la place, à droite|On the square, right|Auf dem Platz, rechts|Op het plein, rechts
+Montez d'abord le socle, puis les terrasses, de la plus large à la plus petite. Collez les maisons à la fin.|Build the stand first, then the terraces from the widest to the smallest. Glue the houses on last.|Bauen Sie zuerst den Sockel, dann die Terrassen von der breitesten bis zur kleinsten. Kleben Sie die Häuser zum Schluss auf.|Bouw eerst de voet, dan de terrassen van breed naar smal. Lijm de huisjes er als laatste op.
+Passez la guirlande LED dans le socle, puis à travers les trous des terrasses, sous chaque maison.|Run the LED string light through the stand, then through the holes in the terraces, under each house.|Führen Sie die LED-Lichterkette durch den Sockel und dann durch die Löcher der Terrassen unter jedes Haus.|Leid het ledsnoer door de voet en dan door de gaten in de terrassen, tot onder elk huisje.
+Ne collez pas les toits si vous voulez pouvoir changer la lumière.|Do not glue the roofs if you want to be able to change the light.|Kleben Sie die Dächer nicht an, wenn Sie das Licht wechseln möchten.|Lijm de daken niet vast als je de lampjes wilt kunnen vervangen.
+C'est une grande maquette : comptez une journée de montage, et rangez les pièces par étage dans des sachets.|This is a large model: allow a day to build it, and sort the parts by level into bags.|Das ist ein großes Modell: Planen Sie einen Tag für den Aufbau ein und sortieren Sie die Teile nach Ebenen in Beutel.|Dit is een groot model: reken op een dag bouwen en bewaar de delen per niveau in zakjes.
+Bois trop épais pour cette taille : agrandissez le village.|The wood is too thick for this size: make the village larger.|Das Holz ist zu dick für diese Größe: Vergrößern Sie das Dorf.|Het hout is te dik voor dit formaat: maak het dorp groter.
+Barrière de terrasse|Fence for the terrace|Zaun der Terrasse|Hekje van het terras
+Plantez les douze côtés dans le dessous du socle. Tenez-les avec du ruban de masquage.|Push the twelve sides into the bottom of the stand. Hold them with masking tape.|Stecken Sie die zwölf Seiten in die Unterseite des Sockels. Halten Sie sie mit Malerkrepp zusammen.|Steek de twaalf zijden in de onderkant van de voet. Houd ze vast met schilderstape.
+Posez le dessus sur les tenons, puis plantez les barrières au bord.|Fit the top onto the tabs, then push in the fences along the edge.|Setzen Sie die Oberseite auf die Zapfen und stecken Sie die Zäune am Rand ein.|Zet de bovenkant op de lipjes en steek de hekjes langs de rand.
+Collez les côtés de la grande terrasse, puis son dessus.|Glue the sides of the large terrace, then its top.|Kleben Sie die Seiten der großen Terrasse zusammen, dann ihre Oberseite.|Lijm de zijkanten van het grote terras, daarna de bovenkant.
+Faites de même pour la deuxième, et collez-la sur la première.|Do the same for the second one and glue it onto the first.|Machen Sie dasselbe mit der zweiten und kleben Sie sie auf die erste.|Doe hetzelfde met het tweede en lijm het op het eerste.
+Ajoutez la petite terrasse et les barrières.|Add the small terrace and the fences.|Fügen Sie die kleine Terrasse und die Zäune hinzu.|Voeg het kleine terras en de hekjes toe.
+Montez la première maison : le sol et les murs entre les pignons, puis le toit.|Build the first house: the base and walls between the gables, then the roof.|Bauen Sie das erste Haus: Boden und Wände zwischen die Giebel, dann das Dach.|Bouw het eerste huisje: de bodem en muren tussen de gevels, daarna het dak.
+Montez la deuxième maison.|Build the second house.|Bauen Sie das zweite Haus.|Bouw het tweede huisje.
+Montez la troisième maison.|Build the third house.|Bauen Sie das dritte Haus.|Bouw het derde huisje.
+Montez l'église, puis son clocher et sa flèche.|Build the church, then its bell tower and spire.|Bauen Sie die Kirche, dann den Glockenturm und die Spitze.|Bouw de kerk, daarna de klokkentoren en de spits.
+Croisez les moitiés de sapins, sans colle, et plantez-les où vous voulez.|Slot the tree halves together, without glue, and place them wherever you like.|Stecken Sie die Tannenhälften ohne Leim ineinander und stellen Sie sie auf, wo Sie möchten.|Schuif de helften van de boompjes in elkaar, zonder lijm, en zet ze waar je wilt.
+Hiver, toits blancs|Winter, white roofs|Winter, weiße Dächer|Winter, witte daken
+Été, toits rouges|Summer, red roofs|Sommer, rote Dächer|Zomer, rode daken
+Découpe du socle|Cut-out in the stand|Ausschnitt im Sockel|Uitsnede in de voet
+Flocons|Snowflakes|Schneeflocken|Sneeuwvlokken
+Sur la voie|On the track|Auf dem Gleis|Op het spoor
+Texte sur le quai|Text on the platform|Text auf dem Bahnsteig|Tekst op het perron
+Notre village|Our village|Unser Dorf|Ons dorp
+Côté du socle|Side of the base|Seite des Sockels|Zijkant van de sokkel
+Dessus du socle|Top of the base|Oberseite des Sockels|Bovenkant van de sokkel
+Barrière du bord|Fence for the edge|Zaun am Rand|Hekje langs de rand
+Maison 1|House 1|Haus 1|Huisje 1
+Maison 2|House 2|Haus 2|Huisje 2
+Maison 3|House 3|Haus 3|Huisje 3
+Flèche, tranche|Spire, layer|Turmspitze, Schicht|Spits, laag
+Sapin, moitié basse|Christmas tree, lower half|Tannenbaum, untere Hälfte|Kerstboom, onderste helft
+Sapin, moitié haute|Christmas tree, upper half|Tannenbaum, obere Hälfte|Kerstboom, bovenste helft
+pièces. Hauteur :|parts. Height:|Teile. Höhe:|delen. Hoogte:
+Une tour de pierre à huit côtés, son escalier, sa lanterne qui brille et la petite maison du gardien sur les rochers.|An eight-sided stone tower with its steps, its glowing lantern and the keeper's little house on the rocks.|Ein achteckiger Steinturm mit Treppe, leuchtender Laterne und dem kleinen Wärterhaus auf den Felsen.|Een achthoekige stenen toren met trap, een stralende lantaarn en het huisje van de wachter op de rotsen.
+La maison du gardien|The keeper's house|Das Wärterhaus|Het huisje van de wachter
+L'escalier autour de la tour|The steps around the tower|Die Treppe um den Turm|De trap rond de toren
+Sur les rochers, à gauche|On the rocks, left|Auf den Felsen, links|Op de rotsen, links
+Sur les rochers, devant|On the rocks, front|Auf den Felsen, vorne|Op de rotsen, vooraan
+Texte sur le rocher|Text on the rock|Text auf dem Fels|Tekst op de rots
+Phare d'Emma|Emma's lighthouse|Emmas Leuchtturm|Emma's vuurtoren
+Voir le phare peint|Show the lighthouse painted|Leuchtturm bemalt anzeigen|De vuurtoren geverfd tonen
+Plantez les huit pans dans le rocher du dessus et tenez-les avec du ruban de masquage pendant le collage.|Push the eight walls into the top rock and hold them with masking tape while you glue.|Stecken Sie die acht Wände in den obersten Fels und halten Sie sie beim Kleben mit Malerkrepp zusammen.|Steek de acht wanden in de bovenste rots en houd ze tijdens het lijmen vast met schilderstape.
+Glissez les marches dans leurs fentes avant de poser la galerie.|Slide the steps into their slots before fitting the gallery.|Schieben Sie die Stufen in ihre Schlitze, bevor Sie die Galerie aufsetzen.|Schuif de treden in hun gleuven voordat je de galerij plaatst.
+Ne collez pas le toit de la lanterne : on y glisse une bougie LED.|Do not glue the lantern roof: an LED candle goes inside.|Kleben Sie das Laternendach nicht an: Dort kommt eine LED-Kerze hinein.|Lijm het dak van de lantaarn niet vast: daar gaat een ledkaars in.
+Une guirlande LED passe aussi dans la tour, par le trou du socle. Jamais de vraie flamme.|An LED string light also fits in the tower, through the hole in the base. Never use a real flame.|Eine LED-Lichterkette passt auch in den Turm, durch das Loch im Sockel. Nie eine echte Flamme.|Een ledsnoer past ook in de toren, door het gat in de voet. Nooit een echte vlam.
+Bois trop épais pour cette taille : agrandissez le phare.|The wood is too thick for this size: make the lighthouse larger.|Das Holz ist zu dick für diese Größe: Vergrößern Sie den Leuchtturm.|Het hout is te dik voor dit formaat: maak de vuurtoren groter.
+Tour trop fine en haut : agrandissez le phare.|The tower is too slim at the top: make the lighthouse larger.|Der Turm ist oben zu schmal: Vergrößern Sie den Leuchtturm.|De toren is bovenaan te smal: maak de vuurtoren groter.
+Pan de la tour|Wall of the tower|Wand des Turms|Wand van de toren
+Vitrage de la lanterne|Lantern window|Laternenfenster|Lantaarnraam
+Rocher|Rock|Fels|Rots
+Rocher du dessus|Rock, top layer|Fels, oberste Schicht|Rots, bovenste laag
+Empilez et collez les rochers, du plus grand au plus petit.|Stack and glue the rocks from the largest to the smallest.|Stapeln und kleben Sie die Felsen vom größten zum kleinsten.|Stapel en lijm de rotsen van groot naar klein.
+Plantez les huit pans dans le rocher du dessus. La porte va devant.|Push the eight walls into the top rock. The door goes at the front.|Stecken Sie die acht Wände in den obersten Fels. Die Tür kommt nach vorne.|Steek de acht wanden in de bovenste rots. De deur komt vooraan.
+Glissez les marches dans leurs fentes.|Slide the steps into their slots.|Schieben Sie die Stufen in ihre Schlitze.|Schuif de treden in hun gleuven.
+Posez la galerie sur les tenons de la tour, puis plantez les garde-corps au bord.|Fit the gallery onto the tabs of the tower, then push the railings in along the edge.|Setzen Sie die Galerie auf die Zapfen des Turms und stecken Sie die Geländer am Rand ein.|Zet de galerij op de lipjes van de toren en steek de balustrades langs de rand.
+Plantez les huit vitrages dans la galerie, puis coiffez-les avec le dessous du toit.|Push the eight lantern windows into the gallery, then cap them with the roof underside.|Stecken Sie die acht Laternenfenster in die Galerie und setzen Sie die Dachunterseite darauf.|Steek de acht lantaarnramen in de galerij en zet de onderkant van het dak erop.
+Empilez les tranches du toit, de la plus grande à la plus petite.|Stack the roof layers from the largest to the smallest.|Stapeln Sie die Dachschichten von der größten zur kleinsten.|Stapel de daklagen van groot naar klein.
+Montez la maison du gardien : le sol et les murs entre les deux pignons, puis le toit.|Build the keeper's house: the base and walls between the two gables, then the roof.|Bauen Sie das Wärterhaus: Boden und Wände zwischen die beiden Giebel, dann das Dach.|Bouw het huisje van de wachter: de bodem en muren tussen de twee gevels, daarna het dak.
+Russie|Russia|Russland|Rusland
+Canada|Canada|Kanada|Canada
+Chine|China|China|China
+États-Unis|United States|USA|Verenigde Staten
+Brésil|Brazil|Brasilien|Brazilië
+Australie|Australia|Australien|Australië
+Groenland|Greenland|Grönland|Groenland
+Kazakhstan|Kazakhstan|Kasachstan|Kazachstan
+Inde|India|Indien|India
+Argentine|Argentina|Argentinien|Argentinië
+Algérie|Algeria|Algerien|Algerije
+Mexique|Mexico|Mexiko|Mexico
+Arabie saoudite|Saudi Arabia|Saudi-Arabien|Saoedi-Arabië
+Mongolie|Mongolia|Mongolei|Mongolië
+Soudan|Sudan|Sudan|Soedan
+Iran|Iran|Iran|Iran
+Libye|Libya|Libyen|Libië
+Afrique du Sud|South Africa|Südafrika|Zuid-Afrika
+Pérou|Peru|Peru|Peru
+Mali|Mali|Mali|Mali
+Tchad|Chad|Tschad|Tsjaad
+Angola|Angola|Angola|Angola
+Niger|Niger|Niger|Niger
+Colombie|Colombia|Kolumbien|Colombia
+Éthiopie|Ethiopia|Äthiopien|Ethiopië
+Bolivie|Bolivia|Bolivien|Bolivia
+Mauritanie|Mauritania|Mauretanien|Mauritanië
+Égypte|Egypt|Ägypten|Egypte
+Pakistan|Pakistan|Pakistan|Pakistan
+Tanzanie|Tanzania|Tansania|Tanzania
+Nigeria|Nigeria|Nigeria|Nigeria
+Venezuela|Venezuela|Venezuela|Venezuela
+Turquie|Turkey|Türkei|Turkije
+Namibie|Namibia|Namibia|Namibië
+Mozambique|Mozambique|Mosambik|Mozambique
+Zambie|Zambia|Sambia|Zambia
+Chili|Chile|Chile|Chili
+Ukraine|Ukraine|Ukraine|Oekraïne
+Afghanistan|Afghanistan|Afghanistan|Afghanistan
+Birmanie|Myanmar|Myanmar|Myanmar
+France|France|Frankreich|Frankrijk
+Suède|Sweden|Schweden|Zweden
+Maroc|Morocco|Marokko|Marokko
+Soudan du Sud|South Sudan|Südsudan|Zuid-Soedan
+Centrafrique|Central African Rep.|Zentralafrika|Centr.-Afr. Rep.
+Madagascar|Madagascar|Madagaskar|Madagaskar
+Botswana|Botswana|Botsuana|Botswana
+Kenya|Kenya|Kenia|Kenia
+Espagne|Spain|Spanien|Spanje
+Turkménistan|Turkmenistan|Turkmenistan|Turkmenistan
+Ouzbékistan|Uzbekistan|Usbekistan|Oezbekistan
+Thaïlande|Thailand|Thailand|Thailand
+Indonésie|Indonesia|Indonesien|Indonesië
+Finlande|Finland|Finnland|Finland
+Irak|Iraq|Irak|Irak
+Somalie|Somalia|Somalia|Somalië
+Norvège|Norway|Norwegen|Noorwegen
+Cameroun|Cameroon|Kamerun|Kameroen
+Yémen|Yemen|Jemen|Jemen
+Allemagne|Germany|Deutschland|Duitsland
+Paraguay|Paraguay|Paraguay|Paraguay
+Pologne|Poland|Polen|Polen
+Zimbabwe|Zimbabwe|Simbabwe|Zimbabwe
+Papouasie|Papua N. Guinea|Papua-Neuguinea|Papoea
+Congo|Congo|Kongo|Congo
+Viêt Nam|Vietnam|Vietnam|Vietnam
+Oman|Oman|Oman|Oman
+Côte d'Ivoire|Ivory Coast|Elfenbeinküste|Ivoorkust
+Italie|Italy|Italien|Italië
+Roumanie|Romania|Rumänien|Roemenië
+Royaume-Uni|United Kingdom|Großbritannien|Ver. Koninkrijk
+Biélorussie|Belarus|Belarus|Belarus
+Burkina Faso|Burkina Faso|Burkina Faso|Burkina Faso
+Japon|Japan|Japan|Japan
+Gabon|Gabon|Gabun|Gabon
+Guinée|Guinea|Guinea|Guinee
+Équateur|Ecuador|Ecuador|Ecuador
+Ouganda|Uganda|Uganda|Oeganda
+Ghana|Ghana|Ghana|Ghana
+Laos|Laos|Laos|Laos
+Kirghizstan|Kyrgyzstan|Kirgisistan|Kirgizië
+Syrie|Syria|Syrien|Syrië
+Guyana|Guyana|Guyana|Guyana
+Sénégal|Senegal|Senegal|Senegal
+Uruguay|Uruguay|Uruguay|Uruguay
+Malaisie|Malaysia|Malaysia|Maleisië
+Cambodge|Cambodia|Kambodscha|Cambodja
+Nouvelle-Zélande|New Zealand|Neuseeland|Nieuw-Zeeland
+Tunisie|Tunisia|Tunesien|Tunesië
+Tadjikistan|Tajikistan|Tadschikistan|Tadzjikistan
+Népal|Nepal|Nepal|Nepal
+Islande|Iceland|Island|IJsland
+Bulgarie|Bulgaria|Bulgarien|Bulgarije
+Grèce|Greece|Griechenland|Griekenland
+Hongrie|Hungary|Ungarn|Hongarije
+Portugal|Portugal|Portugal|Portugal
+Autriche|Austria|Österreich|Oostenrijk
+Tchéquie|Czechia|Tschechien|Tsjechië
+Serbie|Serbia|Serbien|Servië
+Irlande|Ireland|Irland|Ierland
+Lettonie|Latvia|Lettland|Letland
+Lituanie|Lithuania|Litauen|Litouwen
+Estonie|Estonia|Estland|Estland
+Slovaquie|Slovakia|Slowakei|Slowakije
+Croatie|Croatia|Kroatien|Kroatië
+Bosnie|Bosnia|Bosnien|Bosnië
+Suisse|Switzerland|Schweiz|Zwitserland
+Pays-Bas|Netherlands|Niederlande|Nederland
+Belgique|Belgium|Belgien|België
+Danemark|Denmark|Dänemark|Denemarken
+Moldavie|Moldova|Moldau|Moldavië
+Albanie|Albania|Albanien|Albanië
+Slovénie|Slovenia|Slowenien|Slovenië
+Cuba|Cuba|Kuba|Cuba
+Philippines|Philippines|Philippinen|Filipijnen
+Géorgie|Georgia|Georgien|Georgië
+Azerbaïdjan|Azerbaijan|Aserbaidschan|Azerbeidzjan
+Luxembourg|Luxembourg|Luxemburg|Luxemburg
+Maison 1, Toit gauche|House 1, Left roof panel|Haus 1, Linke Dachfläche|Huisje 1, Linker dakdeel
+Maison 1, Toit droit|House 1, Right roof panel|Haus 1, Rechte Dachfläche|Huisje 1, Rechter dakdeel
+Maison 2, Toit gauche|House 2, Left roof panel|Haus 2, Linke Dachfläche|Huisje 2, Linker dakdeel
+Maison 2, Toit droit|House 2, Right roof panel|Haus 2, Rechte Dachfläche|Huisje 2, Rechter dakdeel
+Maison 3, Toit gauche|House 3, Left roof panel|Haus 3, Linke Dachfläche|Huisje 3, Linker dakdeel
+Maison 3, Toit droit|House 3, Right roof panel|Haus 3, Rechte Dachfläche|Huisje 3, Rechter dakdeel
+Église, Toit gauche|Church, Left roof panel|Kirche, Linke Dachfläche|Kerk, Linker dakdeel
+Église, Toit droit|Church, Right roof panel|Kirche, Rechte Dachfläche|Kerk, Rechter dakdeel
+RD Congo|DR Congo|DR Kongo|DR Congo
+Terrasse 1,|Terrace 1,|Terrasse 1,|Terras 1,
+Terrasse 2,|Terrace 2,|Terrasse 2,|Terras 2,
+Terrasse 3,|Terrace 3,|Terrasse 3,|Terras 3,
+Maison 1,|House 1,|Haus 1,|Huisje 1,
+Maison 2,|House 2,|Haus 2,|Huisje 2,
+Maison 3,|House 3,|Haus 3,|Huisje 3,
+Église,|Church,|Kirche,|Kerk,
