@@ -6880,3 +6880,368 @@ Toboggan|Slide|Rutsche|Glijbaan
 Plantez le toboggan et les deux marches : ce sont elles qui font tourner les dés.|Slot in the slide and the two steps: they are what make the dice tumble.|Stecken Sie die Rutsche und die beiden Stufen ein: Sie bringen die Würfel zum Drehen.|Steek de glijbaan en de twee treden erin: die laten de dobbelstenen tollen.
 Plantez l'arrière, le devant et le plateau.|Slot in the back, the front and the tray.|Stecken Sie die Rückwand, die Front und die Auslaufplatte ein.|Steek de achterkant, de voorkant en de uitloopplaat erin.
 mm de long.|mm long.|mm lang.|mm lang.
+Lune au mur|Moon wall light|Mond-Wandleuchte|Maan voor aan de muur
+Des cratères et un halo tout autour|Craters and a glow all around|Krater und ein Lichtschein ringsum|Kraters en een gloed rondom
+lune, lampe, applique, halo, cratère, chat, chambre, nuit|moon, lamp, wall light, glow, crater, cat, bedroom, night|mond, lampe, wandleuchte, lichtschein, krater, katze, schlafzimmer, nacht|maan, lamp, wandlamp, gloed, krater, kat, slaapkamer, nacht
+Horizon de ville|City skyline|Stadtsilhouette|Skyline van de stad
+Trois rangées d'immeubles éclairées|Three rows of buildings, lit up|Drei Reihen beleuchteter Häuser|Drie rijen verlichte gebouwen
+ville, horizon, immeubles, skyline, lumière, nuit, bruxelles|city, skyline, buildings, light, night, brussels|stadt, skyline, häuser, gebäude, licht, nacht, brüssel|stad, skyline, gebouwen, licht, nacht, brussel
+Vague en lames|Wave in blades|Welle aus Lamellen|Golf van lamellen
+Des lames qui dessinent une vague|Blades that draw a wave|Lamellen, die eine Welle zeichnen|Lamellen die een golf vormen
+sculpture, vague, lames, dune, montagne, déco, paramétrique|sculpture, wave, blades, dune, mountain, decor, parametric|skulptur, welle, lamellen, düne, berg, deko, parametrisch|sculptuur, golf, lamellen, duin, berg, decoratie, parametrisch
+Pinces pour guirlande LED|Clips for LED string lights|Clips für LED-Lichterketten|Clips voor een ledslinger
+Des motifs à clipser sur le fil|Motifs that clip onto the wire|Motive zum Aufstecken auf das Kabel|Motieven die op de draad klikken
+guirlande, led, pinces, étoile, coeur, fête, animaux, mer, jardin|string lights, led, clips, star, heart, party, animals, sea, garden|lichterkette, led, clips, stern, herz, fest, tiere, meer, garten|lichtslinger, led, clips, ster, hart, feest, dieren, zee, tuin
+Tête de cerf|Stag's head|Hirschkopf|Hertenkop
+Un trophée en tranches de bois|A trophy made of wooden slices|Eine Trophäe aus Holzscheiben|Een trofee van houten schijven
+cerf, trophée, tête, bois, mur, déco, chalet, forêt|stag, deer, trophy, head, antlers, wall, decor, chalet, forest|hirsch, trophäe, kopf, geweih, wand, deko, hütte, wald|hert, trofee, kop, gewei, muur, decoratie, chalet, bos
+Boîte cœur|Heart box|Herzdose|Hartendoos
+En couches collées, avec son couvercle|Glued layers, with its own lid|Aus geleimten Lagen, mit Deckel|In gelijmde lagen, met deksel
+boîte, coeur, bague, amour, saint-valentin, cadeau, chocolat|box, heart, ring, love, valentine, gift, chocolate|dose, herz, ring, liebe, valentinstag, geschenk, schokolade|doos, hart, ring, liefde, valentijn, cadeau, chocolade
+Un prénom et un dessin qui dépasse|A name and a design peeking out|Ein Name und ein Motiv, das herausschaut|Een naam en een tekening die eruit steekt
+marque-page, livre, lecture, prénom, cadeau, école|bookmark, book, reading, name, gift, school|lesezeichen, buch, lesen, name, geschenk, schule|boekenlegger, boek, lezen, naam, cadeau, school
+Carte en bois à monter|Wooden card to assemble|Holzkarte zum Zusammenstecken|Houten kaart om in elkaar te zetten
+Le dessin se détache et se plante|The design pops out and stands up|Das Motiv herauslösen und einstecken|De tekening komt los en blijft staan
+Biplan|Biplane|Doppeldecker|Dubbeldekker
+Deux ailes, des haubans et une hélice|Two wings, struts and a propeller|Zwei Flügel, Streben und ein Propeller|Twee vleugels, stijlen en een propeller
+avion, biplan, aile, hélice, maquette, pilote, vol|plane, biplane, wing, propeller, model, pilot, flight|flugzeug, doppeldecker, flügel, propeller, modell, pilot, flug|vliegtuig, dubbeldekker, vleugel, propeller, model, piloot, vlucht
+Une bulle, une queue, un grand rotor|A bubble, a tail, a big rotor|Eine Kanzel, ein Heck, ein großer Rotor|Een cockpit, een staart, een grote rotor
+hélicoptère, rotor, secours, maquette, vol|helicopter, rotor, rescue, model, flight|hubschrauber, rotor, rettung, modell, flug|helikopter, rotor, redding, model, vlucht
+Pont suspendu|Suspension bridge|Hängebrücke|Hangbrug
+Deux pylônes et des câbles en courbe|Two towers and curving cables|Zwei Pfeiler und geschwungene Seile|Twee pijlers en gebogen kabels
+pont, suspendu, câbles, pylône, maquette, architecture, train|bridge, suspension, cables, tower, model, architecture, train|brücke, hängebrücke, seile, pfeiler, modell, architektur, zug|brug, hangbrug, kabels, pijler, model, architectuur, trein
+Grue de chantier|Tower crane|Baukran|Torenkraan
+Flèche en treillis, cabine et crochet|Lattice jib, cab and hook|Ausleger, Kabine und Haken|Giek, cabine en haak
+Colonnes, fronton et marches|Columns, pediment and steps|Säulen, Giebel und Stufen|Zuilen, fronton en treden
+temple, colonnes, antique, grèce, rome, histoire, maquette, architecture|temple, columns, ancient, greece, rome, history, model, architecture|tempel, säulen, antik, griechenland, rom, geschichte, modell, architektur|tempel, zuilen, antiek, griekenland, rome, geschiedenis, model, architectuur
+Pagode|Pagoda|Pagode|Pagode
+Des toits d'étage en étage|Roof upon roof, storey by storey|Dach über Dach, Stockwerk für Stockwerk|Dak boven dak, verdieping na verdieping
+Squelette de dinosaure|Dinosaur skeleton|Dinosaurier-Skelett|Dinosaurusskelet
+Un long-cou à monter côte par côte|A long-neck to build rib by rib|Ein Langhals, Rippe für Rippe gebaut|Een langnek, rib voor rib opgebouwd
+dinosaure, squelette, côtes, musée, enfant, maquette, puzzle|dinosaur, skeleton, ribs, museum, child, model, puzzle|dinosaurier, skelett, rippen, museum, kind, modell, puzzle|dinosaurus, skelet, ribben, museum, kind, model, puzzel
+Montgolfière|Hot-air balloon|Heißluftballon|Luchtballon
+Huit fuseaux courbes et une nacelle|Eight curved ribs and a basket|Acht geschwungene Rippen und ein Korb|Acht gebogen ribben en een mand
+montgolfière, ballon, nacelle, chambre, mobile, lampe, maquette|balloon, hot air, basket, bedroom, mobile, lamp, model|ballon, heißluft, korb, kinderzimmer, mobile, lampe, modell|ballon, luchtballon, mand, slaapkamer, mobiel, lamp, model
+Catapulte|Catapult|Katapult|Katapult
+Elle lance vraiment : du papier !|It really shoots: paper!|Es schießt wirklich: Papier!|Hij schiet echt: papier!
+catapulte, moyen âge, élastique, lancer, maquette, jeu|catapult, middle ages, elastic, throw, model, game|katapult, mittelalter, gummi, werfen, modell, spiel|katapult, middeleeuwen, elastiek, gooien, model, spel
+Éolienne|Wind turbine|Windrad|Windturbine
+Trois pales sur une vis : elle tourne|Three blades on a bolt: it turns|Drei Flügel auf einer Schraube: Es dreht sich|Drie wieken op een bout: hij draait
+éolienne, vent, énergie, pales, école, maquette|wind, turbine, energy, blades, school, model|windrad, wind, energie, flügel, schule, modell|windturbine, wind, energie, wieken, school, model
+Le bon écart pour un noir uni|The right spacing for an even black|Der richtige Abstand für ein gleichmäßiges Schwarz|De juiste afstand voor egaal zwart
+interligne, écart, lignes, intervalle, gravure, réglage, test|line, spacing, interval, engraving, settings, test|linien, abstand, intervall, gravur, einstellung, test|lijnen, afstand, interval, graveren, instelling, test
+Puissance et passages, essai par essai|Power and passes, step by step|Leistung und Durchgänge, Feld für Feld|Vermogen en gangen, vakje per vakje
+noir, foncé, gravure, puissance, passages, contraste, réglage, test|black, dark, engraving, power, passes, contrast, settings, test|schwarz, dunkel, gravur, leistung, durchgänge, kontrast, einstellung, test|zwart, donker, graveren, vermogen, gangen, contrast, instelling, test
+Textes, trous, ponts et pointes|Text, holes, bridges and points|Texte, Löcher, Stege und Spitzen|Tekst, gaatjes, bruggetjes en punten
+détails, petit, texte, trou, pont, précision, réglage, test|details, small, text, hole, bridge, precision, settings, test|details, klein, text, loch, steg, genauigkeit, einstellung, test|details, klein, tekst, gat, brug, precisie, instelling, test
+Un cercle qui se ferme bien, ou pas|Does the circle close, or not?|Schließt sich der Kreis oder nicht?|Sluit de cirkel mooi, of niet?
+cercle, rond, courroie, ovale, précision, réglage, test|circle, round, belt, oval, precision, settings, test|kreis, rund, riemen, oval, genauigkeit, einstellung, test|cirkel, rond, riem, ovaal, precisie, instelling, test
+Deux rangées pour comparer|Two rows to compare|Zwei Reihen zum Vergleichen|Twee rijen om te vergelijken
+air, assistance, pompe, fumée, découpe, réglage, test|air, air assist, pump, smoke, cutting, settings, test|luft, luftunterstützung, pumpe, rauch, schneiden, einstellung, test|lucht, luchtondersteuning, pomp, rook, snijden, instelling, test
+Un avion des débuts, avec ses deux ailes, ses haubans et son hélice.|An early aeroplane with two wings, its struts and a propeller.|Ein Flugzeug aus den Anfängen, mit zwei Flügeln, Streben und Propeller.|Een vliegtuig uit de begintijd, met twee vleugels, stijlen en een propeller.
+Immatriculation|Registration|Kennzeichen|Registratie
+Arrondissez un peu les fentes si une pièce force : ne tapez jamais dessus.|Sand the slots a little if a part feels tight: never hammer it in.|Schleifen Sie die Schlitze etwas nach, wenn ein Teil klemmt: niemals hämmern.|Schuur de sleuven wat bij als een onderdeel klemt: nooit met een hamer slaan.
+Commencez par les ailes, puis glissez les montants entre les deux.|Start with the wings, then slide the struts between them.|Beginnen Sie mit den Flügeln und schieben Sie dann die Streben dazwischen.|Begin met de vleugels en schuif dan de stijlen ertussen.
+L'hélice peut tourner sur un petit clou : ne la collez pas.|The propeller can turn on a small nail: do not glue it.|Der Propeller kann sich auf einem kleinen Nagel drehen: nicht festleimen.|De propeller kan op een spijkertje draaien: lijm hem niet vast.
+Fuselage|Fuselage|Rumpf|Romp
+Aile du bas|Lower wing|Unterer Flügel|Ondervleugel
+Aile du haut|Upper wing|Oberer Flügel|Bovenvleugel
+Montant d'aile|Wing strut|Flügelstrebe|Vleugelstijl
+Empennage|Tailplane|Höhenleitwerk|Staartvlak
+Train d'atterrissage|Landing gear|Fahrwerk|Landingsgestel
+Glissez l'aile du bas et l'empennage dans le fuselage.|Slide the lower wing and the tailplane into the fuselage.|Schieben Sie den unteren Flügel und das Höhenleitwerk in den Rumpf.|Schuif de ondervleugel en het staartvlak in de romp.
+Posez les quatre montants, puis l'aile du haut.|Fit the four struts, then the upper wing.|Setzen Sie die vier Streben ein, dann den oberen Flügel.|Plaats de vier stijlen en daarna de bovenvleugel.
+Ajoutez le train, les roues et l'hélice.|Add the landing gear, the wheels and the propeller.|Ergänzen Sie Fahrwerk, Räder und Propeller.|Voeg het landingsgestel, de wielen en de propeller toe.
+Envergure :|Wingspan:|Spannweite:|Spanwijdte:
+Une boîte en forme de cœur, en couches collées, pour une bague, un mot ou des chocolats.|A heart-shaped box in glued layers, for a ring, a note or chocolates.|Eine herzförmige Dose aus geleimten Lagen, für einen Ring, ein Briefchen oder Pralinen.|Een hartvormige doos in gelijmde lagen, voor een ring, een briefje of chocolaatjes.
+Hauteur, en plaques|Height, in sheets|Höhe, in Platten|Hoogte, in platen
+Pour toi|For you|Für dich|Voor jou
+Collez les couches sous un gros livre et essuyez la colle à l'intérieur.|Glue the layers under a heavy book and wipe the glue off inside.|Leimen Sie die Lagen unter einem schweren Buch und wischen Sie innen den Leim ab.|Lijm de lagen onder een zwaar boek en veeg de lijm aan de binnenkant weg.
+Une feutrine au fond fait un bel écrin.|Felt on the bottom makes a lovely case.|Filz auf dem Boden macht daraus ein schönes Etui.|Vilt op de bodem maakt er een mooi etui van.
+Le couvercle tient par son petit cœur intérieur.|The lid is held by the small heart underneath.|Der Deckel hält durch das kleine Herz darunter.|Het deksel blijft zitten door het kleine hart eronder.
+Cœur du couvercle|Lid heart|Herz des Deckels|Hart van het deksel
+Collez toutes les couches sur le fond.|Glue all the layers onto the bottom.|Leimen Sie alle Lagen auf den Boden.|Lijm alle lagen op de bodem.
+Collez le petit cœur bien centré sous le couvercle.|Glue the small heart well centred under the lid.|Leimen Sie das kleine Herz genau mittig unter den Deckel.|Lijm het kleine hart goed in het midden onder het deksel.
+Trois boules, un chapeau, une carotte : il ne fondra pas.|Three balls, a hat, a carrot: this one will not melt.|Drei Kugeln, ein Hut, eine Karotte: Dieser schmilzt nicht.|Drie bollen, een hoed, een wortel: deze smelt niet.
+Brrr…|Brrr…|Brrr…|Brrr…
+Enfilez le bord du chapeau par le haut avant de coller.|Slip the hat brim on from above before gluing.|Schieben Sie die Hutkrempe vor dem Leimen von oben auf.|Schuif de hoedrand er van bovenaf op voor je lijmt.
+Collez la carotte un peu de travers : il a l'air plus vivant.|Glue the carrot slightly crooked: he looks more alive.|Leimen Sie die Karotte etwas schief an: So wirkt er lebendiger.|Lijm de wortel een beetje scheef: dan lijkt hij levendiger.
+Peignez-le en blanc avant le montage : c'est bien plus facile.|Paint it white before assembly: it is much easier.|Malen Sie ihn vor dem Zusammenbau weiß an: Das ist viel einfacher.|Verf hem wit voor je hem in elkaar zet: dat is veel makkelijker.
+Bonhomme|Snowman|Schneemann|Sneeuwpop
+Bonhomme croisé|Crossed snowman|Gekreuzter Schneemann|Gekruiste sneeuwpop
+Bord du chapeau|Hat brim|Hutkrempe|Hoedrand
+Ruban du chapeau|Hat ribbon|Hutband|Hoedlint
+Croisez les deux silhouettes.|Cross the two silhouettes.|Kreuzen Sie die beiden Silhouetten.|Kruis de twee silhouetten.
+Enfilez le bord du chapeau, puis le ruban.|Slip on the hat brim, then the ribbon.|Schieben Sie die Hutkrempe auf, dann das Band.|Schuif de hoedrand erop en daarna het lint.
+Collez la carotte et les deux bras.|Glue the carrot and the two arms.|Leimen Sie die Karotte und die beiden Arme an.|Lijm de wortel en de twee armen.
+Une carte à poster : le destinataire détache le dessin et le plante dans la fente.|A card to post: the recipient pops out the design and stands it in the slot.|Eine Karte zum Verschicken: Der Empfänger löst das Motiv heraus und steckt es in den Schlitz.|Een kaart om te versturen: de ontvanger haalt de tekening eruit en steekt ze in de sleuf.
+Message|Message|Nachricht|Boodschap
+Signature|Signature|Unterschrift|Handtekening
+Toute la famille|The whole family|Die ganze Familie|De hele familie
+Deux petites attaches de papier collant tiennent le dessin dans son trou pendant le voyage.|Two small bits of sticky tape keep the design in place on its journey.|Zwei kleine Stücke Klebeband halten das Motiv unterwegs an seinem Platz.|Twee kleine stukjes plakband houden de tekening onderweg op haar plaats.
+Prenez une enveloppe rigide ou à bulles, et vérifiez le tarif postal.|Use a stiff or padded envelope, and check the postage.|Nehmen Sie einen festen oder gepolsterten Umschlag und prüfen Sie das Porto.|Gebruik een stevige envelop of een bubbelenvelop en controleer het porto.
+Au dos, il reste de la place pour écrire à la main.|There is room on the back for a handwritten note.|Auf der Rückseite ist Platz für ein paar handgeschriebene Worte.|Op de achterkant is er plaats om met de hand te schrijven.
+Dessin à planter|Stand-up design|Motiv zum Einstecken|Tekening om te planten
+Posez la carte à plat.|Lay the card flat.|Legen Sie die Karte flach hin.|Leg de kaart plat.
+Détachez le dessin et plantez-le dans la fente.|Pop out the design and stand it in the slot.|Lösen Sie das Motiv heraus und stecken Sie es in den Schlitz.|Haal de tekening eruit en steek ze in de sleuf.
+Elle lance vraiment : des boulettes de papier, à la force d'un élastique.|It really shoots: paper balls, powered by an elastic band.|Es schießt wirklich: Papierkugeln, mit der Kraft eines Gummibands.|Hij schiet echt: papieren propjes, met de kracht van een elastiek.
+Lancez seulement du papier ou de la mousse, jamais vers un visage ni vers un animal.|Only shoot paper or foam, never towards a face or an animal.|Schießen Sie nur Papier oder Schaumstoff, nie in Richtung eines Gesichts oder eines Tieres.|Schiet alleen papier of schuim, nooit naar een gezicht of een dier.
+Il faut une tige ronde de 6 mm : elle porte le bras.|You need a 6 mm round rod: it carries the arm.|Sie brauchen einen Rundstab mit 6 mm: Er trägt den Arm.|Je hebt een rond stokje van 6 mm nodig: dat draagt de arm.
+Tendez l'élastique entre la traverse du haut et le bras.|Stretch the elastic between the top crossbar and the arm.|Spannen Sie das Gummi zwischen die obere Querstrebe und den Arm.|Span het elastiek tussen de bovenste dwarsbalk en de arm.
+Butée du bras|Arm stop|Anschlag des Arms|Aanslag van de arm
+Bord du godet|Cup rim|Rand des Löffels|Rand van de schep
+Fond du godet|Cup base|Boden des Löffels|Bodem van de schep
+Couchez un flanc à plat.|Lay one side flat.|Legen Sie eine Seite flach hin.|Leg één zijkant plat.
+Plantez les traverses et la butée.|Slot in the crossbars and the stop.|Stecken Sie die Querstreben und den Anschlag ein.|Steek de dwarsbalken en de aanslag erin.
+Collez le bras en deux épaisseurs, puis le godet.|Glue the arm in two layers, then the cup.|Leimen Sie den Arm in zwei Lagen, dann den Löffel.|Lijm de arm in twee lagen en daarna de schep.
+Passez la tige ronde dans les flancs et le bras, puis collez les roues.|Push the rod through the sides and the arm, then glue the wheels.|Schieben Sie den Rundstab durch die Seiten und den Arm, dann leimen Sie die Räder an.|Steek het stokje door de zijkanten en de arm en lijm dan de wielen.
+Bras de|Arm of|Arm von|Arm van
+Un grand long-cou à monter comme au musée, côte par côte.|A tall long-neck to build as in a museum, rib by rib.|Ein großer Langhals zum Aufbauen wie im Museum, Rippe für Rippe.|Een grote langnek om op te bouwen zoals in het museum, rib voor rib.
+Léonosaure|Leonosaurus|Leonosaurus|Leonosaurus
+Les côtes sont numérotées dans l'ordre : gardez-les triées en les sortant du laser.|The ribs are numbered in order: keep them sorted as they leave the laser.|Die Rippen sind der Reihe nach nummeriert: Lassen Sie sie sortiert, wenn sie aus dem Laser kommen.|De ribben zijn op volgorde genummerd: hou ze gesorteerd als ze uit de laser komen.
+Donnez-lui votre prénom : personne n'a encore trouvé ce dinosaure-là.|Give it your own name: nobody has discovered this dinosaur yet.|Geben Sie ihm Ihren Namen: Diesen Dinosaurier hat noch niemand entdeckt.|Geef hem je eigen naam: deze dinosaurus heeft nog niemand ontdekt.
+Colonne et crâne|Spine and skull|Wirbelsäule und Schädel|Wervelkolom en schedel
+Pattes avant|Front legs|Vorderbeine|Voorpoten
+Pattes arrière|Back legs|Hinterbeine|Achterpoten
+Côte|Rib|Rippe|Rib
+Posez la colonne sur les deux paires de pattes.|Set the spine on the two pairs of legs.|Setzen Sie die Wirbelsäule auf die beiden Beinpaare.|Zet de wervelkolom op de twee paar poten.
+Descendez les côtes par le haut, dans l'ordre.|Lower the ribs from above, in order.|Setzen Sie die Rippen der Reihe nach von oben ein.|Laat de ribben van bovenaf zakken, op volgorde.
+Plantez les pattes dans le socle.|Slot the legs into the base.|Stecken Sie die Beine in den Sockel.|Steek de poten in de voet.
+mm du museau à la queue.|mm from nose to tail.|mm von der Schnauze bis zum Schwanz.|mm van snuit tot staart.
+Trois pales sur une vis : un souffle, et elle tourne.|Three blades on a bolt: one breath and it turns.|Drei Flügel auf einer Schraube: ein Hauch, und es dreht sich.|Drie wieken op een bout: één zuchtje en hij draait.
+Hauteur du mât (mm)|Mast height (mm)|Höhe des Masts (mm)|Hoogte van de mast (mm)
+Longueur d'une pale (mm)|Blade length (mm)|Länge eines Flügels (mm)|Lengte van een wiek (mm)
+Bon vent !|Fair winds!|Guten Wind!|Goede wind!
+Poncez les pales en biais, toutes dans le même sens : le vent les pousse mieux.|Sand the blades at an angle, all the same way: the wind pushes them better.|Schleifen Sie die Flügel schräg, alle in die gleiche Richtung: So greift der Wind besser.|Schuur de wieken schuin, allemaal in dezelfde richting: dan vat de wind beter.
+Idéale pour un exposé sur l'énergie.|Ideal for a school talk on energy.|Ideal für ein Referat über Energie.|Ideaal voor een spreekbeurt over energie.
+Mât et tête|Mast and head|Mast und Kopf|Mast en kop
+Joue de tête|Head cheek|Kopfbacke|Wang van de kop
+Pales|Blades|Flügel|Wieken
+Croisez les deux moitiés du mât.|Cross the two halves of the mast.|Kreuzen Sie die beiden Hälften des Masts.|Kruis de twee helften van de mast.
+Collez les joues de chaque côté de la tête.|Glue the cheeks on each side of the head.|Leimen Sie die Backen auf beide Seiten des Kopfs.|Lijm de wangen aan weerszijden van de kop.
+Vissez les pales et le nez devant, sans serrer.|Bolt the blades and the nose on the front, without tightening.|Schrauben Sie Flügel und Nase vorn an, ohne festzuziehen.|Schroef de wieken en de neus vooraan vast, zonder aan te spannen.
+mm de haut, pales comprises.|mm tall, blades included.|mm hoch, mit Flügeln.|mm hoog, wieken inbegrepen.
+Étoiles sur pied|Standing stars|Sterne mit Fuß|Sterren op een voet
+Des étoiles croisées en trois tailles : une grappe lumineuse pour le rebord de fenêtre.|Crossed stars in three sizes: a bright cluster for the windowsill.|Gekreuzte Sterne in drei Größen: eine leuchtende Gruppe für die Fensterbank.|Gekruiste sterren in drie maten: een lichtend groepje voor de vensterbank.
+Hauteur de la plus grande (mm)|Height of the tallest (mm)|Höhe des größten (mm)|Hoogte van de grootste (mm)
+Nombre d'étoiles|Number of stars|Anzahl der Sterne|Aantal sterren
+Découpe intérieure|Inner cut-out|Ausschnitt innen|Uitsnijding binnenin
+Pleine, gravée|Solid, engraved|Voll, graviert|Vol, gegraveerd
+Posez une petite guirlande LED au pied.|Lay a small LED string at the foot.|Legen Sie eine kleine LED-Lichterkette an den Fuß.|Leg een kleine ledslinger aan de voet.
+Des hauteurs différentes rendent mieux qu'une rangée bien droite.|Different heights look better than a neat row.|Verschiedene Höhen wirken schöner als eine gerade Reihe.|Verschillende hoogtes ogen mooier dan een strakke rij.
+Étoile croisée|Crossed star|Gekreuzter Stern|Gekruiste ster
+Croisez les étoiles deux par deux.|Cross the stars in pairs.|Kreuzen Sie die Sterne paarweise.|Kruis de sterren twee aan twee.
+Plantez chaque étoile dans son socle.|Slot each star into its base.|Stecken Sie jeden Stern in seinen Sockel.|Steek elke ster in haar voet.
+Sa flèche en treillis, sa cabine et son crochet : la reine du chantier.|Lattice jib, cab and hook: the queen of the building site.|Ausleger, Kabine und Haken: die Königin der Baustelle.|Giek, cabine en haak: de koningin van de bouwplaats.
+Le crochet pend au bout d'un fil : on peut vraiment lever une petite charge.|The hook hangs from a thread: it can really lift a small load.|Der Haken hängt an einem Faden: Er kann wirklich eine kleine Last heben.|De haak hangt aan een draad: je kunt er echt een kleine last mee tillen.
+Collez une rondelle ou deux sous le socle si la charge est lourde.|Glue a washer or two under the base if the load is heavy.|Kleben Sie ein, zwei Unterlegscheiben unter den Sockel, wenn die Last schwer ist.|Lijm een of twee ringen onder de voet als de last zwaar is.
+Mât et flèche|Mast and jib|Mast und Ausleger|Mast en giek
+Cabine|Cab|Kabine|Cabine
+Contrepoids|Counterweight|Gegengewicht|Tegengewicht
+Glissez le mât croisé dans le mât de la flèche.|Slide the crossed mast into the main mast.|Schieben Sie den gekreuzten Mast in den Hauptmast.|Schuif de gekruiste mast in de hoofdmast.
+Plantez le tout dans les deux socles.|Slot everything into the two bases.|Stecken Sie alles in die beiden Sockel.|Steek alles in de twee voeten.
+Collez la cabine et le contrepoids, puis suspendez le crochet.|Glue the cab and the counterweight, then hang the hook.|Leimen Sie Kabine und Gegengewicht an, dann hängen Sie den Haken ein.|Lijm de cabine en het tegengewicht en hang dan de haak op.
+Flèche de|Jib of|Ausleger von|Giek van
+Des petits motifs qui se clipsent sur le fil d'une guirlande : une déco pour chaque fête.|Small motifs that clip onto a string of lights: décor for every occasion.|Kleine Motive zum Aufstecken auf eine Lichterkette: Deko für jedes Fest.|Kleine motieven die op een lichtslinger klikken: decoratie voor elk feest.
+Étoiles et cœurs|Stars and hearts|Sterne und Herzen|Sterren en harten
+Nombre de pinces|Number of clips|Anzahl der Clips|Aantal clips
+Diamètre du fil (mm)|Wire diameter (mm)|Durchmesser des Kabels (mm)|Diameter van de draad (mm)
+Mesurez le fil de votre guirlande : la fente doit serrer un peu.|Measure the wire of your string lights: the slot should grip slightly.|Messen Sie das Kabel Ihrer Lichterkette: Der Schlitz soll leicht klemmen.|Meet de draad van je lichtslinger: de sleuf moet licht klemmen.
+N'utilisez que des guirlandes LED en basse tension.|Use only low-voltage LED string lights.|Verwenden Sie nur LED-Lichterketten mit Niederspannung.|Gebruik alleen ledslingers op laagspanning.
+Glissez le fil dans la fente, la petite lampe derrière le motif.|Slide the wire into the slot, with the bulb behind the motif.|Schieben Sie das Kabel in den Schlitz, das Lämpchen hinter dem Motiv.|Schuif de draad in de sleuf, met het lampje achter het motief.
+Pince|Clip|Clip|Clip
+Fente pour un fil de|Slot for a wire of|Schlitz für ein Kabel von|Sleuf voor een draad van
+Une bulle, une queue, un grand rotor : une maquette vite montée.|A bubble, a tail, a big rotor: a model that is quick to build.|Eine Kanzel, ein Heck, ein großer Rotor: ein schnell gebautes Modell.|Een cockpit, een staart, een grote rotor: een snel gebouwd model.
+Une goutte de colle suffit sous le rotor.|One drop of glue under the rotor is enough.|Ein Tropfen Leim unter dem Rotor genügt.|Eén druppel lijm onder de rotor is genoeg.
+Écrivez votre propre nom sur la queue.|Write your own name on the tail.|Schreiben Sie Ihren eigenen Namen auf das Heck.|Zet je eigen naam op de staart.
+Flanc de cabine|Cabin side|Kabinenseite|Zijkant van de cabine
+Support de patin|Skid support|Kufenträger|Steun van de ski
+Patin|Skid|Kufe|Landingsski
+Stabilisateur|Stabiliser|Stabilisator|Stabilisator
+Rotor|Rotor|Rotor|Rotor
+Rotor de queue|Tail rotor|Heckrotor|Staartrotor
+Collez deux flancs de chaque côté de la cabine.|Glue two sides onto each face of the cabin.|Leimen Sie auf jede Seite der Kabine zwei Seitenteile.|Lijm twee zijkanten aan elke kant van de cabine.
+Emboîtez les supports, puis les patins.|Fit the supports, then the skids.|Stecken Sie die Träger auf, dann die Kufen.|Plaats de steunen en daarna de ski's.
+Ajoutez le stabilisateur et les deux rotors.|Add the stabiliser and the two rotors.|Ergänzen Sie den Stabilisator und die beiden Rotoren.|Voeg de stabilisator en de twee rotors toe.
+Rotor de|Rotor of|Rotor von|Rotor van
+Trois rangées d'immeubles et de la lumière entre elles : votre ville à la tombée du jour.|Three rows of buildings with light between them: your city at dusk.|Drei Häuserreihen mit Licht dazwischen: Ihre Stadt in der Dämmerung.|Drie rijen gebouwen met licht ertussen: jouw stad bij valavond.
+Nom de la ville|City name|Name der Stadt|Naam van de stad
+Bruxelles|Brussels|Brüssel|Brussel
+Dessin au hasard|Random design|Zufallsmuster|Willekeurig ontwerp
+Glissez une guirlande LED fine entre les rangées.|Slip a thin LED string between the rows.|Legen Sie eine dünne LED-Lichterkette zwischen die Reihen.|Leg een dunne ledslinger tussen de rijen.
+Changez le nombre du hasard jusqu'à trouver des toits qui vous plaisent.|Change the random number until you find rooftops you like.|Ändern Sie die Zufallszahl, bis Ihnen die Dächer gefallen.|Verander het willekeurige getal tot je daken vindt die je bevallen.
+Rangée|Row|Reihe|Rij
+Plantez les trois rangées, la plus haute derrière.|Slot in the three rows, the tallest at the back.|Stecken Sie die drei Reihen ein, die höchste hinten.|Steek de drie rijen erin, de hoogste achteraan.
+Trois rangées, espacées de|Three rows, spaced|Drei Reihen, Abstand|Drie rijen, tussenafstand
+Un grand disque gravé de cratères, avec un halo doux tout autour.|A big disc engraved with craters, with a soft glow all around.|Eine große Scheibe mit gravierten Kratern und sanftem Lichtschein ringsum.|Een grote schijf met gegraveerde kraters en een zachte gloed rondom.
+Épaisseur, en plaques|Thickness, in sheets|Dicke, in Platten|Dikte, in platen
+Silhouette devant la lune|Silhouette in front of the moon|Silhouette vor dem Mond|Silhouet voor de maan
+Cratères gravés|Engraved craters|Gravierte Krater|Gegraveerde kraters
+Collez un ruban LED sur le bord des anneaux, tourné vers l'extérieur.|Stick an LED strip to the edge of the rings, facing outwards.|Kleben Sie einen LED-Streifen auf den Rand der Ringe, nach außen gerichtet.|Kleef een ledstrip op de rand van de ringen, naar buiten gericht.
+Prenez un ruban en basse tension, avec son bloc d'alimentation du commerce.|Use a low-voltage strip with its shop-bought power supply.|Nehmen Sie einen Niederspannungsstreifen mit gekauftem Netzteil.|Gebruik een laagspanningsstrip met een gekochte voeding.
+Posez-la sur une étagère ou accrochez-la avec les deux trous du dos.|Stand it on a shelf, or hang it by the two holes in the back.|Stellen Sie sie auf ein Regal oder hängen Sie sie an den beiden Löchern der Rückseite auf.|Zet hem op een plank of hang hem op aan de twee gaten in de achterkant.
+Quart d'anneau|Quarter ring|Viertelring|Kwart ring
+Collez les quarts d'anneau sur le dos, en décalant les joints. Le premier rang laisse passer le fil.|Glue the quarter rings onto the back, staggering the joints. The first layer lets the wire through.|Leimen Sie die Viertelringe versetzt auf die Rückseite. Die erste Lage lässt das Kabel durch.|Lijm de kwart ringen op de achterkant, met verspringende naden. De eerste laag laat de draad door.
+Collez la lune, puis la silhouette.|Glue the moon, then the silhouette.|Leimen Sie den Mond auf, dann die Silhouette.|Lijm de maan en daarna het silhouet.
+Halo de|Glow of|Lichtschein von|Gloed van
+Lutin assis|Sitting elf|Sitzender Wichtel|Zittende kerstelf
+Il s'assied au bord d'une étagère et balance ses jambes. Il change de place la nuit, paraît-il.|He sits on the edge of a shelf and swings his legs. They say he moves at night.|Er sitzt auf der Regalkante und baumelt mit den Beinen. Nachts soll er den Platz wechseln.|Hij zit op de rand van een plank en laat zijn benen bengelen. 's Nachts verhuist hij, zegt men.
+Hauteur du buste (mm)|Body height (mm)|Höhe des Oberkörpers (mm)|Hoogte van het bovenlijf (mm)
+Prénom du lutin|Elf's name|Name des Wichtels|Naam van de elf
+Pipo|Pipo|Pipo|Pipo
+Deux petites vis de 3 mm avec un écrou laissent bouger les jambes.|Two small 3 mm bolts with a nut let the legs move.|Zwei kleine 3-mm-Schrauben mit Mutter lassen die Beine baumeln.|Twee boutjes van 3 mm met een moer laten de benen bewegen.
+Lestez l'assise avec une pièce de monnaie s'il penche en avant.|Weigh the seat down with a coin if he leans forward.|Beschweren Sie den Sitz mit einer Münze, wenn er nach vorn kippt.|Verzwaar de zitting met een muntstuk als hij naar voren helt.
+Faites-en un par enfant, avec son prénom sur le ventre.|Make one per child, with a name on the belly.|Machen Sie einen pro Kind, mit dem Namen auf dem Bauch.|Maak er één per kind, met de naam op de buik.
+Lutin|Elf|Wichtel|Elf
+Patte de jambe|Leg tab|Beinlasche|Lip voor het been
+Jambe gauche|Left leg|Linkes Bein|Linkerbeen
+Jambe droite|Right leg|Rechtes Bein|Rechterbeen
+Plantez le lutin dans son assise.|Slot the elf into his seat.|Stecken Sie den Wichtel in seinen Sitz.|Steek de elf in zijn zitting.
+Collez les deux pattes sur le chant avant de l'assise.|Glue the two tabs onto the front edge of the seat.|Leimen Sie die beiden Laschen an die Vorderkante des Sitzes.|Lijm de twee lippen op de voorrand van de zitting.
+Vissez les jambes sans serrer : elles se balancent.|Bolt on the legs without tightening: they swing.|Schrauben Sie die Beine an, ohne festzuziehen: Sie baumeln.|Schroef de benen vast zonder aan te spannen: ze bengelen.
+mm avec les jambes.|mm including the legs.|mm mit den Beinen.|mm met de benen.
+Un prénom et un petit dessin qui dépasse du livre : à offrir par cinq.|A name and a little design peeking out of the book: give them by the handful.|Ein Name und ein kleines Motiv, das aus dem Buch schaut: ideal zum Verschenken im Fünferpack.|Een naam en een tekeningetje dat uit het boek steekt: om per vijf cadeau te geven.
+Emma, Noah, Papa, Mamie|Emma, Noah, Dad, Granny|Emma, Noah, Papa, Oma|Emma, Noah, Papa, Oma
+Choisissez du bois très fin, un millimètre environ : le livre se ferme mieux.|Choose very thin wood, about one millimetre: the book closes better.|Wählen Sie sehr dünnes Holz, etwa einen Millimeter: So schließt das Buch besser.|Kies heel dun hout, ongeveer één millimeter: dan sluit het boek beter.
+Un ruban passé dans le trou du bas finit bien le cadeau.|A ribbon through the bottom hole finishes the gift nicely.|Ein Band durch das untere Loch rundet das Geschenk schön ab.|Een lintje door het onderste gaatje werkt het cadeau mooi af.
+Poncez les bords au papier fin pour ne pas marquer les pages.|Sand the edges with fine paper so the pages stay unmarked.|Schleifen Sie die Kanten mit feinem Papier, damit die Seiten sauber bleiben.|Schuur de randen met fijn papier zodat de bladzijden niet beschadigen.
+Marque-page|Bookmark|Lesezeichen|Boekenlegger
+Pour un livre, prenez plutôt un bois de 1 à 2 mm.|For a book, 1 to 2 mm wood is better.|Für ein Buch nehmen Sie besser Holz mit 1 bis 2 mm.|Neem voor een boek liever hout van 1 tot 2 mm.
+Huit fuseaux courbes et sa nacelle : à poser, à suspendre, à éclairer.|Eight curved ribs and a basket: to stand, to hang, to light up.|Acht geschwungene Rippen und ein Korb: zum Hinstellen, Aufhängen, Beleuchten.|Acht gebogen ribben en een mand: om neer te zetten, op te hangen, te verlichten.
+Nombre de fuseaux|Number of ribs|Anzahl der Rippen|Aantal ribben
+Bougie LED dans la nacelle|LED candle in the basket|LED-Kerze im Korb|Ledkaars in de mand
+Suspendue au-dessus d'un berceau, accrochez-la hors de portée des mains.|Above a cot, hang it well out of reach of little hands.|Über einem Kinderbett hängen Sie ihn außer Reichweite der Hände auf.|Hang hem boven een wieg buiten het bereik van kleine handjes.
+Une couleur sur deux la rend très gaie.|Alternate two colours for a cheerful look.|Zwei Farben im Wechsel machen ihn sehr fröhlich.|Met om en om een andere kleur wordt hij heel vrolijk.
+Fuseau|Balloon rib|Ballonrippe|Ballonrib
+Disque du haut|Top disc|Obere Scheibe|Bovenste schijf
+Fond de la nacelle|Basket bottom|Korbboden|Bodem van de mand
+Glissez les fuseaux autour du disque du haut et du fond de la nacelle.|Slide the ribs around the top disc and the basket bottom.|Schieben Sie die Rippen um die obere Scheibe und den Korbboden.|Schuif de ribben rond de bovenste schijf en de bodem van de mand.
+Placez l'anneau du milieu avant de fermer le dernier fuseau.|Place the middle ring before you close the last rib.|Setzen Sie den mittleren Ring ein, bevor Sie die letzte Rippe schließen.|Plaats de middelste ring voor je de laatste rib sluit.
+Diamètre :|Diameter:|Durchmesser:|Diameter:
+Des toits qui rapetissent d'étage en étage : une tour légère, éclairée par une bougie LED si vous voulez.|Roofs that shrink storey by storey: a light tower, lit by an LED candle if you like.|Dächer, die nach oben kleiner werden: ein leichter Turm, auf Wunsch mit LED-Kerze.|Daken die per verdieping kleiner worden: een lichte toren, met een ledkaars als je wilt.
+Largeur du grand toit (mm)|Width of the largest roof (mm)|Breite des größten Dachs (mm)|Breedte van het grootste dak (mm)
+Enfilez les toits du plus grand au plus petit : chacun bute sur son épaule.|Slip on the roofs from largest to smallest: each one rests on its own ledge.|Schieben Sie die Dächer vom größten zum kleinsten auf: Jedes ruht auf seinem Absatz.|Schuif de daken erop van groot naar klein: elk rust op zijn eigen rand.
+Rouge et noir, ou bois brut : les deux lui vont bien.|Red and black, or bare wood: both suit it.|Rot und Schwarz oder naturbelassen: Beides steht ihr gut.|Rood en zwart of blank hout: allebei staan ze haar goed.
+Tour|Tower|Turm|Toren
+Tour croisée|Crossed tower|Gekreuzter Turm|Gekruiste toren
+Croisez les deux moitiés de la tour.|Cross the two halves of the tower.|Kreuzen Sie die beiden Hälften des Turms.|Kruis de twee helften van de toren.
+Enfilez les toits par le haut, le plus grand d'abord.|Slip on the roofs from above, largest first.|Schieben Sie die Dächer von oben auf, das größte zuerst.|Schuif de daken er van bovenaf op, het grootste eerst.
+étages.|storeys.|Stockwerke.|verdiepingen.
+Plateau du Père Noël|Tray for Santa|Tablett für den Weihnachtsmann|Dienblad voor de Kerstman
+Un verre de lait, trois biscuits, une carotte pour les rennes : tout a sa place le soir du 24.|A glass of milk, three biscuits, a carrot for the reindeer: everything in its place on Christmas Eve.|Ein Glas Milch, drei Kekse, eine Karotte für die Rentiere: Alles hat am Heiligabend seinen Platz.|Een glas melk, drie koekjes, een wortel voor de rendieren: alles heeft zijn plaats op kerstavond.
+Pour le Père Noël|For Santa|Für den Weihnachtsmann|Voor de Kerstman
+Prénoms|Names|Namen|Namen
+De la part d'Emma et Noah|From Emma and Noah|Von Emma und Noah|Van Emma en Noah
+Diamètre du verre (mm)|Glass diameter (mm)|Durchmesser des Glases (mm)|Diameter van het glas (mm)
+Mesurez le fond de votre verre et ajoutez deux millimètres.|Measure the bottom of your glass and add two millimetres.|Messen Sie den Boden Ihres Glases und geben Sie zwei Millimeter dazu.|Meet de bodem van je glas en tel er twee millimeter bij.
+Vernissez avec un produit prévu pour le contact alimentaire, ou posez une petite serviette sous les biscuits.|Varnish with a food-safe product, or put a small napkin under the biscuits.|Lackieren Sie mit einem lebensmittelechten Produkt oder legen Sie eine kleine Serviette unter die Kekse.|Vernis met een voedselveilig product, of leg een servetje onder de koekjes.
+Laissez un mot : il répond parfois.|Leave a note: sometimes he answers.|Legen Sie einen Zettel dazu: Manchmal antwortet er.|Laat een briefje achter: soms antwoordt hij.
+Collez les trois couches et pressez une nuit.|Glue the three layers and press overnight.|Leimen Sie die drei Lagen und pressen Sie sie über Nacht.|Lijm de drie lagen en pers ze een nacht.
+Deux pylônes, des câbles en courbe et un tablier : un grand classique d'ingénieur.|Two towers, curving cables and a deck: a true engineer's classic.|Zwei Pfeiler, geschwungene Seile und eine Fahrbahn: ein Klassiker der Ingenieurskunst.|Twee pijlers, gebogen kabels en een brugdek: een klassieker voor ingenieurs.
+Hauteur des pylônes (mm)|Tower height (mm)|Höhe der Pfeiler (mm)|Hoogte van de pijlers (mm)
+Nom du pont|Bridge name|Name der Brücke|Naam van de brug
+Pont des Amis|Bridge of Friends|Brücke der Freunde|Vriendenbrug
+Une guirlande LED glissée sous le tablier l'éclaire très bien.|An LED string under the deck lights it beautifully.|Eine LED-Lichterkette unter der Fahrbahn beleuchtet sie sehr schön.|Een ledslinger onder het brugdek verlicht hem prachtig.
+Il peut enjamber un chemin de table ou un petit train.|It can span a table runner or a small train.|Sie kann einen Tischläufer oder eine kleine Eisenbahn überspannen.|Hij kan een tafelloper of een treintje overspannen.
+Câbles|Cables|Seile|Kabels
+Emboîtez les câbles de chaque côté du tablier.|Fit the cables on each side of the deck.|Stecken Sie die Seile an beide Seiten der Fahrbahn.|Bevestig de kabels aan weerszijden van het brugdek.
+Descendez les deux pylônes par le haut et collez.|Lower the two towers from above and glue.|Setzen Sie die beiden Pfeiler von oben ein und leimen Sie.|Laat de twee pijlers van bovenaf zakken en lijm.
+mm sous le tablier.|mm under the deck.|mm unter der Fahrbahn.|mm onder het brugdek.
+Renne debout|Standing reindeer|Stehendes Rentier|Staand rendier
+Un grand renne en trois tranches croisées, avec son écharpe.|A tall reindeer in three crossed slices, with a scarf.|Ein großes Rentier aus drei gekreuzten Scheiben, mit Schal.|Een groot rendier uit drie gekruiste schijven, met een sjaal.
+Faites-en trois de tailles différentes : une petite famille sur le buffet.|Make three in different sizes: a little family for the sideboard.|Machen Sie drei in verschiedenen Größen: eine kleine Familie für die Anrichte.|Maak er drie in verschillende maten: een gezinnetje voor op het dressoir.
+Une goutte de rouge sur le nez, et tout le monde le reconnaît.|A touch of red on the nose and everyone knows who it is.|Ein Tupfer Rot auf die Nase, und jeder erkennt es.|Een vleugje rood op de neus en iedereen herkent hem.
+Ramure|Antlers|Geweih|Gewei
+Posez le corps sur les deux paires de pattes.|Set the body on the two pairs of legs.|Setzen Sie den Körper auf die beiden Beinpaare.|Zet het lichaam op de twee paar poten.
+Glissez les bois dans la tête et collez le nez des deux côtés.|Slide the antlers into the head and glue the nose on both sides.|Schieben Sie das Geweih in den Kopf und leimen Sie die Nase auf beide Seiten.|Schuif het gewei in de kop en lijm de neus aan beide kanten.
+Des lames côte à côte dessinent une vague : une sculpture qui change quand on passe devant.|Blades side by side draw a wave: a sculpture that changes as you walk past.|Lamellen nebeneinander zeichnen eine Welle: eine Skulptur, die sich im Vorbeigehen verändert.|Lamellen naast elkaar vormen een golf: een sculptuur die verandert als je erlangs loopt.
+Dunes|Dunes|Dünen|Duinen
+Une teinte qui passe du clair au foncé la rend encore plus belle.|A stain fading from light to dark makes it even lovelier.|Eine Beize im Verlauf von hell nach dunkel macht sie noch schöner.|Een beits die van licht naar donker verloopt, maakt hem nog mooier.
+Un ruban LED derrière projette une ombre en éventail.|An LED strip behind it casts a fan of shadows.|Ein LED-Streifen dahinter wirft einen Fächer aus Schatten.|Een ledstrip erachter werpt een waaier van schaduwen.
+Les lames ont chacune leur numéro sur le tenon.|Each blade has its number on the tab.|Jede Lamelle trägt ihre Nummer auf dem Zapfen.|Elke lamel heeft haar nummer op de lip.
+Lames trop serrées : enlevez-en ou élargissez.|Blades too close: remove some or make it wider.|Lamellen zu eng: Nehmen Sie welche weg oder machen Sie sie breiter.|Lamellen te dicht bij elkaar: haal er enkele weg of maak hem breder.
+Plantez les lames dans l'ordre des numéros.|Slot in the blades in number order.|Stecken Sie die Lamellen in der Reihenfolge der Nummern ein.|Steek de lamellen erin in de volgorde van de nummers.
+lames, une tous les|blades, one every|Lamellen, eine alle|lamellen, één om de
+Ses colonnes, son fronton et ses marches : un petit monument pour l'étagère ou l'exposé d'histoire.|Columns, pediment and steps: a small monument for the shelf or a history talk.|Säulen, Giebel und Stufen: ein kleines Bauwerk fürs Regal oder fürs Geschichtsreferat.|Zuilen, fronton en treden: een klein monument voor op de plank of voor een spreekbeurt.
+Hauteur des colonnes (mm)|Column height (mm)|Höhe der Säulen (mm)|Hoogte van de zuilen (mm)
+Colonnes en façade|Columns on the front|Säulen an der Front|Zuilen aan de voorkant
+Texte du fronton|Pediment text|Text im Giebel|Tekst op het fronton
+Posez une petite guirlande LED à l'intérieur : les colonnes se découpent dans la lumière.|Put a small LED string inside: the columns stand out against the light.|Legen Sie eine kleine LED-Lichterkette hinein: Die Säulen heben sich im Licht ab.|Leg er een kleine ledslinger in: de zuilen tekenen zich af tegen het licht.
+Une teinte claire très diluée donne un air de pierre.|A pale, very diluted stain gives it a stone look.|Eine helle, stark verdünnte Beize wirkt wie Stein.|Een lichte, sterk verdunde beits doet aan steen denken.
+Colonnade|Colonnade|Säulenreihe|Zuilenrij
+Plantez les deux colonnades et les pans de toit.|Slot in the two colonnades and the roof panels.|Stecken Sie die beiden Säulenreihen und die Dachflächen ein.|Steek de twee zuilenrijen en de dakvlakken erin.
+Empilez les trois marches et plantez le temple dessus.|Stack the three steps and slot the temple on top.|Stapeln Sie die drei Stufen und stecken Sie den Tempel darauf.|Stapel de drie treden en steek de tempel erop.
+colonnes en façade.|columns on the front.|Säulen an der Front.|zuilen aan de voorkant.
+Le trophée qui ne fait de mal à personne : une tête en tranches de bois, à accrocher au mur.|The trophy that harms no one: a head in wooden slices to hang on the wall.|Die Trophäe, die niemandem wehtut: ein Kopf aus Holzscheiben für die Wand.|De trofee die niemand kwaad doet: een kop van houten schijven voor aan de muur.
+Texte sur l'écusson|Text on the shield|Text auf dem Schild|Tekst op het schild
+Montez d'abord la tête, puis l'écusson.|Build the head first, then the shield.|Bauen Sie zuerst den Kopf, dann das Schild.|Zet eerst de kop in elkaar, daarna het schild.
+Accrochez-la par le trou de l'écusson, à un crochet solide.|Hang it by the hole in the shield, on a solid hook.|Hängen Sie ihn am Loch des Schilds an einen stabilen Haken.|Hang hem aan het gat in het schild, aan een stevige haak.
+Oreilles|Ears|Ohren|Oren
+Petit écusson|Small shield|Kleines Schild|Klein schild
+Grand écusson|Large shield|Großes Schild|Groot schild
+Emboîtez les oreilles et les bois sur le profil.|Fit the ears and the antlers onto the profile.|Stecken Sie Ohren und Geweih auf das Profil.|Bevestig de oren en het gewei op het profiel.
+Collez les deux écussons et plantez la tête dedans.|Glue the two shields together and slot the head in.|Leimen Sie die beiden Schilde zusammen und stecken Sie den Kopf ein.|Lijm de twee schilden op elkaar en steek de kop erin.
+Test de l'écart entre les lignes|Line spacing test|Test des Linienabstands|Test van de lijnafstand
+Obtenir un noir profond|Getting a deep black|Ein tiefes Schwarz erreichen|Een diep zwart krijgen
+Test des petits détails|Fine detail test|Test der feinen Details|Test van de kleine details
+Test des cercles|Circle test|Kreistest|Cirkeltest
+Avec ou sans assistance d'air|With or without air assist|Mit oder ohne Luftunterstützung|Met of zonder luchtondersteuning
+Les mêmes découpes, une rangée avec l'air, une rangée sans : on voit tout de suite la différence.|The same cuts, one row with air, one row without: the difference is plain to see.|Dieselben Schnitte, eine Reihe mit Luft, eine ohne: Der Unterschied ist sofort zu sehen.|Dezelfde sneden, één rij met lucht, één rij zonder: je ziet het verschil meteen.
+Il faut une pompe à air commandée par la machine. Sinon, lancez les deux rangées séparément et allumez la pompe à la main.|You need an air pump controlled by the machine. If not, run the two rows separately and switch the pump on by hand.|Sie brauchen eine von der Maschine gesteuerte Luftpumpe. Sonst starten Sie die beiden Reihen einzeln und schalten die Pumpe von Hand ein.|Je hebt een luchtpomp nodig die de machine aanstuurt. Zo niet, start de twee rijen apart en zet de pomp met de hand aan.
+Restez à côté de la machine : sans air, les flammes viennent plus vite.|Stay next to the machine: without air, flames start sooner.|Bleiben Sie neben der Maschine: Ohne Luft entstehen schneller Flammen.|Blijf bij de machine: zonder lucht ontstaan er sneller vlammen.
+Comparez le dos, le noir sur la tranche et la vitesse qui traverse encore.|Compare the back, the char on the edge and the speed that still cuts through.|Vergleichen Sie die Rückseite, den Ruß an der Kante und die Geschwindigkeit, die noch durchschneidet.|Vergelijk de achterkant, het roet op de rand en de snelheid die er nog doorheen snijdt.
+Pour graver, c'est souvent l'inverse : sans air, le noir est plus profond.|For engraving it is often the opposite: without air, the black is deeper.|Beim Gravieren ist es oft umgekehrt: Ohne Luft wird das Schwarz tiefer.|Bij graveren is het vaak omgekeerd: zonder lucht is het zwart dieper.
+avec air|with air|mit Luft|met lucht
+Sans air|No air|Ohne Luft|Zonder lucht
+Avec air|With air|Mit Luft|Met lucht
+Essai de l'air|Air test|Lufttest|Luchttest
+Le même carré gravé avec des lignes de plus en plus serrées : trouvez le plus beau noir sans perdre de temps.|The same square engraved with ever closer lines: find the best black without wasting time.|Dasselbe Quadrat mit immer engeren Linien: Finden Sie das schönste Schwarz ohne Zeitverlust.|Hetzelfde vierkant met steeds dichtere lijnen: vind het mooiste zwart zonder tijd te verliezen.
+Écart le plus fin (mm)|Smallest spacing (mm)|Kleinster Abstand (mm)|Kleinste afstand (mm)
+Écart le plus large (mm)|Largest spacing (mm)|Größter Abstand (mm)|Grootste afstand (mm)
+Regardez à la loupe : on ne doit plus voir de rayures entre les lignes.|Look through a magnifier: no stripes should show between the lines.|Schauen Sie mit der Lupe: Zwischen den Linien dürfen keine Streifen mehr zu sehen sein.|Kijk met een loep: je mag geen strepen meer zien tussen de lijnen.
+Des lignes trop serrées brûlent le bois et doublent le temps. Prenez le plus grand écart qui donne un noir uni.|Lines too close burn the wood and double the time. Take the largest spacing that gives an even black.|Zu enge Linien verbrennen das Holz und verdoppeln die Zeit. Nehmen Sie den größten Abstand, der ein gleichmäßiges Schwarz ergibt.|Te dichte lijnen verbranden het hout en verdubbelen de tijd. Neem de grootste afstand die nog egaal zwart geeft.
+Reportez la valeur dans le calque de gravure de LightBurn, à la case de l'intervalle.|Enter the value in the engraving layer in LightBurn, in the interval box.|Tragen Sie den Wert in LightBurn in der Gravurebene beim Intervall ein.|Vul de waarde in LightBurn in bij de graveerlaag, in het vakje voor het interval.
+Refaites la mise au point avant ce test : un trait flou fausse tout.|Focus again before this test: a blurred beam spoils everything.|Stellen Sie vor diesem Test neu scharf: Ein unscharfer Strahl verfälscht alles.|Stel opnieuw scherp voor deze test: een onscherpe straal vervalst alles.
+Grille des écarts|Spacing grid|Raster der Abstände|Raster van de afstanden
+écarts,|spacings,|Abstände,|afstanden,
+Puissance et nombre de passages : la grille montre comment noircir votre bois sans le creuser.|Power and number of passes: the grid shows how to darken your wood without digging into it.|Leistung und Anzahl der Durchgänge: Das Raster zeigt, wie Ihr Holz dunkel wird, ohne auszubrennen.|Vermogen en aantal gangen: het raster toont hoe je hout zwart maakt zonder erin te graven.
+Nombre de puissances|Number of power levels|Anzahl der Leistungsstufen|Aantal vermogens
+Vitesse (mm/min)|Speed (mm/min)|Geschwindigkeit (mm/min)|Snelheid (mm/min)
+Coupez l'assistance d'air pour graver : la fumée marque davantage, et le noir est plus profond.|Switch off the air assist when engraving: the smoke marks more, and the black is deeper.|Schalten Sie zum Gravieren die Luftunterstützung aus: Der Rauch färbt stärker, das Schwarz wird tiefer.|Zet de luchtondersteuning uit bij het graveren: de rook kleurt meer en het zwart wordt dieper.
+Soulevez la tête d'un ou deux millimètres : un trait un peu flou brunit au lieu de creuser.|Raise the head by a millimetre or two: a slightly blurred beam browns instead of digging.|Heben Sie den Kopf um ein bis zwei Millimeter an: Ein leicht unscharfer Strahl bräunt, statt zu graben.|Zet de kop één of twee millimeter hoger: een licht onscherpe straal bruint in plaats van te graven.
+Un coup de chiffon sec suffit après la gravure. L'eau étale la suie.|A dry cloth is enough after engraving. Water spreads the soot.|Nach dem Gravieren genügt ein trockenes Tuch. Wasser verschmiert den Ruß.|Een droge doek volstaat na het graveren. Water smeert het roet uit.
+Notez le plus beau noir dans la « Bibliothèque d'essais ».|Note the best black in the “Test library”.|Notieren Sie das schönste Schwarz in der „Testkarten-Sammlung“.|Noteer het mooiste zwart in de ‘Testbibliotheek’.
+Grille des noirs|Grid of blacks|Raster der Schwarztöne|Raster van de zwarttinten
+Jusqu'où peut-on descendre ? Textes, trous, pointes et ponts, du plus grand au plus petit.|How small can you go? Text, holes, points and bridges, from largest to smallest.|Wie klein geht es? Texte, Löcher, Spitzen und Stege, vom größten bis zum kleinsten.|Hoe klein kun je gaan? Tekst, gaatjes, punten en bruggetjes, van groot naar klein.
+Texte d'essai|Test text|Testtext|Testtekst
+Notez le plus petit texte que vous lisez sans effort : ne descendez jamais plus bas dans vos projets.|Note the smallest text you read with ease: never go below it in your projects.|Notieren Sie den kleinsten Text, den Sie mühelos lesen: Gehen Sie in Ihren Projekten nie darunter.|Noteer de kleinste tekst die je vlot leest: ga er in je projecten nooit onder.
+Un trou plus petit que l'épaisseur du bois se bouche souvent de charbon.|A hole smaller than the wood is thick often clogs with char.|Ein Loch, das kleiner ist als die Holzdicke, setzt sich oft mit Ruß zu.|Een gat dat kleiner is dan de dikte van het hout, raakt vaak verstopt met roet.
+Le pont le plus fin qui résiste au doigt donne la largeur à garder entre deux découpes.|The thinnest bridge that survives a finger push is the width to keep between two cuts.|Der dünnste Steg, der dem Finger standhält, ist die Breite, die zwischen zwei Schnitten bleiben sollte.|Het dunste bruggetje dat een vingerduw overleeft, geeft de breedte die je tussen twee sneden moet laten.
+Les quatre traits du bas font 0,2, 0,3, 0,5 et 0,8 mm de large : le plus fin qui reste net est votre limite.|The four lines at the bottom are 0.2, 0.3, 0.5 and 0.8 mm wide: the thinnest one that stays crisp is your limit.|Die vier Linien unten sind 0,2, 0,3, 0,5 und 0,8 mm breit: Die dünnste, die sauber bleibt, ist Ihre Grenze.|De vier lijnen onderaan zijn 0,2, 0,3, 0,5 en 0,8 mm breed: de dunste die scherp blijft, is je grens.
+Trous|Holes|Löcher|Gaatjes
+Ponts|Bridges|Stege|Bruggetjes
+Plaque des détails|Detail plate|Detailplatte|Detailplaat
+Textes de|Text from|Texte von|Tekst van
+mm, trous de|mm, holes from|mm, Löcher von|mm, gaatjes van
+Un cercle qui ne se ferme pas ou qui ressemble à un œuf trahit une courroie molle. Ce test le montre.|A circle that does not close, or looks like an egg, points to a loose belt. This test shows it.|Ein Kreis, der sich nicht schließt oder wie ein Ei aussieht, verrät einen lockeren Riemen. Dieser Test zeigt es.|Een cirkel die niet sluit of op een ei lijkt, verraadt een slappe riem. Deze test toont het.
+Diamètre du plus grand cercle (mm)|Diameter of the largest circle (mm)|Durchmesser des größten Kreises (mm)|Diameter van de grootste cirkel (mm)
+Nombre de cercles|Number of circles|Anzahl der Kreise|Aantal cirkels
+Le plus grand cercle, de gauche à droite.|The largest circle, from left to right.|Der größte Kreis, von links nach rechts.|De grootste cirkel, van links naar rechts.
+Regardez l'endroit où chaque cercle se ferme : les deux bouts doivent se toucher.|Look at where each circle closes: the two ends should meet.|Schauen Sie, wo sich jeder Kreis schließt: Die beiden Enden müssen sich treffen.|Kijk waar elke cirkel sluit: de twee uiteinden moeten elkaar raken.
+Un décalage au même endroit sur chaque cercle vient d'une courroie détendue ou d'une petite roue dentée desserrée.|A shift at the same spot on every circle comes from a slack belt or a loose pulley.|Ein Versatz an derselben Stelle jedes Kreises kommt von einem schlaffen Riemen oder einem lockeren Zahnrad.|Een verschuiving op dezelfde plek van elke cirkel komt door een slappe riem of een los tandwieltje.
+Un cercle ovale : faites aussi le « Test des mesures ».|An oval circle: run the “Size and square test” as well.|Ein ovaler Kreis: Machen Sie auch den „Maß- und Winkeltest“.|Een ovale cirkel: doe ook de ‘Maat- en haaksheidstest’.
+Des bords qui tremblent disparaissent souvent en ralentissant.|Shaky edges often vanish when you slow down.|Zittrige Ränder verschwinden oft bei langsamerer Fahrt.|Trillende randen verdwijnen vaak als je trager gaat.
+mm de trop|mm too much|mm zu viel|mm te veel
+mm de moins|mm too little|mm zu wenig|mm te weinig
+Cercles de contrôle|Control circles|Kontrollkreise|Controlecirkels
+Gravez, regardez à la loupe, puis notez les deux mesures.|Engrave, look through a magnifier, then note the two measurements.|Gravieren, mit der Lupe prüfen, dann die beiden Maße notieren.|Graveer, bekijk met een loep en noteer dan de twee maten.
+Trois tranches croisées et une écharpe|Three crossed slices and a scarf|Drei gekreuzte Scheiben und ein Schal|Drie gekruiste schijven en een sjaal
+Noël, renne, cerf, bois, écharpe, déco, traîneau|Christmas, reindeer, deer, antlers, scarf, decor, sleigh|Weihnachten, rentier, hirsch, geweih, schal, deko, schlitten|Kerstmis, rendier, hert, gewei, sjaal, decoratie, slee
+Trois boules, un chapeau, une carotte|Three balls, a hat, a carrot|Drei Kugeln, ein Hut, eine Karotte|Drie bollen, een hoed, een wortel
+Noël, bonhomme de neige, hiver, chapeau, carotte, déco|Christmas, snowman, winter, hat, carrot, decor|Weihnachten, schneemann, winter, hut, karotte, deko|Kerstmis, sneeuwpop, winter, hoed, wortel, decoratie
+Une grappe d'étoiles en trois tailles|A cluster of stars in three sizes|Eine Sterngruppe in drei Größen|Een groepje sterren in drie maten
+Noël, étoile, flocon, fenêtre, lumière, déco|Christmas, star, snowflake, window, light, decor|Weihnachten, stern, schneeflocke, fenster, licht, deko|Kerstmis, ster, sneeuwvlok, raam, licht, decoratie
+Verre de lait, biscuits et carotte|Glass of milk, biscuits and a carrot|Glas Milch, Kekse und Karotte|Glas melk, koekjes en een wortel
+Noël, père noël, plateau, biscuits, lait, carotte, réveillon, enfant|Christmas, santa, tray, biscuits, milk, carrot, christmas eve, child|Weihnachten, weihnachtsmann, tablett, kekse, milch, karotte, heiligabend, kind|Kerstmis, kerstman, dienblad, koekjes, melk, wortel, kerstavond, kind
+Il balance ses jambes au bord de l'étagère|He swings his legs from the shelf|Er baumelt mit den Beinen am Regal|Hij bengelt met zijn benen op de plank
+Noël, lutin, étagère, jambes, prénom, farce, enfant|Christmas, elf, shelf, legs, name, prank, child|Weihnachten, wichtel, regal, beine, name, streich, kind|Kerstmis, elf, plank, benen, naam, grap, kind
