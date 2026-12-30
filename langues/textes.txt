@@ -5069,3 +5069,374 @@ AA, AAA et 9 volts, bien triées|AA, AAA and 9 volt, well sorted|AA, AAA und 9 V
 Et cartes d'appareil photo, sur trois marches|And camera cards, on three steps|Und Kamerakarten, auf drei Stufen|En camerakaarten, op drie trapjes
 Au mur, bocaux retenus par une barre|On the wall, jars held by a bar|An der Wand, Gläser hinter einer Leiste|Aan de muur, potjes achter een lat
 À accrocher, pour livres et figurines|To hang up, for books and figures|Zum Aufhängen, für Bücher und Figuren|Om op te hangen, voor boeken en figuurtjes
+Suspension à lames|Slatted pendant lamp|Lamellen-Hängelampe|Lamellen-hanglamp
+Six formes, à suspendre au-dessus de la table|Six shapes, to hang above the table|Sechs Formen, zum Aufhängen über dem Tisch|Zes vormen, om boven de tafel te hangen
+Lampe torsadée|Twisted lamp|Gedrehte Lampe|Gedraaide lamp
+Des anneaux qui tournent à chaque étage|Rings that turn a little at every level|Ringe, die sich auf jeder Ebene drehen|Ringen die op elk niveau draaien
+Applique murale lumineuse|Halo wall light|Wandleuchte mit Lichtkranz|Wandlamp met halo
+Une rosace et son halo sur le mur|A rosette and its halo on the wall|Eine Rosette und ihr Lichtkranz an der Wand|Een rozet met haar halo op de muur
+Miroir soleil|Sunburst mirror|Sonnenspiegel|Zonnespiegel
+Miroir, soleil, mur, salon, entrée, rayons, feuilles|Mirror, sun, wall, living room, hallway, rays, leaves|Spiegel, Sonne, Wand, Wohnzimmer, Flur, Strahlen, Blätter|Spiegel, zon, muur, woonkamer, hal, stralen, bladeren
+Mandala en couches|Layered mandala|Mandala in Schichten|Mandala in lagen
+Huit motifs, trois à huit étages|Eight patterns, three to eight levels|Acht Muster, drei bis acht Ebenen|Acht patronen, drie tot acht lagen
+Vase à éprouvettes|Test tube vase|Reagenzglas-Vase|Reageerbuisvaas
+Des tubes de verre dans un cadre de bois|Glass tubes in a wooden frame|Glasröhrchen in einem Holzrahmen|Glazen buisjes in een houten kader
+Vase, fleur, éprouvette, tube, soliflore, table, cadeau, bouture|Vase, flower, test tube, tube, bud vase, table, gift, cutting|Vase, Blume, Reagenzglas, Röhrchen, Tisch, Geschenk, Steckling|Vaas, bloem, reageerbuis, buisje, tafel, cadeau, stekje
+Mobile à suspendre|Hanging mobile|Mobile zum Aufhängen|Hangende mobiel
+Mobile, bébé, chambre, lune, étoiles, naissance, enfant, suspension|Mobile, baby, bedroom, moon, stars, birth, child, hanging|Mobile, Baby, Kinderzimmer, Mond, Sterne, Geburt, Kind, Aufhängen|Mobiel, baby, slaapkamer, maan, sterren, geboorte, kind, hangen
+Couronne de porte|Door wreath|Türkranz|Deurkrans
+Feuilles en relief et ruban à votre nom|Raised leaves and a ribbon with your name|Blätter im Relief und ein Band mit Ihrem Namen|Bladeren in reliëf en een lint met je naam
+Couronne, porte, Noël, houx, automne, fleurs, bienvenue, entrée|Wreath, door, Christmas, holly, autumn, flowers, welcome, entrance|Kranz, Tür, Weihnachten, Stechpalme, Herbst, Blumen, willkommen, Eingang|Krans, deur, Kerstmis, hulst, herfst, bloemen, welkom, ingang
+Lettre lumineuse|Marquee letter|Leuchtbuchstabe|Lichtletter
+Creuse, avec ses petites ampoules|Hollow, with its little bulbs|Hohl, mit kleinen Lämpchen|Hol, met kleine lampjes
+Lettre, prénom, amour, enseigne, ampoules, LED, chambre, mariage|Letter, name, love, sign, bulbs, LED, bedroom, wedding|Buchstabe, Name, Liebe, Schild, Lämpchen, LED, Schlafzimmer, Hochzeit|Letter, naam, liefde, bord, lampjes, led, slaapkamer, bruiloft
+Bouquet de fleurs en bois|Wooden flower bouquet|Holzblumenstrauß|Houten bloemenboeket
+Cinq sortes de fleurs, en couches|Five kinds of flowers, in layers|Fünf Blumenarten, in Schichten|Vijf soorten bloemen, in lagen
+Fleur, bouquet, rose, tulipe, tournesol, marguerite, fête des mères, cadeau|Flower, bouquet, rose, tulip, sunflower, daisy, Mother's Day, gift|Blume, Strauß, Rose, Tulpe, Sonnenblume, Margerite, Muttertag, Geschenk|Bloem, boeket, roos, tulp, zonnebloem, margriet, Moederdag, cadeau
+Panneaux hexagonaux|Hexagon wall panels|Sechseckige Wandbilder|Zeshoekige wandpanelen
+Six motifs à assembler sur le mur|Six patterns to combine on the wall|Sechs Motive zum Kombinieren an der Wand|Zes motieven om op de muur te combineren
+Hexagone, mur, tableau, géométrique, ruche, cube, montagne, salon|Hexagon, wall, picture, geometric, honeycomb, cube, mountain, living room|Sechseck, Wand, Bild, geometrisch, Wabe, Würfel, Berg, Wohnzimmer|Zeshoek, muur, schilderij, geometrisch, honingraat, kubus, berg, woonkamer
+Rampe de mise au point|Focus ramp|Fokusrampe|Focushelling
+Trouver la hauteur qui donne le trait le plus fin|Find the height that gives the finest line|Die Höhe mit der feinsten Linie finden|Vind de hoogte met de fijnste lijn
+Une chute de votre bois|A scrap of your wood|Ein Reststück Ihres Holzes|Een reststuk van je hout
+Mise au point, hauteur, lentille, net, flou, réglage, distance|Focus, height, lens, sharp, blurred, setting, distance|Fokus, Höhe, Linse, scharf, unscharf, Einstellung, Abstand|Focus, hoogte, lens, scherp, wazig, instelling, afstand
+Test des mesures et de l'équerre|Size and square test|Maß- und Winkeltest|Maat- en haaksheidstest
+Votre laser est-il juste et bien droit ?|Is your laser accurate and square?|Misst Ihr Laser richtig und rechtwinklig?|Is je laser juist en haaks?
+Calibrage, mesure, équerre, axes, courroie, diagonale, précision|Calibration, measurement, square, axes, belt, diagonal, accuracy|Kalibrierung, Maß, Winkel, Achsen, Riemen, Diagonale, Genauigkeit|Kalibratie, meting, haaks, assen, riem, diagonaal, precisie
+Règle, équerre et rapporteur|Ruler, square and protractor|Lineal, Winkel und Winkelmesser|Liniaal, winkelhaak en gradenboog
+Gradués par votre laser|Marked out by your laser|Skala mit Ihrem Laser graviert|Schaalverdeling door je laser
+Règle, équerre, rapporteur, mesure, atelier, école, graduation|Ruler, square, protractor, measure, workshop, school, scale|Lineal, Winkel, Winkelmesser, Maß, Werkstatt, Schule, Skala|Liniaal, winkelhaak, gradenboog, meten, werkplaats, school, schaal
+Gabarit pour graver en série|Jig for batch engraving|Schablone zum Gravieren in Serie|Mal voor graveren in serie
+Vos objets toujours à la même place|Your objects always in the same place|Ihre Gegenstände immer am gleichen Platz|Je voorwerpen altijd op dezelfde plaats
+Gabarit, série, sous-verre, porte-clés, carte, position, production|Jig, batch, coaster, key ring, card, position, production|Schablone, Serie, Untersetzer, Schlüsselanhänger, Karte, Position, Produktion|Mal, serie, onderzetter, sleutelhanger, kaart, positie, productie
+Pions pour plateau nid d'abeille|Pins for a honeycomb bed|Halter für den Wabentisch|Klemmen voor het honingraatbed
+Tenir la plaque bien à plat|Hold the sheet nice and flat|Die Platte schön flach halten|De plaat mooi vlak houden
+Nid d'abeille, plateau, crochet, plaque courbée, butée, fixation|Honeycomb, bed, hook, warped sheet, stop, clamp|Wabentisch, Haken, verzogene Platte, Anschlag, Befestigung|Honingraat, werkbed, haak, kromme plaat, aanslag, bevestiging
+Bois souple : trouver le bon motif|Bendy wood: find the right pattern|Biegsames Holz: das richtige Muster finden|Buigbaar hout: vind het juiste patroon
+Six découpes qui rendent le bois pliable|Six cutting patterns that make wood bend|Sechs Schnittmuster, die Holz biegsam machen|Zes snijpatronen die hout buigbaar maken
+Bois souple, charnière, pliage, courbe, motif, flexible|Bendy wood, living hinge, folding, curve, pattern, flexible|Biegsames Holz, Scharnier, Biegen, Kurve, Muster, flexibel|Buigbaar hout, scharnier, vouwen, bocht, patroon, flexibel
+Nuancier de teintes et de vernis|Stain and varnish swatches|Musterfächer für Beizen und Lacke|Waaier voor beits en lak
+Teinte, vernis, huile, cire, couleur, échantillon, peinture|Stain, varnish, oil, wax, colour, sample, paint|Beize, Lack, Öl, Wachs, Farbe, Muster, Anstrich|Beits, lak, olie, was, kleur, staal, verf
+Mesurer le trait du laser|Measure the laser's cut width|Schnittbreite des Lasers messen|De snijbreedte van de laser meten
+Combien de bois le laser enlève|How much wood the laser removes|Wie viel Holz der Laser wegnimmt|Hoeveel hout de laser wegneemt
+Trait de scie, kerf, largeur, ajustement, emboîtement, précision|Cut width, kerf, width, fit, joint, accuracy|Schnittfuge, Kerf, Breite, Passung, Steckverbindung, Genauigkeit|Zaagsnede, kerf, breedte, passing, verbinding, precisie
+Découpe en plusieurs passages|Cutting in several passes|Schneiden in mehreren Durchgängen|Snijden in meerdere gangen
+Passages, découpe, bois épais, vitesse, puissance, test|Passes, cutting, thick wood, speed, power, test|Durchgänge, Schneiden, dickes Holz, Geschwindigkeit, Leistung, Test|Gangen, snijden, dik hout, snelheid, vermogen, test
+Test du décalage aller-retour|Scan offset test|Test des Scanversatzes|Test van de scanverschuiving
+Pour des bords de gravure bien nets|For crisp engraving edges|Für saubere Gravurkanten|Voor scherpe graveerranden
+Balayage, aller-retour, dents de scie, gravure, flou, vitesse|Scanning, back and forth, jagged edges, engraving, blur, speed|Scannen, hin und her, gezackte Kanten, Gravur, Unschärfe, Geschwindigkeit|Scannen, heen en weer, kartelranden, graveren, wazig, snelheid
+Grande fleur|Large flower|Große Blume|Grote bloem
+Queue de paon|Peacock tail|Pfauenrad|Pauwenstaart
+Feuillage|Foliage|Blattwerk|Gebladerte
+Une rosace ajourée écartée du mur, avec un ruban LED caché derrière qui dessine un halo.|A cut-out rosette held away from the wall, with an LED strip hidden behind it that draws a halo.|Eine durchbrochene Rosette mit Abstand zur Wand. Dahinter zeichnet ein verstecktes LED-Band einen Lichtkranz.|Een opengewerkte rozet op afstand van de muur, met daarachter een ledstrip die een halo tekent.
+Bord|Edge|Rand|Rand
+Ondulé|Wavy|Gewellt|Golvend
+Écart avec le mur (mm)|Distance from the wall (mm)|Abstand zur Wand (mm)|Afstand tot de muur (mm)
+Voir en plusieurs teintes|Show in several shades|In mehreren Farbtönen anzeigen|In meerdere tinten tonen
+Collez un ruban LED de 5 volts sur la tranche du disque de derrière, tourné vers le dehors.|Stick a 5-volt LED strip on the edge of the back disc, facing outwards.|Kleben Sie ein LED-Band mit 5 Volt auf die Kante der hinteren Scheibe, nach außen gerichtet.|Kleef een ledstrip van 5 volt op de rand van de achterste schijf, naar buiten gericht.
+Fixez le disque de derrière avec deux vis, puis posez la rosace sur les entretoises.|Fix the back disc with two screws, then fit the rosette onto the spacers.|Befestigen Sie die hintere Scheibe mit zwei Schrauben und setzen Sie dann die Rosette auf die Abstandshalter.|Bevestig de achterste schijf met twee schroeven en zet dan de rozet op de afstandhouders.
+Rosace|Rosette|Rosette|Rozet
+Disque du mur|Wall disc|Wandscheibe|Muurschijf
+Collez le ruban LED sur la tranche du disque et passez le fil par le trou.|Stick the LED strip on the edge of the disc and pass the wire through the hole.|Kleben Sie das LED-Band auf die Kante der Scheibe und führen Sie das Kabel durch das Loch.|Kleef de ledstrip op de rand van de schijf en steek de draad door het gat.
+Collez les entretoises au milieu du disque, l'une sur l'autre.|Glue the spacers in the middle of the disc, one on top of the other.|Kleben Sie die Abstandshalter in der Mitte der Scheibe übereinander.|Lijm de afstandhouders op elkaar in het midden van de schijf.
+Collez la rosace dessus, bien au centre.|Glue the rosette on top, well centred.|Kleben Sie die Rosette genau mittig darauf.|Lijm de rozet erop, netjes in het midden.
+Longueur du ruban LED : environ|Length of the LED strip: about|Länge des LED-Bands: etwa|Lengte van de ledstrip: ongeveer
+Des fleurs en plusieurs couches sur leurs tiges, qui ne fanent jamais.|Flowers in several layers on their stems that never fade.|Blumen aus mehreren Schichten auf ihren Stielen, die nie verwelken.|Bloemen in meerdere lagen op hun steel, die nooit verwelken.
+Nombre de fleurs|Number of flowers|Anzahl der Blumen|Aantal bloemen
+Marguerites|Daisies|Margeriten|Margrieten
+Tournesols|Sunflowers|Sonnenblumen|Zonnebloemen
+Coquelicots|Poppies|Mohnblumen|Klaprozen
+Roses|Roses|Rosen|Rozen
+Diamètre d'une fleur (mm)|Flower diameter (mm)|Durchmesser einer Blume (mm)|Diameter van een bloem (mm)
+Longueur des tiges (mm)|Stem length (mm)|Länge der Stiele (mm)|Lengte van de stelen (mm)
+Peignez les pétales avant le collage : des lavis d'aquarelle suffisent sur le contreplaqué.|Paint the petals before gluing: watercolour washes are enough on plywood.|Bemalen Sie die Blütenblätter vor dem Kleben: Auf Sperrholz reichen Aquarellfarben.|Schilder de bloemblaadjes voor het lijmen: op multiplex volstaat waterverf.
+Trempez les pétales cinq minutes dans l'eau chaude, puis courbez-les un peu : la fleur prend du volume.|Soak the petals in hot water for five minutes, then bend them a little to give the flower volume.|Legen Sie die Blütenblätter fünf Minuten in heißes Wasser und biegen Sie sie leicht: So bekommt die Blume Volumen.|Leg de bloemblaadjes vijf minuten in heet water en buig ze een beetje: zo krijgt de bloem volume.
+Cochez au moins une sorte de fleur.|Tick at least one kind of flower.|Wählen Sie mindestens eine Blumenart.|Vink minstens één soort bloem aan.
+Tige|Stem|Stiel|Steel
+Coquelicot|Poppy|Mohnblume|Klaproos
+Des feuilles en deux couches autour d'un anneau, avec votre nom sur un ruban.|Two layers of leaves around a ring, with your name on a ribbon.|Blätter in zwei Schichten um einen Ring, mit Ihrem Namen auf einem Band.|Bladeren in twee lagen rond een ring, met je naam op een lint.
+Houx de Noël|Christmas holly|Stechpalme zu Weihnachten|Kersthulst
+Feuilles d'automne|Autumn leaves|Herbstblätter|Herfstbladeren
+Pour la porte, passez trois couches de vernis d'extérieur, aussi sur la tranche.|For the door, apply three coats of outdoor varnish, also on the edges.|Für die Tür tragen Sie drei Schichten Außenlack auf, auch an den Kanten.|Breng voor de deur drie lagen buitenlak aan, ook op de randen.
+Peignez les deux couches de feuilles en deux verts différents : le relief saute aux yeux.|Paint the two layers of leaves in two different greens to bring out the depth.|Bemalen Sie die beiden Blattschichten in zwei verschiedenen Grüntönen: So kommt das Relief zur Geltung.|Schilder de twee bladerlagen in twee verschillende tinten groen: zo komt het reliëf goed uit.
+Suspendez-la avec un ruban de tissu passé dans l'anneau.|Hang it with a fabric ribbon passed through the ring.|Hängen Sie ihn mit einem Stoffband auf, das durch den Ring läuft.|Hang hem op met een stoffen lint door de ring.
+Anneau de derrière|Back ring|Hinterer Ring|Achterste ring
+Grande couche|Large layer|Große Schicht|Grote laag
+Petite couche|Small layer|Kleine Schicht|Kleine laag
+Petit décor|Small decoration|Kleine Verzierung|Kleine versiering
+Bouts du ruban|Ribbon ends|Bandenden|Uiteinden van het lint
+Ruban|Ribbon|Band|Lint
+Collez la grande couche sur l'anneau.|Glue the large layer onto the ring.|Kleben Sie die große Schicht auf den Ring.|Lijm de grote laag op de ring.
+Collez la petite couche, puis les petits décors.|Glue on the small layer, then the small decorations.|Kleben Sie die kleine Schicht auf, dann die kleinen Verzierungen.|Lijm de kleine laag erop, daarna de kleine versieringen.
+Collez les bouts du ruban, et le ruban par-dessus.|Glue on the ribbon ends, then the ribbon on top.|Kleben Sie die Bandenden auf und das Band darüber.|Lijm de uiteinden van het lint erop, en het lint eroverheen.
+Repère, ne pas lancer|Guide only, do not run|Hilfslinie, nicht starten|Hulplijn, niet starten
+Vos gravures ont des bords en dents de scie ? Ce test trouve la correction à chaque vitesse.|Do your engravings have jagged edges? This test finds the correction for each speed.|Haben Ihre Gravuren gezackte Kanten? Dieser Test findet die Korrektur für jede Geschwindigkeit.|Hebben je gravures kartelranden? Deze test vindt de correctie voor elke snelheid.
+Nombre de vitesses|Number of speeds|Anzahl der Geschwindigkeiten|Aantal snelheden
+Écart entre les lignes (mm)|Line interval (mm)|Abstand zwischen den Linien (mm)|Afstand tussen de lijnen (mm)
+Regardez les barres à la loupe. Bien réglées, elles ont un bord net des deux côtés.|Look at the bars with a magnifying glass. When well set, they have crisp edges on both sides.|Sehen Sie sich die Balken mit der Lupe an. Gut eingestellt haben sie auf beiden Seiten eine saubere Kante.|Bekijk de balken met een loep. Goed ingesteld hebben ze aan beide kanten een scherpe rand.
+Dans les réglages de la machine de LightBurn, ouvrez le décalage de balayage. Notez la moitié du décalage mesuré pour chaque vitesse, puis refaites le test.|In LightBurn's device settings, open the scanning offset. Enter half of the measured shift for each speed, then run the test again.|Öffnen Sie in den Geräteeinstellungen von LightBurn den Scanversatz. Tragen Sie für jede Geschwindigkeit die Hälfte des gemessenen Versatzes ein und wiederholen Sie den Test.|Open in de apparaatinstellingen van LightBurn de scanverschuiving. Vul voor elke snelheid de helft van de gemeten verschuiving in en doe de test opnieuw.
+Bords nets ?|Crisp edges?|Saubere Kanten?|Scherpe randen?
+Barres de contrôle|Test bars|Kontrollbalken|Controlebalken
+Une petite pente à graver : le trait le plus fin montre la bonne hauteur du laser.|A small slope to engrave: the finest line shows the right laser height.|Eine kleine Schräge zum Gravieren: Die feinste Linie zeigt die richtige Höhe des Lasers.|Een kleine helling om te graveren: de fijnste lijn toont de juiste hoogte van de laser.
+Hauteur testée, au-dessus et au-dessous (mm)|Height tested, above and below (mm)|Getestete Höhe, darüber und darunter (mm)|Geteste hoogte, erboven en eronder (mm)
+Largeur de la réglette (mm)|Width of the strip (mm)|Breite des Streifens (mm)|Breedte van de strook (mm)
+Premier fichier : découpez et montez la rampe.|First file: cut out and assemble the ramp.|Erste Datei: Schneiden Sie die Rampe aus und bauen Sie sie zusammen.|Eerste bestand: snijd de helling uit en zet ze in elkaar.
+Posez-la sur le plateau et réglez la hauteur du laser sur la ligne du zéro, au milieu, comme d'habitude.|Place it on the bed and set the laser height on the zero line, in the middle, as usual.|Stellen Sie sie auf den Tisch und stellen Sie die Laserhöhe wie gewohnt auf die Nulllinie in der Mitte ein.|Zet ze op het werkbed en stel de laserhoogte zoals gewoonlijk in op de nullijn, in het midden.
+Deuxième fichier : placez le cadre pointillé sur la réglette, puis gravez les traits.|Second file: place the dashed frame over the strip, then engrave the lines.|Zweite Datei: Legen Sie den gestrichelten Rahmen auf den Streifen und gravieren Sie die Linien.|Tweede bestand: leg het gestippelde kader op de strook en graveer de lijnen.
+Cherchez le trait le plus fin et le plus foncé. S'il est à +1, la tête doit être 1 mm plus bas que d'habitude. S'il est à -1, 1 mm plus haut.|Look for the finest, darkest line. If it is at +1, the head should be 1 mm lower than usual. If it is at -1, 1 mm higher.|Suchen Sie die feinste und dunkelste Linie. Liegt sie bei +1, muss der Kopf 1 mm tiefer stehen als sonst. Liegt sie bei -1, 1 mm höher.|Zoek de fijnste en donkerste lijn. Staat ze bij +1, dan moet de kop 1 mm lager dan gewoonlijk. Staat ze bij -1, 1 mm hoger.
+Refaites l'essai après chaque nettoyage de la lentille.|Repeat the test after each lens cleaning.|Wiederholen Sie den Test nach jeder Reinigung der Linse.|Doe de test opnieuw na elke reiniging van de lens.
+Traverse|Crossbar|Querstück|Dwarsstuk
+Cette matière ne se découpe pas avec ce laser : choisissez un bois.|This material cannot be cut with this laser: choose a wood.|Dieses Material lässt sich mit diesem Laser nicht schneiden: Wählen Sie ein Holz.|Dit materiaal kun je met deze laser niet snijden: kies hout.
+Hauteurs testées : de|Heights tested: from|Getestete Höhen: von|Geteste hoogtes: van
+Forme de l'objet|Shape of the object|Form des Gegenstands|Vorm van het voorwerp
+Largeur de l'objet (mm)|Width of the object (mm)|Breite des Gegenstands (mm)|Breedte van het voorwerp (mm)
+Hauteur de l'objet (mm)|Height of the object (mm)|Höhe des Gegenstands (mm)|Hoogte van het voorwerp (mm)
+Jeu autour (mm)|Play around it (mm)|Spiel ringsum (mm)|Speling rondom (mm)
+Bois entre deux objets (mm)|Wood between two objects (mm)|Holz zwischen zwei Gegenständen (mm)|Hout tussen twee voorwerpen (mm)
+Textes, un par objet|Texts, one per object|Texte, einer pro Gegenstand|Teksten, één per voorwerp
+Emma\nLucas\nLéa\nHugo|Emma\nLucas\nLily\nHugo|Emma\nLukas\nLea\nHugo|Emma\nLucas\nLea\nHugo
+Premier fichier : découpez le cadre et ne le bougez plus. Laissez-le sur le plateau.|First file: cut out the frame and do not move it again. Leave it on the bed.|Erste Datei: Schneiden Sie den Rahmen aus und bewegen Sie ihn nicht mehr. Lassen Sie ihn auf dem Tisch liegen.|Eerste bestand: snijd het kader uit en verplaats het niet meer. Laat het op het werkbed liggen.
+Mettez vos objets dans les trous, puis lancez le deuxième fichier sans rien déplacer.|Put your objects in the holes, then run the second file without moving anything.|Legen Sie Ihre Gegenstände in die Löcher und starten Sie die zweite Datei, ohne etwas zu verschieben.|Leg je voorwerpen in de gaten en start het tweede bestand zonder iets te verschuiven.
+Pour la série suivante, changez seulement les textes : le cadre reste le même.|For the next batch, just change the texts: the frame stays the same.|Für die nächste Serie ändern Sie nur die Texte: Der Rahmen bleibt gleich.|Verander voor de volgende serie alleen de teksten: het kader blijft hetzelfde.
+Objet trop grand pour cette plaque.|Object too large for this sheet.|Gegenstand zu groß für diese Platte.|Voorwerp te groot voor deze plaat.
+Cette matière ne se découpe pas avec ce laser : découpez le cadre dans du bois.|This material cannot be cut with this laser: cut the frame from wood.|Dieses Material lässt sich mit diesem Laser nicht schneiden: Schneiden Sie den Rahmen aus Holz.|Dit materiaal kun je met deze laser niet snijden: snijd het kader uit hout.
+Haut|Top|Oben|Boven
+Objet|Object|Gegenstand|Voorwerp
+Des hexagones à assembler au mur comme une ruche, chacun avec son motif.|Hexagons to put together on the wall like a honeycomb, each with its own pattern.|Sechsecke, die Sie an der Wand wie eine Bienenwabe zusammensetzen, jedes mit eigenem Motiv.|Zeshoeken die je op de muur als een honingraat samenvoegt, elk met een eigen motief.
+Cube en relief|Raised cube|Würfel im Relief|Kubus in reliëf
+Nombre de panneaux|Number of panels|Anzahl der Felder|Aantal panelen
+Largeur d'un panneau (mm)|Width of a panel (mm)|Breite eines Felds (mm)|Breedte van een paneel (mm)
+Couleurs à l'écran|Colours on screen|Farben am Bildschirm|Kleuren op het scherm
+Teintes de bois|Wood tones|Holztöne|Houttinten
+Bleus de la mer|Sea blues|Blautöne des Meeres|Blauwtinten van de zee
+Terre et argile|Earth and clay|Erde und Ton|Aarde en klei
+Verts de la forêt|Forest greens|Grüntöne des Waldes|Groentinten van het bos
+Découpez les fonds dans un bois et les motifs dans un autre : le contraste fait tout.|Cut the backs from one wood and the patterns from another: the contrast does it all.|Schneiden Sie die Rückseiten aus einem Holz und die Motive aus einem anderen: Der Kontrast macht die Wirkung.|Snijd de achterkanten uit één houtsoort en de motieven uit een andere: het contrast doet alles.
+Laissez un ou deux hexagones vides : le mur respire mieux.|Leave one or two hexagons out: it gives the wall room to breathe.|Lassen Sie ein oder zwei Sechsecke frei: Das wirkt luftiger.|Laat een of twee zeshoeken open: dat geeft de muur lucht.
+Cochez au moins un motif.|Tick at least one pattern.|Wählen Sie mindestens ein Motiv.|Vink minstens één motief aan.
+Montagne de derrière|Back mountain|Hinterer Berg|Achterste berg
+Montagne de devant|Front mountain|Vorderer Berg|Voorste berg
+Vague de derrière|Back wave|Hintere Welle|Achterste golf
+Vague du milieu|Middle wave|Mittlere Welle|Middelste golf
+Vague de devant|Front wave|Vordere Welle|Voorste golf
+Losange|Diamond|Raute|Ruit
+Une grande lettre creuse avec ses petites ampoules, comme sur les enseignes de cabaret.|A large hollow letter with little bulbs, like an old theatre sign.|Ein großer, hohler Buchstabe mit kleinen Lämpchen, wie an alten Theaterschildern.|Een grote holle letter met kleine lampjes, zoals op oude theaterborden.
+Lettres, sept au plus|Letters, seven at most|Buchstaben, höchstens sieben|Letters, hoogstens zeven
+Couches du bord|Edge layers|Schichten des Rands|Lagen van de rand
+Chaque couche ajoute une épaisseur de bois.|Each layer adds one thickness of wood.|Jede Schicht fügt eine Holzdicke hinzu.|Elke laag voegt één houtdikte toe.
+Écart entre deux lumières (mm)|Distance between two lights (mm)|Abstand zwischen zwei Lichtern (mm)|Afstand tussen twee lampjes (mm)
+Une guirlande LED à piles suffit : poussez chaque lumière dans un trou, par derrière.|A battery LED string is enough: push each light into a hole from the back.|Eine LED-Lichterkette mit Batterien reicht: Drücken Sie jedes Licht von hinten in ein Loch.|Een ledsnoer op batterijen volstaat: duw elk lampje van achteren in een gat.
+Découpez le bord dans du bois peint : la tranche reste foncée et souligne la lettre.|Cut the edge from painted wood: the cut side stays dark and outlines the letter.|Schneiden Sie den Rand aus bemaltem Holz: Die Schnittkante bleibt dunkel und betont den Buchstaben.|Snijd de rand uit geverfd hout: de snijkant blijft donker en benadrukt de letter.
+Collez toutes les couches du bord ensemble, bien alignées, puis collez-les sur le fond. Une lettre comme A ou O a aussi un petit bord au milieu.|Glue all the edge layers together, well aligned, then glue them onto the back. A letter such as A or O also has a small edge in the middle.|Kleben Sie alle Schichten des Rands genau aufeinander und dann auf den Boden. Buchstaben wie A oder O haben auch einen kleinen Rand in der Mitte.|Lijm alle lagen van de rand netjes op elkaar en dan op de bodem. Een letter zoals A of O heeft ook een klein randje in het midden.
+Écrivez au moins une lettre.|Enter at least one letter.|Geben Sie mindestens einen Buchstaben ein.|Vul minstens één letter in.
+Lettre trop fine pour ces trous : agrandissez-la ou prenez une écriture plus épaisse.|Letter too thin for these holes: make it larger or choose a bolder font.|Buchstabe zu dünn für diese Löcher: Vergrößern Sie ihn oder wählen Sie eine kräftigere Schrift.|Letter te dun voor deze gaten: maak hem groter of kies een dikker lettertype.
+Trou de la douille (mm)|Lamp holder hole (mm)|Loch für die Fassung (mm)|Gat voor de fitting (mm)
+Douille E27 : 40 mm environ. Mesurez la vôtre.|E27 holder: about 40 mm. Measure yours.|Fassung E27: etwa 40 mm. Messen Sie Ihre.|Fitting E27: ongeveer 40 mm. Meet de jouwe.
+Achetez un câble avec sa douille déjà montés et certifiés. Coupez le courant avant de le poser.|Buy a ready-wired, certified cable with its lamp holder. Switch off the power before fitting it.|Kaufen Sie ein fertig verkabeltes, geprüftes Kabel mit Fassung. Schalten Sie vor dem Anschließen den Strom ab.|Koop een gekeurd snoer waar de fitting al aan zit. Schakel de stroom uit voordat je het aansluit.
+Mettez une ampoule LED de 8 watts au plus : elle chauffe peu, et rien ne doit toucher le bois.|Use an LED bulb of 8 watts at most: it hardly gets warm, and nothing should touch the wood.|Nehmen Sie eine LED-Lampe mit höchstens 8 Watt: Sie wird kaum warm, und nichts darf das Holz berühren.|Gebruik een ledlamp van hoogstens 8 watt: die wordt nauwelijks warm, en niets mag het hout raken.
+Glissez les lames une à une dans les deux anneaux, du dehors vers le centre.|Slide the slats one by one into the two rings, from the outside towards the centre.|Schieben Sie die Lamellen einzeln von außen zur Mitte in die beiden Ringe.|Schuif de lamellen een voor een in de twee ringen, van buiten naar het midden.
+Trop petit pour cette douille : agrandissez le diamètre.|Too small for this lamp holder: increase the diameter.|Zu klein für diese Fassung: Vergrößern Sie den Durchmesser.|Te klein voor deze fitting: vergroot de diameter.
+Anneau de la douille|Lamp holder ring|Ring der Fassung|Ring van de fitting
+Anneau du bas|Bottom ring|Unterer Ring|Onderste ring
+Posez les deux anneaux sur des cales, bien au-dessus l'un de l'autre.|Rest the two rings on supports, one well above the other.|Legen Sie die beiden Ringe auf Stützen, genau übereinander.|Leg de twee ringen op steunen, precies boven elkaar.
+Glissez les lames dans les deux anneaux, du dehors vers le centre.|Slide the slats into the two rings, from the outside towards the centre.|Schieben Sie die Lamellen von außen zur Mitte in die beiden Ringe.|Schuif de lamellen in de twee ringen, van buiten naar het midden.
+Nombre de couches|Number of layers|Anzahl der Schichten|Aantal lagen
+Recul entre deux couches (mm)|Step between two layers (mm)|Versatz zwischen zwei Schichten (mm)|Inspringing tussen twee lagen (mm)
+Rouges et orangés|Reds and oranges|Rot- und Orangetöne|Rood- en oranjetinten
+Violets|Purples|Violetttöne|Paarstinten
+Peignez ou teintez chaque couche avant de coller : c'est la couleur qui donne la profondeur.|Paint or stain each layer before gluing: the colour gives the depth.|Bemalen oder beizen Sie jede Schicht vor dem Kleben: Die Farbe gibt die Tiefe.|Verf of beits elke laag voor het lijmen: de kleur geeft de diepte.
+Collez en partant du fond. Une goutte tous les trois centimètres suffit.|Glue from the back forwards. One drop every three centimetres is enough.|Kleben Sie von hinten nach vorne. Ein Tropfen alle drei Zentimeter reicht.|Lijm van achteren naar voren. Eén druppel om de drie centimeter volstaat.
+Posez un poids plat dessus pendant que la colle sèche.|Put a flat weight on top while the glue dries.|Legen Sie ein flaches Gewicht darauf, während der Leim trocknet.|Leg er een plat gewicht op terwijl de lijm droogt.
+Plus il est grand, plus la mesure est précise.|The larger it is, the more accurate the measurement.|Je größer es ist, desto genauer ist die Messung.|Hoe groter het is, hoe nauwkeuriger de meting.
+Après la gravure, vos mesures|After engraving, your measurements|Nach dem Gravieren: Ihre Maße|Na het graveren: je metingen
+Largeur mesurée (mm)|Measured width (mm)|Gemessene Breite (mm)|Gemeten breedte (mm)
+Hauteur mesurée (mm)|Measured height (mm)|Gemessene Höhe (mm)|Gemeten hoogte (mm)
+Diagonale qui monte vers la droite (mm)|Diagonal rising to the right (mm)|Diagonale, die nach rechts ansteigt (mm)|Diagonaal die naar rechts stijgt (mm)
+Diagonale qui descend vers la droite (mm)|Diagonal falling to the right (mm)|Diagonale, die nach rechts abfällt (mm)|Diagonaal die naar rechts daalt (mm)
+Mesurez d'un trait à l'autre avec un bon réglet en métal, au dixième de millimètre si possible.|Measure from line to line with a good metal ruler, to a tenth of a millimetre if you can.|Messen Sie von Linie zu Linie mit einem guten Metalllineal, möglichst auf ein Zehntel Millimeter.|Meet van lijn tot lijn met een goede metalen liniaal, zo mogelijk op een tiende millimeter.
+Vérifiez aussi la tension des courroies : trop molles, elles déforment les cercles.|Check the belt tension too: loose belts distort circles.|Prüfen Sie auch die Riemenspannung: Zu lockere Riemen verformen Kreise.|Controleer ook de spanning van de riemen: te losse riemen vervormen cirkels.
+Diagonale :|Diagonal:|Diagonale:|Diagonaal:
+Équerre : juste.|Squareness: correct.|Rechter Winkel: stimmt.|Haaksheid: juist.
+Équerre :|Squareness:|Rechter Winkel:|Haaksheid:
+Carré de contrôle|Test square|Kontrollquadrat|Controlevierkant
+Gravez le carré, puis notez vos quatre mesures.|Engrave the square, then enter your four measurements.|Gravieren Sie das Quadrat und tragen Sie dann Ihre vier Maße ein.|Graveer het vierkant en vul dan je vier metingen in.
+Rayons droits|Straight rays|Gerade Strahlen|Rechte stralen
+Pétales|Petals|Blütenblätter|Bloemblaadjes
+Rayons ondulés|Wavy rays|Gewellte Strahlen|Golvende stralen
+Plumes|Feathers|Federn|Veren
+Rayons à étoiles|Rays with stars|Strahlen mit Sternen|Stralen met sterren
+Diamètre du miroir (mm)|Mirror diameter (mm)|Durchmesser des Spiegels (mm)|Diameter van de spiegel (mm)
+Diamètre total (mm)|Overall diameter (mm)|Gesamtdurchmesser (mm)|Totale diameter (mm)
+Nombre de rayons|Number of rays|Anzahl der Strahlen|Aantal stralen
+Épaisseur du miroir (mm)|Mirror thickness (mm)|Dicke des Spiegels (mm)|Dikte van de spiegel (mm)
+Mesurez votre miroir avant de découper : il doit entrer dans son logement sans forcer.|Measure your mirror before cutting: it should fit its recess without forcing.|Messen Sie Ihren Spiegel vor dem Schneiden: Er muss ohne Druck in die Aussparung passen.|Meet je spiegel voordat je snijdt: hij moet zonder duwen in de uitsparing passen.
+Collez le miroir avec une colle prévue pour les miroirs : une autre peut attaquer l'argenture.|Glue the mirror with an adhesive made for mirrors: others can damage the silvering.|Kleben Sie den Spiegel mit einem speziellen Spiegelkleber: Andere können die Beschichtung angreifen.|Lijm de spiegel met speciale spiegellijm: andere lijm kan de zilverlaag aantasten.
+Accrochez-le à une vis par le trou du disque de derrière.|Hang it on a screw through the hole in the back disc.|Hängen Sie ihn mit dem Loch der hinteren Scheibe an eine Schraube.|Hang hem met het gat in de achterste schijf aan een schroef.
+Trop peu de place pour les rayons : agrandissez le diamètre total ou prenez un miroir plus petit.|Too little room for the rays: increase the overall diameter or use a smaller mirror.|Zu wenig Platz für die Strahlen: Vergrößern Sie den Gesamtdurchmesser oder nehmen Sie einen kleineren Spiegel.|Te weinig plaats voor de stralen: vergroot de totale diameter of neem een kleinere spiegel.
+Disque de derrière|Back disc|Hintere Scheibe|Achterste schijf
+Rayons de derrière|Back rays|Hintere Strahlen|Achterste stralen
+Cale du miroir|Mirror spacer|Zwischenring des Spiegels|Tussenring van de spiegel
+Rayons de devant|Front rays|Vordere Strahlen|Voorste stralen
+Collez les rayons de derrière sur le disque.|Glue the back rays onto the disc.|Kleben Sie die hinteren Strahlen auf die Scheibe.|Lijm de achterste stralen op de schijf.
+Collez le miroir dans son logement, puis les rayons de devant.|Glue the mirror into its recess, then the front rays.|Kleben Sie den Spiegel in die Aussparung, dann die vorderen Strahlen.|Lijm de spiegel in de uitsparing, daarna de voorste stralen.
+Collez l'anneau de devant pour finir.|Glue on the front ring to finish.|Zum Schluss kleben Sie den vorderen Ring auf.|Lijm tot slot de voorste ring erop.
+Miroir rond de|Round mirror,|Runder Spiegel,|Ronde spiegel,
+Motos|Motorbikes|Motorräder|Motoren
+Diamètre de l'anneau (mm)|Ring diameter (mm)|Durchmesser des Rings (mm)|Diameter van de ring (mm)
+Nombre de silhouettes|Number of figures|Anzahl der Figuren|Aantal figuren
+Hauteur d'une silhouette (mm)|Height of a figure (mm)|Höhe einer Figur (mm)|Hoogte van een figuur (mm)
+Prénom au milieu|Name in the middle|Name in der Mitte|Naam in het midden
+Deux silhouettes pareilles se font face : le mobile reste bien droit.|Two matching figures face each other, so the mobile hangs level.|Zwei gleiche Figuren hängen sich gegenüber: So bleibt das Mobile gerade.|Twee gelijke figuren hangen tegenover elkaar: zo blijft de mobiel recht.
+Faites un nœud double et une goutte de colle à chaque trou.|Tie a double knot and add a drop of glue at each hole.|Machen Sie an jedem Loch einen Doppelknoten und geben Sie einen Tropfen Kleber dazu.|Leg bij elk gat een dubbele knoop en doe er een druppel lijm op.
+Silhouette|Figure|Figur|Figuur
+Plaque du prénom|Name plate|Namensschild|Naamplaatje
+Hauteur avec les fils : environ|Height with the strings: about|Höhe mit den Fäden: etwa|Hoogte met de draden: ongeveer
+Teintes, une par ligne|Finishes, one per line|Farbtöne, einer pro Zeile|Tinten, één per regel
+Bois nu\nHuile de lin\nCire\nVernis mat\nNoyer\nAcajou\nChêne foncé\nBleu lavé|Bare wood\nLinseed oil\nWax\nMatt varnish\nWalnut\nMahogany\nDark oak\nBlue wash|Holz natur\nLeinöl\nWachs\nMattlack\nNussbaum\nMahagoni\nEiche dunkel\nBlau lasiert|Blank hout\nLijnolie\nWas\nMatte lak\nNotenhout\nMahonie\nDonker eiken\nBlauwe wassing
+Titre sur la première lame|Title on the first blade|Titel auf dem ersten Blatt|Titel op het eerste blad
+Mes teintes|My finishes|Meine Farbtöne|Mijn tinten
+Longueur d'une lame (mm)|Blade length (mm)|Länge eines Blatts (mm)|Lengte van een blad (mm)
+Largeur d'une lame (mm)|Blade width (mm)|Breite eines Blatts (mm)|Breedte van een blad (mm)
+Trou de la vis (mm)|Screw hole (mm)|Loch für die Schraube (mm)|Gat voor de schroef (mm)
+Passez la teinte sur toute la lame, y compris sur la partie gravée : on voit si elle bave.|Apply the finish to the whole blade, including the engraved part, to see whether it bleeds.|Tragen Sie den Farbton auf das ganze Blatt auf, auch auf den gravierten Teil: So sehen Sie, ob er verläuft.|Breng de tint aan op het hele blad, ook op het gegraveerde deel: zo zie je of ze uitloopt.
+Écrivez au dos la marque et le nombre de couches.|Write the brand and number of coats on the back.|Schreiben Sie Marke und Anzahl der Schichten auf die Rückseite.|Schrijf het merk en het aantal lagen op de achterkant.
+Une petite vis avec un écrou tient l'éventail. Laissez un peu de jeu.|A small screw and nut hold the fan together. Leave a little play.|Eine kleine Schraube mit Mutter hält den Fächer zusammen. Lassen Sie etwas Spiel.|Een kleine schroef met moer houdt de waaier bijeen. Laat wat speling.
+Refaites un nuancier par sorte de bois : la même teinte change beaucoup.|Make a set for each kind of wood: the same finish changes a lot.|Machen Sie für jede Holzart einen eigenen Fächer: Derselbe Farbton wirkt sehr verschieden.|Maak een waaier per houtsoort: dezelfde tint verandert sterk.
+Première lame|First blade|Erstes Blatt|Eerste blad
+Passages au plus|Maximum passes|Höchstzahl der Durchgänge|Hoogste aantal gangen
+Puissance (%)|Power (%)|Leistung (%)|Vermogen (%)
+Prenez une chute de la même plaque, et allumez l'assistance d'air.|Use a scrap from the same sheet, and turn on the air assist.|Nehmen Sie ein Reststück derselben Platte und schalten Sie die Luftzufuhr ein.|Neem een reststuk van dezelfde plaat en zet de luchtblazer aan.
+Gardez l'essai qui tombe tout seul avec le moins de fumée, et un dos propre.|Keep the test that drops out by itself with the least smoke and a clean back.|Behalten Sie den Versuch, der von selbst herausfällt, mit wenig Rauch und sauberer Rückseite.|Kies de test die vanzelf loskomt, met de minste rook en een schone achterkant.
+Pour du bois de plus de 5 mm, baissez la tête de 1 à 2 mm entre deux passages si votre machine le permet.|For wood thicker than 5 mm, lower the head by 1 to 2 mm between passes if your machine allows it.|Bei Holz über 5 mm senken Sie den Kopf zwischen zwei Durchgängen um 1 bis 2 mm, wenn Ihre Maschine das kann.|Laat bij hout dikker dan 5 mm de kop tussen twee gangen 1 tot 2 mm zakken, als je machine dat kan.
+Reportez la vitesse et le nombre de passages dans la « Grille de test », en mode découpe.|Copy the speed and number of passes into the "Test grid", in cutting mode.|Übertragen Sie Geschwindigkeit und Anzahl der Durchgänge in das „Testraster“, im Modus Schneiden.|Neem de snelheid en het aantal gangen over in het ‘Testraster’, in de snijstand.
+Grille des passages|Pass grid|Raster der Durchgänge|Raster van de gangen
+Des petits crochets qui se plantent dans le plateau et tiennent la plaque bien à plat.|Small hooks that push into the bed and hold the sheet nice and flat.|Kleine Haken, die im Wabentisch stecken und die Platte schön flach halten.|Kleine haakjes die je in het werkbed steekt en die de plaat mooi vlak houden.
+Taille d'une alvéole (mm)|Size of a cell (mm)|Größe einer Wabe (mm)|Grootte van een cel (mm)
+Mesurez le vide entre deux parois du plateau.|Measure the gap between two walls of the bed.|Messen Sie den Abstand zwischen zwei Wänden des Tisches.|Meet de ruimte tussen twee wanden van het werkbed.
+Épaisseur de la plaque à tenir (mm)|Thickness of the sheet to hold (mm)|Dicke der Platte (mm)|Dikte van de plaat (mm)
+Longueur dans le plateau (mm)|Length inside the bed (mm)|Länge im Tisch (mm)|Lengte in het werkbed (mm)
+Moins que la hauteur du nid d'abeille.|Less than the height of the honeycomb.|Weniger als die Höhe des Wabentisches.|Minder dan de hoogte van de honingraat.
+Butées droites pour caler un coin|Straight stops to line up a corner|Gerade Anschläge für eine Ecke|Rechte aanslagen voor een hoek
+Placez les crochets hors du chemin de la tête : ils dépassent de la plaque de 5 mm environ.|Keep the hooks out of the head's path: they stick up about 5 mm above the sheet.|Setzen Sie die Haken außerhalb des Wegs des Kopfs: Sie stehen etwa 5 mm über die Platte.|Zet de haken buiten de baan van de kop: ze steken ongeveer 5 mm boven de plaat uit.
+Regardez un bois courbé par la tranche : mettez les crochets là où il se relève.|Look at a warped sheet from the side: put the hooks where it lifts.|Sehen Sie sich eine verzogene Platte von der Seite an: Setzen Sie die Haken dort, wo sie sich hebt.|Bekijk een kromme plaat van opzij: zet de haken waar ze omhoogkomt.
+Trois butées forment un coin : deux sur un côté, une sur l'autre. Chaque plaque se pose alors au même endroit.|Three stops make a corner: two on one side, one on the other. Every sheet then sits in the same place.|Drei Anschläge bilden eine Ecke: zwei an einer Seite, einer an der anderen. So liegt jede Platte am gleichen Platz.|Drie aanslagen vormen een hoek: twee aan de ene kant, één aan de andere. Zo ligt elke plaat op dezelfde plaats.
+Bois plus épais que l'alvéole : prenez une plaque plus fine.|Wood thicker than the cell: use a thinner sheet.|Holz dicker als die Wabe: Nehmen Sie eine dünnere Platte.|Hout dikker dan de cel: neem een dunnere plaat.
+Les trois outils de mesure de l'atelier, gradués par votre laser.|The three measuring tools of the workshop, marked out by your laser.|Die drei Messwerkzeuge der Werkstatt, mit Ihrem Laser graviert.|De drie meetinstrumenten van de werkplaats, met de schaal van je laser.
+Règle|Ruler|Lineal|Liniaal
+Équerre|Set square|Winkel|Winkelhaak
+Rapporteur|Protractor|Winkelmesser|Gradenboog
+Nom ou texte|Name or text|Name oder Text|Naam of tekst
+Faites d'abord le « Test des mesures » : une règle n'est juste que si le laser l'est.|Do the "Size and square test" first: a ruler is only accurate if the laser is.|Machen Sie zuerst den „Maß- und Winkeltest“: Ein Lineal ist nur so genau wie der Laser.|Doe eerst de ‘Maat- en haaksheidstest’: een liniaal is maar zo juist als de laser.
+Comparez avec un réglet en métal avant de vous en servir.|Compare it with a metal ruler before using it.|Vergleichen Sie es vor Gebrauch mit einem Metalllineal.|Vergelijk ze met een metalen liniaal voordat je ze gebruikt.
+Gravez avant de découper, pour que rien ne bouge.|Engrave before cutting, so nothing moves.|Gravieren Sie vor dem Schneiden, damit nichts verrutscht.|Graveer voor het snijden, zodat er niets verschuift.
+Quelques fleurs du jardin dans de petits tubes de verre, tenus par un cadre de bois.|A few garden flowers in small glass tubes, held by a wooden frame.|Ein paar Gartenblumen in kleinen Glasröhrchen, gehalten von einem Holzrahmen.|Enkele bloemen uit de tuin in glazen buisjes, in een houten kader.
+Forme du cadre|Frame shape|Form des Rahmens|Vorm van het kader
+Nombre de tubes|Number of tubes|Anzahl der Röhrchen|Aantal buisjes
+Diamètre d'un tube (mm)|Tube diameter (mm)|Durchmesser eines Röhrchens (mm)|Diameter van een buisje (mm)
+Mesurez sous le bord du tube.|Measure below the rim of the tube.|Messen Sie unter dem Rand des Röhrchens.|Meet onder de rand van het buisje.
+Longueur d'un tube (mm)|Tube length (mm)|Länge eines Röhrchens (mm)|Lengte van een buisje (mm)
+Espace entre deux tubes (mm)|Gap between two tubes (mm)|Abstand zwischen zwei Röhrchen (mm)|Afstand tussen twee buisjes (mm)
+Les tubes s'achètent en ligne sous le nom « tube à essai avec rebord ».|You can buy the tubes online as "test tubes with rim".|Die Röhrchen gibt es online als „Reagenzgläser mit Rand“.|Je koopt de buisjes online als ‘reageerbuisjes met rand’.
+Une couche de vernis protège le bois des gouttes d'eau.|A coat of varnish protects the wood from water drops.|Eine Schicht Lack schützt das Holz vor Wassertropfen.|Een laag lak beschermt het hout tegen waterdruppels.
+Planchette|Tube board|Röhrchenbrett|Buisjesplankje
+Tablette du bas|Bottom shelf|Unteres Brett|Onderste plankje
+Plantez les deux planchettes dans un cadre.|Push the two boards into one frame.|Stecken Sie die beiden Brettchen in einen Rahmen.|Steek de twee plankjes in één kader.
+Posez l'autre cadre par-dessus et collez les tenons.|Fit the other frame on top and glue the tabs.|Setzen Sie den anderen Rahmen darauf und kleben Sie die Zapfen.|Zet het andere kader erop en lijm de lipjes.
+Six motifs de découpe qui rendent le bois pliable. Comparez-les avant de vous lancer dans une lampe ou un étui.|Six cutting patterns that make wood bend. Compare them before starting a lamp or a case.|Sechs Schnittmuster, die Holz biegsam machen. Vergleichen Sie sie, bevor Sie eine Lampe oder ein Etui beginnen.|Zes snijpatronen die hout buigbaar maken. Vergelijk ze voordat je aan een lamp of een etui begint.
+Longueur d'un échantillon (mm)|Sample length (mm)|Länge eines Musters (mm)|Lengte van een staal (mm)
+Largeur d'un échantillon (mm)|Sample width (mm)|Breite eines Musters (mm)|Breedte van een staal (mm)
+Écart entre deux lignes (mm)|Gap between two lines (mm)|Abstand zwischen zwei Linien (mm)|Afstand tussen twee lijnen (mm)
+Bois laissé entre deux traits (mm)|Wood left between two cuts (mm)|Holz zwischen zwei Schnitten (mm)|Hout tussen twee sneden (mm)
+Pliez doucement, d'abord dans un sens puis dans l'autre, en vous arrêtant dès que ça craque.|Bend gently, first one way and then the other, and stop as soon as it creaks.|Biegen Sie vorsichtig, erst in die eine, dann in die andere Richtung, und hören Sie auf, sobald es knackt.|Buig voorzichtig, eerst de ene kant op en dan de andere, en stop zodra het kraakt.
+Notez au crayon, sur chaque échantillon, le plus petit rond qu'il accepte.|Write in pencil on each sample the smallest circle it accepts.|Notieren Sie mit Bleistift auf jedem Muster den kleinsten Kreis, den es schafft.|Schrijf met potlood op elk staal de kleinste cirkel die het aankan.
+Lignes droites|Straight lines|Gerade Linien|Rechte lijnen
+Losanges|Diamonds|Rauten|Ruiten
+Zigzag|Zigzag|Zickzack|Zigzag
+Six échantillons de|Six samples of|Sechs Muster mit|Zes stalen van
+Des anneaux empilés qui tournent un peu à chaque étage. La lumière passe entre eux.|Stacked rings that turn a little at each level. Light shines through the gaps.|Gestapelte Ringe, die sich auf jeder Ebene ein wenig drehen. Das Licht scheint dazwischen durch.|Gestapelde ringen die op elk niveau een beetje draaien. Het licht schijnt ertussendoor.
+Forme des anneaux|Ring shape|Form der Ringe|Vorm van de ringen
+Profil|Profile|Profil|Profiel
+Ventru|Rounded|Bauchig|Bol
+Creux au milieu|Narrow in the middle|In der Mitte schmal|Smal in het midden
+Plus fin en haut|Narrower at the top|Oben schmaler|Smaller bovenaan
+Torsion du bas en haut (degrés)|Twist from bottom to top (degrees)|Drehung von unten nach oben (Grad)|Draaiing van onder naar boven (graden)
+Alignez les encoches, pas les coins : ce sont elles qui donnent la torsion.|Line up the notches, not the corners: they create the twist.|Richten Sie die Kerben aus, nicht die Ecken: So entsteht die Drehung.|Lijn de inkepingen uit, niet de hoeken: zo ontstaat de draaiing.
+Posez une lampe LED ou une guirlande LED à l'intérieur. Jamais de vraie flamme.|Put an LED lamp or LED string light inside. Never a real flame.|Stellen Sie eine LED-Lampe oder eine LED-Lichterkette hinein. Nie eine echte Flamme.|Zet er een ledlamp of ledsnoer in. Nooit een echte vlam.
+Les anneaux portent un numéro : empilez-les dans l'ordre.|The rings are numbered: stack them in order.|Die Ringe sind nummeriert: Stapeln Sie sie der Reihe nach.|De ringen zijn genummerd: stapel ze op volgorde.
+Trop étroit pour loger la lumière : augmentez le diamètre.|Too narrow for the light: increase the diameter.|Zu eng für das Licht: Vergrößern Sie den Durchmesser.|Te smal voor het licht: vergroot de diameter.
+Nombre de blocs|Number of blocks|Anzahl der Blöcke|Aantal blokjes
+Largeur d'un bloc (mm)|Block width (mm)|Breite eines Blocks (mm)|Breedte van een blokje (mm)
+Vide mesuré (mm)|Measured gap (mm)|Gemessene Lücke (mm)|Gemeten ruimte (mm)
+Découpez, laissez les blocs dans leur cadre et poussez-les tous d'un côté.|Cut it out, leave the blocks in their frame and push them all to one side.|Schneiden Sie alles aus, lassen Sie die Blöcke im Rahmen und schieben Sie sie auf eine Seite.|Snijd uit, laat de blokjes in hun kader en duw ze allemaal naar één kant.
+Mesurez le vide qui reste au bout, avec un pied à coulisse ou des cales, et notez-le ici.|Measure the gap left at the end with callipers or feeler gauges and enter it here.|Messen Sie die Lücke am Ende mit einem Messschieber oder Fühlerlehren und tragen Sie sie hier ein.|Meet de ruimte aan het einde met een schuifmaat of voelermaat en vul ze hier in.
+Pour des pièces qui s'emboîtent, le plus simple reste « Essai d'emboîtement » : il garde la bonne largeur de fente.|For parts that slot together, the "Fit test" is easier: it remembers the right slot width.|Für Teile zum Stecken ist der „Passungstest“ einfacher: Er merkt sich die richtige Schlitzbreite.|Voor delen die in elkaar passen is de ‘Pastest’ eenvoudiger: die onthoudt de juiste gleufbreedte.
+Poussez les blocs à gauche, puis mesurez le vide.|Push the blocks to the left, then measure the gap.|Blöcke nach links schieben, dann die Lücke messen.|Duw de blokjes naar links en meet de ruimte.
+Cadre et blocs|Frame and blocks|Rahmen und Blöcke|Kader en blokjes
+Trait du laser :|Cut width:|Schnittbreite:|Snijbreedte:
+Vide à diviser par|Gap to divide by|Lücke, zu teilen durch|Ruimte, te delen door
+Anneau de devant|Front ring|Vorderer Ring|Voorste ring
+mm de trop, à multiplier par|mm too long, multiply by|mm zu viel, mal|mm te veel, vermenigvuldig met
+mm de moins, à multiplier par|mm too short, multiply by|mm zu wenig, mal|mm te weinig, vermenigvuldig met
+Lampe, lustre, plafond, abat-jour, lamelles, salon, cuisine, LED|Lamp, pendant, ceiling, lampshade, slats, living room, kitchen, LED|Lampe, Hängelampe, Decke, Lampenschirm, Lamellen, Wohnzimmer, Küche, LED|Lamp, hanglamp, plafond, lampenkap, lamellen, woonkamer, keuken, led
+Lampe, chevet, spirale, anneaux, salon, LED, design|Lamp, bedside, spiral, rings, living room, LED, design|Lampe, Nachttisch, Spirale, Ringe, Wohnzimmer, LED, Design|Lamp, nachtkastje, spiraal, ringen, woonkamer, led, design
+Lampe, applique, mur, halo, mandala, rosace, ruban LED, chambre|Lamp, wall light, wall, halo, mandala, rosette, LED strip, bedroom|Lampe, Wandleuchte, Wand, Lichtkranz, Mandala, Rosette, LED-Band, Schlafzimmer|Lamp, wandlamp, muur, halo, mandala, rozet, ledstrip, slaapkamer
+Un petit miroir et ses rayons de bois|A small mirror with wooden rays|Ein kleiner Spiegel mit Holzstrahlen|Een kleine spiegel met houten stralen
+Mandala, couches, relief, mur, tableau, zen, couleurs|Mandala, layers, relief, wall, picture, zen, colours|Mandala, Schichten, Relief, Wand, Bild, Zen, Farben|Mandala, lagen, reliëf, muur, schilderij, zen, kleuren
+Un anneau et des silhouettes au bout d'un fil|A ring with figures hanging from strings|Ein Ring mit Figuren an Fäden|Een ring met figuren aan draadjes
+Magazine, revue, journal, dossier, partition, bureau, classeur|Magazine, journal, newspaper, folder, sheet music, desk, file|Zeitschrift, Magazin, Zeitung, Mappe, Noten, Schreibtisch, Ordner|Tijdschrift, magazine, krant, map, bladmuziek, bureau, ordner
+Disque, vinyle, 33 tours, 45 tours, musique, album|Record, vinyl, LP, single, music, album|Schallplatte, Vinyl, LP, Single, Musik, Album|Plaat, vinyl, lp, single, muziek, album
+Tiroir, couverts, cuisine, bureau, compartiment, atelier|Drawer, cutlery, kitchen, desk, compartment, workshop|Schublade, Besteck, Küche, Schreibtisch, Fach, Werkstatt|Lade, bestek, keuken, bureau, vak, werkplaats
+Petite voiture, collection, figurine, chambre, enfant, mur, vitrine|Toy car, collection, figure, bedroom, child, wall, display|Spielzeugauto, Sammlung, Figur, Kinderzimmer, Kind, Wand, Vitrine|Speelgoedauto, verzameling, figuurtje, slaapkamer, kind, muur, vitrine
+Un éventail d'échantillons à votre goût|A fan of samples to suit your taste|Ein Musterfächer nach Ihrem Geschmack|Een waaier met stalen naar je smaak
+Un passage lent ou trois rapides ?|One slow pass or three fast ones?|Ein langsamer Durchgang oder drei schnelle?|Eén trage gang of drie snelle?
+À pointes|Pointed|Mit Spitzen|Met punten
+Un ruban LED a besoin de 12 mm au moins.|An LED strip needs at least 12 mm.|Ein LED-Band braucht mindestens 12 mm.|Een ledstrip heeft minstens 12 mm nodig.
+Le mur doit être clair et mat : le halo y est bien plus beau.|The wall should be light and matt: the halo looks much better.|Die Wand sollte hell und matt sein: So wirkt der Lichtkranz viel schöner.|De muur is best licht en mat: dan is de halo veel mooier.
+cm. Épaisseur :|cm. Thickness:|cm. Dicke:|cm. Dikte:
+Un petit vase étroit, rempli de sable, tient les tiges droites.|A small narrow vase filled with sand keeps the stems upright.|Eine kleine, schmale Vase mit Sand hält die Stiele gerade.|Een kleine, smalle vaas met zand houdt de stelen recht.
+mm de diamètre.|mm in diameter.|mm Durchmesser.|mm diameter.
+Si une ligne sur deux est décalée, mesurez ce décalage avec une loupe graduée ou une photo agrandie.|If every other line is shifted, measure the shift with a measuring magnifier or an enlarged photo.|Ist jede zweite Linie verschoben, messen Sie den Versatz mit einer Messlupe oder einem vergrößerten Foto.|Is om de andere lijn verschoven, meet die verschuiving dan met een meetloep of een vergrote foto.
+Si le bord devient pire, mettez la même valeur avec un signe moins.|If the edge gets worse, enter the same value with a minus sign.|Wird die Kante schlechter, geben Sie denselben Wert mit einem Minuszeichen ein.|Wordt de rand slechter, vul dan dezelfde waarde in met een minteken.
+1. La rampe à découper|1. The ramp to cut|1. Die Rampe zum Schneiden|1. De helling om te snijden
+2. Les traits à graver|2. The lines to engrave|2. Die Linien zum Gravieren|2. De lijnen om te graveren
+à +|to +|bis +|tot +
+Un cadre à trous qui tient vos objets toujours à la même place : sous-verres, porte-clés, cartes.|A frame with holes that always holds your objects in the same place: coasters, key rings, cards.|Ein Rahmen mit Löchern, der Ihre Gegenstände immer am gleichen Platz hält: Untersetzer, Schlüsselanhänger, Karten.|Een kader met gaten dat je voorwerpen altijd op dezelfde plaats houdt: onderzetters, sleutelhangers, kaarten.
+Si un objet est plus épais que le cadre, refaites la mise au point sur l'objet.|If an object is thicker than the frame, refocus on the object.|Ist ein Gegenstand dicker als der Rahmen, stellen Sie den Fokus auf den Gegenstand neu ein.|Is een voorwerp dikker dan het kader, stel dan opnieuw scherp op het voorwerp.
+1. Le cadre à découper|1. The frame to cut|1. Der Rahmen zum Schneiden|1. Het kader om te snijden
+2. La gravure des objets|2. The engraving for the objects|2. Die Gravur der Gegenstände|2. De gravure van de voorwerpen
+objets à la fois :|objects at a time:|Gegenstände auf einmal:|voorwerpen tegelijk:
+Au mur, des pastilles adhésives doubles suffisent. Commencez par le panneau du milieu.|On the wall, double-sided adhesive pads are enough. Start with the middle panel.|An der Wand reichen doppelseitige Klebepads. Beginnen Sie mit dem mittleren Feld.|Aan de muur volstaan dubbelzijdige plakkers. Begin met het middelste paneel.
+panneaux de|panels of|Felder mit|panelen van
+5 à 6 mm pour une guirlande à piles, 8 mm pour de petites boules.|5 to 6 mm for a battery light string, 8 mm for small globe lights.|5 bis 6 mm für eine Lichterkette mit Batterien, 8 mm für kleine Kugeln.|5 tot 6 mm voor een snoer op batterijen, 8 mm voor kleine bolletjes.
+lumières. Épaisseur :|lights. Thickness:|Lichter. Dicke:|lampjes. Dikte:
+Un abat-jour en fines lames, à suspendre au-dessus d'une table.|A lampshade of slim slats to hang above a table.|Ein Lampenschirm aus schmalen Lamellen zum Aufhängen über einem Tisch.|Een lampenkap van smalle lamellen om boven een tafel te hangen.
+mm de large,|mm wide,|mm breit,|mm breed,
+Le même motif, un peu plus petit à chaque étage : le bois se creuse comme une sculpture.|The same pattern, a little smaller at each level: the wood deepens like a sculpture.|Dasselbe Muster, auf jeder Ebene etwas kleiner: Das Holz vertieft sich wie eine Skulptur.|Hetzelfde patroon, op elk niveau iets kleiner: het hout wordt dieper als een beeldhouwwerk.
+Le recul est trop grand : les dernières couches n'ont plus de motif.|The step is too large: the last layers have no pattern left.|Der Versatz ist zu groß: Die letzten Schichten haben kein Muster mehr.|De inspringing is te groot: de laatste lagen hebben geen patroon meer.
+mm d'épaisseur.|mm thick.|mm dick.|mm dik.
+Un carré à graver, quatre mesures à prendre : la page vous dit si votre laser est juste.|One square to engrave, four measurements to take: the page tells you whether your laser is accurate.|Ein Quadrat gravieren, viermal messen: Die Seite sagt Ihnen, ob Ihr Laser richtig arbeitet.|Eén vierkant graveren, vier keer meten: de pagina zegt je of je laser juist is.
+Si une mesure est fausse, cherchez dans LightBurn l'outil de calibrage des axes, dans les réglages de la machine.|If a measurement is wrong, look for the axis calibration tool in LightBurn's device settings.|Ist ein Maß falsch, suchen Sie in den Geräteeinstellungen von LightBurn das Werkzeug zur Achsenkalibrierung.|Is een maat fout, zoek dan in de apparaatinstellingen van LightBurn het hulpmiddel om de assen te kalibreren.
+Si les diagonales sont différentes, le portique est de travers : desserrez-le, poussez-le bien à fond des deux côtés, puis resserrez.|If the diagonals differ, the gantry is not square: loosen it, push it fully home on both sides, then tighten it.|Sind die Diagonalen verschieden, steht das Portal schief: Lösen Sie es, schieben Sie es auf beiden Seiten ganz an und ziehen Sie es wieder fest.|Zijn de diagonalen verschillend, dan staat de brug scheef: maak ze los, duw ze aan beide kanten helemaal aan en zet ze weer vast.
+degré de travers.|degrees off.|Grad schief.|graden scheef.
+Un petit miroir rond entouré de rayons de bois, sur deux étages.|A small round mirror surrounded by two levels of wooden rays.|Ein kleiner runder Spiegel, umgeben von Holzstrahlen auf zwei Ebenen.|Een kleine ronde spiegel met houten stralen eromheen, op twee niveaus.
+Le miroir n'a pas la même épaisseur que le bois : il sera un peu en retrait ou en relief.|The mirror is not the same thickness as the wood: it will sit slightly in or out.|Der Spiegel ist nicht so dick wie das Holz: Er sitzt etwas tiefer oder steht etwas vor.|De spiegel is niet even dik als het hout: hij ligt iets dieper of steekt iets uit.
+La savane|The savanna|Die Savanne|De savanne
+Cœurs et colombes|Hearts and doves|Herzen und Tauben|Harten en duiven
+Un anneau de bois et des silhouettes qui tournent doucement au bout de leurs fils.|A wooden ring with figures that turn gently on their strings.|Ein Holzring mit Figuren, die sich sanft an ihren Fäden drehen.|Een houten ring met figuren die zachtjes draaien aan hun draad.
+Au-dessus d'un lit de bébé, accrochez-le hors de portée et enlevez-le dès que l'enfant se redresse. Ce n'est pas un jouet.|Above a cot, hang it out of reach and take it down as soon as the child can sit or push up. It is not a toy.|Über einem Babybett hängen Sie es außer Reichweite auf und nehmen es ab, sobald sich das Kind aufrichtet. Es ist kein Spielzeug.|Hang hem boven een babybed buiten bereik en haal hem weg zodra het kind zich opricht. Het is geen speelgoed.
+Un éventail d'échantillons : une lame par teinte, nue et gravée, pour choisir sans se tromper.|A fan of samples: one blade per finish, plain and engraved, so you can choose with confidence.|Ein Fächer mit Mustern: ein Blatt pro Farbton, glatt und graviert, damit Sie sicher wählen.|Een waaier met stalen: één blad per tint, glad en gegraveerd, zodat je zeker kiest.
+teintes. Vis de|finishes. Screw length:|Farbtöne. Schraubenlänge:|tinten. Schroeflengte:
+Un passage lent ou trois rapides ? Cette grille montre ce qui coupe le mieux votre bois épais.|One slow pass or three fast ones? This grid shows what cuts your thick wood best.|Ein langsamer Durchgang oder drei schnelle? Dieses Raster zeigt, was Ihr dickes Holz am besten schneidet.|Eén trage gang of drie snelle? Dit raster toont wat je dikke hout het best snijdt.
+À résultat égal, prenez le plus rapide : vitesse divisée par le nombre de passages.|For equal results, choose the fastest: speed divided by the number of passes.|Bei gleichem Ergebnis nehmen Sie das schnellste: Geschwindigkeit geteilt durch die Anzahl der Durchgänge.|Neem bij gelijk resultaat het snelste: snelheid gedeeld door het aantal gangen.
+essais, de 1 à|tests, from 1 to|Versuche, von 1 bis|tests, van 1 tot
+Le crochet entre en forçant un peu : s'il tombe, ajoutez 0,2 mm à la taille de l'alvéole.|The hook goes in with a little force: if it falls out, add 0.2 mm to the cell size.|Der Haken geht mit leichtem Druck hinein: Fällt er heraus, geben Sie 0,2 mm zur Wabengröße dazu.|De haak gaat er met wat druk in: valt hij eruit, tel dan 0,2 mm bij de celgrootte.
+Le rebord du tube repose sur la planchette : essayez d'abord le trou sur une chute.|The rim of the tube rests on the board: try the hole on a scrap first.|Der Rand des Röhrchens liegt auf dem Brettchen auf: Probieren Sie das Loch zuerst an einem Reststück.|De rand van het buisje rust op het plankje: probeer het gat eerst op een reststuk.
+Le peuplier et le MDF plient mieux que le bouleau. Le fil du bois doit suivre les traits.|Poplar and MDF bend better than birch. The grain should run along the cuts.|Pappel und MDF biegen sich besser als Birke. Die Faser soll in Richtung der Schnitte laufen.|Populier en mdf buigen beter dan berk. De nerf moet de sneden volgen.
+Un écart plus petit plie plus, mais casse plus vite et demande plus de temps de machine.|A smaller gap bends more, but breaks sooner and takes more machine time.|Ein kleinerer Abstand biegt sich mehr, bricht aber schneller und braucht mehr Maschinenzeit.|Een kleinere afstand buigt meer, maar breekt sneller en vraagt meer machinetijd.
+Le laser mange un peu de bois. Dix petits blocs suffisent pour savoir combien.|The laser eats away a little wood. Ten small blocks are enough to find out how much.|Der Laser nimmt etwas Holz weg. Zehn kleine Blöcke genügen, um zu wissen, wie viel.|De laser neemt een beetje hout weg. Tien kleine blokjes volstaan om te weten hoeveel.
+À remplir après la découpe.|Fill in after cutting.|Nach dem Schneiden ausfüllen.|In te vullen na het snijden.
+Le trait change avec la matière, la vitesse et la mise au point : refaites l'essai quand vous changez de bois.|The cut width changes with material, speed and focus: repeat the test when you change wood.|Die Schnittbreite ändert sich mit Material, Geschwindigkeit und Fokus: Wiederholen Sie den Test bei anderem Holz.|De snijbreedte verandert met materiaal, snelheid en focus: doe de test opnieuw bij ander hout.
+blocs de|blocks of|Blöcke mit|blokjes van
+Ce trait est très large : vérifiez votre mesure et la mise au point.|This cut is very wide: check your measurement and the focus.|Diese Schnittbreite ist sehr groß: Prüfen Sie Ihr Maß und den Fokus.|Deze snede is erg breed: controleer je meting en de focus.
+mm. Pour une pièce de 20 mm juste, dessinez|mm. For a part of exactly 20 mm, draw|mm. Für ein Teil von genau 20 mm zeichnen Sie|mm. Teken voor een deel van precies 20 mm
+mm. Pour un trou de 20 mm juste, dessinez|mm. For a hole of exactly 20 mm, draw|mm. Für ein Loch von genau 20 mm zeichnen Sie|mm. Teken voor een gat van precies 20 mm

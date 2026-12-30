@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 import json,os,io,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R+'/langues/site.json'))['pages'];SANS={'index','infos','conseils','grille-test'};DU={}
-PLAT={'modeles','dessous','trace-gpx','puzzle','photo','porte-cles','marque-places','plaque-maison','ajustement'}
+PLAT={'modeles','mesures','passages','decalage','dessous','trace-gpx','puzzle','photo','porte-cles','marque-places','plaque-maison','ajustement'}
 seul=set(sys.argv[1:]);f=R+'/vues/duree.json'
 if seul and os.path.exists(f):DU=json.load(open(f))
 with sync_playwright() as p:
