@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Petit théâtre de figurines</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/persos.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="scenes.js"></script>
+<script>
+SCENES.outil({id:'theatre',titre:'Petit théâtre de figurines',intro:'Une vraie petite scène, avec des figurines à bouger. Les enfants racontent l\'histoire.',
+ens:'Grand Théâtre',txt:'Le théâtre des enfants',pol:'plume',nom:'theatre',soc:'droit',tx:'rien',co:{m:'#a8322c',f:'#2c4468',t:'#6b2a28',s:'#8a5a34',d:'#4a3226',b:'#8a5a34',p:'#c98a4f'},d:130,
+plat:{h:140,face:({W,hw,k})=>{const p=[[-W/2,hw+8*k]];for(let i=0;i<=24;i++){const u=i/24;p.push([-W/2+W*u,hw+10*k+34*k*Math.sin(u*Math.PI)**.7])}return A.union([A.box2(-W/2,0,W/2,hw+10*k)],[[...p,[W/2,hw+8*k]].reverse()],[A.box2(-W/2-4*k,0,-W/2+6*k,hw+16*k)],[A.box2(W/2-6*k,0,W/2+4*k,hw+16*k)])}},
+ouv:{f:'ogive',w:.4,h:126,b:.72},fen:[['rond',.27,96,24]],deco:[['n_brillante',-.27,102,22],['etoile',-.1,112,12],['etoile',.08,96,10],['n_nuage',.02,120,18],['n_chapiteau',0,8,74]],
+plus:[{k:'enseigne',w:.6,h:19,z:142,co:'#e0b040'},{k:'motif',des:'n_masques',h:24,z:168,co:'#f3ead6'},{k:'store',w:.84,h:17,z:112,co:'#d9a93a'}],
+figs:[['p1','Au fond, à gauche','n_arbre',-0.3,0.7,72],['p2','Au fond, à droite','d_coffre',0.27,0.7,32],['p3','Sur scène, à gauche','p_pirate',-0.2,0.35,58],['p4','Sur scène, au milieu','p_princesse',0.03,0.42,58],['p5','Sur scène, à droite','p_chevalier',0.26,0.3,56],['p6','Devant, à gauche','n_violon',-0.25,-0.12,30],['p7','Devant, à droite','n_guitare',0.22,-0.12,32]]});
+</script></body></html>

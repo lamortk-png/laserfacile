@@ -460,6 +460,256 @@ def _(d):
     for q in(1,-1):d.c(S((23+q*9,22),(23+q*17,24),(23+q*21,34),(23+q*14,30),(23+q*7,28)),BL).c(S((23+q*13,18),(23+q*24,19),(23+q*27,12),(23+q*18,9),(23+q*12,11)),BR)
     d.c(S((9,20),(23,27),(37,20),(36,4),(33,-10),(23,-14),(13,-10),(10,4)),BR).c(S((23,24),(28,16),(26,4),(20,4),(18,16)),CR,1.2).c(S((9,-3),(23,1),(37,-3),(37,-14),(23,-18),(9,-14)),PA)
     d.yeux(8.6,10,2.6,3.6,23).n(el(17.6,-7,1.8,1.5)).n(el(28.4,-7,1.8,1.5)).l_(arc(23,-9,6,3.6,200,340),w=1.3)
+# ---- Personnages et métiers : même corps, vêtements, coiffure et objets au choix
+BN,BM,GF,JA,TU,MA='#2c4468','#3a5f94','#5a6068','#f0c63a','#3f9a94','#6a4426'
+def perso(d,ch=MA,co='court',haut=BE,bas=BN,pied=NO,pe=PE,jupe=None,tab=None,g='bas',dr='bas',og=None,od=None,avant=None,chap=None,barbe=None,lun=False,col=None,dos=None):
+    if dos:dos(d)
+    if co in('long','couettes','queue'):
+        if co=='long':d.c(S((-19,30),(-21,14),(-19,-2),(-8,2),(8,2),(19,-2),(21,14),(19,30),(0,40)),ch)
+        elif co=='couettes':
+            for q in(1,-1):d.c(S((q*15,26),(q*27,25),(q*30,12),(q*25,4),(q*19,12)),ch).c(el(q*17.4,23,3,3.6),R,1.2)
+        else:d.c(S((8,34),(22,34),(29,20),(25,4),(20,14),(16,24)),ch)
+    for q in(1,-1):
+        if jupe is None:d.c(G((q*2,-22),(q*13,-22),(q*13,-54),(q*3,-54)).buffer(.8),bas)
+        else:d.c(arr(q*7.5-3.4,-56,q*7.5+3.4,-34,1.5),pe)
+        d.c(S((q*2,-52),(q*13,-52),(q*17,-57),(q*17,-61),(q*2,-61)),pied)
+    c=S((-13,8),(0,10),(13,8),(17,-10),(17,-26),(0,-29),(-17,-26),(-17,-10))
+    if jupe:c2=S((-12,-8),(12,-8),(20,-26),(25,-44),(0,-48),(-25,-44),(-20,-26));d.c(c2,jupe).l_(cour((-8,-20),(-11,-32),(-12,-43)),cour((8,-20),(11,-32),(12,-43)),w=1.2);c=S((-13,8),(0,10),(13,8),(15,-8),(13,-17),(0,-19),(-13,-17),(-15,-8))
+    d.c(c,haut)
+    if tab:
+        t=S((-9,2),(9,2),(12,-14),(15,-38),(0,-42),(-15,-38),(-12,-14));d.c(t,tab).l_(LineString([(-8.6,2),(-11,9)]),LineString([(8.6,2),(11,9)]),arc(0,-24,7,4,180,360),LineString([(-7,-24),(7,-24)]),w=1.3)
+    if avant:avant(d)
+    for q,pose,obj in((-1,g,og),(1,dr,od)):
+        if pose=='haut':m=(q*31,24);d.c(S((q*10,8),(q*17,7),(q*31,16),(q*35,22),(q*28,26),(q*20,18),(q*11,-2)),haut)
+        elif pose=='avant':m=(q*22,-7);d.c(S((q*10,8),(q*17,5),(q*24,-3),(q*24,-10),(q*17,-10),(q*12,-4)),haut)
+        else:m=(q*24,-19);d.c(S((q*10,8),(q*17,5),(q*26,-9),(q*25,-17),(q*19,-17),(q*12,-5)),haut)
+        if obj:obj(d,*m)
+        d.c(el(m[0],m[1],4.6),pe)
+    if col:d.c(S((-11,9),(0,3),(11,9),(9,13),(-9,13)),col,1.3)
+    d.c(el(0,24,17,16),pe).joues(11,18,3.4)
+    if co=='barbe' or barbe:d.c(S((-16,22),(-10,17),(0,18),(10,17),(16,22),(13,8),(0,2),(-13,8)),barbe or ch).l_(arc(0,15.5,4,2.8,190,350),w=1.4)
+    else:d.sourire(17,5,4)
+    d.yeux(6.6,25,2.5,3.5)
+    if lun:
+        for q in(1,-1):d.l_(LineString(arc(q*6.8,25,5.2,5.2,0,360).coords),w=1.2)
+        d.l_(LineString([(-1.7,26),(1.7,26)]),w=1.2)
+    if co!='chauve':
+        f=S((-17.6,22),(-18.4,33),(-10,42),(0,44),(10,42),(18.4,33),(17.6,22),(13,30),(4,34),(-6,31),(-13,31))
+        d.c(f,ch)
+        if co=='chignon':d.c(el(0,46,7,6),ch)
+    if chap:chap(d)
+def baton(d,x,y,h0,h1,co=BR,r=1.5):d.c(LineString([(x,y+h0),(x,y+h1)]).buffer(r),co,1.2)
+def toque(d):d.c(U([el(-9,46,8.5),el(9,46,8.5),el(0,50,10),box(-13,36,13,46)]),BL).c(arr(-14.5,33,14.5,40,1.6),BL)
+def pain(d,x,y):d.c(F.rotate(arr(x-3.6,y-12,x+3.6,y+25,3.6),-20*(1 if x>0 else -1),origin=(x,y)),'#d9964a').l_(*[F.rotate(LineString([(x-2.4,y+j),(x+2.4,y+j+3)]),-20*(1 if x>0 else -1),origin=(x,y)) for j in(5,11,17)],w=1.1)
+def casquette(co):
+    def f(d):d.c(S((-18,30),(-16,41),(0,47),(16,41),(18,30),(0,33)),co).c(S((-3,33),(16,33),(26,28),(18,27),(4,29)),co)
+    return f
+def paille(d):d.c(el(0,35,27,5.4),JA).c(S((-14,36),(-12,47),(0,50),(12,47),(14,36),(0,34)),JA).l_(cour((-13.4,38),(0,36),(13.4,38)),w=2.2)
+@th('p_boulanger','Boulanger')
+def _(d):perso(d,haut=BL,bas=GF,tab=CR,dr='haut',od=pain,chap=toque,col=R)
+@th('p_boulangere','Boulangère')
+def _(d):
+    def corb(d):d.c(U([el(-7,-9,5,4),el(0,-7,6,5),el(7,-9,5,4)]),'#d9964a').c(G((-13,-11),(13,-11),(10,-22),(-10,-22)).buffer(1),BR).l_(LineString([(-11,-16.5),(11,-16.5)]),*[LineString([(x,-12),(x*.85,-21)]) for x in(-7,0,7)],w=1.1)
+    perso(d,ch='#c98a3a',co='chignon',haut=PA,jupe=R,tab=BL,g='avant',dr='avant',avant=corb)
+@th('p_serveur','Serveur')
+def _(d):
+    def pl(d,x,y):d.c(el(x,y+6,15,3),GR).c(arr(x-9,y+9,x-2,y+17,1),BL,1.3).c(G((x+3,y+9),(x+9,y+9),(x+11,y+20),(x+1,y+20)),R,1.2)
+    def nd(d):
+        for q in(1,-1):d.c(G((0,4),(q*7,8),(q*7,0)).buffer(.6),R,1.2)
+        d.l_(LineString([(-6,-20),(-13,6)]),LineString([(6,-20),(13,6)]),w=1.2)
+    perso(d,ch=NO,haut=BL,bas=NO,tab=None,dr='haut',od=pl,avant=lambda d:(d.c(S((-14,-14),(14,-14),(16,-44),(0,-46),(-16,-44)),GF),nd(d)))
+@th('p_fleuriste','Fleuriste')
+def _(d):
+    def bq(d):
+        d.c(G((-10,-10),(10,-10),(2,-33),(-2,-33)).buffer(1),CR)
+        for x,y,c in((-9,-8,R),(0,-4,JA),(9,-8,VI),(-4,-12,PA),(5,-12,BL)):d.c(el(x,y,4.6),c,1.3).n(el(x,y,1.3))
+    perso(d,ch='#8a3f22',co='queue',haut=TU,bas=BN,tab=V,g='avant',dr='avant',avant=bq)
+@th('p_mecano','Mécanicien')
+def _(d):
+    def cle(d,x,y):d.c(U([LineString([(x,y),(x+3,y+17)]).buffer(2),el(x+4,y+21,6)]).difference(box(x+2,y+22,x+7,y+30)),GR,1.4)
+    perso(d,haut=BM,bas=BM,dr='haut',od=cle,chap=casquette(R),barbe=MA,avant=lambda d:d.l_(LineString([(0,8),(0,-26)]),w=1.2).c(arr(4,-6,12,2,1),BL,1.2).c(arr(-12,-22,-4,-14,1),BN,1.2))
+def cuir(d):d.l_(LineString([(1,8),(-3,-26)]),LineString([(-10,-14),(-5,-12)]),w=1.4).c(G((-3,9),(-10,8),(-6,-2)),GF,1.2).c(G((3,9),(10,8),(4,-2)),GF,1.2)
+def casq(co):
+    def f(d,x,y):d.c(U([el(x,y-10,11.5,11),arr(x-11,y-21,x+11,y-10,3)]),co).c(arr(x-7,y-14,x+11.5,y-6.5,2.5),BE,1.2)
+    return f
+@th('p_motard','Motard')
+def _(d):perso(d,ch=GF,co='court',haut=NO,bas=BN,g='bas',dr='haut',og=casq(R),avant=cuir,barbe=GR,lun=True)
+@th('p_motarde','Motarde')
+def _(d):perso(d,ch='#b8562a',co='long',haut=R,bas=NO,g='bas',dr='haut',og=casq(BL),avant=cuir)
+@th('p_pompier','Pompier')
+def _(d):
+    def bd(d):
+        for y in(-6,-20):d.c(box(-16.2,y-2.4,16.2,y+2.4),JA,1.1)
+        d.l_(LineString([(0,8),(0,-27)]),w=1.2)
+    def ca(d):d.c(S((-20,30),(-15,44),(0,49),(15,44),(20,30),(0,34)),R).c(S((-24,30),(0,35),(24,30),(24,27),(0,31.5),(-24,27)),R).c(S((-5,37),(0,46),(5,37),(0,34)),JA,1.3)
+    def hc(d,x,y):baton(d,x,y,-14,20);d.c(S((x-2,y+20),(x+9,y+23),(x+10,y+11),(x-2,y+13)),GR)
+    perso(d,ch=NO,haut=BN,bas=BN,dr='haut',od=hc,avant=bd,chap=ca)
+@th('p_fermier','Fermier')
+def _(d):
+    def fo(d,x,y):
+        baton(d,x,y,-42,20);d.l_(LineString([(x-6,y+34),(x-6,y+22),(x+6,y+22),(x+6,y+34)]),LineString([(x,y+20),(x,y+35)]),w=2)
+    def sal(d):d.c(S((-11,-2),(11,-2),(14,-26),(0,-29),(-14,-26)),BM).l_(LineString([(-9,-2),(-11,8)]),LineString([(9,-2),(11,8)]),w=2.6).c(arr(-5,-14,5,-6,1),BM,1.2)
+    perso(d,ch='#c98a3a',haut=R,bas=BM,dr='bas',od=fo,avant=sal,chap=paille)
+@th('p_fermiere','Fermière')
+def _(d):
+    def oe(d):
+        d.c(U([el(x,y,3.6,4.4) for x,y in((-7,-9),(0,-7.5),(7,-9))]),BL,1.3).c(S((-13,-11),(13,-11),(10,-22),(0,-24),(-10,-22)),BR).l_(cour((-11,-16),(0,-18),(11,-16)),w=1.2)
+    perso(d,ch=MA,co='couettes',haut=JA,jupe=V,tab=BL,g='avant',dr='avant',avant=oe,chap=paille)
+@th('p_jardinier','Jardinier')
+def _(d):
+    def ar(d,x,y):d.c(LineString([(x+7,y-16),(x+22,y-3)]).buffer(1.6),V,1.2).c(U([arr(x-8,y-22,x+8,y-6,2)]),V).l_(arc(x-3,y-6,7,7,0,180),w=2).c(el(x+22.5,y-2.5,4.2,2.6,-45),V,1.2)
+    perso(d,ch=GR,haut=OG,bas=BR,pied=VF,tab=V,dr='bas',od=ar,g='haut',chap=paille,barbe=GR)
+@th('p_princesse','Princesse')
+def _(d):
+    def ro(d):
+        c=S((-10,-10),(10,-10),(24,-32),(33,-58),(0,-63),(-33,-58),(-24,-32));d.c(c,PA).dans(LineString([(-34,-57),(0,-62),(34,-57)]).buffer(4),BL,c,1.2).l_(cour((-7,-22),(-13,-40),(-17,-54)),cour((7,-22),(13,-40),(17,-54)),w=1.2).c(coeur(0,-8,9),R,1.2)
+    perso(d,ch=JA,co='long',haut=RO,jupe=PA,avant=ro,chap=lambda d:d.c(G((-12,38),(12,38),(14,52),(6,45),(0,55),(-6,45),(-14,52)).buffer(.7),OR).c(el(0,42,2.2),R,1.1),dr='haut',od=lambda d,x,y:(baton(d,x,y,0,14,OR,1.1),d.c(etoile(x,y+20,8.5),JA,1.4)))
+@th('p_chevalier','Chevalier')
+def _(d):
+    def ep(d,x,y):d.c(G((x-2.6,y+6),(x+2.6,y+6),(x+2.6,y+32),(x,y+37),(x-2.6,y+32)),GR,1.3).c(arr(x-8,y+3.5,x+8,y+7.5,1),OR,1.2)
+    def ec(d,x,y):
+        e=S((x-12,y+10),(x,y+12),(x+12,y+10),(x+10,y-8),(x,y-18),(x-10,y-8));d.c(e,R).dans(box(x-2.6,y-30,x+2.6,y+30),JA,e,1.2).dans(box(x-30,y-1,x+30,y+4),JA,e,1.2)
+    def he(d):d.c(S((-19,12),(-20,30),(-10,43),(0,46),(10,43),(20,30),(19,12),(13,14),(13,31),(0,34),(-13,31),(-13,14)),GR).c(S((0,46),(6,56),(17,57),(14,48),(6,43)),R).l_(LineString([(0,34),(0,46)]),w=1.2)
+    perso(d,ch=MA,haut=GR,bas=GR,pied=GF,dr='haut',od=ep,avant=lambda d:d.c(S((-9,8),(9,8),(12,-32),(0,-35),(-12,-32)),BM).c(etoile(0,-10,8),JA,1.3),chap=he);ec(d,-24,-18)
+@th('p_pirate','Pirate')
+def _(d):
+    def ch(d):
+        d.c(S((-26,33),(-16,47),(0,53),(16,47),(26,33),(0,38)),NO).c(U([el(0,45,4.4,4),LineString([(-7,39.5),(7,42)]).buffer(1.2),LineString([(7,39.5),(-7,42)]).buffer(1.2)]),BL,.6).n(el(-1.4,44.8,.8)).n(el(1.4,44.8,.8))
+        d.n(el(-6.6,25,5,4.6)).l_(LineString([(-10,28),(-17,33)]),LineString([(-2,27),(16,33)]),w=1.4)
+    def sa(d,x,y):d.c(S((x-1,y+4),(x+3,y+4),(x+9,y+20),(x+7,y+36),(x+3,y+20)),GR,1.3).c(el(x+1,y+3,6,3),OR,1.2)
+    perso(d,ch=NO,haut=BL,bas=BR,dr='haut',od=sa,avant=lambda d:d.c(S((-14,8),(-5,8),(-7,-26),(-17,-26)),R).c(S((14,8),(5,8),(7,-26),(17,-26)),R).l_(*[LineString([(-6,y),(6,y)]) for y in(0,-6,-12)],w=2.2).c(arr(-17,-26,17,-19,1.5),NO).c(arr(-4,-27,4,-18,1),OR,1.2),chap=ch,barbe=NO)
+@th('p_maitresse','Maîtresse')
+def _(d):perso(d,ch='#b8562a',co='chignon',haut=TU,jupe=VI,lun=True,dr='haut',od=lambda d,x,y:baton(d,x,y,0,24,CR,1.2),g='avant',og=lambda d,x,y:d.c(F.rotate(arr(x-8,y-12,x+8,y+10,1),12),R).l_(F.rotate(LineString([(x-4,y+4),(x+4,y+4)]),12),w=1.3))
+def sac(co):return lambda d:d.c(arr(-19,-24,19,7,5),co)
+@th('p_ecolier','Écolier')
+def _(d):perso(d,ch=NO,pe='#a56b43',haut=JA,bas=BN,pied=R,dos=sac(R),dr='haut',avant=lambda d:d.l_(LineString([(-9,9),(-11,-12)]),LineString([(9,9),(11,-12)]),w=2.4),col=BL)
+@th('p_ecoliere','Écolière')
+def _(d):perso(d,ch=MA,co='couettes',haut=BL,jupe=BM,pied=NO,dos=sac(VI),g='avant',dr='avant',avant=lambda d:d.c(arr(-11,-18,11,0,1),V).l_(LineString([(0,-18),(0,0)]),w=1.2),col=R)
+@th('p_mariee','Mariée')
+def _(d):
+    def ro(d):
+        c=S((-10,-8),(10,-8),(22,-34),(35,-58),(0,-63),(-35,-58),(-22,-34));d.c(c,BL).l_(cour((-8,-24),(-15,-42),(-20,-55)),cour((8,-24),(15,-42),(20,-55)),cour((0,-26),(0,-42),(0,-58)),w=1.1)
+        for x,y,q in((-5,-9,R),(5,-9,R),(0,-5,PA),(0,-13,BL)):d.c(el(x,y,4.4),q,1.2)
+    perso(d,ch=MA,co='chignon',haut=BL,jupe=BL,avant=ro,g='avant',dr='avant',dos=lambda d:d.c(S((-12,44),(12,44),(27,10),(32,-34),(0,-40),(-32,-34),(-27,10)),'#e9e6df'),chap=lambda d:d.c(U([el(x,41-abs(x)*.22,3) for x in(-12,-6,0,6,12)]),PA,1.2))
+@th('p_marie','Marié')
+def _(d):perso(d,ch=NO,haut=NO,bas=NO,dr='avant',avant=lambda d:d.c(G((-6,9),(6,9),(0,-14)),BL).c(G((0,4),(-7,8),(-7,0)).buffer(.5),R,1.1).c(G((0,4),(7,8),(7,0)).buffer(.5),R,1.1).c(el(10,-4,2.8),R,1.1).b(LineString([(0,-15),(0,-27)]).buffer(.5)),chap=lambda d:d.c(arr(-13,34,13,54,2),NO).c(arr(-21,33,21,37.5,2),NO).c(box(-13,38,13,42),GR,1.1))
+@th('p_garde','Chef de gare')
+def _(d):
+    def dr(d,x,y):baton(d,x,y,-4,22);d.c(S((x,y+22),(x+10,y+24),(x+19,y+20),(x+18,y+9),(x+9,y+11),(x,y+8)),R)
+    perso(d,ch=GR,haut=BN,bas=BN,dr='haut',od=dr,barbe=GR,avant=lambda d:d.l_(LineString([(0,8),(0,-26)]),w=1.2).c(U([el(q*5,y,1.8) for q in(-1,1) for y in(0,-9,-18)]),OR,1),chap=lambda d:d.c(S((-19,33),(-20,44),(0,48),(20,44),(19,33),(0,36)),BN).c(S((-17,31),(0,34),(17,31),(15,27.5),(0,30),(-15,27.5)),NO).c(el(0,40.5,3.4),OR,1.1))
+@th('p_voyageur','Voyageuse')
+def _(d):perso(d,ch=JA,co='court',haut=OG,jupe=TU,dr='haut',g='bas',og=lambda d,x,y:d.c(arr(x-14,y-27,x+10,y-7,2),BR).l_(LineString([(x-14,y-20),(x+10,y-20)]),w=1.2).l_(arc(x-2,y-7,5,5,0,180),w=1.8),chap=lambda d:d.c(el(0,38,22,5),R).c(S((-13,39),(-10,49),(0,51),(10,49),(13,39),(0,37)),R))
+@th('p_randonneur','Randonneur')
+def _(d):perso(d,ch=MA,haut=V,bas=CR,pied=BR,dos=sac(OG),dr='avant',od=lambda d,x,y:baton(d,x+4,y,-54,14),avant=lambda d:d.l_(LineString([(-9,9),(-11,-16)]),LineString([(9,9),(11,-16)]),w=2.4),chap=lambda d:d.c(S((-18,30),(-15,43),(0,48),(15,43),(18,30),(0,33)),R).c(arr(-19,28.5,19,35,3),BL).c(el(0,50,5),BL),barbe=None)
+@th('p_bricoleur','Bricoleur')
+def _(d):
+    def ma(d,x,y):baton(d,x,y,-6,22);d.c(arr(x-9,y+19,x+9,y+29,2),GR)
+    perso(d,ch=GR,haut=R,bas=BM,tab=BR,dr='haut',od=ma,lun=True,barbe=GR,avant=lambda d:d.c(F.rotate(arr(-3,-22,0,-8,1),8),JA,1.1))
+@th('p_vampire','Petit vampire')
+def _(d):perso(d,ch=NO,pe='#dfe6dc',haut=GF,bas=NO,dr='haut',g='haut',dos=lambda d:d.c(S((-14,14),(14,14),(33,24),(28,-10),(30,-52),(15,-46),(0,-52),(-15,-46),(-30,-52),(-28,-10),(-33,24)),NO).c(S((-12,12),(12,12),(24,-10),(24,-42),(0,-46),(-24,-42),(-24,-10)),R),avant=lambda d:d.c(G((0,4),(-7,8),(-7,0)).buffer(.5),R,1.1).c(G((0,4),(7,8),(7,0)).buffer(.5),R,1.1),chap=lambda d:d.b(G((-3.4,14),(-1.2,14),(-2.3,10))).b(G((3.4,14),(1.2,14),(2.3,10))))
+@th('p_sorciere','Petite sorcière')
+def _(d):perso(d,ch=OG,co='couettes',haut=VI,jupe=NO,pied=V,dr='bas',od=lambda d,x,y:(baton(d,x+2,y,-22,34),d.c(S((x-4,y-20),(x+8,y-20),(x+13,y-42),(x+2,y-39),(x-9,y-42)),JA).l_(*[LineString([(x+2,y-24),(x+2+q,y-37)]) for q in(-5,0,5)],w=1)),chap=lambda d:d.c(el(0,35,26,5),NO).c(S((-14,36),(-6,52),(2,66),(12,62),(8,52),(14,36),(0,34)),NO).c(S((-13.6,37),(0,35),(13.6,37),(11,43),(0,41),(-11,43)),VI,1.2))
+@th('p_lapin','Lapin jardinier')
+def _(d):
+    for q in(1,-1):d.c(F.translate(F.rotate(S((0,0),(5,10),(5,24),(0,33),(-5,24),(-5,10)),-9*q,origin=(0,0)),q*7,34),CR).a(F.translate(F.rotate(S((0,5),(2.4,12),(0,26),(-2.4,12)),-9*q,origin=(0,0)),q*7,34),PA)
+    perso(d,co='chauve',pe=CR,haut=BM,bas=BM,pied=CR,tab=V,dr='haut',od=lambda d,x,y:d.c(G((x-5,y+6),(x+5,y+6),(x,y-20)).buffer(1.4),OG).c(U([el(x+a,y+13,2,6) for a in(-3,0,3)]),V,1.1),avant=lambda d:0);d.c(el(0,20.4,2.6,2),RO,1.2);d.l_(*[LineString([(q*8,19+a),(q*19,20+a*2.4)]) for q in(1,-1) for a in(0,-2.4)],w=1)
+@th('p_lapine','Lapine à l\'œuf')
+def _(d):
+    for q in(1,-1):d.c(F.translate(F.rotate(S((0,0),(5,10),(5,24),(0,33),(-5,24),(-5,10)),-13*q,origin=(0,0)),q*7,34),BL).a(F.translate(F.rotate(S((0,5),(2.4,12),(0,26),(-2.4,12)),-13*q,origin=(0,0)),q*7,34),PA)
+    def oe(d):
+        e=el(0,-12,11,14);d.c(e,JA).dans(LineString([(-12,-14),(-7,-9),(-2,-14),(3,-9),(8,-14),(13,-9)]).buffer(2),R,e,1.1)
+    perso(d,co='chauve',pe=BL,haut=PA,jupe=RO,pied=BL,g='avant',dr='avant',avant=oe);d.c(el(0,20.4,2.6,2),RO,1.2);d.l_(*[LineString([(q*8,19+a),(q*19,20+a*2.4)]) for q in(1,-1) for a in(0,-2.4)],w=1);d.c(S((8,38),(15,43),(16,34),(9,36)),R,1.2).c(S((8,37),(1,41),(1,33),(7,35)),R,1.2)
+# ---- Meubles et décors debout
+def pl(d,x0,x1,y,co=BR,h=4):d.c(arr(x0,y,x1,y+h,1),co)
+@th('d_comptoirpain','Comptoir de boulangerie')
+def _(d):
+    d.c(arr(-62,-40,62,8,2),CR);[d.c(arr(-56+i*29,-34,-31+i*29,0,1.5),BC,1.3) for i in range(4)];pl(d,-66,66,8)
+    for x,t in((-50,'p'),(-26,'g'),(2,'c'),(24,'c'),(48,'p')):
+        if t=='p':d.c(S((x-13,13),(x,12.4),(x+13,13),(x+11,21),(x,25),(x-11,21)),'#d9964a').l_(*[cour((x+a-3,21),(x+a+2,16)) for a in(-5,1,7)],w=1.2)
+        elif t=='c':d.c(S((x-9,13),(x+9,13),(x+7,20),(x,23),(x-7,20)),'#e0b060').c(el(x,24.6,2.6),R,1.1).l_(cour((x-7,18),(x,20),(x+7,18)),w=1.1)
+        else:d.c(arr(x-11,13,x+11,22,2),BL).c(arr(x-11,20,x+11,25,2),PA).c(el(x,28,3),R,1.1)
+@th('d_bar','Comptoir de café')
+def _(d):
+    d.c(arr(-60,-44,60,6,2),R);[d.c(arr(-54+i*36.6,-37,-20+i*36.6,-2,2),BR,1.3) for i in range(3)];pl(d,-65,65,6,MA)
+    d.c(arr(-44,10,-6,38,3),GR).c(arr(-40,28,-10,34,1),NO,1).c(arr(-34,20,-28,26,1),NO,1).c(arr(-22,20,-16,26,1),NO,1).c(arr(-36,11,-27,17,1),BL,1.1).c(arr(-23,11,-14,17,1),BL,1.1)
+    for x,q in((12,V),(24,JA),(36,VI)):d.c(U([arr(x-4,10,x+4,28,1.5),box(x-1.6,26,x+1.6,36)]),q)
+    d.c(arr(46,10,56,19,1.5),BL,1.3).l_(arc(56,14.5,3.4,3,-90,90),cour((49,22),(51,25),(49,29)),cour((53,22),(55,25),(53,29)),w=1.2)
+@th('d_etabli','Établi')
+def _(d):
+    for x in(-50,42):d.c(box(x,-44,x+9,2),BR)
+    d.c(box(-46,-30,48,-25),BR);d.c(arr(-34,-25,-8,-8,1),R).l_(LineString([(-34,-16),(-8,-16)]),w=1.2).c(arr(6,-25,34,-10,1),BE).l_(arc(20,-10,6,5,0,180),w=2)
+    pl(d,-58,58,2,BC,6)
+    d.c(arr(30,8,50,16,1),GR).c(box(36,16,44,22),GR).l_(LineString([(26,12),(56,12)]),w=2)
+    d.c(G((-46,8),(-18,8),(-20,20),(-44,20)).buffer(.6),R).l_(arc(-32,20,8,7,0,180),w=2);d.c(arr(-6,8,18,12,1),BR,1.2).c(arr(-8,12,-2,22,1),GR,1.2)
+@th('d_panneauoutils','Panneau à outils')
+def _(d):
+    d.c(arr(-56,-34,56,34,3),CR)
+    d.c(LineString([(-44,-22),(-44,8)]).buffer(2),BR,1.2).c(arr(-52,8,-36,18,2),GR)
+    d.c(G((-26,20),(-8,24),(-8,8),(-26,12)).buffer(1),R,1.2) if 0 else d.c(U([LineString([(-24,-20),(-24,10)]).buffer(2.4),el(-24,16,7)]).difference(box(-26.4,17,-21.6,30)),GR,1.4)
+    d.c(arr(-8,-2,-2,20,2),R,1.3).c(box(-6.3,-22,-3.7,-2),GR,1);d.c(arr(6,-2,12,20,2),JA,1.3).c(box(7.7,-20,10.3,-2),GR,1)
+    d.c(G((22,20),(50,10),(50,4),(22,2)),GR).l_(*[LineString([(24+i*4,2.4+i*.3),(26+i*4,-.4+i*.3)]) for i in range(6)],w=1).c(S((20,24),(28,20),(26,0),(18,2)),BR);d.c(el(36,-18,9),NO,1.2).b(el(36,-18,6)).c(el(36,-18,3.4),JA,1)
+@th('d_paille','Bottes de paille')
+def _(d):
+    def bo(x,y,w=46,h=26):
+        d.c(arr(x-w/2,y,x+w/2,y+h,4),JA).l_(LineString([(x-w*.22,y),(x-w*.22,y+h)]),LineString([(x+w*.22,y),(x+w*.22,y+h)]),w=2)
+        d.l_(*[LineString([(x-w*.42+i*w*.14,y+6+(i%3)*5),(x-w*.36+i*w*.14,y+9+(i%3)*5)]) for i in range(7)],w=1)
+    bo(-25,-28);bo(25,-28);bo(0,-.6)
+@th('d_tableau','Tableau d\'école')
+def _(d):
+    for q in(1,-1):d.c(LineString([(q*30,-14),(q*38,-50)]).buffer(2.4),BR)
+    d.c(arr(-50,-16,50,42,2),BR).c(arr(-45,-11,45,37,1),VF)
+    bl=lambda g,w=2:d.c(g.buffer(w/2),BL,.8)
+    for g in(LineString([(-36,14),(-28,32),(-20,14)]),LineString([(-33,20),(-23,20)]),LineString([(-10,14),(-10,32),(-3,30),(-4,24),(-10,23),(-1,21),(-1,16),(-10,14)]),arc(20,23,9,9,40,320),LineString([(-36,2),(-26,2)]),LineString([(-31,7),(-31,-3)]),cour((-14,2),(-6,5),(2,0),(10,4)),LineString([(18,-4),(18,6),(36,6),(36,-4),(18,-4)]),LineString([(16,6),(27,12),(38,6)])):bl(g)
+    d.c(arr(-48,-20,48,-15,1),BR).c(arr(-20,-15,-10,-11.5,1),BL,1)
+@th('d_autel','Arche fleurie')
+def _(d):
+    a=Polygon(lisse([(-40,-50),(-40,18),(-26,42),(0,50),(26,42),(40,18),(40,-50)],False)).difference(Polygon(lisse([(-31,-52),(-31,14),(-20,33),(0,40),(20,33),(31,14),(31,-52)],False)));d.c(a.buffer(0),BL)
+    al=[(-36,20),(-31,31),(-21,40),(-10,45),(1,46.5),(12,44.5),(23,38.5),(32,29),(-36,8),(36,16),(-36,-6)]
+    for x,y in al:d.c(F.rotate(el(x,y,8,3.2),x*3),V,1.1)
+    for i,(x,y) in enumerate(al):d.c(el(x,y,5),(R,PA,BL)[i%3],1.3).l_(arc(x,y,2,2,0,270),w=1)
+@th('d_coffre','Coffre au trésor')
+def _(d):
+    d.c(arr(-34,-30,34,2,2),BR).c(S((-34,6),(-32,26),(0,33),(32,26),(34,6),(0,8)),BR)
+    for x,y in((-24,4),(-14,7),(-4,8),(6,8),(16,7),(25,4),(-19,1),(-8,2),(3,2),(14,2)):d.c(el(x,y,5,4),JA,1.2)
+    d.c(arr(-34,-6,34,0,1),MA)
+    for x in(-24,24):d.c(box(x-3,-30,x+3,-6),OR,1.2)
+    d.c(arr(-6,-14,6,0,1.5),OR).n(el(0,-6,1.6)).n(box(-.8,-11,.8,-6))
+@th('d_trone','Trône')
+def _(d):
+    d.c(U([arr(-24,-50,24,30,3),S((-24,28),(-12,34),(0,48),(12,34),(24,28))]),OR).c(arr(-17,-8,17,26,4),R).c(arr(-26,-20,26,-9,3),R);[d.c(arr(q*28-5,-50,q*28+5,2,2),OR).c(el(q*28,4,6.4),OR) for q in(1,-1)];d.c(coeur(0,31,10),R,1.2);d.c(box(-20,-46,20,-22),OR,1.2)
+@th('d_etalfleurs','Étal de fleurs')
+def _(d):
+    pl(d,-62,62,-22);pl(d,-62,62,6)
+    for x in(-56,51):d.c(box(x,-50,x+5,8),BR)
+    for y,l in((-18,((-40,R),(-14,JA),(12,VI),(38,PA))),(10,((-42,OG),(-14,BL),(14,R),(42,JA)))):
+        for x,c in l:
+            d.c(G((x-8,y+10),(x+8,y+10),(x+6,y),(x-6,y)).buffer(.6),BC)
+            for a,b in((-7,16),(7,16),(0,20)):d.c(el(x+a,y+b-2,4.8),c,1.2).n(el(x+a,y+b-2,1.4))
+    for x in(-34,0,34):d.c(G((x-10,-36),(x+10,-36),(x+7,-50),(x-7,-50)).buffer(.6),GR).c(S((x-11,-36),(x-12,-28),(x,-24),(x+12,-28),(x+11,-36)),V,1.2)
+@th('d_etalmarche','Étal de Noël')
+def _(d):
+    d.c(arr(-60,-46,60,-2,2),R);[d.c(etoile(-40+i*40,-24,10),JA,1.3) for i in range(3)];pl(d,-65,65,-2)
+    d.c(G((-52,2),(-28,2),(-32,24),(-48,24)).buffer(.6),GR).l_(cour((-44,28),(-42,32),(-44,37)),cour((-37,28),(-35,32),(-37,37)),w=1.3);d.c(arr(-54,22,-26,26,1),GR)
+    d.c(S((-16,2),(-10,2),(-9,10),(-13,14),(-17,10)),BC,1.2)
+    for x,c in((-10,R),(4,V),(18,JA)):d.c(el(x,10,7.4),c).c(arr(x-2.4,16.6,x+2.4,20,.8),OR,1)
+    d.c(arr(32,2,56,18,1),V).c(box(42,2,46,18),R,1.2).c(S((44,18),(52,25),(54,20)),R,1.1).c(S((44,18),(36,25),(34,20)),R,1.1)
+@th('d_borne','Panneau de col')
+def _(d):
+    d.c(arr(-3.4,-50,3.4,6,1),GF).c(arr(-44,2,44,40,4),V).l_(LineString(list(arr(-40,6,40,36,2).exterior.coords)),w=1.3);d.c(G((-30,11),(-14,30),(-6,20),(4,32),(20,11)).buffer(.6),BL,1.1).c(el(28,27,4),JA,1.1)
+@th('d_banc','Banc et horloge')
+def _(d):
+    d.c(arr(-3,-50,3,26,1),VF).c(el(0,34,13),VF).c(el(0,34,9.6),BL).l_(LineString([(0,34),(0,40)]),LineString([(0,34),(5,32)]),w=1.5)
+    for y in(-4,-12):d.c(arr(-44,y,44,y+5.6,1),BR)
+    d.c(arr(-46,-25,46,-19,1),BR)
+    for x in(-36,30):d.c(arr(x,-50,x+6,2,1),VF)
+@th('d_vieillemoto','Moto de route, peinte')
+def _(d):
+    for x in(-40,42):d.c(el(x,-22,21),NO).c(el(x,-22,14.4),GR).c(el(x,-22,4),NO,1).l_(*[LineString([(x+4*math.cos(a),-22+4*math.sin(a)),(x+14*math.cos(a),-22+14*math.sin(a))]) for a in[i*math.pi/4 for i in range(8)]],w=1.2)
+    d.c(LineString([(42,-22),(26,26)]).buffer(2.4),GR);d.c(LineString([(-40,-22),(-6,-24)]).buffer(2.6),GR).c(LineString([(-52,-30),(-8,-30),(8,-26)]).buffer(2.8),GR)
+    d.c(U([el(2,-16,13),arr(-6,-14,12,6,2)]),GF).l_(*[LineString([(-6,y),(12,y)]) for y in(-6,-2,2)],w=1.3).c(el(2,-18,6),GR,1.2)
+    d.c(S((-2,8),(-4,18),(10,24),(26,20),(28,10),(14,5)),R).c(S((4,12),(12,17),(22,14),(12,10)),BL,1.1)
+    d.c(S((-50,14),(-36,17),(-20,12),(-3,13),(-3,7),(-24,5),(-42,7)),NO).c(S((-62,-6),(-50,4),(-32,2),(-22,-4),(-34,-1),(-50,-2),(-58,-9)),R).c(S((26,-3),(40,3),(56,0),(64,-10),(54,-5),(40,-2)),R)
+    d.c(el(32,17,7.6),GR).c(el(34.6,17,4.6),JA,1.2);d.c(LineString([(26,26),(16,33),(8,31)]).buffer(1.9),NO,.8)
 def anneaux(g,tol=.06,mini=.12):
     o=[]
     for p in(g.geoms if hasattr(g,'geoms') else[g]):
@@ -473,8 +723,11 @@ def anneaux(g,tol=.06,mini=.12):
     return o
 if __name__=='__main__':
     f='commun/dessins.js';s=open(f).read();m=re.search(r'\n// Dessins par thème.*',s,re.S);s=(s[:m.start()] if m else s.rstrip())
-    J={}
+    # python3 outils/dessins.py persos : seulement les personnages et les meubles (commun/persos.js)
+    import sys;PJ='persos' in sys.argv;J={}
     for k,d in T.items():
+        if (k[:2] in('p_','d_'))!=PJ:continue
         a,b,c,e=U([d.t]+[g for _,g in d.z]).bounds;q=100/(e-b);mv=lambda g:F.scale(F.translate(g,-(a+c)/2,-(b+e)/2),q,q,origin=(0,0));P=lambda g,n=2,t=.06:[[[round(x,n),round(y,n)] for x,y in r] for r in anneaux(mv(g),t)]
-        J[k]={'l':d.l,'w':round((c-a)*q,1),'e':P(d.t),'z':[[co,P(g,1,.12)] for co,g in d.z if not g.is_empty]}
+        J[k]={'l':d.l,'w':round((c-a)*q,1),'e':P(d.t,1,.08) if PJ else P(d.t),'z':[[co,P(g,1,.12)] for co,g in d.z if not g.is_empty]}
+    if PJ:open('commun/persos.js','w').write('// Personnages et meubles, faits par outils/dessins.py persos\nObject.assign(window.DESSINS,'+json.dumps(J,ensure_ascii=False,separators=(',',':'))+');\n');print(len(J),'personnages et meubles');sys.exit()
     t=json.dumps(J,ensure_ascii=False,separators=(',',':'));open(f,'w').write(s+'\n// Dessins par thème, faits par outils/dessins.py\nObject.assign(window.DESSINS,'+t+');\n');print(len(J),'dessins',len(t)//1024,'Ko')

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Château de la princesse</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/persos.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="scenes.js"></script>
+<script>
+SCENES.outil({id:'chateau',titre:'Château de la princesse',intro:'Deux tours, des créneaux et un balcon : le trône, le trésor et un petit dragon.',
+ens:'Château de Léa',txt:'Il était une fois',pol:'gothique',nom:'chateau',tx:'pierre',co:{m:'#cfc6d8',f:'#e2dae8',t:'#6b4a8a',s:'#b7c9a2',d:'#6f8a5c',b:'#8a5a34',b2:'#f3ead6',p:'#7a6a8a'},
+plat:{h:152,face:({W,hw,k})=>{const o=[A.box2(-W/2,0,W/2,hw+8*k)];for(let i=-3;i<=3;i++)o.push(A.rect(i*W*.082,hw+13*k,W*.045,12*k));for(const g of[-1,1]){const x=g*W*.41;o.push(A.box2(x-W*.1,0,x+W*.1,hw+30*k));const c=[[x-W*.125,hw+29*k],[x+W*.125,hw+29*k],[x,hw+88*k]];o.push(c,A.circ(x,hw+88*k,3.4*k,24))}return A.union(...o.map(r=>[r]))}},
+balcon:86,garde:'coeurs',ouv:{f:'gotique',w:.29,h:142},tf:'pierre',fenF:[['gotique',-.41,154,17,28],['gotique',.41,154,17,28]],fen:[['gotique',-.3,26,28,50],['gotique',.3,26,28,50],['gotique',-.25,106,24,40],['gotique',.25,106,24,40]],fenM:['gotique',26,26,48],deco:[['n_couronne',0,116,28]],
+plus:[{k:'enseigne',w:.46,h:18,z:151,f:'planche'}],
+figs:[['p1','Au fond, au milieu','d_trone',0,0.62,56],['p2','Au fond, à gauche','p_chevalier',-0.29,0.45,58],['p3','Au fond, à droite','d_coffre',0.3,0.5,30],['p4','Devant, à gauche','n_dragon',-0.27,-0.13,48,0,0.24],['p5','Devant, au milieu','p_princesse',0.06,-0.13,60],['p6','Devant, à droite','p_chevalier',0.3,-0.13,54],['p7','Au balcon','n_licorne',0,0,42,1]]});
+</script></body></html>

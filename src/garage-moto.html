@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Garage de motos</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/persos.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="scenes.js"></script>
+<script>
+SCENES.outil({id:'garage-moto',titre:'Garage de motos',intro:'L\'atelier ouvert, le mécano, une belle moto rouge et le panneau à outils. À votre nom.',
+ens:'Garage Moto',txt:'Ici on roule',pol:'affiche',nom:'garage-moto',soc:'droit',tx:'brique',co:{m:'#9c4b3c',f:'#e3cfa6',t:'#4a4f56',s:'#a9a59c',d:'#5d5a54',b:'#8a5a34',p:'#55514a'},
+plat:{h:112,face:({W,hw,k})=>A.union([A.box2(-W/2,0,W/2,hw+10*k)],[A.box2(-W*.36,hw+9*k,W*.36,hw+20*k)],[A.box2(-W*.22,hw+19*k,W*.22,hw+30*k)])},
+ouv:{f:'rect',w:.41,h:84},tf:'brique',fen:[['rect',-.33,46,44,34],['rect',.33,46,44,34]],fenM:['rect',36,40,34],deco:[['n_cible',0,86,16],['n_horloge',.33,86,18],['n_trophee',-.33,86,16]],
+plus:[{k:'enseigne',w:.6,h:20,z:102,co:'#f0c63a'},{k:'motif',des:'n_engrenage',h:21,z:127,co:'#e8e2d4'}],
+figs:[['p1','Au fond, au milieu','d_panneauoutils',0,0.72,52,0,0.3],['p2','Au fond, à gauche','d_etabli',-0.27,0.6,42,0,0.27],['p3','Au fond, à droite','n_caisse',0.3,0.62,26],['p4','Au milieu','d_vieillemoto',0.02,0.24,46,0,0.36],['p5','Devant, à droite','p_mecano',0.3,0.24,60],['p6','Devant, à gauche','p_motarde',-0.28,-0.13,56],['p7','Dehors, à droite','p_motard',0.2,-0.13,58]]});
+</script></body></html>

@@ -4134,3 +4134,199 @@ Chargement du dessin…|Loading the drawing…|Motiv wird geladen…|Tekening wo
 mm. Agrandissez le dessin à|mm wide. Enlarge the drawing to at least|mm breit. Vergrößern Sie das Motiv auf mindestens|mm breed. Vergroot de tekening tot minstens
 Le milieu est libre pour votre texte.|The middle is free for your text.|Die Mitte ist frei für Ihren Text.|Het midden is vrij voor je tekst.
 Dessin de|Drawing of|Motiv von|Tekening van
+Personnages et métiers|People and trades|Personen und Berufe|Personages en beroepen
+Meubles et décors peints|Painted furniture and props|Bemalte Möbel und Requisiten|Beschilderde meubels en decors
+Chalet du marché de Noël|Christmas market chalet|Weihnachtsmarkt-Hütte|Kerstmarktchalet
+Un étal, du vin chaud et une guirlande|A stall, mulled wine and a garland|Ein Stand, Glühwein und eine Girlande|Een kraam, glühwein en een slinger
+Noël, marché, chalet, cabane, étal, vin chaud, village, lumière, LED, maquette, personnages|Christmas, market, chalet, hut, stall, mulled wine, village, light, LED, model, characters|Weihnachten, Markt, Hütte, Stand, Glühwein, Dorf, Licht, LED, Modell, Figuren|Kerst, markt, chalet, hut, kraam, glühwein, dorp, licht, led, model, figuren
+Maison des lapins de Pâques|Easter bunny house|Osterhasenhaus|Paashazenhuis
+Les œufs, le panier et la famille Lapin|The eggs, the basket and the Rabbit family|Eier, Korb und Familie Hase|De eieren, de mand en de familie Haas
+Pâques, lapin, œuf, poussin, printemps, maison, décoration de table, enfant, personnages|Easter, bunny, rabbit, egg, chick, spring, house, table decoration, child, characters|Ostern, Hase, Ei, Küken, Frühling, Haus, Tischdeko, Kind, Figuren|Pasen, haas, ei, kuiken, lente, huis, tafeldecoratie, kind, figuren
+Maison hantée|Haunted house|Spukhaus|Spookhuis
+Vampire, sorcière et toit pointu|Vampire, witch and a pointed roof|Vampir, Hexe und spitzes Dach|Vampier, heks en een puntdak
+Halloween, sorcière, vampire, fantôme, citrouille, manoir, peur, lumière, LED, personnages|Halloween, witch, vampire, ghost, pumpkin, manor, scary, light, LED, characters|Halloween, Hexe, Vampir, Gespenst, Kürbis, Spuk, Licht, LED, Figuren|Halloween, heks, vampier, spook, pompoen, griezelig, licht, led, figuren
+Boulangerie du village|Village bakery|Dorfbäckerei|Dorpsbakkerij
+Comptoir garni, store et boulangers|Full counter, awning and bakers|Volle Theke, Markise und Bäcker|Volle toonbank, luifel en bakkers
+Boulanger, pain, magasin, boutique, village, métier, cadeau, enseigne, personnages|Baker, bread, shop, store, village, trade, gift, sign, characters|Bäcker, Brot, Laden, Geschäft, Dorf, Beruf, Geschenk, Schild, Figuren|Bakker, brood, winkel, dorp, beroep, cadeau, uithangbord, figuren
+Café de la place|Village café|Dorfcafé|Dorpscafé
+Bistrot à balcon, comptoir et terrasse|Bistro with balcony, bar and terrace|Bistro mit Balkon, Theke und Terrasse|Bistro met balkon, bar en terras
+Bistrot, bar, restaurant, brasserie, terrasse, boutique, village, moto, cadeau, personnages|Bistro, bar, restaurant, pub, terrace, shop, village, motorbike, gift, characters|Bistro, Bar, Restaurant, Kneipe, Terrasse, Laden, Dorf, Motorrad, Geschenk, Figuren|Bistro, bar, restaurant, kroeg, terras, winkel, dorp, motor, cadeau, figuren
+Boutique de la fleuriste|Flower shop|Blumenladen|Bloemenwinkel
+Bouquets, store rayé et jardinières|Bouquets, striped awning and window boxes|Sträuße, gestreifte Markise und Blumenkästen|Boeketten, gestreepte luifel en bloembakken
+Fleurs, magasin, boutique, fête des mères, jardin, métier, cadeau, village, personnages|Flowers, shop, store, Mother's Day, garden, trade, gift, village, characters|Blumen, Laden, Geschäft, Muttertag, Garten, Beruf, Geschenk, Dorf, Figuren|Bloemen, winkel, Moederdag, tuin, beroep, cadeau, dorp, figuren
+Chapelle des mariés|Wedding chapel|Hochzeitskapelle|Trouwkapel
+Les mariés sous une arche fleurie|Bride and groom under a flower arch|Das Brautpaar unter einem Blumenbogen|Het bruidspaar onder een bloemenboog
+Mariage, mariés, église, date, prénoms, cadeau, anniversaire de mariage, décor de table, personnages|Wedding, bride, groom, church, date, names, gift, wedding anniversary, table decoration, characters|Hochzeit, Brautpaar, Kirche, Datum, Namen, Geschenk, Hochzeitstag, Tischdeko, Figuren|Bruiloft, bruidspaar, kerk, datum, namen, cadeau, trouwdag, tafeldecoratie, figuren
+Garage de motos|Motorbike garage|Motorrad-Werkstatt|Motorgarage
+Le mécano, l'établi et une moto rouge|The mechanic, the workbench and a red motorbike|Mechaniker, Werkbank und ein rotes Motorrad|De monteur, de werkbank en een rode motor
+Moto, garage, mécanicien, atelier, motard, outils, cadeau, papa, personnages|Motorbike, garage, mechanic, workshop, biker, tools, gift, dad, characters|Motorrad, Garage, Mechaniker, Werkstatt, Biker, Werkzeug, Geschenk, Papa, Figuren|Motor, garage, monteur, werkplaats, motorrijder, gereedschap, cadeau, papa, figuren
+Refuge des motards|Bikers' mountain lodge|Motorrad-Berghütte|Berghut voor motorrijders
+Chalet au sommet du col, motos devant|Chalet at the top of the pass, bikes outside|Hütte auf der Passhöhe, Motorräder davor|Chalet boven op de pas, motoren ervoor
+Moto, col, montagne, chalet, refuge, Stelvio, balade, club, cadeau, personnages|Motorbike, mountain pass, chalet, lodge, Stelvio, ride, club, gift, characters|Motorrad, Pass, Berg, Hütte, Stilfser Joch, Tour, Club, Geschenk, Figuren|Motor, bergpas, berg, chalet, berghut, Stelvio, rit, club, cadeau, figuren
+École du village|Village school|Dorfschule|Dorpsschool
+Tableau, maîtresse et élèves|Blackboard, teacher and pupils|Tafel, Lehrerin und Schulkinder|Schoolbord, juf en leerlingen
+École, maîtresse, classe, enfant, fin d'année, merci, cadeau, tableau, personnages|School, teacher, class, child, end of year, thank you, gift, blackboard, characters|Schule, Lehrerin, Klasse, Kind, Schuljahresende, Danke, Geschenk, Tafel, Figuren|School, juf, klas, kind, einde schooljaar, bedankt, cadeau, schoolbord, figuren
+Caserne de pompiers|Fire station|Feuerwache|Brandweerkazerne
+Une tour, le camion et l'équipe|A tower, the engine and the crew|Ein Turm, das Löschauto und die Mannschaft|Een toren, de brandweerwagen en de ploeg
+Pompier, camion, enfant, jouet, métier, caserne, cadeau, personnages|Firefighter, fire engine, child, toy, trade, station, gift, characters|Feuerwehr, Löschauto, Kind, Spielzeug, Beruf, Wache, Geschenk, Figuren|Brandweer, brandweerwagen, kind, speelgoed, beroep, kazerne, cadeau, figuren
+Château de la princesse|Princess castle|Prinzessinnenschloss|Prinsessenkasteel
+Deux tours, le trône et un dragon|Two towers, the throne and a dragon|Zwei Türme, der Thron und ein Drache|Twee torens, de troon en een draak
+Château, princesse, chevalier, dragon, licorne, enfant, conte, jouet, cadeau, personnages|Castle, princess, knight, dragon, unicorn, child, fairy tale, toy, gift, characters|Schloss, Burg, Prinzessin, Ritter, Drache, Einhorn, Kind, Märchen, Spielzeug, Geschenk, Figuren|Kasteel, prinses, ridder, draak, eenhoorn, kind, sprookje, speelgoed, cadeau, figuren
+Petit théâtre de figurines|Toy theatre|Figurentheater|Poppentheater
+Une scène et des figurines à bouger|A stage and figures to move around|Eine Bühne und Figuren zum Bewegen|Een podium en figuren om mee te spelen
+Théâtre, marionnettes, figurines, enfant, histoire, pirate, princesse, jouet, spectacle, personnages|Theatre, puppets, figures, child, story, pirate, princess, toy, show, characters|Theater, Puppen, Figuren, Kind, Geschichte, Pirat, Prinzessin, Spielzeug, Vorstellung|Theater, poppen, figuren, kind, verhaal, piraat, prinses, speelgoed, voorstelling
+Petite gare|Little railway station|Kleiner Bahnhof|Klein station
+Le quai, l'horloge et la locomotive|The platform, the clock and the engine|Bahnsteig, Uhr und Lokomotive|Het perron, de klok en de locomotief
+Train, gare, quai, locomotive, village, maquette, chef de gare, voyage, personnages|Train, station, platform, engine, village, model, station master, travel, characters|Zug, Bahnhof, Bahnsteig, Lokomotive, Dorf, Modell, Bahnhofsvorsteher, Reise, Figuren|Trein, station, perron, locomotief, dorp, model, stationschef, reis, figuren
+Atelier du bricoleur|Handyman's workshop|Heimwerker-Werkstatt|Klusatelier
+L'établi, les outils et papy au marteau|The workbench, the tools and grandpa with his hammer|Werkbank, Werkzeug und Opa mit dem Hammer|De werkbank, het gereedschap en opa met de hamer
+Atelier, bricolage, outils, papa, papy, fête des pères, garage, cadeau, personnages|Workshop, DIY, tools, dad, grandpa, Father's Day, garage, gift, characters|Werkstatt, Heimwerken, Werkzeug, Papa, Opa, Vatertag, Garage, Geschenk, Figuren|Werkplaats, klussen, gereedschap, papa, opa, Vaderdag, garage, cadeau, figuren
+Ferme et ses animaux|Farm and its animals|Bauernhof mit Tieren|Boerderij met dieren
+La grange rouge, la paille et les animaux|The red barn, the straw and the animals|Rote Scheune, Stroh und Tiere|De rode schuur, het stro en de dieren
+Ferme, grange, animaux, vache, cheval, cochon, mouton, tracteur, enfant, jouet, personnages|Farm, barn, animals, cow, horse, pig, sheep, tractor, child, toy, characters|Bauernhof, Scheune, Tiere, Kuh, Pferd, Schwein, Schaf, Traktor, Kind, Spielzeug, Figuren|Boerderij, schuur, dieren, koe, paard, varken, schaap, tractor, kind, speelgoed, figuren
+Cabane du jardinier|Gardener's shed|Gartenhütte|Tuinhuisje
+Fleurs, légumes et chat au soleil|Flowers, vegetables and a cat in the sun|Blumen, Gemüse und eine Katze in der Sonne|Bloemen, groenten en een kat in de zon
+Jardin, potager, serre, cabane, légumes, fleurs, jardinier, papy, mamie, cadeau, personnages|Garden, vegetable patch, greenhouse, shed, vegetables, flowers, gardener, grandpa, grandma, gift, characters|Garten, Gemüsegarten, Gewächshaus, Hütte, Gemüse, Blumen, Gärtner, Opa, Oma, Geschenk, Figuren|Tuin, moestuin, kas, tuinhuis, groenten, bloemen, tuinman, opa, oma, cadeau, figuren
+Plantez la balustrade dans le balcon, puis emboîtez les deux murs sur les tenons du balcon.|Set the balustrade into the balcony, then fit both walls onto the balcony tabs.|Stecken Sie die Brüstung in den Balkon, dann beide Wände auf die Zapfen des Balkons.|Steek de balustrade in het balkon en schuif dan de twee muren op de lippen van het balkon.
+Poussez les murs dans le fond, tenons dans les fentes.|Push the walls into the back, tabs into the slots.|Drücken Sie die Wände in die Rückwand, die Zapfen in die Schlitze.|Duw de muren in de achterwand, met de lippen in de gleuven.
+Fermez avec la façade. Vérifiez que tout est droit, puis collez.|Close it with the front. Check that everything is square, then glue.|Schließen Sie mit der Vorderseite. Prüfen Sie, ob alles gerade ist, und kleben Sie dann.|Sluit af met de voorgevel. Kijk of alles recht staat en lijm dan.
+Collez les deux socles l'un sur l'autre, bien alignés. Plantez ensuite la maison dedans, tous les tenons en même temps.|Glue the two base pieces together, well aligned. Then set the house into it, all tabs at once.|Kleben Sie die beiden Sockelteile genau aufeinander. Stecken Sie dann das Haus hinein, alle Zapfen gleichzeitig.|Lijm de twee sokkeldelen precies op elkaar. Steek het huis er daarna in, alle lippen tegelijk.
+Pan du toit, bas|Roof panel, lower|Dachfläche, unten|Dakvlak, onder
+Pan du toit, haut|Roof panel, upper|Dachfläche, oben|Dakvlak, boven
+Bordure du toit|Roof trim|Dachrand|Dakrand vooraan
+Toit plat|Flat roof|Flachdach|Plat dak
+Boulanger|Baker|Bäcker|Bakker
+Boulangère|Baker with basket|Bäckerin|Bakkerin
+Serveur|Waiter|Kellner|Kelner
+Fleuriste|Florist|Floristin|Bloemiste
+Mécanicien|Mechanic|Mechaniker|Monteur
+Motard|Biker|Motorradfahrer|Motorrijder
+Motarde|Biker, woman|Motorradfahrerin|Motorrijdster
+Pompier|Firefighter|Feuerwehrmann|Brandweerman
+Fermier|Farmer|Bauer|Boer
+Fermière|Farmer with eggs|Bäuerin|Boerin
+Jardinier|Gardener|Gärtner|Tuinman
+Princesse|Princess|Prinzessin|Prinses
+Chevalier|Knight|Ritter|Ridder
+Pirate|Pirate|Pirat|Piraat
+Maîtresse|Teacher|Lehrerin|Juf
+Écolier|Schoolboy|Schuljunge|Schooljongen
+Écolière|Schoolgirl|Schulmädchen|Schoolmeisje
+Mariée|Bride|Braut|Bruid
+Marié|Groom|Bräutigam|Bruidegom
+Chef de gare|Station master|Bahnhofsvorsteher|Stationschef
+Voyageuse|Traveller|Reisende|Reizigster
+Randonneur|Hiker|Wanderer|Wandelaar
+Bricoleur|Handyman|Heimwerker|Klusser
+Petit vampire|Little vampire|Kleiner Vampir|Kleine vampier
+Petite sorcière|Little witch|Kleine Hexe|Klein heksje
+Lapin jardinier|Rabbit with carrot|Hase mit Karotte|Haas met wortel
+Lapine à l'œuf|Rabbit with egg|Häsin mit Ei|Haas met ei
+Comptoir de boulangerie|Bakery counter|Bäckertheke|Bakkerstoonbank
+Comptoir de café|Café counter|Cafétheke|Bar van het café
+Établi|Workbench|Werkbank|Werkbank
+Panneau à outils|Tool board|Werkzeugwand|Gereedschapsbord
+Bottes de paille|Straw bales|Strohballen|Strobalen
+Tableau d'école|Blackboard|Schultafel|Schoolbord
+Arche fleurie|Flower arch|Blumenbogen|Bloemenboog
+Coffre au trésor|Treasure chest|Schatztruhe|Schatkist
+Trône|Throne|Thron|Troon
+Étal de fleurs|Flower stand|Blumenstand|Bloemenkraam
+Étal de Noël|Christmas stall|Weihnachtsstand|Kerstkraam
+Panneau de col|Mountain pass sign|Passschild|Bergpasbord
+Banc et horloge|Bench and clock|Bank und Uhr|Bank en klok
+Moto de route, peinte|Road bike, painted|Straßenmotorrad, bemalt|Wegmotor, beschilderd
+Enseigne|Sign|Schild|Uithangbord
+Store|Awning|Markise|Luifel
+Médaillon|Medallion|Medaillon|Medaillon
+Fanions|Bunting|Wimpelkette|Vlaggetjes
+Battant|Barn door leaf|Torflügel|Deurvleugel
+Plantez la balustrade dans le balcon.|Set the balustrade into the balcony.|Stecken Sie die Brüstung in den Balkon.|Steek de balustrade in het balkon.
+Emboîtez les deux murs sur les tenons du balcon.|Fit both walls onto the balcony tabs.|Stecken Sie beide Wände auf die Zapfen des Balkons.|Schuif de twee muren op de lippen van het balkon.
+Préparez les deux murs, sans colle.|Get both walls ready, without glue.|Legen Sie beide Wände bereit, ohne Leim.|Leg de twee muren klaar, zonder lijm.
+Poussez les murs et le toit plat dans le fond.|Push the walls and the flat roof into the back.|Drücken Sie die Wände und das Flachdach in die Rückwand.|Duw de muren en het platte dak in de achterwand.
+Posez les pans du bas sur leurs tenons.|Place the lower panels on their tabs.|Setzen Sie die unteren Dachflächen auf ihre Zapfen.|Leg de onderste dakvlakken op hun lippen.
+Posez les pans du toit. La cheminée passe dans la fente du pan de droite.|Place the roof panels. The chimney goes through the slot in the right-hand panel.|Setzen Sie die Dachflächen auf. Der Schornstein geht durch den Schlitz der rechten Fläche.|Leg de dakvlakken erop. De schoorsteen gaat door de gleuf in het rechter dakvlak.
+Posez les pans du toit sur leurs tenons.|Place the roof panels on their tabs.|Setzen Sie die Dachflächen auf ihre Zapfen.|Leg de dakvlakken op hun lippen.
+Collez les décors devant la façade, après la peinture.|Glue the decorations onto the front, after painting.|Kleben Sie die Dekoration nach dem Bemalen vor die Fassade.|Lijm de versieringen na het schilderen op de voorgevel.
+Texte de l'enseigne|Text on the sign|Text auf dem Schild|Tekst op het uithangbord
+Les personnages et les meubles|People and furniture|Figuren und Möbel|Personages en meubels
+Voir le modèle peint|Show it painted|Bemalt anzeigen|Beschilderd tonen
+Assemblez d'abord sans colle : les deux murs, le fond, puis la façade. Plantez ensuite la maison dans le socle.|Assemble it without glue first: both walls, the back, then the front. Then set the house into the base.|Stecken Sie zuerst alles ohne Leim zusammen: beide Wände, die Rückwand, dann die Fassade. Setzen Sie das Haus danach in den Sockel.|Zet alles eerst zonder lijm in elkaar: de twee muren, de achterwand en dan de voorgevel. Zet het huis daarna in de sokkel.
+Peignez les personnages et les décors avant de les coller. Les traits gravés servent de guide pour les couleurs.|Paint the figures and decorations before gluing them. The engraved lines guide you with the colours.|Bemalen Sie Figuren und Dekoration vor dem Kleben. Die gravierten Linien helfen bei den Farben.|Schilder de figuren en versieringen voordat je ze lijmt. De gegraveerde lijnen helpen bij het inkleuren.
+Une guirlande LED collée derrière la façade éclaire la scène. Jamais de vraie bougie.|An LED string glued behind the front lights up the scene. Never use a real candle.|Eine LED-Lichterkette hinter der Fassade beleuchtet die Szene. Niemals eine echte Kerze.|Een ledslinger achter de voorgevel verlicht het tafereel. Nooit een echte kaars.
+Posez alors les deux pans du toit sur leurs tenons.|Then place both roof panels on their tabs.|Setzen Sie dann beide Dachflächen auf ihre Zapfen.|Leg dan de twee dakvlakken op hun lippen.
+Au fond, à gauche|At the back, left|Hinten links|Achteraan, links
+Au fond, au milieu|At the back, middle|Hinten Mitte|Achteraan, midden
+Au fond, à droite|At the back, right|Hinten rechts|Achteraan, rechts
+Devant, à gauche|In front, left|Vorne links|Vooraan, links
+Devant, à droite|In front, right|Vorne rechts|Vooraan, rechts
+Devant, au milieu|In front, middle|Vorne Mitte|Vooraan, midden
+Devant, au milieu à gauche|In front, middle left|Vorne Mitte links|Vooraan, midden links
+Devant, au milieu à droite|In front, middle right|Vorne Mitte rechts|Vooraan, midden rechts
+Dehors, à gauche|Outside, left|Draußen links|Buiten, links
+Dehors, au milieu|Outside, middle|Draußen Mitte|Buiten, midden
+Dehors, à droite|Outside, right|Draußen rechts|Buiten, rechts
+Au balcon|On the balcony|Auf dem Balkon|Op het balkon
+Au balcon, à gauche|On the balcony, left|Auf dem Balkon links|Op het balkon, links
+Au balcon, à droite|On the balcony, right|Auf dem Balkon rechts|Op het balkon, rechts
+Sur la voie, à gauche|On the track, left|Auf dem Gleis links|Op het spoor, links
+Sur la voie, à droite|On the track, right|Auf dem Gleis rechts|Op het spoor, rechts
+Sur scène, à gauche|On stage, left|Auf der Bühne links|Op het podium, links
+Sur scène, au milieu|On stage, middle|Auf der Bühne Mitte|Op het podium, midden
+Sur scène, à droite|On stage, right|Auf der Bühne rechts|Op het podium, rechts
+Le marié|The groom|Der Bräutigam|De bruidegom
+La mariée|The bride|Die Braut|De bruid
+Une vitrine ouverte, le comptoir garni et les boulangers au travail. Votre nom sur l'enseigne.|An open shop, a full counter and the bakers at work. With your name on the sign.|Ein offener Laden, eine volle Theke und die Bäcker bei der Arbeit. Mit Ihrem Namen auf dem Schild.|Een open winkel, een volle toonbank en de bakkers aan het werk. Met je naam op het uithangbord.
+Boulangerie|Bakery|Bäckerei|Bakkerij
+Au bon pain|Fresh bread daily|Täglich frisches Brot|Elke dag vers brood
+L'établi, les outils au mur et le papy au marteau. Le cadeau de fête des pères.|The workbench, the tools on the wall and grandpa with his hammer. A Father's Day gift.|Die Werkbank, das Werkzeug an der Wand und Opa mit dem Hammer. Ein Geschenk zum Vatertag.|De werkbank, het gereedschap aan de muur en opa met de hamer. Een cadeau voor Vaderdag.
+Chez Papy|Grandpa's|Opas Werkstatt|Bij opa
+Ici, tout se répare|We fix everything|Hier wird alles repariert|Hier wordt alles gemaakt
+Une cabane pleine de fleurs, les légumes et le chat au soleil.|A shed full of flowers, the vegetables and the cat in the sun.|Eine Hütte voller Blumen, das Gemüse und die Katze in der Sonne.|Een huisje vol bloemen, de groenten en de kat in de zon.
+Le Potager|The Garden|Der Garten|De Moestuin
+Un jardin, du soleil, la paix|A garden, sunshine, peace|Garten, Sonne, Ruhe|Een tuin, zon en rust
+Un bistrot à deux étages : le comptoir en bas, une table au balcon et la terrasse devant.|A two-storey bistro: the bar downstairs, guests on the balcony and the terrace in front.|Ein Bistro mit zwei Etagen: unten die Theke, Gäste auf dem Balkon und davor die Terrasse.|Een bistro met twee verdiepingen: beneden de bar, gasten op het balkon en het terras ervoor.
+Café de la Place|Village Café|Café am Markt|Café op het Plein
+À votre santé|Cheers|Zum Wohl|Proost
+Une grande porte, une tour, le camion et l'équipe prête à partir. Au nom de l'enfant.|A big door, a tower, the fire engine and the crew ready to go. With the child's name.|Ein großes Tor, ein Turm, das Löschauto und die Mannschaft, bereit zum Einsatz. Mit dem Namen des Kindes.|Een grote poort, een toren, de brandweerwagen en de ploeg, klaar om te vertrekken. Met de naam van het kind.
+Pompiers|Fire Station|Feuerwehr|Brandweer
+La caserne de Lucas|Lucas's fire station|Lucas' Feuerwache|De kazerne van Lucas
+Une arche fleurie, les mariés et votre date. Un souvenir, ou le décor de la table.|A flower arch, the couple and your date. A keepsake, or a table decoration.|Ein Blumenbogen, das Brautpaar und Ihr Datum. Ein Andenken oder eine Tischdeko.|Een bloemenboog, het bruidspaar en jullie datum. Een aandenken of tafeldecoratie.
+Emma et Thomas|Emma and Thomas|Emma und Thomas|Emma en Thomas
+12 juin 2027|12 June 2027|12. Juni 2027|12 juni 2027
+Deux tours, des créneaux et un balcon : le trône, le trésor et un petit dragon.|Two towers, battlements and a balcony: the throne, the treasure and a little dragon.|Zwei Türme, Zinnen und ein Balkon: der Thron, der Schatz und ein kleiner Drache.|Twee torens, kantelen en een balkon: de troon, de schat en een klein draakje.
+Château de Léa|Lea's Castle|Leas Schloss|Kasteel van Lea
+Il était une fois|Once upon a time|Es war einmal|Er was eens
+Le tableau, la maîtresse et les élèves devant leur école. Un cadeau de fin d'année.|The blackboard, the teacher and the pupils in front of their school. An end-of-year gift.|Die Tafel, die Lehrerin und die Kinder vor ihrer Schule. Ein Geschenk zum Schuljahresende.|Het schoolbord, de juf en de leerlingen voor hun school. Een cadeau voor het einde van het schooljaar.
+École|School|Schule|School
+Merci maîtresse|Thank you, teacher|Danke, Frau Lehrerin|Bedankt, juf
+Des bouquets plein les étagères, un store rayé et des jardinières fleuries.|Shelves full of bouquets, a striped awning and window boxes in bloom.|Regale voller Sträuße, eine gestreifte Markise und blühende Blumenkästen.|Planken vol boeketten, een gestreepte luifel en bloeiende bloembakken.
+Fleurs|Flowers|Blumen|Bloemen
+Dites-le avec des fleurs|Say it with flowers|Sag es mit Blumen|Zeg het met bloemen
+L'atelier ouvert, le mécano, une belle moto rouge et le panneau à outils. À votre nom.|The open workshop, the mechanic, a fine red motorbike and the tool board. With your name.|Die offene Werkstatt, der Mechaniker, ein schönes rotes Motorrad und die Werkzeugwand. Mit Ihrem Namen.|De open werkplaats, de monteur, een mooie rode motor en het gereedschapsbord. Met je eigen naam.
+Garage Moto|Bike Garage|Motorrad-Garage|Motorgarage
+Ici on roule|Born to ride|Hier wird gefahren|Hier wordt gereden
+Au milieu|In the middle|In der Mitte|In het midden
+Le quai, l'horloge, le chef de gare et le train qui arrive. Au nom de votre village.|The platform, the clock, the station master and the train arriving. With your village's name.|Der Bahnsteig, die Uhr, der Bahnhofsvorsteher und der einfahrende Zug. Mit dem Namen Ihres Ortes.|Het perron, de klok, de stationschef en de trein die aankomt. Met de naam van je dorp.
+Gare de Dinant|Dinant Station|Bahnhof Dinant|Station Dinant
+En voiture !|All aboard!|Bitte einsteigen!|Instappen!
+Une grange rouge à grand toit : la paille en haut, les animaux en bas, les fermiers devant.|A red barn with a big roof: straw above, animals below, the farmers in front.|Eine rote Scheune mit großem Dach: oben das Stroh, unten die Tiere, davor die Bauersleute.|Een rode schuur met een groot dak: boven het stro, beneden de dieren, vooraan de boeren.
+Ferme du Bonheur|Happy Farm|Glückshof|De Vrolijke Hoeve
+La ferme de Louis|Louis's farm|Louis' Bauernhof|De boerderij van Louis
+Un toit pointu, des planches usées et de drôles d'habitants. Une guirlande orange, et elle fait peur.|A pointed roof, worn boards and strange residents. Add an orange LED string and it gets scary.|Ein spitzes Dach, alte Bretter und seltsame Bewohner. Mit einer orangen Lichterkette wird es gruselig.|Een puntdak, versleten planken en rare bewoners. Met een oranje ledslinger wordt het griezelig.
+Entrez... si vous osez|Enter... if you dare|Tretet ein... wer sich traut|Kom binnen... als je durft
+Joyeux Halloween|Happy Halloween|Frohes Halloween|Fijne Halloween
+Monsieur et Madame Lapin peignent les œufs. Un décor de Pâques pour la table.|Mr and Mrs Rabbit are painting the eggs. An Easter decoration for the table.|Herr und Frau Hase bemalen die Eier. Eine Osterdeko für den Tisch.|Meneer en mevrouw Haas beschilderen de eieren. Een paasdecoratie voor op tafel.
+Famille Lapin|The Rabbits|Familie Hase|Familie Haas
+Un chalet en bois avec son étal, du vin chaud et une guirlande. Faites-en un par métier pour avoir tout le marché.|A wooden chalet with its stall, mulled wine and a garland. Make one for each trade and build a whole market.|Eine Holzhütte mit Stand, Glühwein und Girlande. Bauen Sie eine pro Gewerbe, und der ganze Markt entsteht.|Een houten chalet met kraam, glühwein en een slinger. Maak er een per ambacht en je hebt een hele markt.
+Vin chaud|Mulled wine|Glühwein|Glühwein
+Marché de Noël|Christmas market|Weihnachtsmarkt|Kerstmarkt
+Un chalet au sommet du col : le panneau, les motos et la terrasse. Mettez le nom de votre col.|A chalet at the top of the pass: the sign, the bikes and the terrace. Put your own pass on it.|Eine Hütte auf der Passhöhe: Schild, Motorräder und Terrasse. Mit dem Namen Ihres Passes.|Een chalet boven op de pas: het bord, de motoren en het terras. Zet er de naam van jouw pas op.
+Refuge du Col|Summit Lodge|Passhütte|Berghut
+Altitude 2 757 m|Altitude 2,757 m|Höhe 2.757 m|Hoogte 2757 m
+Une vraie petite scène, avec des figurines à bouger. Les enfants racontent l'histoire.|A real little stage, with figures to move around. The children tell the story.|Eine echte kleine Bühne mit Figuren zum Bewegen. Die Kinder erzählen die Geschichte.|Een echt podiumpje, met figuren om te bewegen. De kinderen vertellen het verhaal.
+Grand Théâtre|Grand Theatre|Großes Theater|Groot Theater
+Le théâtre des enfants|The children's theatre|Das Theater der Kinder|Het kindertheater
+Que cherchez-vous ?|What are you looking for?|Was suchen Sie?|Wat zoek je?
+Mur du fond|Back wall|Rückwand|Achterwand

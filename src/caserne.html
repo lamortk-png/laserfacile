@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Caserne de pompiers</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/persos.js"></script><script src="../commun/polices.js"></script><script src="../commun/earcut.js"></script><script src="../commun/vue3d.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="scenes.js"></script>
+<script>
+SCENES.outil({id:'caserne',titre:'Caserne de pompiers',intro:'Une grande porte, une tour, le camion et l\'équipe prête à partir. Au nom de l\'enfant.',
+ens:'Pompiers',txt:'La caserne de Lucas',pol:'affiche',nom:'caserne',soc:'droit',tx:'brique',co:{m:'#b5453a',f:'#e8d3a8',t:'#4a4f56',s:'#b3aea4',d:'#5d5a54',b:'#8a5a34',b2:'#f0c63a',p:'#55514a'},
+plat:{h:154,face:({W,hw,k})=>A.union([A.box2(-W/2,0,W/2,hw+10*k)],[A.box2(W*.24,0,W/2,hw+48*k)],[[[W*.21,hw+47*k],[W/2+W*.03,hw+47*k],[W*.37,hw+76*k]]],[A.box2(-W/2-3*k,hw+6*k,W*.24,hw+13*k)])},
+balcon:88,garde:'fuseaux',ouv:{f:'arc',w:.39,h:142},tf:'brique',fenF:[['arc',.37,166,20,26]],fen:[['rect',-.3,34,36,36],['rect',.3,34,36,36],['arc',-.24,108,28,36],['arc',.24,108,28,36]],fenM:['arc',28,28,42],deco:[['n_flamme',0,36,34],['n_horloge',0,118,24]],
+plus:[{k:'enseigne',w:.52,h:19,z:155,co:'#f0c63a'},{k:'motif',des:'n_flamme',h:24,z:208,x:.37,co:'#f3ead6'}],
+figs:[['p1','Au fond, au milieu','n_pompiers',0.02,0.5,54,0,0.4],['p2','Devant, à gauche','p_pompier',-0.29,0.2,60],['p3','Devant, à droite','p_pompier',0.3,0.2,58],['p4','Dehors, à gauche','chiot',-0.16,-0.13,30],['p5','Dehors, à droite','p_ecolier',0.18,-0.13,44],['p6','Au balcon, à gauche','p_pompier',-0.15,0,50,1],['p7','Au balcon, à droite','n_echelle',0.16,0,46,1]]});
+</script></body></html>
