@@ -242,6 +242,9 @@ def cadre(m):
 def polys(m):return [m] if isinstance(m,Polygon) else [p for p in getattr(m,'geoms',[]) if isinstance(p,Polygon)]
 def net(m):# enlève miettes et trous trop fins pour un laser
     return MultiPolygon([Polygon(p.exterior,[i for i in p.interiors if abs(Polygon(i).area)>.02]) for p in polys(m.buffer(0).simplify(.012)) if p.area>.02])
+if os.environ.get('SERIE'):
+    _DEJA=list(M)
+    for _f in('modeles3.py','modeles4.py'):exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),_f)).read())
 def code(R):
     o=[]
     for r in R:
@@ -254,9 +257,12 @@ def code(R):
 if __name__=='__main__':
     import json,glob,cairocffi as c
     ici=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');
-    for f in glob.glob(ici+'/commun/md-*'):os.remove(f)
+    ici=os.environ.get('SORTIE',ici)
+    if not os.environ.get('SORTIE'):raise SystemExit('Indiquer SORTIE=dossier : les 343 dessins de commun/md-* ne doivent pas être effacés. SERIE=1 ajoute modeles3 et modeles4, qui demandent /tmp/md (polices et art.json).')
     T=[];tot=0
     for k,(l,th,f) in M.items():
+        jm=f'{ici}/meta-{k}.json'
+        if os.environ.get('SORTIE') and os.path.exists(jm):T.append(json.load(open(jm)));continue
         g=net(cadre(f()));b=g.bounds
         # trait le plus fin : épaisseur sous laquelle 4 % du noir disparaît
         fin=next((e for e in np.arange(.12,1.4,.04) if g.buffer(-e/2,2).buffer(e/2,2).area<g.area*.96),1.4)
@@ -272,5 +278,7 @@ if __name__=='__main__':
             for r in[p.exterior,*p.interiors]:
                 q=list(r.coords);x.move_to(*q[0]);[x.line_to(*v) for v in q[1:]]
             x.set_fill_rule(c.FILL_RULE_EVEN_ODD);x.fill()
-        S.write_to_png(f'{ici}/commun/md-{k}.png');T.append([k,l,th,round(b[2]-b[0],1),round(float(fin),2),len(polys(s))]);print(T[-1],len(j)//1000,'ko',flush=True)
-    json.dump(T,open('/tmp/md/T.json','w'),ensure_ascii=False);print(len(T),'modèles',tot//1000,'ko')
+        S.write_to_png(f'{ici}/commun/md-{k}.png');T.append([k,l,th,round(b[2]-b[0],1),round(float(fin),2),len(polys(s))]);
+        if os.environ.get('SORTIE'):json.dump(T[-1],open(jm,'w'))
+        print(T[-1],len(j)//1000,'ko',flush=True)
+    json.dump(T,open('/tmp/md/T%s.json'%os.environ.get('PART','').replace('/','_'),'w'),ensure_ascii=False);print(len(T),'modèles',tot//1000,'ko')

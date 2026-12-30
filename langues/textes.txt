@@ -4721,3 +4721,130 @@ Fichier SVG|SVG file|SVG-Datei|SVG-bestand
 Fichier DXF|DXF file|DXF-Datei|DXF-bestand
 Fichier|File|Datei|Bestand
 Vérifiez les réglages pour votre laser, et faites un essai sur une chute.|Check the settings for your laser and test on a scrap first.|Prüfen Sie die Einstellungen für Ihren Laser und testen Sie zuerst an einem Reststück.|Controleer de instellingen voor je laser en test eerst op een reststuk.
+Mandala aurore|Dawn mandala|Morgenröte-Mandala|Mandala dageraad
+Mandala corail|Coral mandala|Koralle-Mandala|Mandala koraal
+Mandala étoile de mer|Starfish mandala|Seestern-Mandala|Mandala zeester
+Mandala jardin|Garden mandala|Garten-Mandala|Mandala tuin
+Mandala cristal|Crystal mandala|Kristall-Mandala|Mandala kristal
+Mandala comète|Comet mandala|Komet-Mandala|Mandala komeet
+Mandala rosace|Rosette mandala|Rosette-Mandala|Mandala rozet
+Mandala dahlia|Dahlia mandala|Dahlie-Mandala|Mandala dahlia
+Mandala orchidée|Orchid mandala|Orchidee-Mandala|Mandala orchidee
+Mandala océan|Ocean mandala|Ozean-Mandala|Mandala oceaan
+Mandala sahara|Sahara mandala|Sahara-Mandala|Mandala Sahara
+Mandala nénuphar|Water lily mandala|Seerose-Mandala|Mandala waterlelie
+Mandala vitrail|Stained-glass mandala|Kirchenfenster-Mandala|Mandala glas-in-lood
+Mandala boréal|Northern mandala|Polarlicht-Mandala|Mandala noorderlicht
+Mandala tropiques|Tropical mandala|Tropen-Mandala|Mandala tropen
+Mandala manège|Carousel mandala|Karussell-Mandala|Mandala draaimolen
+Mandala camélia|Camellia mandala|Kamelie-Mandala|Mandala camelia
+Mandala topaze|Topaz mandala|Topas-Mandala|Mandala topaas
+Mandala saphir|Sapphire mandala|Saphir-Mandala|Mandala saffier
+Mandala rubis|Ruby mandala|Rubin-Mandala|Mandala robijn
+Mandala ambre|Amber mandala|Bernstein-Mandala|Mandala amber
+Mandala jade|Jade mandala|Jade-Mandala|Mandala jade
+Mandala opale|Opal mandala|Opal-Mandala|Mandala opaal
+Mandala perle|Pearl mandala|Perle-Mandala|Mandala parel
+Aigle orné|Ornate eagle|Adler mit Ornamenten|Adelaar met ornamenten
+Cochon orné|Ornate pig|Schwein mit Ornamenten|Varken met ornamenten
+Dauphin orné|Ornate dolphin|Delfin mit Ornamenten|Dolfijn met ornamenten
+Diplodocus orné|Ornate diplodocus|Diplodocus mit Ornamenten|Diplodocus met ornamenten
+Dromadaire orné|Ornate dromedary|Dromedar mit Ornamenten|Dromedaris met ornamenten
+Écureuil orné|Ornate squirrel|Eichhörnchen mit Ornamenten|Eekhoorn met ornamenten
+Flamant rose orné|Ornate flamingo|Flamingo mit Ornamenten|Flamingo met ornamenten
+Girafe ornée|Ornate giraffe|Giraffe mit Ornamenten|Giraf met ornamenten
+Hérisson orné|Ornate hedgehog|Igel mit Ornamenten|Egel met ornamenten
+Kangourou orné|Ornate kangaroo|Känguru mit Ornamenten|Kangoeroe met ornamenten
+Lapin assis orné|Ornate sitting rabbit|Sitzender Hase mit Ornamenten|Zittend konijn met ornamenten
+Lézard orné|Ornate lizard|Eidechse mit Ornamenten|Hagedis met ornamenten
+Perroquet orné|Ornate parrot|Papagei mit Ornamenten|Papegaai met ornamenten
+Poisson tropical orné|Ornate tropical fish|Tropenfisch mit Ornamenten|Tropische vis met ornamenten
+Requin orné|Ornate shark|Hai mit Ornamenten|Haai met ornamenten
+Singe orné|Ornate monkey|Affe mit Ornamenten|Aap met ornamenten
+Tyrannosaure orné|Ornate tyrannosaurus|Tyrannosaurus mit Ornamenten|Tyrannosaurus met ornamenten
+Vache ornée|Ornate cow|Kuh mit Ornamenten|Koe met ornamenten
+Lettre A|Letter A|Buchstabe A|Letter A
+Lettre B|Letter B|Buchstabe B|Letter B
+Lettre C|Letter C|Buchstabe C|Letter C
+Lettre D|Letter D|Buchstabe D|Letter D
+Lettre E|Letter E|Buchstabe E|Letter E
+Lettre F|Letter F|Buchstabe F|Letter F
+Lettre G|Letter G|Buchstabe G|Letter G
+Lettre H|Letter H|Buchstabe H|Letter H
+Lettre I|Letter I|Buchstabe I|Letter I
+Lettre J|Letter J|Buchstabe J|Letter J
+Lettre K|Letter K|Buchstabe K|Letter K
+Lettre L|Letter L|Buchstabe L|Letter L
+Lettre M|Letter M|Buchstabe M|Letter M
+Lettre N|Letter N|Buchstabe N|Letter N
+Lettre O|Letter O|Buchstabe O|Letter O
+Lettre P|Letter P|Buchstabe P|Letter P
+Lettre Q|Letter Q|Buchstabe Q|Letter Q
+Lettre R|Letter R|Buchstabe R|Letter R
+Lettre S|Letter S|Buchstabe S|Letter S
+Lettre T|Letter T|Buchstabe T|Letter T
+Lettre U|Letter U|Buchstabe U|Letter U
+Lettre V|Letter V|Buchstabe V|Letter V
+Lettre W|Letter W|Buchstabe W|Letter W
+Lettre X|Letter X|Buchstabe X|Letter X
+Lettre Y|Letter Y|Buchstabe Y|Letter Y
+Lettre Z|Letter Z|Buchstabe Z|Letter Z
+Moto et moteurs|Motorbikes and engines|Motorräder und Motoren|Motoren en voertuigen
+Loup hurlant|Howling wolf|Heulender Wolf|Huilende wolf
+Montgolfières|Hot-air balloons|Heißluftballons|Luchtballonnen
+Balade à moto|Motorbike ride|Motorradtour|Motorrit
+Moulin dans les blés|Windmill in the wheat|Windmühle im Weizenfeld|Molen in het graan
+Voyage vers Saturne|Journey to Saturn|Reise zum Saturn|Reis naar Saturnus
+Train de montagne|Mountain train|Bergbahn|Bergtrein
+Ville la nuit|City at night|Stadt bei Nacht|Stad bij nacht
+Village de Noël|Christmas village|Weihnachtsdorf|Kerstdorp
+Île au volcan|Volcano island|Vulkaninsel|Vulkaaneiland
+Lettres décorées|Decorated letters|Verzierte Buchstaben|Versierde letters
+Zodiaque|Zodiac|Tierkreis|Dierenriem
+Balance|Libra|Waage|Weegschaal
+Bélier|Aries|Widder|Ram
+Cancer|Cancer|Krebs|Kreeft
+Capricorne|Capricorn|Steinbock|Steenbok
+Gémeaux|Gemini|Zwillinge|Tweelingen
+Poissons|Pisces|Fische|Vissen
+Sagittaire|Sagittarius|Schütze|Boogschutter
+Scorpion|Scorpio|Skorpion|Schorpioen
+Taureau|Taurus|Stier|Stier
+Verseau|Aquarius|Wassermann|Waterman
+Vierge|Virgo|Jungfrau|Maagd
+Lion du zodiaque|Leo|Löwe|Leeuw
+Couronne de roi|King's crown|Königskrone|Koningskroon
+Fleurs et nature|Flowers and nature|Blumen und Natur|Bloemen en natuur
+Couronne de fleurs|Flower wreath|Blumenkranz|Bloemenkrans
+Branche de cerisier|Cherry branch|Kirschzweig|Kersentak
+Dahlia|Dahlia|Dahlie|Dahlia
+Brins de lavande|Lavender sprigs|Lavendelzweige|Takjes lavendel
+Grand tournesol|Large sunflower|Große Sonnenblume|Grote zonnebloem
+Petites bêtes et plantes|Little creatures and plants|Kleine Tiere und Pflanzen|Kleine dieren en planten
+La mer|The sea|Das Meer|De zee
+Fêtes, amour et naissance|Parties, love and birth|Feste, Liebe und Geburt|Feest, liefde en geboorte
+Métiers et bricolage|Trades and DIY|Berufe und Heimwerken|Beroepen en klussen
+Cuisine et café|Kitchen and coffee|Küche und Kaffee|Keuken en koffie
+Musique et spectacle|Music and stage|Musik und Bühne|Muziek en theater
+Plaque d'atelier|Workshop sign|Werkstattschild|Werkplaatsbord
+Cœur fleuri|Flower heart|Blumenherz|Bloemenhart
+Cadre en corde|Rope frame|Rahmen aus Seil|Kader van touw
+Cadre étoilé|Star frame|Sternenrahmen|Sterrenkader
+Cadre géométrique|Geometric frame|Geometrischer Rahmen|Geometrisch kader
+Cadre de houx|Holly frame|Rahmen mit Stechpalme|Kader met hulst
+Ruban à message|Message ribbon|Schriftband|Lint met tekst
+Mur de briques|Brick wall|Ziegelmauer|Bakstenen muur
+Cercles entrelacés|Interlaced circles|Verschlungene Kreise|Verstrengelde cirkels
+Semis de cœurs|Scattered hearts|Streumuster Herzen|Strooipatroon hartjes
+Écailles de sirène|Mermaid scales|Meerjungfrauen-Schuppen|Zeemeerminschubben
+Tissu écossais|Tartan|Schottenkaro|Schotse ruit
+Semis de fleurs|Scattered flowers|Streumuster Blumen|Strooipatroon bloemen
+Semis de flocons|Scattered snowflakes|Streumuster Schneeflocken|Strooipatroon sneeuwvlokken
+Frise grecque|Greek key|Griechischer Mäander|Griekse meander
+Losanges Art déco|Art Deco diamonds|Art-déco-Rauten|Art-deco-ruiten
+Semis de pattes|Scattered paw prints|Streumuster Pfoten|Strooipatroon pootjes
+Pied-de-poule|Houndstooth|Hahnentritt|Pied-de-poule
+Triangles|Triangles|Dreiecke|Driehoeken
+Plus de 340 dessins, des mandalas aux motos|Over 340 designs, from mandalas to motorbikes|Über 340 Motive, von Mandalas bis Motorrädern|Meer dan 340 ontwerpen, van mandala's tot motoren
+Plus de 340 dessins : mandalas, animaux, motos, lettres, Noël, sport, cadres et motifs. Choisissez, donnez la taille, et prenez le fichier pour LightBurn ou un autre logiciel.|Over 340 designs: mandalas, animals, motorbikes, letters, Christmas, sport, frames and patterns. Choose one, set the size, and take the file for LightBurn or another program.|Über 340 Motive: Mandalas, Tiere, Motorräder, Buchstaben, Weihnachten, Sport, Rahmen und Muster. Wählen Sie aus, geben Sie die Größe ein und laden Sie die Datei für LightBurn oder ein anderes Programm.|Meer dan 340 ontwerpen: mandala's, dieren, motoren, letters, Kerstmis, sport, kaders en patronen. Kies er een, geef de maat op en neem het bestand voor LightBurn of een ander programma.
+Les médaillons à sujet et les silhouettes d'animaux partent de la police libre Noto Emoji. Le reste est dessiné pour ce site.|The picture medallions and the animal silhouettes are based on the free Noto Emoji font. The rest is drawn for this site.|Die Motiv-Medaillons und die Tiersilhouetten basieren auf der freien Schrift Noto Emoji. Der Rest ist für diese Website gezeichnet.|De medaillons met een onderwerp en de dierensilhouetten zijn gebaseerd op het vrije lettertype Noto Emoji. De rest is voor deze site getekend.

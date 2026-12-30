@@ -337,7 +337,10 @@ def _():
 # ---- animaux ornés
 def orne(s,fond,lw=1.1,marge=1.1,plus=V):
     import shapely as S;fond=S.set_precision(fond.buffer(0),.002);s=s.buffer(.35).buffer(-.35);i=s.buffer(-lw-marge);return U([dedans(s,lw),fond.intersection(i)-plus.buffer(1.1),plus])
-_md=lambda k,x,y,z:mv(sc(M[k][2](),z),x,y)
+_MB=M if 0 else {}
+def _md(k,x,y,z):
+    if k not in _MB:_MB[k]=M[k][2]()
+    return mv(sc(_MB[k],z),x,y)
 def fond(L):
     # mandalas posés les uns sur les autres
     n=v=V
