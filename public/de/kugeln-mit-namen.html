@@ -62,7 +62,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 <label>Durchmesser (mm)<input id="dia" type="number" min="50" max="140" step="5"></label><label style="display:flex;gap:9px;align-items:center;align-self:end;min-height:44px"><input id="dosg" type="checkbox" style="width:auto">Auch die Rückseite gravieren</label>
 </div><h3 style="font:700 19px/1.2 LFTitre,sans-serif;margin:4px 0 10px">Das Material</h3><div class="opts" id="bois">
 </div>
-<div id="dc" hidden style="margin:0 0 14px"></div><p id="warn" role="status"></p>
+<div id="z_dc" hidden style="margin:0 0 14px"></div><p id="warn" role="status"></p>
 <button id="go" class="go" type="button">LightBurn-Datei erstellen</button> <span id="msg" role="status"></span>
 </div></div></div></div>
 <style>
@@ -84,7 +84,7 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Schnitt, Durchgänge<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>In LightBurn</h2><ol><li>Nehmen Sie Datei &gt; Öffnen, nicht Importieren.</li><li>Legen Sie die Platte an die Ursprungsecke des Lasers (unten links) und nutzen Sie Rahmen.</li><li>Probieren Sie erst eine Kugel auf einem Reststück.</li><li>Schutzbrille, Lüftung, und beim Laser bleiben.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=2163be4e"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=23e7efa9"></script><script src="matieres.js?v=e9cd96a4"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=03d7c6d8"></script>
+<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=2163be4e"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=23e7efa9"></script><script src="matieres.js?v=7e7b2904"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=c7e646bd"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
@@ -187,7 +187,7 @@ $('go').onclick=async()=>{const y=layout(),fm=A.format(),files=await Promise.all
  if($('dosg').checked){const it=y.out.map(q=>q.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k])),p={n:"Kugel",eng:z(orient([...o.b.head,...o.b.txt])),cut:A.eo(z([...o.b.cuts,...o.b.body]))},d=A.dosDe(p,'lisible');return{x:o.x,y:o.y,p:{...p,dos:d.eng,dosl:[]}}}));files.push(...(await A.verso(it,S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel','Boules')).F)}
 
  await A.save(files);say($('dosg').checked?"Dateien in Ihren Downloads. Für die Rückseite: Lassen Sie die geschnittene Platte liegen, drehen Sie jedes Teil in seinem Loch um und starten Sie die Datei „dos“ (Rückseite) dieser Platte.":"Datei liegt in Ihren Downloads.")};
-$('dosg').addEventListener('change',()=>{const d=$('dc');d.hidden=!$('dosg').checked;d.innerHTML=d.hidden?'':A.deuxCotes({out:[[{p:{cut:[A.circ(0,0,10,60)],dos:[1]}}]]})});
+$('dosg').addEventListener('change',()=>{const d=$('z_dc');d.hidden=!$('dosg').checked;d.innerHTML=d.hidden?'':A.deuxCotes({out:[[{p:{cut:[A.circ(0,0,10,60)],dos:[1]}}]]})});
 $('add').onclick=()=>add(S.rows.length,['']);$('vb').onclick=()=>{S.paint=false;render()};$('vp').onclick=()=>{S.paint=true;render()};
 function start(){const o=load()||{};if(o.rows&&!Array.isArray(o.rows))delete o.rows;S={...JSON.parse(DEF0),...o};$('font').innerHTML=A.POL.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');const lit=()=>{for(const k of RG)S[k]=A.mat()[k]};lit();
  for(const f of FIELDS){$(f).value=S[f];$(f).oninput=()=>{S[f]=$(f).value;if(RG.includes(f)&&+S[f]>0){A.mat()[f]=+S[f];A.saveR()}render()}}const an=t=>t+' '+(new Date().getFullYear()+(t==="Weihnachten"?new Date().getMonth()===11&&new Date().getDate()>25:new Date().getMonth()>3?1:0));

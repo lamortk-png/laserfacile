@@ -24,6 +24,6 @@ with sync_playwright() as p:
             bx=ImageChops.difference(im,Image.new('RGB',im.size,'#ece7dc')).convert('L').point(lambda x:255 if x>10 else 0).getbbox() or (0,0,*im.size)
             w,h=bx[2]-bx[0],bx[3]-bx[1];s=min(436/w,316/h);im=im.crop(bx).resize((max(1,round(w*s)),max(1,round(h*s))),Image.LANCZOS);o=Image.new('RGB',(480,360),'#ece7dc');o.paste(im,((480-im.width)//2,(360-im.height)//2));o.quantize(200,dither=Image.Dither.NONE).save(f'{R}/vues/{c}/{k}.png',optimize=True)
             if c=='fr':
-                DU[k]=round(g.evaluate('window.DUREE_S||0'));n_=g.evaluate("[+((document.querySelector('#cpt')?.textContent||'').match(/(\\d+) \\S+$/)||[0,0])[1],document.querySelectorAll('#ntl>li').length]")
+                DU[k]=round(g.evaluate('window.DUREE_S||0'));n_=g.evaluate("[+((document.querySelector('#cpt')?.textContent||'').match(/(\\d+) \\S+$/)||[0,0])[1],document.querySelectorAll('#z_ntl>li').length]")
                 IN[k]=n_+[IN.get(k,[0,0,0])[2] or int(time.time()//60)]
 json.dump(DU,open(f,'w'),indent=0);json.dump(IN,open(R+'/vues/infos.json','w'),separators=(',',':'));print(DU)

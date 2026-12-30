@@ -65,7 +65,7 @@ faire(v,m){const t=m.t,s=m.slot,W=v.x,D=v.y,H=v.z,parts=[],V=[],al=[],T=TH[v.th]
   met({n:'Sol',cut:inter(base,diff(union(cel,plus),moins))},PL([-mg,-av,0],EX,EY),C[3],{ec:[(i-(choix[0]-1)/2)*.6,(k-(choix[1]-1)/2)*.6,-1]})}
  const nsol=choix[0]*choix[1];const info=nsol>1?`Le sol est plus grand que la plaque : il est fait de ${nsol} morceaux à emboîter et à coller.`:'';
  const F=parts[0],b=v.fri!=='non'?parts.find(p=>p.n===parts[6].n):null;
- return{parts,trois:V,ouvrable:true,alertes:al,info,nom:'maison-'+A.fichier(v.txt||'decoree'),vue:svg([-mg,-t,W+mg,H+W/2+8],draw(F)+(b?draw(b,'#f3ddb4'):''))}}});
+ return{parts,trois:V,led:v.led?'b':'f',ouvrable:true,alertes:al,info,nom:'maison-'+A.fichier(v.txt||'decoree'),vue:svg([-mg,-t,W+mg,H+W/2+8],draw(F)+(b?draw(b,'#f3ddb4'):''))}}});
 // changer de thème change les personnages, les formes et le texte
 const theme=k=>{const T=TH[k];if(!T)return;const q={th:k,txt:T[4],fen:T[1],pig:T[2],fri:T[3],pol:k==='noel'?'noel':'ronde'};T[0].forEach((p,i)=>q['p'+(i+1)]=p);for(const i in q){O.S[i]=q[i];A.$(i).value=q[i]}O.rendu()};
 A.$('th').addEventListener('change',e=>theme(e.target.value));if(A.themeURL)theme(A.themeURL);
