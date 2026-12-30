@@ -5809,3 +5809,4 @@ Grand socle|Large base|Großer Sockel|Grote voetplaat
 Petit socle|Small base|Kleiner Sockel|Kleine voetplaat
 Croisillon A de l'étage|Cross piece A, tier|Kreuzteil A, Etage|Kruisstuk A, etage
 Croisillon B de l'étage|Cross piece B, tier|Kreuzteil B, Etage|Kruisstuk B, etage
+Œil|Eye|Auge|Oog
