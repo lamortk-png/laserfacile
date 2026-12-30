@@ -1,0 +1,2348 @@
+{
+"air": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"ajustement": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"applique": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"arbre": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"arche-bougies": {
+"d": [
+"n_cerf",
+"n_epicea",
+"sapin"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
+"atelier-noel": {
+"d": [
+"clinp",
+"lutinep",
+"lutinp",
+"merep",
+"noelp",
+"sapin"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"attrape": {
+"d": [
+"hibou"
+],
+"p": [
+"ronde"
+]
+},
+"automate": {
+"d": [
+"poisson"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"avent": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"awale": {
+"d": [],
+"p": [
+"plume",
+"ronde"
+]
+},
+"backgammon": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"badges": {
+"d": [
+"avion"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"bain-oiseaux": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"bataille-navale": {
+"d": [
+"n_voilier"
+],
+"p": [
+"ronde"
+]
+},
+"bequille": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"bijoux": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"biplan": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"boite-coeur": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"boite-graines": {
+"d": [
+"n_tulipe"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"boite-lettres": {
+"d": [
+"noel"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
+"boite-naissance": {
+"d": [
+"n_nounours"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"boites": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"bonhomme-neige": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"bordure-jardin": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"borne-col": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"boucles": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"bougies": {
+"d": [
+"neige"
+],
+"p": [
+"ronde"
+]
+},
+"boulangerie": {
+"d": [
+"d_comptoirpain",
+"n_bretzel",
+"n_croissant",
+"n_cupcake",
+"n_horloge",
+"n_pain",
+"p_boulanger",
+"p_boulangere",
+"p_ecoliere",
+"p_voyageur"
+],
+"p": [
+"classique",
+"ronde"
+]
+},
+"boule-neige": {
+"d": [
+"noelp"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
+"boules-graisse": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"boulier": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"bouquet": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"bouteilles": {
+"d": [
+"g_chope",
+"trefle"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"bricoleur": {
+"d": [
+"chiot",
+"d_etabli",
+"d_panneauoutils",
+"n_ampoule",
+"n_bobine",
+"n_caisse",
+"n_cleplate",
+"n_engrenage",
+"n_marteau",
+"n_scie",
+"p_bricoleur",
+"p_ecolier"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"brosses": {
+"d": [
+"n_dauphin"
+],
+"p": [
+"ronde"
+]
+},
+"bureau": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"cabane-rongeur": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"cabanejardin": {
+"d": [
+"chaton",
+"d_etalfleurs",
+"n_carotte",
+"n_plante",
+"n_tournesol",
+"p_fermiere",
+"p_jardinier"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"cache-pot": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"cadran-solaire": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"cadre": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"cadre-animal": {
+"d": [
+"chaton"
+],
+"p": [
+"ronde"
+]
+},
+"cadre-voyage": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"cafe": {
+"d": [
+"d_bar",
+"n_biere",
+"n_cafe",
+"n_velo",
+"n_vin",
+"p_marie",
+"p_motard",
+"p_motarde",
+"p_serveur",
+"p_voyageur"
+],
+"p": [
+"classique",
+"ronde"
+]
+},
+"cagette": {
+"d": [
+"n_pomme"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"caisse-outils": {
+"d": [
+"n_marteau"
+],
+"p": [
+"ronde"
+]
+},
+"calendrier": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"capsules": {
+"d": [
+"n_cafe"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"carillon": {
+"d": [
+"n_ecureuil"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"carte": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"carte-bois": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"caserne": {
+"d": [
+"chiot",
+"n_echelle",
+"n_flamme",
+"n_horloge",
+"n_pompiers",
+"p_ecolier",
+"p_pompier"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"casque": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"casque-relief": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"casse-noisette": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"catapulte": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"centre-table": {
+"d": [
+"n_cerf",
+"n_epicea",
+"renne",
+"sapin"
+],
+"p": [
+"ronde"
+]
+},
+"cercle": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"chalet": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"chamboule-tout": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"chandelier": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"chapelle": {
+"d": [
+"bouquet",
+"colombe",
+"d_autel",
+"p_marie",
+"p_mariee"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"chateau": {
+"d": [
+"d_coffre",
+"d_trone",
+"n_couronne",
+"n_dragon",
+"n_licorne",
+"p_chevalier",
+"p_princesse"
+],
+"p": [
+"gothique",
+"ronde"
+]
+},
+"cheminee": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"chevaux": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"cles": {
+"d": [
+"chaton"
+],
+"p": [
+"ronde"
+]
+},
+"code-secret": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"coffret": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"col": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"colonne": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"compte-noel": {
+"d": [
+"noel"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
+"compteur-km": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"compteur-points": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"cottage": {
+"d": [
+"sapin"
+],
+"p": [
+"ronde"
+]
+},
+"coulisse": {
+"d": [
+"coeurs"
+],
+"p": [
+"classique",
+"elegante",
+"ronde"
+]
+},
+"couronne": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"courrier": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"creche": {
+"d": [
+"mouton",
+"sane",
+"sange",
+"sbalthazar",
+"sberger",
+"sboeuf",
+"sgaspard",
+"sjesus",
+"sjoseph",
+"smarie",
+"smelchior"
+],
+"p": [
+"ronde"
+]
+},
+"cribbage": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"croises": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"dames": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"dames-chinoises": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"decalage": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"decor": {
+"d": [
+"sapin"
+],
+"p": [
+"ronde"
+]
+},
+"dents": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"dessous": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"dinant": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"dinosaure": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"disque-frein": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"dominos": {
+"d": [
+"chaton",
+"chiot",
+"hibou",
+"patte",
+"poisson",
+"renard"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"echelles": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"ecole": {
+"d": [
+"ballon",
+"d_tableau",
+"n_crayon",
+"n_globe",
+"n_horloge",
+"n_livres",
+"n_pomme",
+"p_ecolier",
+"p_ecoliere",
+"p_maitresse"
+],
+"p": [
+"ronde"
+]
+},
+"entree": {
+"d": [
+"chaton"
+],
+"p": [
+"ronde"
+]
+},
+"eolienne": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"epices": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"essais": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"etagere-maison": {
+"d": [
+"chat"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"etagere-sapin": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"etapes": {
+"d": [
+"ourson"
+],
+"p": [
+"ronde"
+]
+},
+"etiquettes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"etoile-relief": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"facades": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"fenetre": {
+"d": [
+"chat",
+"sapin"
+],
+"p": [
+"ronde"
+]
+},
+"ferme": {
+"d": [
+"trefle"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"feu-tricolore": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"fleuriste": {
+"d": [
+"bouquet",
+"d_etalfleurs",
+"n_marguerite",
+"n_tournesol",
+"n_tulipe",
+"p_fleuriste",
+"p_marie"
+],
+"p": [
+"plume",
+"ronde"
+]
+},
+"focus": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"forets": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"formes-encastrer": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"formes-lacer": {
+"d": [
+"n_elephant",
+"papillon",
+"renard"
+],
+"p": [
+"ronde"
+]
+},
+"fusee": {
+"d": [
+"g_ourson"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"gabarit": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"gabarit-semis": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"gamelle-haute": {
+"d": [
+"patte"
+],
+"p": [
+"ronde"
+]
+},
+"garage-moto": {
+"d": [
+"d_etabli",
+"d_panneauoutils",
+"d_vieillemoto",
+"n_caisse",
+"n_cible",
+"n_engrenage",
+"n_horloge",
+"p_mecano",
+"p_motard",
+"p_motarde"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"gare": {
+"d": [
+"d_banc",
+"n_horloge",
+"n_loco",
+"n_valise",
+"p_ecoliere",
+"p_garde",
+"p_voyageur"
+],
+"p": [
+"classique",
+"ronde"
+]
+},
+"girouette": {
+"d": [
+"n_coq"
+],
+"p": [
+"ronde"
+]
+},
+"gradins-plantes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"grande-roue": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"grange": {
+"d": [
+"d_paille",
+"mouton",
+"n_cheval",
+"n_cochon",
+"n_coq",
+"n_tetecheval",
+"n_vache",
+"p_fermier",
+"p_fermiere"
+],
+"p": [
+"ronde"
+]
+},
+"grille-test": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"grue": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"guirlande": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"hanoi": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"hantee": {
+"d": [
+"chauve",
+"citrouille",
+"fantome",
+"n_araignee",
+"n_cercueil",
+"n_crane",
+"n_toile",
+"n_tombe",
+"n_zombie",
+"p_sorciere",
+"p_vampire"
+],
+"p": [
+"gothique",
+"ronde"
+]
+},
+"helicoptere": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"herisson": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"hexagones": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"horizon": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"horloge": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"horloge-apprendre": {
+"d": [
+"hibou"
+],
+"p": [
+"ronde"
+]
+},
+"hotel-insectes": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"index": {
+"d": [
+"bouquet",
+"citrouille",
+"coeurs",
+"gateau",
+"lapin",
+"moto",
+"noel",
+"ourson"
+],
+"p": [
+"ronde"
+]
+},
+"interligne": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"jardin": {
+"d": [
+"fleur"
+],
+"p": [
+"ronde"
+]
+},
+"jardiniere": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"jeu-anneaux": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"jeu-equilibre": {
+"d": [
+"chaton",
+"lapin",
+"n_ecureuil",
+"n_elephant",
+"n_girafe",
+"n_lion",
+"ourson",
+"renard"
+],
+"p": [
+"ronde"
+]
+},
+"jeu-friandises": {
+"d": [
+"patte"
+],
+"p": [
+"ronde"
+]
+},
+"jeu-moulin": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"jeu-palets": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"jeu-quilles": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"labyrinthe": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"lames": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"lampe": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"lampe-lune": {
+"d": [
+"chaton"
+],
+"p": [
+"ronde"
+]
+},
+"lanterne": {
+"d": [
+"sange",
+"sberger",
+"sjesus",
+"sjoseph",
+"smarie",
+"smelchior"
+],
+"p": [
+"ronde"
+]
+},
+"lapins": {
+"d": [
+"lapin",
+"n_carotte",
+"n_nid",
+"n_tulipe",
+"oeuf",
+"p_lapin",
+"p_lapine",
+"panier",
+"poussin"
+],
+"p": [
+"ronde"
+]
+},
+"lettre": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"lettres": {
+"d": [
+"livre"
+],
+"p": [
+"affiche",
+"classique",
+"ronde"
+]
+},
+"lunettes": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"lustre": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"lustre-bougies": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"lutin-assis": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"maison": {
+"d": [
+"clinp",
+"lutinep",
+"lutinp",
+"noelp",
+"sapin"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
+"maison-papillons": {
+"d": [
+"papillon"
+],
+"p": [
+"ronde"
+]
+},
+"mandala": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"manege": {
+"d": [
+"n_luge",
+"renne"
+],
+"p": [
+"ronde"
+]
+},
+"mangeoire-silo": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"maquette-auto": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"maquette-bateau": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"maquette-moto": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"maquette-tour": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"maquillage": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"marche": {
+"d": [
+"d_etalmarche",
+"lutinep",
+"merep",
+"n_bougie",
+"n_brillante",
+"n_cloche",
+"n_epicea",
+"neige",
+"p_randonneur",
+"sapin"
+],
+"p": [
+"noel",
+"ronde"
+]
+},
+"mariage": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"marque-pages": {
+"d": [
+"hibou"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"marque-places": {
+"d": [
+"noel"
+],
+"p": [
+"ronde"
+]
+},
+"mecanismes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"memory": {
+"d": [
+"biberon",
+"bouquet",
+"chaton",
+"citrouille",
+"fleur",
+"gateau",
+"lapin",
+"moto",
+"n_football",
+"noelp",
+"sjesus"
+],
+"p": [
+"ronde"
+]
+},
+"message": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"mesures": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"mini-serre": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"miroir": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"mobile": {
+"d": [
+"n_lune",
+"n_nuage"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"monde": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"montagne": {
+"d": [
+"n_loco",
+"neige",
+"p_garde"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"montgolfiere": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"morpion": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"moteur-relief": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"mots": {
+"d": [],
+"p": [
+"affiche",
+"elegante",
+"ronde"
+]
+},
+"mouchoirs": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"moulin": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"naissance": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"noirceur": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"nuancier": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"oie": {
+"d": [
+"canard",
+"chaton",
+"cloche",
+"lapin",
+"mouton",
+"poussin",
+"tasse"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"oiseaux": {
+"d": [
+"fleur"
+],
+"p": [
+"ronde"
+]
+},
+"organiseur": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"pagode": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"panier": {
+"d": [
+"rose"
+],
+"p": [
+"ronde"
+]
+},
+"panneau-jardin": {
+"d": [
+"chiot"
+],
+"p": [
+"ronde"
+]
+},
+"passages": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"passe-trappe": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"patere-animaux": {
+"d": [
+"hibou",
+"ourson",
+"renard"
+],
+"p": [
+"ronde"
+]
+},
+"peintures": {
+"d": [
+"n_palette"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"pentominos": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"petits": {
+"d": [
+"livre"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"petits-details": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"phare": {
+"d": [
+"n_arbre",
+"p_garde"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"photo": {
+"d": [
+"noel"
+],
+"p": [
+"plume",
+"ronde"
+]
+},
+"photophore-etoile": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"photos": {
+"d": [
+"coeurs"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"pied-casque": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"piles": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"pions": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"piques-animaux": {
+"d": [
+"chaton",
+"n_ecureuil",
+"papillon"
+],
+"p": [
+"ronde"
+]
+},
+"piste-des": {
+"d": [
+"n_de"
+],
+"p": [
+"ronde"
+]
+},
+"plaque-course": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"plaque-maison": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"plateau": {
+"d": [
+"g_painepices"
+],
+"p": [
+"affiche",
+"elegante",
+"ronde"
+]
+},
+"plateau-pere-noel": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"pochette": {
+"d": [
+"coeurs"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"pochoir": {
+"d": [
+"patte"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"podium": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"pompe-essence": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"pont-suspendu": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"porte-cartes": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"porte-cles": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"poteau-directions": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"poupee": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"prenom-decoupe": {
+"d": [],
+"p": [
+"plume",
+"ronde"
+]
+},
+"prenom-puzzle": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"puits-fleuri": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"pupitre-carte": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"puzzle": {
+"d": [
+"noel",
+"renne"
+],
+"p": [
+"ronde"
+]
+},
+"pyramide": {
+"d": [
+"lutinep",
+"lutinp",
+"merep",
+"neige",
+"noelp",
+"renne"
+],
+"p": [
+"ronde"
+]
+},
+"quatre": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"range-douilles": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"ratelier-foin": {
+"d": [
+"lapin"
+],
+"p": [
+"ronde"
+]
+},
+"recettes": {
+"d": [
+"n_marmite"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"recharge": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"refuge": {
+"d": [
+"d_borne",
+"d_vieillemoto",
+"montagne",
+"n_cafe",
+"n_loup",
+"n_ski",
+"p_motard",
+"p_motarde",
+"p_randonneur",
+"p_serveur"
+],
+"p": [
+"classique",
+"ronde"
+]
+},
+"regle": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"relief": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"renard-poules": {
+"d": [
+"n_poule",
+"renard"
+],
+"p": [
+"ronde"
+]
+},
+"renne": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"reverbere": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"revues": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"rondeur": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"rose-vents": {
+"d": [],
+"p": [
+"classique",
+"elegante",
+"ronde"
+]
+},
+"roue-fortune": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"roue-horloge": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"route": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"sapin-bougies": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"sapin-boules": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"sapin-etages": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"sapin-lames": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"sapin-lattes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"scene": {
+"d": [
+"moto",
+"sapin"
+],
+"p": [
+"ronde"
+]
+},
+"sculpture-vague": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"seche-gants": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"serre-livres": {
+"d": [
+"casque",
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"serviettes": {
+"d": [
+"tasse"
+],
+"p": [
+"ronde"
+]
+},
+"serviteur": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"soliflore": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"solitaire": {
+"d": [
+"trophee"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"souple": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"souris": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"souvenir": {
+"d": [],
+"p": [
+"affiche",
+"elegante",
+"ronde"
+]
+},
+"souvenir-balade": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"sudoku": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"support": {
+"d": [
+"chaton"
+],
+"p": [
+"ronde"
+]
+},
+"suspension-plante": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"suspensions": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tableau": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tableau-cols": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tableau-recompenses": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tangram": {
+"d": [
+"renard"
+],
+"p": [
+"ronde"
+]
+},
+"telecommandes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"temple": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"tete-cerf": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"the": {
+"d": [
+"n_theiere"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"theatre": {
+"d": [
+"d_coffre",
+"n_arbre",
+"n_brillante",
+"n_chapiteau",
+"n_guitare",
+"n_masques",
+"n_nuage",
+"n_violon",
+"p_chevalier",
+"p_pirate",
+"p_princesse"
+],
+"p": [
+"plume",
+"ronde"
+]
+},
+"tirelire": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tirelire-voyage": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tiroirs": {
+"d": [
+"cle"
+],
+"p": [
+"ronde"
+]
+},
+"toise": {
+"d": [
+"chaton",
+"hibou",
+"papillon"
+],
+"p": [
+"ronde"
+]
+},
+"torsade": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"toupies": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"tour-des": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"trace-gpx": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"train": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"traineau": {
+"d": [
+"g_bougies"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"trait": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"treillis": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"usb": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"veilleuse": {
+"d": [
+"lutinep",
+"neige",
+"noelp",
+"renne",
+"sapin"
+],
+"p": [
+"ronde"
+]
+},
+"vide-poche-moto": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
+"village": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"vin": {
+"d": [
+"trophee"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"vinyles": {
+"d": [
+"note"
+],
+"p": [
+"ronde"
+]
+},
+"virage": {
+"d": [
+"moto"
+],
+"p": [
+"main",
+"ronde"
+]
+},
+"vitrine-moto": {
+"d": [
+"moto"
+],
+"p": [
+"classique",
+"ronde"
+]
+},
+"voitures": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+}
+}

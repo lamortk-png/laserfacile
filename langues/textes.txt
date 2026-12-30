@@ -7373,3 +7373,16 @@ Posez les sept tablettes : elles tiennent les deux arches ensemble. Vérifiez qu
 Glissez les deux moitiés de chaque bougie l'une dans l'autre, puis dans la croix des tablettes.|Slide the two halves of each candle together, then into the cross in the shelves.|Schieben Sie die beiden Hälften jeder Kerze ineinander, dann in das Kreuz der Ablagen.|Schuif de twee helften van elke kaars in elkaar en dan in het kruis van de plankjes.
 Collez devant les sapins, les branches, les saxophones sur le pont et le ruban sur le socle.|Glue on the front the trees, the branches, the saxophones on the bridge and the ribbon on the base.|Leimen Sie vorn die Bäume, die Zweige, die Saxophone auf die Brücke und das Band auf den Sockel.|Lijm vooraan de bomen, de takken, de saxofoons op de brug en het lint op de voet.
 54 pièces sur trois plaques. 39 × 31 × 11 cm.|54 parts on three sheets. 39 × 31 × 11 cm.|54 Teile auf drei Platten. 39 × 31 × 11 cm.|54 onderdelen op drie platen. 39 × 31 × 11 cm.
+Une seule plaque|One sheet only|Nur eine Platte|Eén enkele plaat
+Rien à assembler|Nothing to assemble|Nichts zusammenzubauen|Niets te monteren
+Nouveautés|New|Neu|Nieuw
+Retirer les filtres|Clear filters|Filter entfernen|Filters wissen
+Signaler un problème|Report a problem|Problem melden|Een probleem melden
+Dites-nous ce qui ne va pas : une pièce qui n'entre pas, un texte faux, un fichier refusé. Une photo aide beaucoup.|Tell us what is wrong: a part that does not fit, a wrong text, a file that is refused. A photo helps a lot.|Sagen Sie uns, was nicht stimmt: ein Teil passt nicht, ein Text ist falsch, eine Datei wird abgelehnt. Ein Foto hilft sehr.|Vertel ons wat er misgaat: een onderdeel dat niet past, een foute tekst, een geweigerd bestand. Een foto helpt veel.
+Votre message|Your message|Ihre Nachricht|Je bericht
+Nous ajoutons le nom du modèle, votre laser, votre matière et vos réglages. Vous relisez tout avant d'envoyer.|We add the model name, your laser, your material and your settings. You can check everything before sending.|Wir ergänzen Modellname, Laser, Material und Einstellungen. Sie sehen alles vor dem Senden.|We voegen de naam van het model, je laser, je materiaal en je instellingen toe. Je leest alles na voor je het verstuurt.
+Ouvrir mon e-mail|Open my email|E-Mail öffnen|Mijn e-mail openen
+Copier le message|Copy the message|Nachricht kopieren|Bericht kopiëren
+Si rien ne s'ouvre, copiez le message et envoyez-le à|If nothing opens, copy the message and send it to|Wenn sich nichts öffnet, kopieren Sie die Nachricht und senden Sie sie an|Als er niets opengaat, kopieer het bericht en stuur het naar
+Message copié. Envoyez-le à|Message copied. Send it to|Nachricht kopiert. Senden Sie sie an|Bericht gekopieerd. Stuur het naar
+Copiez ce message :|Copy this message:|Kopieren Sie diese Nachricht:|Kopieer dit bericht:

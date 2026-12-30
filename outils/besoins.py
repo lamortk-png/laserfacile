@@ -3,8 +3,9 @@ from playwright.sync_api import sync_playwright
 import json,os,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R+'/langues/site.json'))['pages'];O={};seul=set(sys.argv[1:]);f=R+'/vues/besoins.json'
 # ces pages ont leur propre éditeur ou gardent les tracés en mémoire : elles chargent tout
-TOUT={'boules-noel','calques','libre','vehicule','animal','monument','mobilier','construire','meuble','medaillons','modeles'}
+TOUT={'animal','boules-noel','calques','construire','enseigne','fetes','libre','lueur','medaillons','meuble','mobilier','modeles','monument','presentoir','vehicule'}
 if seul and os.path.exists(f):O=json.load(open(f))
+for k in TOUT:O.pop(k,None)
 LOG="""window.LOGD=new Set();window.LOGP=new Set();window.VIG=0;for(const k in DESSINS){const d=DESSINS[k];for(const p of['s','e','z']){const o=Object.getOwnPropertyDescriptor(d,p);if(!o)continue;Object.defineProperty(d,p,{enumerable:true,configurable:true,get(){LOGD.add(k);return o.get?o.get.call(this):o.value},set(v){Object.defineProperty(d,p,{value:v,writable:true,enumerable:true,configurable:true})}})}}{const P=POLICES;window.POLICES=new Proxy(P,{get(t,k){if(typeof k==='string'&&k in t)LOGP.add(k);return t[k]}})}
 """
 with sync_playwright() as p:
