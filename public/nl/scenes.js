@@ -39,7 +39,8 @@ function faire(c,v,m){
  const T=[];if(G)for(const g of[-1,1])for(let i=0;i+1<pa.length;i++){const a=pa[i],b=pa[i+1],y=i?pa[i-1]:a,cr=i?Math.atan2(b[1]-a[1],a[0]-b[0])-Math.atan2(a[1]-y[1],y[0]-a[0]):0;T.push({...A.toit([g*a[0],a[1]],[g*b[0],b[1]],t,s,ys,-ov,D+ov*.6,{bas:i?(cr>0?-t*Math.tan(cr)-.15:0):ov,q:c.q||[.24,.66]}),i})}
  const xt=[-W*.3,W*.3],te=14*k,tabs=T.flatMap(q=>q.tabs),fT=G?[]:xt.map(x=>rect(x,hw+t/2,te+.15,s));
  // tenons du bas, murs, balcon
- const pieds=[-W*.4,W*.4],ten=pieds.map(x=>box2(x-9*k,-t,x+9*k,.02)),pB=[...pieds,0],tenB=pB.map(x=>box2(x-9*k,-t,x+9*k,.02)),fS=[...pieds.map(x=>rect(x,t/2,18*k+.15,s)),...pB.map(x=>rect(x,D-t/2,18*k+.15,s))];
+ // les tenons de la façade tombent sous ses deux piliers, jamais sous l'ouverture
+ const pil=W/2-Math.min(c.ouv.w*W,xs-8*k),pf=Math.min(9*k,pil/2-2*k),xf=W/2-Math.min(pil/2,20*k),pieds=[-xf,xf],ten=pieds.map(x=>box2(x-pf,-t,x+pf,.02)),pB=[-W*.4,W*.4,0],tenB=pB.map(x=>box2(x-9*k,-t,x+9*k,.02)),fS=[...pieds.map(x=>rect(x,t/2,2*pf+.15,s)),...pB.map(x=>rect(x,D-t/2,18*k+.15,s))];
  const zb=(c.balcon||0)*k,db=D*(c.pb||.46),tz=c.balcon?[hw*.24,Math.min(hw*.66,zb-te)].map((z,i)=>i&&hw-zb>zb*.7?zb+(hw-zb)*.6:z):[hw*.26,hw*.7],tro=[-1,1].flatMap(g=>tz.map(z=>rect(g*xs,z,s,te+.15))),xb=[-W*.25,W*.25],trF=[...tro,...fT,...(zb?xb.map(x=>rect(x,zb-t/2,te+.15,s)):[])];
  // façade : la grande ouverture reste à l'intérieur du pignon
  const o=c.ouv,li=[box2(-xs+8*k,-1,xs-8*k,2*za+400)],dedans=G?union(offset(O,-(o.m||14)*k),[box2(-xs+8*k,-1,xs-8*k,hw*.5)]):li,ouv=inter(inter(union(o.f==='ogive'?A0(o.w*W,o.h*k,(o.b||.5)*o.h*k):FO[o.f](0,-1,o.w*W*2,o.h*k+1)),dedans),li),fF=(c.fenF||[]).map(q=>[q[0],q[1]*W,q[2]*k,q[3]*k,(q[4]||q[3])*k]);
