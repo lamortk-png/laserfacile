@@ -6515,3 +6515,368 @@ Fond de la vitrine|Case back|Vitrinenrückwand|Achterwand van de vitrine
 Plaque du nom|Name plate|Namensschild|Naamplaatje
 Plantez le plancher, le toit, le fond et la plaque.|Insert the floor, the roof, the back and the name plate.|Stecken Sie Boden, Dach, Rückwand und Namensschild ein.|Steek de bodem, het dak, de achterwand en het naamplaatje erin.
 Marco|Marco|Marco|Marco
+Awalé|Awale|Awale|Awalé
+Douze trous, quarante-huit graines|Twelve pits, forty-eight seeds|Zwölf Mulden, achtundvierzig Samen|Twaalf kuiltjes, achtenveertig zaden
+awalé, awale, mancala, graines, jeu, afrique, billes|awale, oware, mancala, seeds, game, africa, marbles|awale, oware, mancala, samen, spiel, afrika, murmeln|awalé, oware, mancala, zaden, spel, afrika, knikkers
+Backgammon|Backgammon|Backgammon|Backgammon
+Plateau, rebords et trente pions|Board, rims and thirty pieces|Brett, Rand und dreißig Steine|Bord, randen en dertig stenen
+backgammon, jacquet, tric trac, pions, jeu, dés|backgammon, tables, checkers, game, dice|backgammon, tric trac, steine, spiel, würfel|backgammon, triktrak, stenen, spel, dobbelstenen
+Jeu du moulin|Nine men's morris|Mühlespiel|Molenspel
+Alignez trois pions pour en prendre un|Line up three to take one|Drei in einer Reihe, einer fällt|Drie op een rij en je pakt er één
+moulin, marelle, mérelles, pions, jeu, stratégie|morris, mill, merels, pieces, game, strategy|mühle, mühlespiel, steine, spiel, strategie|molen, molenspel, stenen, spel, strategie
+Dames chinoises|Chinese checkers|Sternhalma|Chinees dammen
+L'étoile à six branches, de deux à six joueurs|The six-pointed star, two to six players|Der sechszackige Stern, zwei bis sechs Spieler|De zespuntige ster, twee tot zes spelers
+dames chinoises, étoile, pions, billes, halma, jeu, famille|chinese checkers, star, pieces, marbles, halma, game, family|sternhalma, stern, figuren, murmeln, halma, spiel, familie|chinees dammen, ster, pionnen, knikkers, halma, spel, familie
+Le renard et les poules|Fox and hens|Fuchs und Hühner|De vos en de kippen
+Treize poules contre un renard malin|Thirteen hens against one sly fox|Dreizehn Hühner gegen einen schlauen Fuchs|Dertien kippen tegen één slimme vos
+renard, poules, jeu, ferme, stratégie, deux joueurs|fox, hens, geese, game, farm, strategy, two players|fuchs, hühner, spiel, bauernhof, strategie, zwei spieler|vos, kippen, spel, boerderij, strategie, twee spelers
+Serpents et échelles|Snakes and ladders|Schlangen und Leitern|Slangen en ladders
+Cent cases, des échelles et des serpents|A hundred squares, ladders and snakes|Hundert Felder, Leitern und Schlangen|Honderd vakjes, ladders en slangen
+serpents, échelles, jeu, plateau, famille, dé, enfant, prénom|snakes, ladders, game, board, family, dice, child, name|schlangen, leitern, spiel, brett, familie, würfel, kind, name|slangen, ladders, spel, bord, familie, dobbelsteen, kind, naam
+Marqueur de cribbage|Cribbage board|Cribbage-Brett|Cribbagebord
+La planche à marquer les points|The board for pegging your points|Das Brett zum Punktezählen|Het bord om punten bij te houden
+Bataille navale|Sea battle|Schiffe versenken|Zeeslag
+Deux grilles, une flotte et un écran|Two grids, one fleet and a screen|Zwei Raster, eine Flotte und ein Sichtschutz|Twee rasters, een vloot en een scherm
+bataille navale, bateau, grille, touché coulé, jeu, deux joueurs|sea battle, ship, boat, grid, hit, game, two players|schiffe versenken, schiff, raster, treffer, spiel, zwei spieler|zeeslag, boot, schip, raster, raak, spel, twee spelers
+Code secret|Secret code|Geheimer Code|Geheime code
+Devinez les quatre couleurs|Guess the four colours|Erraten Sie die vier Farben|Raad de vier kleuren
+Sudoku en bois|Wooden sudoku|Sudoku aus Holz|Houten sudoku
+Une grille et 81 tuiles à poser|One grid and 81 tiles to place|Ein Raster und 81 Plättchen zum Legen|Eén raster en 81 tegels om te leggen
+Pentominos|Pentominoes|Pentominos|Pentomino's
+Douze pièces, une boîte à remplir|Twelve pieces, one box to fill|Zwölf Teile, ein Rahmen zum Füllen|Twaalf stukken, één kader om te vullen
+pentominos, puzzle, casse-tête, pièces, logique, jeu|pentominoes, puzzle, brain teaser, pieces, logic, game|pentominos, puzzle, knobelspiel, teile, logik, spiel|pentomino, puzzel, breinbreker, stukken, logica, spel
+Piste à dés|Dice tray|Würfelteller|Dobbelbak
+Les dés restent sur la table|The dice stay on the table|Die Würfel bleiben auf dem Tisch|De dobbelstenen blijven op tafel
+piste, dés, plateau, jeu, hexagone, feutrine|tray, dice, board, game, hexagon, felt|würfelteller, würfel, brett, spiel, sechseck, filz|dobbelbak, dobbelstenen, bord, spel, zeshoek, vilt
+Tour à dés|Dice tower|Würfelturm|Dobbeltoren
+Les dés rebondissent et sortent par la porte|The dice bounce down and out of the door|Die Würfel purzeln und rollen aus der Tür|De dobbelstenen stuiteren de deur uit
+tour, dés, château, jeu, lancer|tower, dice, castle, game, roll|turm, würfel, burg, spiel, würfeln|toren, dobbelstenen, kasteel, spel, gooien
+Porte-cartes à jouer|Playing card holder|Spielkartenhalter|Speelkaartenhouder
+Pour tenir ses cartes sans fatigue|Hold your cards without tiring your hands|Karten halten ohne müde Hände|Je kaarten vasthouden zonder moe te worden
+Compteur de points|Score counter|Punktezähler|Puntenteller
+Quatre roues, de 0 à 99|Four wheels, from 0 to 99|Vier Räder, von 0 bis 99|Vier wielen, van 0 tot 99
+Lancer d'anneaux|Ring toss|Ringwurfspiel|Ringwerpen
+Cinq piquets et des anneaux à lancer|Five pegs and rings to throw|Fünf Stäbe und Ringe zum Werfen|Vijf paaltjes en ringen om te gooien
+Chamboule-tout|Knock-down game|Dosenwerfen|Blikgooien
+Six monstres à renverser|Six monsters to knock over|Sechs Monster zum Umwerfen|Zes monsters om omver te gooien
+Quilles|Skittles|Kegelspiel|Kegelspel
+Des quilles à prénoms et leur triangle|Skittles with names and their triangle|Kegel mit Namen und ihr Dreieck|Kegels met namen en hun driehoek
+quilles, bowling, boule, adresse, jeu, enfant, prénom|skittles, bowling, ball, skill, game, child, name|kegel, kegeln, bowling, kugel, geschicklichkeit, spiel, kind, name|kegels, bowling, bal, behendigheid, spel, kind, naam
+Lune en équilibre|Balancing moon|Balancier-Mond|Balanceermaan
+Empilez les animaux sans les faire tomber|Stack the animals without a tumble|Tiere stapeln, ohne dass etwas fällt|Stapel de dieren zonder dat er iets valt
+équilibre, lune, animaux, empiler, adresse, jeu, enfant|balance, moon, animals, stack, skill, game, child|balance, mond, tiere, stapeln, geschicklichkeit, spiel, kind|evenwicht, maan, dieren, stapelen, behendigheid, spel, kind
+Passe-trappe|Sling puck|Flitzpuck-Spiel|Elastiek-sjoelen
+Visez le petit trou avec l'élastique|Aim for the small gap with the elastic|Mit dem Gummi durch das kleine Tor|Mik met het elastiek op het kleine gat
+passe-trappe, élastique, palet, adresse, jeu, deux joueurs, table|sling puck, elastic, puck, skill, game, two players, table|flitzpuck, gummi, puck, geschicklichkeit, spiel, zwei spieler, tisch|elastiek, schijf, sjoelen, behendigheid, spel, twee spelers, tafel
+Panneau à trous|Toss board|Wurfbrett|Werpbord
+Quatre trous à points, inclinés|Four scoring holes on a slope|Vier Löcher mit Punkten, schräg gestellt|Vier gaten met punten, schuin opgesteld
+palets, trous, sacs de graines, lancer, adresse, jeu, jardin, clown, espace|pucks, holes, bean bags, toss, skill, game, garden, clown, space|scheiben, löcher, säckchen, werfen, geschicklichkeit, spiel, garten, clown, weltraum|schijven, gaten, zakjes, gooien, behendigheid, spel, tuin, clown, ruimte
+Roue de la chance|Prize wheel|Glücksrad|Geluksrad
+Tournez : gage, lot ou corvée ?|Spin it: forfeit, prize or chore?|Drehen: Aufgabe, Preis oder Hausarbeit?|Draaien: opdracht, prijs of klusje?
+roue, chance, fortune, tirage, gage, kermesse, fête, jeu|wheel, luck, fortune, draw, forfeit, fair, party, game|rad, glück, glücksrad, ziehung, aufgabe, fest, party, spiel|rad, geluk, fortuin, trekking, opdracht, kermis, feest, spel
+Toupies|Spinning tops|Kreisel|Tollen
+Six motifs qui dansent en tournant|Six patterns that dance as they spin|Sechs Muster, die beim Drehen tanzen|Zes motieven die dansen bij het draaien
+Horloge pour apprendre l'heure|Clock for learning the time|Uhr zum Uhrzeitlernen|Klok om te leren klokkijken
+Les heures en couleur, les minutes en clair|Hours in colour, minutes spelled out|Stunden in Farbe, Minuten ausgeschrieben|Uren in kleur, minuten voluit
+horloge, heure, apprendre, enfant, école, aiguilles, prénom|clock, time, learn, child, school, hands, name|uhr, uhrzeit, lernen, kind, schule, zeiger, name|klok, uur, leren, kind, school, wijzers, naam
+Boulier|Abacus|Rechenrahmen|Telraam
+Cent jetons pour apprendre à compter|A hundred counters for learning to count|Hundert Scheiben zum Zählenlernen|Honderd schijfjes om te leren tellen
+boulier, compter, jetons, enfant, école, calcul|abacus, count, counters, child, school, sums|rechenrahmen, abakus, zählen, scheiben, kind, schule, rechnen|telraam, tellen, schijfjes, kind, school, rekenen
+Tableau de récompenses|Reward chart|Belohnungstafel|Beloningsbord
+Une étoile par bonne action|One star for each good deed|Ein Stern für jede gute Tat|Eén ster per goede daad
+tableau, récompense, étoile, enfant, missions, semaine, prénom|chart, reward, star, child, tasks, week, name|tafel, belohnung, stern, kind, aufgaben, woche, name|bord, beloning, ster, kind, taken, week, naam
+Portemanteau animaux|Animal coat rack|Tier-Garderobe|Dierenkapstok
+Trois animaux tiennent les manteaux|Three animals hold the coats|Drei Tiere halten die Jacken|Drie dieren houden de jassen vast
+portemanteau, patère, crochet, animaux, enfant, chambre, prénom|coat rack, hook, animals, child, bedroom, name|garderobe, haken, tiere, kind, kinderzimmer, name|kapstok, haak, dieren, kind, slaapkamer, naam
+Formes à encastrer|Shape puzzle|Steckpuzzle|Inlegpuzzel
+Neuf formes à remettre dans leur trou|Nine shapes to put back in their holes|Neun Formen zurück in ihre Löcher|Negen vormen terug in hun gat
+formes, encastrer, puzzle, enfant, animaux, véhicules, premier âge|shapes, puzzle, peg, child, animals, vehicles, toddler|formen, stecken, puzzle, kind, tiere, fahrzeuge, kleinkind|vormen, inleggen, puzzel, kind, dieren, voertuigen, peuter
+Formes à lacer|Lacing shapes|Fädelspiel|Rijgvormen
+Un lacet, des trous, un animal|A lace, some holes, an animal|Ein Schnürsenkel, Löcher, ein Tier|Een veter, gaatjes, een dier
+lacer, lacet, enfant, animal, formes, doigts, école|lace, lacing, child, animal, shapes, fingers, school|fädeln, schnürsenkel, kind, tier, formen, finger, schule|rijgen, veter, kind, dier, vormen, vingers, school
+Puzzle prénom|Name puzzle|Namenspuzzle|Naampuzzel
+Les lettres s'encastrent dans la planche|The letters slot into the board|Die Buchstaben passen ins Brett|De letters passen in de plank
+prénom, puzzle, lettres, enfant, cadeau, naissance|name, puzzle, letters, child, gift, birth|name, puzzle, buchstaben, kind, geschenk, geburt|naam, puzzel, letters, kind, cadeau, geboorte
+Boîte à souvenirs de bébé|Baby keepsake box|Baby-Erinnerungsbox|Herinneringsdoos voor baby
+Une boîte à son nom pour les premiers trésors|A named box for the first treasures|Eine Kiste mit Namen für die ersten Schätze|Een doos op naam voor de eerste schatten
+boîte, naissance, bébé, souvenir, prénom, cadeau, poids, date|box, birth, baby, keepsake, name, gift, weight, date|kiste, geburt, baby, erinnerung, name, geschenk, gewicht, datum|doos, geboorte, baby, herinnering, naam, cadeau, gewicht, datum
+Le jeu de semailles africain : douze trous, quarante-huit graines, et beaucoup de malice.|The African sowing game: twelve pits, forty-eight seeds and plenty of cunning.|Das afrikanische Säspiel: zwölf Mulden, achtundvierzig Samen und viel List.|Het Afrikaanse zaaispel: twaalf kuiltjes, achtenveertig zaden en veel slimheid.
+Profondeur des trous, en épaisseurs|Depth of the pits, in layers|Tiefe der Mulden, in Lagen|Diepte van de kuiltjes, in lagen
+Il faut quarante-huit graines, billes plates ou haricots secs : quatre par trou au départ.|You need forty-eight seeds, flat marbles or dried beans: four per pit to start.|Sie brauchen achtundvierzig Samen, flache Glassteine oder trockene Bohnen: vier pro Mulde zu Beginn.|Je hebt achtenveertig zaden, platte knikkers of droge bonen nodig: vier per kuiltje bij de start.
+À son tour, on vide un de ses trous et on sème une graine par trou, vers la droite.|On your turn, empty one of your pits and sow one seed per pit, moving to the right.|Wer dran ist, leert eine eigene Mulde und sät nach rechts je einen Samen pro Mulde.|Wie aan de beurt is, leegt een eigen kuiltje en zaait naar rechts één zaad per kuiltje.
+On ramasse quand la dernière graine tombe chez l'autre et fait deux ou trois.|You capture when the last seed lands on the other side and makes two or three.|Man schlägt, wenn der letzte Samen beim Gegner landet und zwei oder drei ergibt.|Je wint zaden als het laatste zaad bij de ander valt en er twee of drie van maakt.
+Trous de|Holes of|Löcher von|Gaten van
+Le plateau complet avec ses trente pions et ses rebords.|The complete board with its thirty pieces and raised rims.|Das komplette Brett mit dreißig Steinen und Rand.|Het complete bord met dertig stenen en opstaande randen.
+Hauteur des rebords, en épaisseurs|Height of the rims, in layers|Höhe des Rands, in Lagen|Hoogte van de randen, in lagen
+Il faut deux dés par joueur : le gobelet est facultatif.|You need two dice per player; the cup is optional.|Sie brauchen zwei Würfel pro Spieler, der Becher ist freiwillig.|Je hebt twee dobbelstenen per speler nodig; de beker is niet verplicht.
+Teintez une flèche sur deux, et quinze pions sur trente.|Stain every other point, and fifteen of the thirty pieces.|Beizen Sie jede zweite Zunge und fünfzehn der dreißig Steine.|Beits om de andere punt, en vijftien van de dertig stenen.
+Une feutrine collée au fond rend le jeu silencieux.|Felt glued to the bottom makes the game quiet.|Aufgeklebter Filz macht das Spiel leise.|Vilt op de bodem maakt het spel stil.
+Pion clair|Light piece|Heller Stein|Lichte steen
+Pion foncé|Dark piece|Dunkler Stein|Donkere steen
+Pions de|Pieces of|Steine von|Stenen van
+Deux grilles, deux flottes et un écran : touché, coulé !|Two grids, two fleets and a screen: hit and sunk!|Zwei Raster, zwei Flotten und ein Sichtschutz: Treffer, versenkt!|Twee rasters, twee vloten en een scherm: raak en gezonken!
+Chacun cache sa flotte derrière l'écran et pose ses bateaux sur sa grille.|Each player hides a fleet behind the screen and places the ships on the grid.|Jeder versteckt seine Flotte hinter dem Sichtschutz und legt die Schiffe auf sein Raster.|Ieder verbergt zijn vloot achter het scherm en legt de schepen op zijn raster.
+On annonce une case, par exemple B7. Les petits ronds marquent les coups.|Call out a square, B7 for example. The small discs mark the shots.|Man nennt ein Feld, zum Beispiel B7. Die kleinen Scheiben markieren die Schüsse.|Noem een vakje, bijvoorbeeld B7. De kleine schijfjes geven de schoten aan.
+Tout se fait en double : découpez le fichier deux fois, ou mettez deux exemplaires.|Everything is needed twice: cut the file twice, or set two copies.|Alles wird doppelt gebraucht: Schneiden Sie die Datei zweimal oder stellen Sie zwei Exemplare ein.|Alles is dubbel nodig: snij het bestand twee keer, of stel twee exemplaren in.
+Bateau de|Ship of|Schiff mit|Schip van
+Coup dans l'eau|Miss|Wasser|Mis
+Coup au but|Hit|Treffer|Raak
+Écran|Screen|Sichtschutz|Scherm
+Pied d'écran|Screen foot|Fuß des Sichtschutzes|Voet van het scherm
+mm, pour un joueur.|mm, for one player.|mm, für einen Spieler.|mm, voor één speler.
+Le bracelet, le premier chausson, une mèche de cheveux : tout dans une boîte à son nom.|The bracelet, the first bootee, a lock of hair: all in one box with baby's name.|Das Armband, der erste Schuh, eine Haarlocke: alles in einer Kiste mit Namen.|Het armbandje, het eerste sokje, een haarlok: alles in één doos op naam.
+Louise|Louise|Louise|Louise
+Poids et taille|Weight and length|Gewicht und Größe|Gewicht en lengte
+Le couvercle se pose : son cadre intérieur le tient en place.|The lid just rests on top: its inner frame keeps it in place.|Der Deckel liegt auf: Sein innerer Rahmen hält ihn an Ort und Stelle.|Het deksel ligt erop: het binnenkader houdt het op zijn plaats.
+Tapissez le fond de papier de soie.|Line the bottom with tissue paper.|Legen Sie den Boden mit Seidenpapier aus.|Bekleed de bodem met zijdepapier.
+Le site propose aussi une plaque de naissance assortie.|The site also has a matching birth plaque.|Auf der Seite gibt es auch ein passendes Geburtsschild.|Op de site vind je ook een bijpassend geboortebord.
+Grand côté|Long side|Lange Seite|Lange zijde
+Cadre du couvercle|Lid frame|Deckelrahmen|Kader van het deksel
+Couchez un grand côté à plat.|Lay one long side flat.|Legen Sie eine lange Seite flach hin.|Leg één lange zijde plat.
+Plantez le fond et les deux petits côtés.|Slot in the bottom and the two short sides.|Stecken Sie den Boden und die beiden kurzen Seiten ein.|Steek de bodem en de twee korte zijden erin.
+Posez l'autre grand côté et collez.|Fit the other long side and glue.|Setzen Sie die andere lange Seite auf und leimen Sie.|Plaats de andere lange zijde en lijm.
+Collez le cadre bien centré sous le couvercle.|Glue the frame well centred under the lid.|Leimen Sie den Rahmen genau mittig unter den Deckel.|Lijm het kader goed in het midden onder het deksel.
+Dix rangées de dix jetons à faire glisser, pour compter jusqu'à cent.|Ten rows of ten counters to slide, for counting to a hundred.|Zehn Reihen mit zehn Scheiben zum Schieben, um bis hundert zu zählen.|Tien rijen van tien schijfjes om te schuiven, om tot honderd te tellen.
+Il faut des baguettes rondes de 5 mm, une par rangée.|You need 5 mm round rods, one per row.|Sie brauchen Rundstäbe mit 5 mm, einen pro Reihe.|Je hebt ronde stokjes van 5 mm nodig, één per rij.
+Une couleur pour les cinq premiers jetons, une autre pour les cinq suivants.|One colour for the first five counters, another for the next five.|Eine Farbe für die ersten fünf Scheiben, eine andere für die nächsten fünf.|Eén kleur voor de eerste vijf schijfjes, een andere voor de volgende vijf.
+Petites pièces : pas avant trois ans.|Small parts: not before the age of three.|Kleine Teile: nicht unter drei Jahren.|Kleine onderdelen: niet onder de drie jaar.
+Enfilez les baguettes dans un montant, puis dix jetons sur chacune.|Push the rods into one upright, then ten counters onto each.|Stecken Sie die Stäbe in einen Pfosten, dann zehn Scheiben auf jeden.|Steek de stokjes in één staander en schuif er telkens tien schijfjes op.
+Posez l'autre montant et plantez le tout dans le socle.|Fit the other upright and slot everything into the base.|Setzen Sie den anderen Pfosten auf und stecken Sie alles in den Sockel.|Plaats de andere staander en steek alles in de voet.
+Glissez le bandeau en haut et collez.|Slide the top strip on and glue.|Schieben Sie die Leiste oben auf und leimen Sie.|Schuif de band bovenop en lijm.
+baguettes de|rods of|Stäbe von|stokjes van
+Six monstres rigolos à renverser avec une balle en mousse.|Six funny monsters to knock over with a foam ball.|Sechs lustige Monster zum Umwerfen mit einem Schaumstoffball.|Zes grappige monsters om omver te gooien met een schuimbal.
+Monstres|Monsters|Monster|Monsters
+Graver les points|Engrave the points|Punkte gravieren|Punten graveren
+Prenez une balle en mousse ou des chaussettes roulées.|Use a foam ball or rolled-up socks.|Nehmen Sie einen Schaumstoffball oder zusammengerollte Socken.|Gebruik een schuimbal of opgerolde sokken.
+Reculez d'un pas à chaque manche gagnée.|Take one step back after each round you win.|Nach jeder gewonnenen Runde geht es einen Schritt zurück.|Ga na elke gewonnen ronde een stap achteruit.
+Pour un jouet, prenez une peinture et un vernis prévus pour les enfants, et poncez tous les bords.|For a toy, use paint and varnish made for children, and sand every edge.|Nehmen Sie für Spielzeug kindergeeignete Farbe und Lack und schleifen Sie alle Kanten.|Gebruik voor speelgoed verf en vernis die geschikt zijn voor kinderen, en schuur alle randen.
+Plantez chaque personnage dans son socle et collez.|Slot each character into its base and glue.|Stecken Sie jede Figur in ihren Sockel und leimen Sie.|Steek elk figuurtje in zijn voetje en lijm.
+Six personnages de|Six characters of|Sechs Figuren von|Zes figuurtjes van
+Un joueur cache quatre couleurs, l'autre les devine en dix essais.|One player hides four colours, the other has ten tries to guess them.|Einer versteckt vier Farben, der andere errät sie in zehn Versuchen.|De ene speler verbergt vier kleuren, de andere raadt ze in tien pogingen.
+Nombre d'essais|Number of tries|Anzahl der Versuche|Aantal pogingen
+Après chaque essai, on pose un petit rond noir par pion bien placé et un blanc par bonne couleur mal placée.|After each try, add a small black disc for each piece in the right place and a white one for each right colour in the wrong place.|Nach jedem Versuch gibt es eine kleine schwarze Scheibe pro richtig gelegtem Stein und eine weiße pro richtiger Farbe am falschen Platz.|Leg na elke poging een klein zwart schijfje per goed geplaatste steen en een wit per juiste kleur op de verkeerde plaats.
+Peignez les pions en six couleurs, dix de chaque.|Paint the pieces in six colours, ten of each.|Bemalen Sie die Steine in sechs Farben, je zehn Stück.|Verf de stenen in zes kleuren, tien van elk.
+Pion rouge|Red piece|Roter Stein|Rode steen
+Pion jaune|Yellow piece|Gelber Stein|Gele steen
+Pion vert|Green piece|Grüner Stein|Groene steen
+Pion bleu|Blue piece|Blauer Stein|Blauwe steen
+Pion noir|Black piece|Schwarzer Stein|Zwarte steen
+Pion blanc|White piece|Weißer Stein|Witte steen
+Petit rond noir|Small black disc|Kleine schwarze Scheibe|Klein zwart schijfje
+Petit rond blanc|Small white disc|Kleine weiße Scheibe|Klein wit schijfje
+Cache du code|Code cover|Abdeckung für den Code|Afdekking van de code
+Deux joueurs, quatre roues : on compte jusqu'à 99 sans papier ni crayon.|Two players, four wheels: count up to 99 with no pen or paper.|Zwei Spieler, vier Räder: bis 99 zählen, ganz ohne Papier und Stift.|Twee spelers, vier wielen: tel tot 99 zonder pen of papier.
+Premier joueur|First player|Erster Spieler|Eerste speler
+Nous|Us|Wir|Wij
+Deuxième joueur|Second player|Zweiter Spieler|Tweede speler
+Vous|You|Ihr|Jullie
+Chaque roue tourne sur une vis de 4 mm avec deux rondelles.|Each wheel turns on a 4 mm bolt with two washers.|Jedes Rad dreht sich auf einer 4-mm-Schraube mit zwei Unterlegscheiben.|Elk wiel draait op een bout van 4 mm met twee ringen.
+La roue de gauche compte les dizaines, celle de droite les unités.|The left wheel counts the tens, the right one the units.|Das linke Rad zählt die Zehner, das rechte die Einer.|Het linkerwiel telt de tientallen, het rechter de eenheden.
+Les roues dépassent en bas : on les tourne du bout du doigt.|The wheels stick out at the bottom: turn them with a fingertip.|Die Räder schauen unten heraus: Man dreht sie mit der Fingerspitze.|De wielen steken onderaan uit: draai ze met je vingertop.
+Posez la façade à plat, texte dessous.|Lay the front flat, text facing down.|Legen Sie die Front flach hin, Text nach unten.|Leg de voorkant plat, met de tekst naar beneden.
+Vissez les quatre roues derrière la façade.|Bolt the four wheels behind the front.|Schrauben Sie die vier Räder hinter die Front.|Schroef de vier wielen achter de voorkant.
+Emboîtez les deux pieds sous la façade.|Slot the two feet under the front.|Stecken Sie die beiden Füße unter die Front.|Steek de twee voeten onder de voorkant.
+De 0 à 99 pour chaque joueur.|From 0 to 99 for each player.|Von 0 bis 99 für jeden Spieler.|Van 0 tot 99 voor elke speler.
+La planche à marquer les points, avec ses pions à glisser dans les trous.|The scoring board, with pegs that slip into the holes.|Das Brett zum Punktezählen, mit Stiften zum Einstecken.|Het bord om punten te tellen, met pinnen die in de gaatjes passen.
+Nombre de joueurs|Number of players|Anzahl der Spieler|Aantal spelers
+Cent vingt et un|One hundred and twenty-one|Hunderteinundzwanzig|Honderdeenentwintig
+On joue en cent vingt et un points, avec un jeu de cartes ordinaire.|You play to one hundred and twenty-one points, with an ordinary pack of cards.|Gespielt wird bis hunderteinundzwanzig Punkte, mit normalen Spielkarten.|Je speelt tot honderdeenentwintig punten, met een gewoon kaartspel.
+Deux allumettes sans tête par joueur font aussi de bons pions.|Two headless matches per player also make good pegs.|Zwei Streichhölzer ohne Kopf pro Spieler sind auch gute Stifte.|Twee lucifers zonder kop per speler zijn ook goede pinnen.
+Collez les deux épaisseurs avec peu de colle, pour ne pas boucher les trous.|Glue the two layers with very little glue, so the holes stay clear.|Leimen Sie die beiden Lagen mit wenig Leim, damit die Löcher frei bleiben.|Lijm de twee lagen met weinig lijm, zodat de gaatjes open blijven.
+Trous trop serrés : agrandissez la planche.|Holes too close together: make the board bigger.|Löcher zu eng: Vergrößern Sie das Brett.|Gaatjes te dicht bij elkaar: maak de plank groter.
+joueurs, trous de|players, holes of|Spieler, Löcher von|spelers, gaatjes van
+L'étoile à six branches : de deux à six joueurs traversent le plateau en sautant.|The six-pointed star: two to six players hop across the board.|Der sechszackige Stern: Zwei bis sechs Spieler springen über das Brett.|De zespuntige ster: twee tot zes spelers springen over het bord.
+En bois, sur un picot|Wooden, on a small peg|Aus Holz, mit Zapfen|Van hout, met een pinnetje
+Chaque joueur part d'une branche et vise celle d'en face.|Each player starts from one point and heads for the opposite one.|Jeder startet in einer Zacke und will in die gegenüberliegende.|Elke speler start in een punt en gaat naar de punt ertegenover.
+On avance d'une case, ou on saute par-dessus un pion, plusieurs fois de suite si possible.|Move one space, or jump over a piece, several times in a row if you can.|Man zieht ein Feld weiter oder springt über eine Figur, wenn möglich mehrmals hintereinander.|Schuif één vakje op, of spring over een pion, zo mogelijk meerdere keren na elkaar.
+Pour des billes de 16 mm, prenez un plateau de 390 mm.|For 16 mm marbles, choose a 390 mm board.|Für Murmeln mit 16 mm wählen Sie ein Brett mit 390 mm.|Neem voor knikkers van 16 mm een bord van 390 mm.
+Cent cases, des échelles pour monter, des serpents qui font redescendre.|A hundred squares, ladders to climb and snakes that send you back down.|Hundert Felder, Leitern nach oben und Schlangen, die wieder hinunterführen.|Honderd vakjes, ladders om te klimmen en slangen die je weer naar beneden brengen.
+Quatre joueurs|Four players|Vier Spieler|Vier spelers
+Emma, Noah, Léa, Hugo|Emma, Noah, Lea, Hugo|Emma, Noah, Lea, Hugo|Emma, Noah, Lea, Hugo
+On lance un dé et on avance. Au pied d'une échelle, on monte. Sur la tête d'un serpent, on descend.|Roll the die and move on. At the foot of a ladder, climb up. On a snake's head, slide down.|Man würfelt und zieht. Am Fuß einer Leiter steigt man hinauf. Auf einem Schlangenkopf rutscht man hinunter.|Gooi de dobbelsteen en ga vooruit. Onderaan een ladder klim je omhoog. Op de kop van een slang glij je naar beneden.
+Il faut tomber juste sur la case 100.|You must land exactly on square 100.|Man muss genau auf Feld 100 landen.|Je moet precies op vakje 100 uitkomen.
+Neuf formes à remettre dans leur trou : le premier puzzle des petits.|Nine shapes to put back in their holes: a toddler's first puzzle.|Neun Formen zurück in ihre Löcher: das erste Puzzle für die Kleinen.|Negen vormen terug in hun gat: de eerste puzzel voor de kleintjes.
+Formes|Shapes|Formen|Vormen
+Formes simples|Simple shapes|Einfache Formen|Eenvoudige vormen
+Véhicules|Vehicles|Fahrzeuge|Voertuigen
+Jeu autour des formes (mm)|Gap around the shapes (mm)|Spiel um die Formen (mm)|Speling rond de vormen (mm)
+Collez un bouton de bois sur chaque forme pour l'attraper.|Glue a wooden knob on each shape to pick it up.|Leimen Sie einen Holzknopf auf jede Form, um sie zu greifen.|Lijm een houten knop op elke vorm om hem vast te pakken.
+Faites les boutons assez gros : 32 mm au moins, avant trois ans.|Make the knobs big enough: at least 32 mm for children under three.|Machen Sie die Knöpfe groß genug: mindestens 32 mm für Kinder unter drei Jahren.|Maak de knoppen groot genoeg: minstens 32 mm voor kinderen onder de drie jaar.
+Neuf formes, jeu de|Nine shapes, gap of|Neun Formen, Spiel von|Negen vormen, speling van
+Un lacet, des trous, un animal : les petits doigts apprennent à enfiler et à nouer.|A lace, some holes, an animal: small fingers learn to thread and tie.|Ein Schnürsenkel, Löcher, ein Tier: Kleine Finger lernen fädeln und binden.|Een veter, gaatjes, een dier: kleine vingers leren rijgen en strikken.
+Un lacet de chaussure d'un mètre, avec ses bouts durs, convient très bien.|A one-metre shoelace with hard tips works very well.|Ein Schnürsenkel von einem Meter mit festen Enden passt sehr gut.|Een schoenveter van één meter met harde uiteinden werkt heel goed.
+Restez à côté de l'enfant : un lacet peut s'enrouler autour du cou.|Stay next to the child: a lace can wrap around the neck.|Bleiben Sie beim Kind: Ein Schnürsenkel kann sich um den Hals wickeln.|Blijf bij het kind: een veter kan rond de hals draaien.
+Des aiguilles à tourner et les minutes écrites en clair, pour comprendre l'heure en jouant.|Hands to turn and minutes written out, to learn the time through play.|Zeiger zum Drehen und ausgeschriebene Minuten, um die Uhrzeit spielend zu lernen.|Wijzers om te draaien en minuten voluit geschreven, om spelend te leren klokkijken.
+Une vis de 4 mm et deux rondelles tiennent les aiguilles. L'enfant les tourne à la main.|A 4 mm bolt and two washers hold the hands. The child turns them by hand.|Eine 4-mm-Schraube und zwei Unterlegscheiben halten die Zeiger. Das Kind dreht sie von Hand.|Een bout van 4 mm en twee ringen houden de wijzers vast. Het kind draait ze met de hand.
+Commencez par les heures pile, puis la demie, puis les quarts.|Start with the full hours, then the half, then the quarters.|Beginnen Sie mit den vollen Stunden, dann die halben, dann die Viertel.|Begin met de hele uren, dan de halve, dan de kwartieren.
+Petite aiguille|Hour hand|Stundenzeiger|Kleine wijzer
+Grande aiguille|Minute hand|Minutenzeiger|Grote wijzer
+Collez le dos derrière le cadran.|Glue the back behind the dial.|Leimen Sie die Rückseite hinter das Zifferblatt.|Lijm de achterkant achter de wijzerplaat.
+Collez les heures, chacune en face de ses minutes.|Glue the hours, each one opposite its minutes.|Leimen Sie die Stunden auf, jede vor ihre Minuten.|Lijm de uren, elk tegenover zijn minuten.
+Vissez les deux aiguilles.|Bolt on the two hands.|Schrauben Sie die beiden Zeiger an.|Schroef de twee wijzers vast.
+Une croix à cinq piquets et des anneaux à lancer, au salon ou au jardin.|A cross with five pegs and rings to throw, indoors or in the garden.|Ein Kreuz mit fünf Stäben und Ringe zum Werfen, im Wohnzimmer oder im Garten.|Een kruis met vijf paaltjes en ringen om te gooien, binnen of in de tuin.
+Hauteur des piquets (mm)|Peg height (mm)|Höhe der Stäbe (mm)|Hoogte van de paaltjes (mm)
+Nombre d'anneaux|Number of rings|Anzahl der Ringe|Aantal ringen
+Diamètre des anneaux (mm)|Ring diameter (mm)|Durchmesser der Ringe (mm)|Diameter van de ringen (mm)
+Placez-vous à deux mètres. Le piquet du milieu vaut cinquante points.|Stand two metres away. The middle peg is worth fifty points.|Stellen Sie sich zwei Meter entfernt auf. Der mittlere Stab zählt fünfzig Punkte.|Ga op twee meter staan. Het middelste paaltje is vijftig punten waard.
+Entourez les anneaux de ficelle : ils rebondissent moins.|Wrap the rings in string: they bounce less.|Umwickeln Sie die Ringe mit Schnur: Sie springen dann weniger.|Omwikkel de ringen met touw: ze stuiteren dan minder.
+Croix du bas|Bottom cross|Unteres Kreuz|Onderste kruis
+Croix du dessus|Top cross|Oberes Kreuz|Bovenste kruis
+Grand piquet|Tall peg|Großer Stab|Groot paaltje
+Piquet croisé|Crossed peg|Gekreuzter Stab|Gekruist paaltje
+Grand piquet croisé|Tall crossed peg|Großer gekreuzter Stab|Groot gekruist paaltje
+Collez les deux croix, fentes bien alignées.|Glue the two crosses together, slots lined up.|Leimen Sie die beiden Kreuze zusammen, Schlitze genau übereinander.|Lijm de twee kruisen op elkaar, sleuven goed op één lijn.
+Croisez les piquets deux par deux et plantez-les.|Cross the pegs in pairs and slot them in.|Kreuzen Sie die Stäbe paarweise und stecken Sie sie ein.|Kruis de paaltjes twee aan twee en steek ze erin.
+Cinq piquets,|Five pegs,|Fünf Stäbe,|Vijf paaltjes,
+Une lune qui se balance et des animaux à empiler dessus sans rien faire tomber.|A rocking moon and animals to stack on it without dropping any.|Ein wippender Mond und Tiere zum Stapeln, ohne dass etwas herunterfällt.|Een schommelende maan en dieren om erop te stapelen zonder iets te laten vallen.
+Largeur de la lune (mm)|Moon width (mm)|Breite des Mondes (mm)|Breedte van de maan (mm)
+Nombre d'animaux|Number of animals|Anzahl der Tiere|Aantal dieren
+Épaisseur de la lune, en plaques|Moon thickness, in sheets|Dicke des Mondes, in Platten|Dikte van de maan, in platen
+Chacun pose un animal à son tour. Celui qui fait tout tomber ramasse.|Everyone places an animal in turn. Whoever brings it all down picks up.|Jeder setzt der Reihe nach ein Tier. Wer alles umwirft, sammelt ein.|Ieder zet om de beurt een dier. Wie alles laat vallen, raapt op.
+Plus la lune est épaisse, plus le jeu est facile.|The thicker the moon, the easier the game.|Je dicker der Mond, desto leichter das Spiel.|Hoe dikker de maan, hoe makkelijker het spel.
+Empilez et collez les épaisseurs de la lune.|Stack and glue the layers of the moon.|Stapeln und leimen Sie die Lagen des Mondes.|Stapel en lijm de lagen van de maan.
+Collez chaque animal en deux épaisseurs : il tient debout tout seul.|Glue each animal in two layers: it stands up on its own.|Leimen Sie jedes Tier in zwei Lagen: So steht es von allein.|Lijm elk dier in twee lagen: zo blijft het vanzelf staan.
+animaux en deux épaisseurs.|animals in two layers.|Tiere in zwei Lagen.|dieren in twee lagen.
+Alignez trois pions pour en prendre un à l'autre : neuf pions chacun, des heures de duel.|Line up three pieces to take one from your rival: nine each, hours of duelling.|Drei Steine in einer Reihe, und der Gegner verliert einen: neun für jeden, stundenlange Duelle.|Drie stenen op een rij en je pakt er één van de ander: negen elk, urenlang duelleren.
+Texte au milieu|Text in the middle|Text in der Mitte|Tekst in het midden
+Chacun pose ses neuf pions, puis les fait glisser le long des traits.|Each player places nine pieces, then slides them along the lines.|Jeder setzt seine neun Steine und schiebt sie dann entlang der Linien.|Ieder zet zijn negen stenen en schuift ze daarna langs de lijnen.
+Trois pions alignés, c'est un moulin : on retire un pion à l'adversaire.|Three in a row is a mill: remove one of your rival's pieces.|Drei in einer Reihe sind eine Mühle: Der Gegner verliert einen Stein.|Drie op een rij is een molen: neem een steen van de tegenstander weg.
+Celui qui n'a plus que deux pions a perdu.|A player with only two pieces left has lost.|Wer nur noch zwei Steine hat, hat verloren.|Wie nog maar twee stenen heeft, heeft verloren.
+Dix-huit pions de|Eighteen pieces of|Achtzehn Steine von|Achttien stenen van
+Un panneau incliné avec des trous à points, pour des palets ou des sacs de graines.|A sloping board with scoring holes, for pucks or bean bags.|Ein schräges Brett mit Punktelöchern, für Scheiben oder Säckchen.|Een schuin bord met puntengaten, voor schijven of zakjes.
+Espace|Space|Weltraum|Ruimte
+Nombre de palets|Number of pucks|Anzahl der Scheiben|Aantal schijven
+Remplissez de petits sacs avec du riz, ou lancez les palets fournis.|Fill small bags with rice, or throw the pucks supplied.|Füllen Sie kleine Säckchen mit Reis oder werfen Sie die mitgelieferten Scheiben.|Vul kleine zakjes met rijst, of gooi de bijgeleverde schijven.
+Reculez d'un pas quand c'est trop facile.|Take a step back when it gets too easy.|Gehen Sie einen Schritt zurück, wenn es zu leicht wird.|Ga een stap achteruit als het te makkelijk wordt.
+Palet rouge|Red puck|Rote Scheibe|Rode schijf
+Palet jaune|Yellow puck|Gelbe Scheibe|Gele schijf
+Posez le panneau à plat, dessin dessous.|Lay the board flat, design facing down.|Legen Sie das Brett flach hin, Motiv nach unten.|Leg het bord plat, met de tekening naar beneden.
+Plantez les deux pieds dans les fentes et collez.|Slot the two feet into the board and glue.|Stecken Sie die beiden Füße in die Schlitze und leimen Sie.|Steek de twee voeten in de sleuven en lijm.
+Quatre trous et|Four holes and|Vier Löcher und|Vier gaten en
+Des quilles à prénoms et leur triangle de rangement, pour une boule en mousse.|Skittles with names and their storage triangle, for a foam ball.|Kegel mit Namen und Dreieck zum Aufstellen, für eine Schaumstoffkugel.|Kegels met namen en hun driehoek om op te bergen, voor een schuimbal.
+Nombre de quilles|Number of skittles|Anzahl der Kegel|Aantal kegels
+Prénoms, séparés par des virgules|Names, separated by commas|Namen, durch Kommas getrennt|Namen, gescheiden door komma's
+Emma, Noah, Léa, Hugo, Papa, Maman|Emma, Noah, Lea, Hugo, Dad, Mum|Emma, Noah, Lea, Hugo, Papa, Mama|Emma, Noah, Lea, Hugo, Papa, Mama
+Il faut une balle de tennis ou une boule en mousse.|You need a tennis ball or a foam ball.|Sie brauchen einen Tennisball oder eine Schaumstoffkugel.|Je hebt een tennisbal of een schuimbal nodig.
+Le triangle sert à replacer les quilles en un instant.|The triangle sets the skittles back up in a moment.|Mit dem Dreieck stehen die Kegel sofort wieder richtig.|Met de driehoek staan de kegels zo weer op hun plaats.
+Quille|Skittle|Kegel|Kegel
+Quille croisée|Crossed skittle|Gekreuzter Kegel|Gekruiste kegel
+Pied de quille|Skittle base|Kegelfuß|Voet van de kegel
+Cadre de rangement|Storage frame|Aufstellrahmen|Opbergkader
+Croisez les quilles deux par deux.|Cross the skittles in pairs.|Kreuzen Sie die Kegel paarweise.|Kruis de kegels twee aan twee.
+Collez chaque quille sur son pied.|Glue each skittle onto its base.|Leimen Sie jeden Kegel auf seinen Fuß.|Lijm elke kegel op zijn voet.
+quilles de|skittles of|Kegel von|kegels van
+Chacun vise le petit trou avec son élastique. Le premier qui vide son camp a gagné.|Both players aim for the small gap with their elastic. First to clear their side wins.|Jeder zielt mit seinem Gummi auf das kleine Tor. Wer seine Seite zuerst leert, gewinnt.|Ieder mikt met zijn elastiek op het kleine gat. Wie zijn kant het eerst leeg heeft, wint.
+Diamètre d'un palet (mm)|Puck diameter (mm)|Durchmesser einer Scheibe (mm)|Diameter van een schijf (mm)
+Tendez un élastique de 3 mm entre les deux trous de chaque bout, avec un nœud derrière.|Stretch a 3 mm elastic between the two holes at each end, with a knot behind.|Spannen Sie an jedem Ende ein 3-mm-Gummi zwischen die beiden Löcher, mit einem Knoten dahinter.|Span aan elk uiteinde een elastiek van 3 mm tussen de twee gaatjes, met een knoop erachter.
+Cinq palets chacun. On joue tous les deux en même temps !|Five pucks each. Both play at the same time!|Fünf Scheiben für jeden. Beide spielen gleichzeitig!|Vijf schijven elk. Jullie spelen allebei tegelijk!
+Cirez le plateau : les palets glissent beaucoup mieux.|Wax the board: the pucks slide much better.|Wachsen Sie das Brett: Die Scheiben gleiten viel besser.|Zet het bord in de was: de schijven glijden veel beter.
+Rebord du milieu|Middle rim|Mittlerer Rand|Middelste rand
+Mur du milieu|Centre wall|Mittelwand|Middenwand
+Palet clair|Light puck|Helle Scheibe|Lichte schijf
+Palet foncé|Dark puck|Dunkle Scheibe|Donkere schijf
+Collez les trois rebords. Celui du milieu laisse passer l'élastique.|Glue the three rims. The middle one leaves room for the elastic.|Leimen Sie die drei Ränder. Der mittlere lässt Platz für das Gummi.|Lijm de drie randen. De middelste laat ruimte voor het elastiek.
+Collez le mur du milieu, bien droit.|Glue the centre wall, nice and straight.|Leimen Sie die Mittelwand schön gerade ein.|Lijm de middenwand mooi recht.
+Passage de|Gap of|Durchgang von|Doorgang van
+Des animaux qui tiennent les manteaux, avec un prénom sous chacun.|Animals that hold the coats, with a name below each one.|Tiere, die die Jacken halten, mit einem Namen unter jedem.|Dieren die de jassen vasthouden, met een naam onder elk.
+Premier animal|First animal|Erstes Tier|Eerste dier
+Deuxième animal|Second animal|Zweites Tier|Tweede dier
+Troisième animal|Third animal|Drittes Tier|Derde dier
+Emma, Noah, Léa|Emma, Noah, Lea|Emma, Noah, Lea|Emma, Noah, Lea
+Vissez-le dans des chevilles adaptées au mur, à la hauteur de l'enfant.|Screw it into plugs suited to the wall, at the child's height.|Schrauben Sie sie in passende Dübel, auf Höhe des Kindes.|Schroef hem in pluggen die bij de muur passen, op kindhoogte.
+Trois manteaux légers au plus : le bois de 3 mm a ses limites. En 5 mm, il est bien plus solide.|Three light coats at most: 3 mm wood has its limits. In 5 mm it is much stronger.|Höchstens drei leichte Jacken: Holz mit 3 mm hat seine Grenzen. Mit 5 mm hält es viel mehr aus.|Hooguit drie lichte jassen: hout van 3 mm heeft zijn grenzen. In 5 mm is hij veel steviger.
+Arrondissez le bout des crochets au papier de verre.|Round off the tips of the hooks with sandpaper.|Runden Sie die Hakenspitzen mit Schleifpapier ab.|Rond de punten van de haken af met schuurpapier.
+Support de l'animal|Animal support|Halter für das Tier|Steun van het dier
+Collez les deux planches, fentes bien alignées.|Glue the two boards together, slots lined up.|Leimen Sie die beiden Bretter zusammen, Schlitze genau übereinander.|Lijm de twee planken op elkaar, sleuven goed op één lijn.
+Plantez et collez les crochets.|Slot in the hooks and glue them.|Stecken Sie die Haken ein und leimen Sie sie.|Steek de haken erin en lijm ze.
+Collez un support derrière chaque animal, puis sur la planche.|Glue a support behind each animal, then onto the board.|Leimen Sie hinter jedes Tier einen Halter, dann alles auf das Brett.|Lijm een steun achter elk dier en daarna op de plank.
+Douze pièces, une boîte, deux mille trois cent trente-neuf solutions. Trouvez-en une !|Twelve pieces, one box, two thousand three hundred and thirty-nine solutions. Find one!|Zwölf Teile, ein Rahmen, zweitausenddreihundertneununddreißig Lösungen. Finden Sie eine!|Twaalf stukken, één kader, drieëntwintighonderdnegenendertig oplossingen. Vind er één!
+Taille d'un carré (mm)|Size of one square (mm)|Größe eines Quadrats (mm)|Grootte van een vierkantje (mm)
+Encore une !|One more!|Noch eine!|Nog één!
+Remplissez le cadre de dix sur six avec les douze pièces.|Fill the ten by six frame with the twelve pieces.|Füllen Sie den Rahmen von zehn mal sechs mit den zwölf Teilen.|Vul het kader van tien bij zes met de twaalf stukken.
+On peut retourner les pièces.|You may flip the pieces over.|Die Teile dürfen umgedreht werden.|Je mag de stukken omdraaien.
+Photographiez vos solutions : elles ne reviennent pas deux fois.|Photograph your solutions: they never come back twice.|Fotografieren Sie Ihre Lösungen: Man findet sie kaum ein zweites Mal.|Maak een foto van je oplossingen: je vindt ze niet zo snel terug.
+Une piste à six côtés pour lancer les dés sans qu'ils roulent sous la table.|A six-sided tray for rolling dice without losing them under the table.|Ein sechseckiger Teller zum Würfeln, ohne dass die Würfel unter den Tisch rollen.|Een zeshoekige bak om te dobbelen zonder dat de stenen onder de tafel rollen.
+Pas de tricheur ici|No cheating here|Hier wird nicht gemogelt|Hier speelt niemand vals
+Collez une feutrine au fond : les dés roulent en silence.|Glue felt to the bottom: the dice roll quietly.|Kleben Sie Filz auf den Boden: So rollen die Würfel leise.|Lijm vilt op de bodem: de dobbelstenen rollen dan stil.
+Les bords se plantent dans le socle : la piste ne bouge plus.|The sides slot into the base: the tray stays rigid.|Die Ränder stecken im Sockel: Der Teller bleibt stabil.|De randen steken in de voet: de bak blijft stevig.
+Plantez et collez les six bords.|Slot in and glue the six sides.|Stecken und leimen Sie die sechs Ränder.|Steek en lijm de zes randen.
+Bords de|Sides of|Ränder von|Randen van
+Un support courbe qui tient les cartes en éventail : parfait pour les petites mains.|A curved stand that holds the cards in a fan: perfect for small hands.|Ein gebogener Halter, der die Karten auffächert: ideal für kleine Hände.|Een gebogen houder die de kaarten in een waaier houdt: ideaal voor kleine handen.
+Nombre de porte-cartes|Number of card holders|Anzahl der Kartenhalter|Aantal kaartenhouders
+Mamie, Emma|Granny, Emma|Oma, Emma|Oma, Emma
+Très utile aussi quand les doigts font mal.|Very handy too when fingers ache.|Auch sehr nützlich, wenn die Finger wehtun.|Ook heel handig als je vingers pijn doen.
+Les fentes font un millimètre et demi : elles prennent des cartes ordinaires.|The slots are one and a half millimetres wide: they take ordinary cards.|Die Schlitze sind anderthalb Millimeter breit: Sie nehmen normale Karten auf.|De sleuven zijn anderhalve millimeter breed: gewone kaarten passen erin.
+Plaque à fente|Slotted plate|Platte mit Schlitz|Plaat met sleuf
+Les lettres du prénom s'encastrent dans leur planche : on apprend à l'écrire en jouant.|The letters of the name slot into their board: learn to spell it by playing.|Die Buchstaben des Namens passen in ihr Brett: So lernt man ihn spielend schreiben.|De letters van de naam passen in hun plank: zo leer je hem spelend schrijven.
+Dessin à côté|Design beside it|Motiv daneben|Tekening ernaast
+Jeu autour des lettres (mm)|Gap around the letters (mm)|Spiel um die Buchstaben (mm)|Speling rond de letters (mm)
+Trois à neuf lettres : au-delà, prenez une planche plus longue.|Three to nine letters: beyond that, choose a longer board.|Drei bis neun Buchstaben: Darüber hinaus wählen Sie ein längeres Brett.|Drie tot negen letters: neem daarboven een langere plank.
+Planche percée|Board with holes|Brett mit Löchern|Plank met gaten
+Treize poules contre un renard malin : un vieux jeu de ferme à deux.|Thirteen hens against one sly fox: an old farm game for two.|Dreizehn Hühner gegen einen schlauen Fuchs: ein altes Bauernspiel für zwei.|Dertien kippen tegen één slimme vos: een oud boerderijspel voor twee.
+Les poules avancent d'une case, jamais en arrière. Elles gagnent si elles enferment le renard.|Hens move one space, never backwards. They win if they trap the fox.|Hühner ziehen ein Feld weit, nie zurück. Sie gewinnen, wenn sie den Fuchs einschließen.|Kippen gaan één vakje vooruit, nooit achteruit. Ze winnen als ze de vos insluiten.
+Le renard va partout et mange une poule en sautant par-dessus.|The fox moves anywhere and eats a hen by jumping over it.|Der Fuchs zieht in alle Richtungen und frisst ein Huhn, indem er es überspringt.|De vos mag alle kanten op en eet een kip door eroverheen te springen.
+Il gagne s'il ne reste pas assez de poules pour l'enfermer.|It wins when too few hens are left to trap it.|Er gewinnt, wenn zu wenige Hühner übrig sind, um ihn einzuschließen.|Hij wint als er te weinig kippen over zijn om hem in te sluiten.
+Socle du renard|Fox base|Sockel des Fuchses|Voet van de vos
+Socle de poule|Hen base|Sockel eines Huhns|Voet van een kip
+Treize poules et un renard.|Thirteen hens and one fox.|Dreizehn Hühner und ein Fuchs.|Dertien kippen en een vos.
+Une grande roue à tourner, avec vos gages, vos lots ou vos corvées.|A big wheel to spin, with your forfeits, prizes or chores.|Ein großes Rad zum Drehen, mit Ihren Aufgaben, Preisen oder Hausarbeiten.|Een groot rad om te draaien, met jouw opdrachten, prijzen of klusjes.
+Les cases, séparées par des virgules|The segments, separated by commas|Die Felder, durch Kommas getrennt|De vakken, gescheiden door komma's
+Un bisou, Vaisselle, Dessert, Une blague, Histoire, Câlin, Balade, Rejoue|A kiss, Dishes, Dessert, A joke, Story, Hug, Walk, Spin again|Ein Kuss, Abwasch, Nachtisch, Ein Witz, Geschichte, Umarmung, Ausflug, Nochmal|Een kus, Afwas, Dessert, Een mop, Verhaal, Knuffel, Wandeling, Nog eens
+De quatre à seize cases.|From four to sixteen segments.|Vier bis sechzehn Felder.|Vier tot zestien vakken.
+La roue tourne sur une vis de 6 mm avec deux rondelles. Une goutte d'huile l'aide à tourner longtemps.|The wheel turns on a 6 mm bolt with two washers. A drop of oil keeps it spinning longer.|Das Rad dreht sich auf einer 6-mm-Schraube mit zwei Unterlegscheiben. Ein Tropfen Öl lässt es länger laufen.|Het rad draait op een bout van 6 mm met twee ringen. Een druppel olie laat het langer draaien.
+Pour le bruit, collez derrière le repère une languette de carton souple qui touche les picots.|For the clicking sound, glue a strip of soft card behind the pointer so it touches the pegs.|Für das Klackern kleben Sie hinter den Zeiger einen Streifen weichen Karton, der die Stifte berührt.|Lijm voor het geklik een strookje soepel karton achter de wijzer dat de pinnen raakt.
+Changez les cases pour chaque fête : seule la roue est à redécouper.|Change the segments for each party: only the wheel needs cutting again.|Ändern Sie die Felder für jedes Fest: Nur das Rad wird neu geschnitten.|Verander de vakken voor elk feest: alleen het rad moet opnieuw gesneden worden.
+Dos de la roue|Wheel back|Rückseite des Rads|Achterkant van het rad
+Picot|Peg|Stift|Pin
+Repère|Pointer|Zeiger|Wijzer
+Cale du repère|Pointer spacer|Abstandhalter für den Zeiger|Vulstuk van de wijzer
+Plantez le montant et ses deux renforts.|Slot in the upright and its two braces.|Stecken Sie den Ständer und seine beiden Stützen ein.|Steek de staander en zijn twee steunen erin.
+Collez les deux disques et plantez les picots.|Glue the two discs together and slot in the pegs.|Leimen Sie die beiden Scheiben zusammen und stecken Sie die Stifte ein.|Lijm de twee schijven op elkaar en steek de pinnen erin.
+Vissez la roue au milieu du montant, avec le moyeu devant.|Bolt the wheel to the middle of the upright, with the hub in front.|Schrauben Sie das Rad mitten an den Ständer, mit der Nabe davor.|Schroef het rad in het midden van de staander, met de naaf ervoor.
+Collez les cales et le repère en haut.|Glue the spacers and the pointer at the top.|Leimen Sie die Abstandhalter und den Zeiger oben an.|Lijm de vulstukken en de wijzer bovenaan.
+La grille et ses quatre-vingt-un chiffres : un sudoku qui sert toute l'année.|The grid and its eighty-one numbers: a sudoku for the whole year.|Das Raster und seine einundachtzig Zahlen: ein Sudoku für das ganze Jahr.|Het raster en zijn eenentachtig cijfers: een sudoku voor het hele jaar.
+Tuiles|Tiles|Plättchen|Tegels
+Chiffres de 1 à 9|Numbers 1 to 9|Zahlen von 1 bis 9|Cijfers van 1 tot 9
+Neuf formes, pour les petits|Nine shapes, for little ones|Neun Formen, für die Kleinen|Negen vormen, voor de kleintjes
+Recopiez une grille du journal : posez les chiffres donnés, puis cherchez les autres.|Copy a grid from the newspaper: place the given numbers, then find the others.|Übernehmen Sie ein Raster aus der Zeitung: Legen Sie die gegebenen Zahlen, dann suchen Sie die anderen.|Neem een raster uit de krant over: leg de gegeven cijfers en zoek dan de andere.
+Chaque ligne, chaque colonne et chaque carré contient les neuf signes une seule fois.|Each row, column and square holds the nine signs just once.|Jede Zeile, jede Spalte und jedes Quadrat enthält die neun Zeichen genau einmal.|Elke rij, elke kolom en elk vierkant bevat de negen tekens precies één keer.
+Découpez neuf tuiles de chaque sorte : le fichier les contient toutes.|You need nine tiles of each kind: the file contains them all.|Sie brauchen neun Plättchen von jeder Sorte: Die Datei enthält alle.|Je hebt negen tegels van elke soort nodig: het bestand bevat ze allemaal.
+Tuile forme|Shape tile|Formplättchen|Vormtegel
+Tuile|Tile|Plättchen|Tegel
+Tuiles de|Tiles of|Plättchen von|Tegels van
+Une étoile par bonne action, sept jours sur sept, avec les missions de l'enfant.|One star per good deed, seven days a week, with the child's own tasks.|Ein Stern pro guter Tat, sieben Tage die Woche, mit den Aufgaben des Kindes.|Eén ster per goede daad, zeven dagen per week, met de taken van het kind.
+Missions, séparées par des virgules|Tasks, separated by commas|Aufgaben, durch Kommas getrennt|Taken, gescheiden door komma's
+Dents, Chambre, Table, Devoirs, Politesse|Teeth, Bedroom, Table, Homework, Manners|Zähne, Zimmer, Tisch, Hausaufgaben, Höflichkeit|Tanden, Kamer, Tafel, Huiswerk, Beleefd
+Jours, séparés par des virgules|Days, separated by commas|Tage, durch Kommas getrennt|Dagen, gescheiden door komma's
+Choisissez les missions avec l'enfant : il y tiendra davantage.|Choose the tasks with the child: they will matter more.|Wählen Sie die Aufgaben mit dem Kind aus: So sind sie ihm wichtiger.|Kies de taken samen met het kind: dan houdt het er meer aan vast.
+Les étoiles se posent dans les trous, sans colle.|The stars sit in the holes, no glue needed.|Die Sterne liegen in den Löchern, ganz ohne Leim.|De sterren liggen in de gaten, zonder lijm.
+Dix étoiles, une surprise : une promenade vaut mieux qu'un cadeau.|Ten stars, one surprise: an outing beats a present.|Zehn Sterne, eine Überraschung: Ein Ausflug ist mehr wert als ein Geschenk.|Tien sterren, een verrassing: een uitstapje is beter dan een cadeau.
+Trop haut : enlevez une mission.|Too tall: remove a task.|Zu hoch: Nehmen Sie eine Aufgabe weg.|Te hoog: haal een taak weg.
+Tableau|Board|Tafel|Bord
+Collez le tableau sur le fond.|Glue the board onto the backing.|Leimen Sie die Tafel auf die Rückwand.|Lijm het bord op de achterplaat.
+Posez les étoiles au fil des jours.|Add the stars as the days go by.|Legen Sie die Sterne Tag für Tag ein.|Leg de sterren erin naarmate de dagen voorbijgaan.
+étoiles.|stars.|Sterne.|sterren.
+Des disques à motifs et un axe croisé : le jeu le plus simple du monde.|Patterned discs and a crossed axle: the simplest game in the world.|Scheiben mit Mustern und eine gekreuzte Achse: das einfachste Spiel der Welt.|Schijven met motieven en een gekruiste as: het eenvoudigste spel ter wereld.
+Nombre de toupies|Number of tops|Anzahl der Kreisel|Aantal tollen
+Disques hypnotiques|Hypnotic discs|Hypnotische Scheiben|Hypnotische schijven
+Arrondissez la pointe au papier de verre fin : c'est elle qui fait durer la rotation.|Round off the tip with fine sandpaper: that is what makes it spin for long.|Runden Sie die Spitze mit feinem Schleifpapier ab: So dreht er sich lange.|Rond de punt af met fijn schuurpapier: daardoor draait hij lang.
+Collez l'axe bien droit dans le disque.|Glue the axle perfectly straight into the disc.|Leimen Sie die Achse ganz gerade in die Scheibe.|Lijm de as goed recht in de schijf.
+Disque de toupie|Top disc|Kreiselscheibe|Schijf van de tol
+Axe croisé|Crossed axle|Gekreuzte Achse|Gekruiste as
+Croisez les deux moitiés de l'axe.|Cross the two halves of the axle.|Kreuzen Sie die beiden Hälften der Achse.|Kruis de twee helften van de as.
+Enfilez le disque par le haut et collez-le bien à plat.|Slip the disc on from above and glue it perfectly level.|Schieben Sie die Scheibe von oben auf und leimen Sie sie ganz eben an.|Schuif de schijf er van bovenaf op en lijm hem goed vlak.
+toupies de|tops of|Kreisel von|tollen van
+On lâche les dés en haut, ils rebondissent dans la tour et sortent par la porte.|Drop the dice in at the top; they bounce down the tower and out of the door.|Oben kommen die Würfel hinein, purzeln durch den Turm und rollen aus der Tür.|Gooi de dobbelstenen er bovenin; ze stuiteren door de toren en komen door de deur naar buiten.
+Longueur du plateau (mm)|Tray length (mm)|Länge der Auslaufplatte (mm)|Lengte van de bak (mm)
+Tour simple|Plain tower|Schlichter Turm|Eenvoudige toren
+Lancez toujours les dés tous ensemble : c'est plus juste.|Always drop all the dice together: it is fairer.|Werfen Sie immer alle Würfel zusammen ein: Das ist gerechter.|Gooi altijd alle dobbelstenen samen: dat is eerlijker.
+Vérifiez la largeur avec vos plus gros dés avant de coller.|Check the width with your biggest dice before gluing.|Prüfen Sie die Breite vor dem Leimen mit Ihren größten Würfeln.|Controleer de breedte met je grootste dobbelstenen voor je lijmt.
+Un peu de feutrine sur le plateau amortit le bruit.|A little felt on the tray softens the noise.|Etwas Filz auf der Auslaufplatte dämpft den Lärm.|Een stukje vilt in de bak dempt het geluid.
+Devant de la tour|Tower front|Turmfront|Voorkant van de toren
+Plateau de sortie|Exit tray|Auslaufplatte|Uitloopplaat
+Bord du plateau|Tray edge|Rand der Auslaufplatte|Rand van de uitloopplaat
+Toboggan|Slide|Rutsche|Glijbaan
+Plantez le toboggan et les deux marches : ce sont elles qui font tourner les dés.|Slot in the slide and the two steps: they are what make the dice tumble.|Stecken Sie die Rutsche und die beiden Stufen ein: Sie bringen die Würfel zum Drehen.|Steek de glijbaan en de twee treden erin: die laten de dobbelstenen tollen.
+Plantez l'arrière, le devant et le plateau.|Slot in the back, the front and the tray.|Stecken Sie die Rückwand, die Front und die Auslaufplatte ein.|Steek de achterkant, de voorkant en de uitloopplaat erin.
+mm de long.|mm long.|mm lang.|mm lang.
