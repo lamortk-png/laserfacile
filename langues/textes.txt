@@ -7332,3 +7332,44 @@ Bateau de 2 cases|Ship of 2 squares|Schiff mit 2 Feldern|Schip van 2 vakjes
 Bateau de 3 cases|Ship of 3 squares|Schiff mit 3 Feldern|Schip van 3 vakjes
 Bateau de 4 cases|Ship of 4 squares|Schiff mit 4 Feldern|Schip van 4 vakjes
 Bateau de 5 cases|Ship of 5 squares|Schiff mit 5 Feldern|Schip van 5 vakjes
+Un dessin n'a pas pu être chargé. Vérifiez la connexion, puis changez une valeur pour réessayer.|A design could not be loaded. Check your connection, then change a value to try again.|Ein Motiv konnte nicht geladen werden. Prüfen Sie die Verbindung und ändern Sie dann einen Wert, um es erneut zu versuchen.|Een tekening kon niet geladen worden. Controleer de verbinding en verander dan een waarde om opnieuw te proberen.
+Arche lumineuse de Dinant|Dinant candle arch|Lichterbogen Dinant|Kaarsenboog Dinant
+La citadelle, la Meuse et les saxophones|The citadel, the Meuse and the saxophones|Zitadelle, Maas und Saxophone|De citadel, de Maas en de saxofoons
+Noël, Dinant, arche, bougies, citadelle, collégiale, Meuse, saxophone, Belgique, Namur, lumière|Christmas, Dinant, arch, candles, citadel, church, Meuse, saxophone, Belgium, Namur, light|Weihnachten, Dinant, Lichterbogen, Schwibbogen, Kerzen, Zitadelle, Kirche, Maas, Saxophon, Belgien, Namur, Licht|Kerstmis, Dinant, boog, kaarsen, citadel, kerk, Maas, saxofoon, België, Namen, licht
+La citadelle, la collégiale, la Meuse et les saxophones de Dinant sous une arche de Noël à quatorze bougies.|Dinant's citadel, collegiate church, river Meuse and saxophones under a Christmas arch with fourteen candles.|Zitadelle, Stiftskirche, Maas und Saxophone von Dinant unter einem Weihnachtsbogen mit vierzehn Kerzen.|De citadel, de collegiale kerk, de Maas en de saxofoons van Dinant onder een kerstboog met veertien kaarsen.
+Texte sur le ruban|Text on the ribbon|Text auf dem Band|Tekst op het lint
+Voir les saxophones en couleurs|Show the saxophones in colour|Saxophone in Farbe zeigen|De saxofoons in kleur tonen
+Taille montée : environ 39 cm de large, 31 cm de haut et 11 cm de profondeur.|Assembled size: about 39 cm wide, 31 cm tall and 11 cm deep.|Größe montiert: etwa 39 cm breit, 31 cm hoch und 11 cm tief.|Afmetingen gemonteerd: ongeveer 39 cm breed, 31 cm hoog en 11 cm diep.
+Prenez trois plaques de 40 × 40 cm en bois de 3 mm. Le modèle est dessiné pour cette épaisseur.|Use three 40 × 40 cm sheets of 3 mm wood. The model is designed for this thickness.|Nehmen Sie drei Platten 40 × 40 cm aus 3-mm-Holz. Das Modell ist für diese Dicke gezeichnet.|Neem drie platen van 40 × 40 cm in hout van 3 mm. Het model is voor deze dikte getekend.
+Coupez d'abord un petit morceau avec une encoche : une pièce doit entrer en poussant un peu.|First cut a small piece with a slot: a part should go in with a gentle push.|Schneiden Sie zuerst ein kleines Stück mit Schlitz: Ein Teil soll mit leichtem Druck hineingehen.|Snij eerst een klein stukje met een sleuf: een onderdeel moet er met lichte druk in gaan.
+Montez tout une première fois sans colle, et peignez les saxophones avant de les coller.|Assemble everything once without glue, and paint the saxophones before gluing them.|Bauen Sie alles einmal ohne Leim auf und bemalen Sie die Saxophone vor dem Ankleben.|Zet alles een eerste keer zonder lijm in elkaar en verf de saxofoons voor je ze lijmt.
+Fixez une guirlande LED sous les arches, derrière l'arche avant. Le fil descend par les trous du socle et sort à l'arrière.|Fix an LED string under the arches, behind the front arch. The wire goes down through the holes in the base and out at the back.|Befestigen Sie eine LED-Lichterkette unter den Bögen, hinter dem vorderen Bogen. Das Kabel geht durch die Löcher im Sockel und hinten hinaus.|Bevestig een ledslinger onder de bogen, achter de voorste boog. De draad gaat door de gaten in de voet en komt er achteraan uit.
+N'utilisez que des LED : jamais de vraie flamme ni d'ampoule qui chauffe.|Use LEDs only: never a real flame or a bulb that gets hot.|Nur LEDs verwenden: niemals echte Flammen oder heiße Glühlampen.|Gebruik alleen leds: nooit echte vlammen of lampen die warm worden.
+Ce modèle est dessiné pour du bois de 3 mm : choisissez cette épaisseur.|This model is designed for 3 mm wood: choose that thickness.|Dieses Modell ist für 3-mm-Holz gezeichnet: Wählen Sie diese Dicke.|Dit model is getekend voor hout van 3 mm: kies die dikte.
+Arche avant|Front arch|Vorderer Bogen|Voorste boog
+Arche arrière|Back arch|Hinterer Bogen|Achterste boog
+Rocher et citadelle|Rock and citadel|Fels und Zitadelle|Rots en citadel
+Collégiale|Collegiate church|Stiftskirche|Collegiale kerk
+Quai et maisons|Quay and houses|Kai und Häuser|Kade en huizen
+Meuse, bateau et pont|Meuse, boat and bridge|Maas, Schiff und Brücke|Maas, boot en brug
+Saxophone 1|Saxophone 1|Saxophon 1|Saxofoon 1
+Saxophone 2|Saxophone 2|Saxophon 2|Saxofoon 2
+Saxophone 3|Saxophone 3|Saxophon 3|Saxofoon 3
+Sapin gauche|Left tree|Linker Baum|Linkerboom
+Sapin droit|Right tree|Rechter Baum|Rechterboom
+Ruban|Ribbon|Band|Lint
+Branche gauche|Left branch|Linker Zweig|Linkertak
+Branche droite|Right branch|Rechter Zweig|Rechtertak
+Tablette|Shelf|Ablage|Plankje
+Bougie, flamme|Candle, flame|Kerze, Flamme|Kaars, vlam
+Bougie, croisillon|Candle, cross piece|Kerze, Kreuzteil|Kaars, kruisstuk
+Côté avant|Front side|Vorderseite|Voorkant
+Côté arrière|Back side|Rückseite|Achterkant
+Collez les quatre côtés sous le socle. Celui avec les étoiles va devant, celui avec le passage du câble va derrière.|Glue the four sides under the base. The one with stars goes at the front, the one with the cable notch at the back.|Leimen Sie die vier Seiten unter den Sockel. Die mit den Sternen kommt nach vorn, die mit der Kabelöffnung nach hinten.|Lijm de vier zijkanten onder de voet. Die met de sterren komt vooraan, die met de kabeldoorgang achteraan.
+Plantez l'arche arrière, puis le rocher et sa citadelle.|Slot in the back arch, then the rock and its citadel.|Stecken Sie den hinteren Bogen ein, dann den Fels mit der Zitadelle.|Steek de achterste boog erin en daarna de rots met de citadel.
+Plantez la collégiale, les maisons du quai, puis la Meuse avec son bateau et son pont.|Slot in the church, the quayside houses, then the Meuse with its boat and bridge.|Stecken Sie die Kirche, die Häuser am Kai und dann die Maas mit Schiff und Brücke ein.|Steek de kerk, de huizen aan de kade en dan de Maas met boot en brug erin.
+Plantez l'arche avant et fixez la guirlande LED derrière elle.|Slot in the front arch and fix the LED string behind it.|Stecken Sie den vorderen Bogen ein und befestigen Sie die LED-Lichterkette dahinter.|Steek de voorste boog erin en bevestig de ledslinger erachter.
+Posez les sept tablettes : elles tiennent les deux arches ensemble. Vérifiez que tout est droit, puis collez.|Fit the seven shelves: they hold the two arches together. Check that everything is straight, then glue.|Setzen Sie die sieben Ablagen auf: Sie halten die beiden Bögen zusammen. Prüfen Sie, ob alles gerade steht, dann leimen.|Plaats de zeven plankjes: ze houden de twee bogen samen. Controleer of alles recht staat en lijm dan.
+Glissez les deux moitiés de chaque bougie l'une dans l'autre, puis dans la croix des tablettes.|Slide the two halves of each candle together, then into the cross in the shelves.|Schieben Sie die beiden Hälften jeder Kerze ineinander, dann in das Kreuz der Ablagen.|Schuif de twee helften van elke kaars in elkaar en dan in het kruis van de plankjes.
+Collez devant les sapins, les branches, les saxophones sur le pont et le ruban sur le socle.|Glue on the front the trees, the branches, the saxophones on the bridge and the ribbon on the base.|Leimen Sie vorn die Bäume, die Zweige, die Saxophone auf die Brücke und das Band auf den Sockel.|Lijm vooraan de bomen, de takken, de saxofoons op de brug en het lint op de voet.
+54 pièces sur trois plaques. 39 × 31 × 11 cm.|54 parts on three sheets. 39 × 31 × 11 cm.|54 Teile auf drei Platten. 39 × 31 × 11 cm.|54 onderdelen op drie platen. 39 × 31 × 11 cm.

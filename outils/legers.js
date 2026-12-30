@@ -1,0 +1,11 @@
+// Coupe la bibliothèque de dessins et d'écritures en petits fichiers, pour que chaque page ne charge que ce qu'elle montre.
+// lib.js : la liste des dessins, sans leurs tracés. ds-<nom>.js : un dessin. po-<nom>.js : une écriture. Le reste arrive à la demande.
+// Les pages et leurs besoins de départ sont dans vues/besoins.json, écrit par outils/besoins.py. Une page absente de ce fichier charge tout, comme avant.
+const fs=require('fs');
+const lis=l=>{const w={};for(const f of l)new Function('window',fs.readFileSync('commun/'+f+'.js','utf8'))(w);return w};
+module.exports={faire(B){const O=[],w=lis(['dessins','motifs']),A=w.DESSINS,P=lis(['dessins','persos']).DESSINS,av=new Set(Object.keys(lis(['dessins']).DESSINS)),src=fs.readFileSync('commun/motifs.js','utf8'),G=new Function(src.slice(src.indexOf('const G='),src.indexOf(';const R='))+';return G')(),meta={},mp={},ecrit=(n,t)=>{fs.writeFileSync(B+'/commun/'+n,t);O.push(n)};
+ const un=(k,d,m)=>{if(d.g){m[k]=d;return}const{s,e,z,...r}=d;m[k]=r;ecrit('ds-'+k+'.js',G[k]?`DM(${JSON.stringify(k)},${JSON.stringify([G[k].s,G[k].e])});\n`:`DS(${JSON.stringify(k)},${JSON.stringify({s,e,z})});\n`)};
+ for(const k in A)un(k,A[k],meta);for(const k in P)if(!av.has(k))un(k,P[k],mp);
+ for(const[k,b]of Object.entries(lis(['polices']).POLICES))ecrit('po-'+k+'.js',`POLICES[${JSON.stringify(k)}]=${JSON.stringify(b)};\n`);
+ const base=`window.POLICES={};window.LEGER={};window.DS=(k,o)=>{const d=DESSINS[k];if(d)for(const p of['s','e','z'])Object.defineProperty(d,p,{value:o[p],writable:true,enumerable:true,configurable:true});if(d)delete LEGER[k]};window.DM=(k,a)=>{const R=l=>l&&l.map(d=>{const o=[];let x=0,y=0;for(let i=0;i<d.length;i+=2){x+=d[i];y+=d[i+1];o.push([x/10,y/10])}return o}),s=R(a[0]);DS(k,{s,e:R(a[1]),z:[['#f3e6cf',s]]})};\n(()=>{const V=['s','e','z'],M=o=>{for(const k in o){DESSINS[k]=o[k];if(o[k].g)continue;LEGER[k]=1;for(const p of V)Object.defineProperty(o[k],p,{get(){return window.manque?window.manque(k):[]},enumerable:true,configurable:true})}};window.LIB=M})();\n`;
+ ecrit('lib.js',base+`window.DESSINS={};LIB(${JSON.stringify(meta)});\n`);ecrit('lib-persos.js',`LIB(${JSON.stringify(mp)});\n`);return{noms:new Set(O)}}};
