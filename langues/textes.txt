@@ -5818,3 +5818,343 @@ Fichiers dans vos Téléchargements.|Files saved in your Downloads.|Dateien in I
 Pour le dos : laissez la plaque découpée en place, retournez chaque pièce dans son trou, puis lancez le fichier « dos » de cette plaque.|For the back: leave the cut sheet in place, turn each piece over in its hole, then run the “dos” (back) file for that sheet.|Für die Rückseite: Lassen Sie die geschnittene Platte liegen, drehen Sie jedes Teil in seinem Loch um und starten Sie die Datei „dos“ (Rückseite) dieser Platte.|Voor de achterkant: laat de gesneden plaat liggen, draai elk stuk om in zijn gat en start het bestand “dos” (achterkant) van die plaat.
 Fichiers dans vos Téléchargements. Pour le dos : laissez la plaque découpée en place, retournez chaque pièce dans son trou, puis lancez le fichier « dos » de cette plaque.|Files saved in your Downloads. For the back: leave the cut sheet in place, turn each piece over in its hole, then run the “dos” (back) file for that sheet.|Dateien in Ihren Downloads. Für die Rückseite: Lassen Sie die geschnittene Platte liegen, drehen Sie jedes Teil in seinem Loch um und starten Sie die Datei „dos“ (Rückseite) dieser Platte.|Bestanden in je Downloads. Voor de achterkant: laat de gesneden plaat liggen, draai elk stuk om in zijn gat en start het bestand “dos” (achterkant) van die plaat.
 Pour les pièces qui n'entrent pas retournées dans leur trou : découpez le gabarit dans une chute, laissez-le en place, posez-y les pièces retournées, puis lancez « dos-gravure ».|For the pieces that do not fit their hole when turned over: cut the “dos-gabarit” template from an offcut, leave it in place, lay the turned pieces in it, then run “dos-gravure”.|Für Teile, die umgedreht nicht in ihr Loch passen: Schneiden Sie die Schablone „dos-gabarit“ aus einem Reststück, lassen Sie sie liegen, legen Sie die umgedrehten Teile hinein und starten Sie „dos-gravure“.|Voor stukken die omgekeerd niet in hun gat passen: snijd de mal “dos-gabarit” uit een reststuk, laat ze liggen, leg de omgekeerde stukken erin en start “dos-gravure”.
+Hôtel à insectes|Insect hotel|Insektenhotel|Insectenhotel
+Des étages pour les abeilles et coccinelles|Floors for bees and ladybirds|Etagen für Bienen und Marienkäfer|Etages voor bijen en lieveheersbeestjes
+Abeille, coccinelle, bambou, refuge, biodiversité, jardin|Bee, ladybird, bamboo, shelter, biodiversity, garden|Biene, Marienkäfer, Bambus, Unterschlupf, Artenvielfalt, Garten|Bij, lieveheersbeestje, bamboe, schuilplaats, biodiversiteit, tuin
+Mangeoire à réserve|Hopper bird feeder|Futterspender für Vögel|Voedersilo voor vogels
+Les graines descendent toutes seules|The seeds slide down on their own|Die Körner rutschen von selbst nach|De zaden zakken vanzelf naar beneden
+Oiseau, graines, silo, mésange, distributeur, hiver|Bird, seeds, hopper, tit, dispenser, winter|Vogel, Körner, Silo, Meise, Spender, Winter|Vogel, zaden, silo, mees, voederhuis, winter
+Distributeur de boules de graisse|Fat ball feeder|Meisenknödelhalter|Vetbollenhouder
+Une maisonnette pour les mésanges|A little house for the tits|Ein Häuschen für Meisen|Een huisje voor de mezen
+Oiseau, graisse, mésange, hiver, mangeoire|Bird, fat, suet, tit, winter, feeder|Vogel, Fett, Meise, Winter, Futterhaus|Vogel, vet, mees, winter, voederhuis
+Maison à papillons|Butterfly house|Schmetterlingshaus|Vlinderhuis
+Un abri à fentes, près des fleurs|A slotted shelter near the flowers|Ein Unterschlupf mit Schlitzen, nah an den Blumen|Een schuilplaats met gleuven, bij de bloemen
+Papillon, abri, refuge, insecte, jardin|Butterfly, shelter, refuge, insect, garden|Schmetterling, Unterschlupf, Insekt, Garten|Vlinder, schuilplaats, insect, tuin
+Support de bain pour oiseaux|Bird bath stand|Ständer für Vogeltränke|Standaard voor vogelbad
+Un pied croisé pour une soucoupe d'eau|A crossed stand for a saucer of water|Ein Kreuzfuß für einen Untersetzer mit Wasser|Een kruisvoet voor een schotel water
+Oiseau, eau, abreuvoir, soucoupe, jardin|Bird, water, drinker, saucer, garden|Vogel, Wasser, Tränke, Untersetzer, Garten|Vogel, water, drinkbak, schotel, tuin
+Treillis pour plantes|Plant trellis|Rankgitter für Pflanzen|Klimrek voor planten
+Cinq formes, à planter dans un pot|Five shapes, to push into a pot|Fünf Formen, zum Einstecken in den Topf|Vijf vormen, om in een pot te steken
+Plante, grimpante, tuteur, orchidée, pot, cœur, soleil|Plant, climbing, stake, orchid, pot, heart, sun|Pflanze, Kletterpflanze, Stütze, Orchidee, Topf, Herz, Sonne|Plant, klimplant, steun, orchidee, pot, hart, zon
+Piques décoratives pour pots|Decorative plant pot stakes|Deko-Stecker für Blumentöpfe|Decoratieve stekers voor potten
+Des animaux sur une tige|Animals on a stick|Tiere am Stiel|Dieren op een stokje
+Plante, pot, tuteur, animal, fleur, décoration, piquet|Plant, pot, stake, animal, flower, decoration|Pflanze, Topf, Stecker, Tier, Blume, Dekoration|Plant, pot, steker, dier, bloem, versiering
+Jardinière à barrière|Picket fence planter|Pflanzkasten mit Zaun|Plantenbak met hekje
+Entourée d'une petite barrière|Surrounded by a little fence|Von einem kleinen Zaun umgeben|Met een hekje eromheen
+Plante, herbes, basilic, pot, cuisine, balcon|Plant, herbs, basil, pot, kitchen, balcony|Pflanze, Kräuter, Basilikum, Topf, Küche, Balkon|Plant, kruiden, basilicum, pot, keuken, balkon
+Cache-pot à facettes|Faceted plant pot cover|Facetten-Übertopf|Sierpot met facetten
+Cinq, six ou huit faces ajourées|Five, six or eight cut-out faces|Fünf, sechs oder acht durchbrochene Seiten|Vijf, zes of acht opengewerkte zijden
+Plante, pot, fleur, vase, abeille, alvéole|Plant, pot, flower, vase, bee, honeycomb|Pflanze, Topf, Blume, Vase, Biene, Wabe|Plant, pot, bloem, vaas, bij, honingraat
+Gradins pour plantes|Stepped plant stand|Pflanzentreppe|Plantentrap
+Un escalier pour vos pots|A staircase for your pots|Eine Treppe für Ihre Töpfe|Een trapje voor je potten
+Plante, pot, étagère, escalier, marches, fleurs|Plant, pot, shelf, stairs, steps, flowers|Pflanze, Topf, Regal, Treppe, Stufen, Blumen|Plant, pot, rek, trap, treden, bloemen
+Suspension pour plante|Hanging planter|Pflanzenampel|Plantenhanger
+Un porte-pot à accrocher au plafond|A pot holder to hang from the ceiling|Ein Topfhalter für die Decke|Een pothouder voor aan het plafond
+Plante, pot, plafond, suspendre, macramé|Plant, pot, ceiling, hanging, macramé|Pflanze, Topf, Decke, hängend, Makramee|Plant, pot, plafond, hangend, macramé
+Carillon à vent|Wind chime|Windspiel|Windgong
+Des tubes et un animal au bout du fil|Tubes and an animal on a string|Röhren und ein Tier an der Schnur|Buizen en een dier aan een draad
+Vent, musique, tubes, bambou, terrasse, son|Wind, music, tubes, bamboo, terrace, sound|Wind, Musik, Röhren, Bambus, Terrasse, Klang|Wind, muziek, buizen, bamboe, terras, klank
+Girouette|Weather vane|Wetterfahne|Windwijzer
+Une flèche, un coq et les points cardinaux|An arrow, a rooster and the compass points|Pfeil, Hahn und Himmelsrichtungen|Een pijl, een haan en de windrichtingen
+Vent, coq, nord, boussole, toit, météo|Wind, rooster, north, compass, roof, weather|Wind, Hahn, Norden, Kompass, Dach, Wetter|Wind, haan, noorden, kompas, dak, weer
+Cadran solaire|Sundial|Sonnenuhr|Zonnewijzer
+Calculé pour votre latitude|Calculated for your latitude|Für Ihren Breitengrad berechnet|Berekend voor jouw breedtegraad
+Soleil, heure, montre, gnomon, ombre, jardin|Sun, time, watch, gnomon, shadow, garden|Sonne, Zeit, Uhr, Schatten, Garten|Zon, uur, klok, schaduw, tuin
+Boîte à graines|Seed box|Samenbox|Zadendoos
+Les sachets rangés par mois|Seed packets sorted by month|Samentütchen nach Monaten sortiert|Zakjes gesorteerd per maand
+Semis, sachet, potager, intercalaires, rangement|Sowing, packet, vegetable garden, dividers, storage|Aussaat, Tütchen, Gemüsegarten, Trennkarten, Aufbewahrung|Zaaien, zakje, moestuin, tussenbladen, opbergen
+Gabarit de semis|Seed spacing template|Saatschablone|Zaaimal
+Pour semer à la bonne distance|For sowing at the right distance|Für den richtigen Saatabstand|Om op de juiste afstand te zaaien
+Potager, semer, graines, carotte, radis, distance|Vegetable garden, sowing, seeds, carrot, radish, spacing|Gemüsegarten, säen, Samen, Karotte, Radieschen, Abstand|Moestuin, zaaien, zaden, wortel, radijs, afstand
+Mini-serre de fenêtre|Windowsill greenhouse|Mini-Gewächshaus fürs Fenster|Minikas voor de vensterbank
+Un toit ouvrant pour vos semis|An opening roof for your seedlings|Ein Klappdach für Ihre Setzlinge|Een dak dat opengaat voor je zaailingen
+Semis, plantes, fenêtre, plexiglas, potager|Seedlings, plants, window, acrylic, vegetable garden|Setzlinge, Pflanzen, Fenster, Plexiglas, Gemüsegarten|Zaailingen, planten, raam, plexiglas, moestuin
+Puits fleuri|Flower wishing well|Blumenbrunnen|Bloemenput
+Une margelle de pierres et un seau|A stone surround and a bucket|Ein Steinrand und ein Eimer|Een stenen rand en een emmer
+Puits, fleurs, pot, seau, pierres, décoration|Well, flowers, pot, bucket, stones, decoration|Brunnen, Blumen, Topf, Eimer, Steine, Dekoration|Put, bloemen, pot, emmer, stenen, versiering
+Petite barrière à planter|Little garden fence|Kleiner Steckzaun|Klein hekje om te planten
+Des éléments à piquer dans la terre|Panels to push into the soil|Elemente zum Einstecken in die Erde|Elementen om in de grond te steken
+Barrière, clôture, massif, bordure, chat|Fence, border, flower bed, edging, cat|Zaun, Beet, Einfassung, Katze|Hek, omheining, bloemperk, border, kat
+Gamelles surélevées|Raised pet bowls|Erhöhter Futternapf|Verhoogde voerbakken
+Pour manger à la bonne hauteur|For eating at the right height|Zum Fressen in der richtigen Höhe|Om op de juiste hoogte te eten
+Chien, chat, bol, gamelle, repas, animal|Dog, cat, bowl, meal, pet|Hund, Katze, Napf, Futter, Haustier|Hond, kat, kom, voerbak, huisdier
+Cabane pour rongeur|Rodent house|Nagerhaus|Knaagdierhuisje
+Pour hamster, souris ou cochon d'Inde|For hamsters, mice or guinea pigs|Für Hamster, Maus oder Meerschweinchen|Voor hamster, muis of cavia
+Hamster, souris, cobaye, lapin, cage, cachette|Hamster, mouse, guinea pig, rabbit, cage, hideout|Hamster, Maus, Meerschweinchen, Kaninchen, Käfig, Versteck|Hamster, muis, cavia, konijn, kooi, schuilplaats
+Jeu à friandises pour chien|Dog treat puzzle|Leckerlispiel für Hunde|Snackpuzzel voor honden
+Des cachettes à couvercle|Hiding places with lids|Verstecke mit Deckel|Verstopplekjes met deksel
+Chien, jouet, croquettes, réflexion, jeu|Dog, toy, kibble, thinking, game|Hund, Spielzeug, Trockenfutter, Denkspiel|Hond, speelgoed, brokjes, denkspel
+Râtelier à foin|Hay rack|Heuraufe|Hooiruif
+Le foin reste propre et à portée|Hay stays clean and within reach|Das Heu bleibt sauber und griffbereit|Het hooi blijft proper en binnen bereik
+Lapin, cobaye, foin, cage, chinchilla|Rabbit, guinea pig, hay, cage, chinchilla|Kaninchen, Meerschweinchen, Heu, Käfig, Chinchilla|Konijn, cavia, hooi, kooi, chinchilla
+Panneau à planter|Garden sign on a stake|Gartenschild zum Stecken|Tuinbord op een paaltje
+Un texte gravé sur son piquet|Engraved text on a stake|Ein gravierter Text am Pfahl|Een gegraveerde tekst op een paaltje
+Pancarte, chien, portail, potager, piquet, niche|Sign, dog, gate, vegetable garden, stake, kennel|Schild, Hund, Tor, Gemüsegarten, Pfahl, Hundehütte|Bord, hond, poort, moestuin, paaltje, hondenhok
+Cadre photo patte|Paw photo frame|Pfoten-Bilderrahmen|Pootjesfotolijst
+Une photo ronde dans une empreinte|A round photo in a paw print|Ein rundes Foto in einem Pfotenabdruck|Een ronde foto in een pootafdruk
+Chien, chat, photo, souvenir, patte, cadre|Dog, cat, photo, keepsake, paw, frame|Hund, Katze, Foto, Andenken, Pfote, Rahmen|Hond, kat, foto, aandenken, poot, lijst
+Un pied croisé qui tient une soucoupe d'eau ou une coupelle de graines.|A crossed stand that holds a saucer of water or a dish of seeds.|Ein Kreuzfuß, der einen Untersetzer mit Wasser oder eine Schale mit Körnern trägt.|Een kruisvoet die een schotel water of een schaaltje zaden draagt.
+Diamètre de la soucoupe (mm)|Diameter of the saucer (mm)|Durchmesser des Untersetzers (mm)|Diameter van de schotel (mm)
+Motif des pieds|Pattern on the legs|Muster der Füße|Motief van de poten
+Dehors, prenez du contreplaqué, pas du MDF, et passez deux couches de vernis ou d'huile de lin.|Outdoors, use plywood, not MDF, and apply two coats of varnish or linseed oil.|Nehmen Sie für draußen Sperrholz statt MDF und tragen Sie zwei Schichten Lack oder Leinöl auf.|Gebruik buiten multiplex, geen mdf, en breng twee lagen vernis of lijnolie aan.
+Prenez une soucoupe en terre cuite : elle se pose dans l'anneau, sans colle.|Use a terracotta saucer: it sits in the ring, no glue needed.|Nehmen Sie einen Untersetzer aus Terrakotta: Er liegt ohne Kleber im Ring.|Neem een schotel van terracotta: die ligt in de ring, zonder lijm.
+Changez l'eau tous les deux jours, et ne mettez pas plus de 5 cm d'eau.|Change the water every two days and keep it no deeper than 5 cm.|Wechseln Sie das Wasser alle zwei Tage und füllen Sie höchstens 5 cm ein.|Ververs het water om de twee dagen en doe er niet meer dan 5 cm water in.
+Glissez les deux pieds l'un dans l'autre.|Slide the two legs into each other.|Schieben Sie die beiden Füße ineinander.|Schuif de twee poten in elkaar.
+Posez l'anneau sur les tenons et collez.|Place the ring on the tabs and glue.|Setzen Sie den Ring auf die Zapfen und kleben Sie ihn an.|Leg de ring op de pennen en lijm hem vast.
+Soucoupe de|Saucer of|Untersetzer:|Schotel van
+Les sachets de graines rangés par mois de semis, avec des intercalaires.|Seed packets sorted by sowing month, with dividers.|Samentütchen nach Aussaatmonat sortiert, mit Trennkarten.|Zakjes zaad gesorteerd per zaaimaand, met tussenbladen.
+Un sachet de graines fait environ 80 sur 120 mm.|A seed packet measures about 80 by 120 mm.|Ein Samentütchen misst etwa 80 mal 120 mm.|Een zakje zaad meet ongeveer 80 bij 120 mm.
+Intercalaires, séparés par des virgules|Dividers, separated by commas|Trennkarten, durch Kommas getrennt|Tussenbladen, gescheiden door komma's
+Février, Mars, Avril, Mai, Juin, Juillet, Août, Septembre|February, March, April, May, June, July, August, September|Februar, März, April, Mai, Juni, Juli, August, September|Februari, Maart, April, Mei, Juni, Juli, Augustus, September
+Mes graines|My seeds|Meine Samen|Mijn zaden
+Rangez-la au sec et au frais : les graines gardent mieux leur force.|Keep it cool and dry: the seeds stay fresh longer.|Kühl und trocken lagern: So bleiben die Samen länger keimfähig.|Bewaar ze koel en droog: zo blijven de zaden langer kiemkrachtig.
+Les intercalaires glissent dans les fentes, sans colle.|The dividers slide into the slots, without glue.|Die Trennkarten gleiten ohne Kleber in die Schlitze.|De tussenbladen schuiven in de gleuven, zonder lijm.
+Intercalaires trop serrés : allongez la boîte.|Dividers too close together: make the box longer.|Trennkarten zu eng: Verlängern Sie die Box.|Tussenbladen te dicht bij elkaar: maak de doos langer.
+Long côté|Long side|Lange Seite|Lange zijde
+Plantez le fond, le devant et l'arrière dans un long côté.|Insert the base, the front and the back into one long side.|Stecken Sie Boden, Vorder- und Rückseite in eine lange Seite.|Steek de bodem, de voorkant en de achterkant in één lange zijde.
+Posez l'autre long côté et collez.|Add the other long side and glue.|Setzen Sie die andere lange Seite auf und kleben Sie alles.|Leg de andere lange zijde erop en lijm vast.
+Glissez les intercalaires dans leurs fentes, sans colle.|Slide the dividers into their slots, without glue.|Schieben Sie die Trennkarten ohne Kleber in ihre Schlitze.|Schuif de tussenbladen in hun gleuven, zonder lijm.
+Des éléments de barrière à piquer au bord d'un massif ou dans un grand pot.|Fence panels to push in along a flower bed or into a large pot.|Zaunelemente zum Einstecken am Beetrand oder in einen großen Topf.|Hekelementen om langs een bloemperk of in een grote pot te steken.
+Longueur d'un élément (mm)|Length of a panel (mm)|Länge eines Elements (mm)|Lengte van een element (mm)
+Hauteur hors de terre (mm)|Height above the ground (mm)|Höhe über der Erde (mm)|Hoogte boven de grond (mm)
+Nombre d'éléments|Number of panels|Anzahl der Elemente|Aantal elementen
+Chats|Cats|Katzen|Katten
+Les éléments s'accrochent l'un à l'autre par leurs encoches.|The panels hook together by their notches.|Die Elemente werden über ihre Kerben ineinandergehängt.|De elementen haken in elkaar met hun inkepingen.
+Pour un sol dur, faites d'abord les trous avec un tournevis.|In hard soil, make the holes first with a screwdriver.|Bei hartem Boden stechen Sie die Löcher zuerst mit einem Schraubendreher vor.|Maak in harde grond eerst gaatjes met een schroevendraaier.
+Élément de barrière|Fence panel|Zaunelement|Hekelement
+éléments :|panels:|Elemente:|elementen:
+m de barrière.|m of fence.|m Zaun.|m hek.
+Une maisonnette ajourée qui garde les boules de graisse sans filet.|An open little house that holds fat balls without a net.|Ein offenes Häuschen, das Meisenknödel ohne Netz hält.|Een open huisje dat vetbollen zonder netje vasthoudt.
+Nombre de boules|Number of balls|Anzahl der Knödel|Aantal bollen
+Diamètre d'une boule (mm)|Diameter of a ball (mm)|Durchmesser eines Knödels (mm)|Diameter van een bol (mm)
+Achetez des boules sans filet : les oiseaux s'y coincent les pattes.|Buy balls without a net: birds catch their feet in the netting.|Kaufen Sie Knödel ohne Netz: Vögel verfangen sich darin mit den Füßen.|Koop bollen zonder netje: vogels raken er met hun pootjes in verstrikt.
+Une moitié du toit reste sans colle : c'est par là qu'on ajoute une boule.|Leave one half of the roof unglued: that is where you add a ball.|Eine Dachhälfte bleibt ungeklebt: Dort füllen Sie Knödel nach.|Lijm één helft van het dak niet vast: langs daar voeg je een bol toe.
+Barreau|Bar|Sprosse|Spijl
+Plantez le plancher et les barreaux dans une façade.|Insert the floor and the bars into one front.|Stecken Sie Boden und Sprossen in eine Fassade.|Steek de bodem en de spijlen in één gevel.
+Plantez les deux pans du toit. N'en collez qu'un.|Insert the two roof panels. Glue only one.|Stecken Sie beide Dachflächen ein. Kleben Sie nur eine fest.|Steek de twee dakvlakken erin. Lijm er maar één vast.
+Posez l'autre façade et collez.|Add the other front and glue.|Setzen Sie die andere Fassade auf und kleben Sie alles.|Leg de andere gevel erop en lijm vast.
+boules de|balls of|Knödel, Durchmesser|bollen van
+Une cachette pour hamster, souris ou cochon d'Inde, sans fond et facile à soulever.|A hideout for hamsters, mice or guinea pigs, with no floor and easy to lift.|Ein Versteck für Hamster, Maus oder Meerschweinchen, ohne Boden und leicht anzuheben.|Een schuilplaats voor hamster, muis of cavia, zonder bodem en makkelijk op te tillen.
+Taille de la porte|Size of the door|Größe der Tür|Grootte van de deur
+Hamster nain ou souris : 45 mm|Dwarf hamster or mouse: 45 mm|Zwerghamster oder Maus: 45 mm|Dwerghamster of muis: 45 mm
+Hamster doré : 60 mm|Syrian hamster: 60 mm|Goldhamster: 60 mm|Goudhamster: 60 mm
+Cochon d'Inde : 110 mm|Guinea pig: 110 mm|Meerschweinchen: 110 mm|Cavia: 110 mm
+Noisette|Hazel|Krümel|Nootje
+Laissez le bois nu, sans vernis ni peinture à l'intérieur : c'est plus sain pour les animaux. Prenez du contreplaqué, jamais de MDF : les rongeurs le grignotent.|Leave the wood bare, with no varnish or paint inside: it is healthier for the animals. Use plywood, never MDF: rodents will gnaw it.|Lassen Sie das Holz innen roh, ohne Lack oder Farbe: Das ist gesünder für die Tiere. Nehmen Sie Sperrholz, niemals MDF: Nager knabbern daran.|Laat het hout onbehandeld, zonder vernis of verf binnenin: dat is gezonder voor de dieren. Gebruik multiplex, nooit mdf: knaagdieren knabbelen eraan.
+Laissez le bois nu, sans vernis ni peinture à l'intérieur : c'est plus sain pour les animaux. Prenez du contreplaqué, jamais de MDF.|Leave the wood bare, with no varnish or paint inside: it is healthier for the animals. Use plywood, never MDF.|Lassen Sie das Holz innen roh, ohne Lack oder Farbe: Das ist gesünder für die Tiere. Nehmen Sie Sperrholz, niemals MDF.|Laat het hout onbehandeld, zonder vernis of verf binnenin: dat is gezonder voor de dieren. Gebruik multiplex, nooit mdf.
+Laissez le bois nu, sans vernis ni peinture à l'intérieur : c'est plus sain pour les animaux.|Leave the wood bare, with no varnish or paint inside: it is healthier for the animals.|Lassen Sie das Holz innen roh, ohne Lack oder Farbe: Das ist gesünder für die Tiere.|Laat het hout onbehandeld, zonder vernis of verf binnenin: dat is gezonder voor de dieren.
+Collez avec une colle à bois sans solvant, et laissez sécher trois jours.|Use solvent-free wood glue and let it dry for three days.|Kleben Sie mit lösemittelfreiem Holzleim und lassen Sie ihn drei Tage trocknen.|Lijm met houtlijm zonder oplosmiddel en laat drie dagen drogen.
+Remplacez-la quand elle est trop rongée.|Replace it when it has been gnawed too much.|Ersetzen Sie es, wenn es zu stark angeknabbert ist.|Vervang het als het te veel is afgeknaagd.
+Cabane trop étroite pour cette porte : élargissez-la.|House too narrow for this door: make it wider.|Haus zu schmal für diese Tür: Machen Sie es breiter.|Huisje te smal voor deze deur: maak het breder.
+Couchez la façade à plat.|Lay the front flat.|Legen Sie die Fassade flach hin.|Leg de voorgevel plat.
+Plantez les murs et le toit.|Insert the walls and the roof.|Stecken Sie Wände und Dach ein.|Steek de muren en het dak erin.
+Posez le dos et collez.|Add the back and glue.|Setzen Sie die Rückseite auf und kleben Sie alles.|Leg de achterkant erop en lijm vast.
+Porte de|Door of|Tür:|Deur van
+Un cache-pot à six ou huit faces ajourées, avec des feuilles, des abeilles ou des alvéoles.|A plant pot cover with cut-out faces: leaves, honeycomb or flowers.|Ein Übertopf mit durchbrochenen Seiten: Blätter, Waben oder Blüten.|Een sierpot met opengewerkte zijden: bladeren, honingraat of bloemen.
+Nombre de faces|Number of faces|Anzahl der Seiten|Aantal zijden
+Alvéoles|Honeycomb|Waben|Honingraat
+Diamètre du pot (mm)|Diameter of the pot (mm)|Durchmesser des Topfs (mm)|Diameter van de pot (mm)
+Laissez une soucoupe sous le pot : l'eau abîme le bois.|Keep a saucer under the pot: water damages the wood.|Stellen Sie einen Untersetzer unter den Topf: Wasser schadet dem Holz.|Zet een schotel onder de pot: water beschadigt het hout.
+Montez toutes les faces avant de poser la couronne.|Fit all the faces before adding the top ring.|Setzen Sie alle Seiten ein, bevor Sie den oberen Ring auflegen.|Plaats alle zijden voor je de bovenste ring legt.
+Trop grand pour une plaque de 390 mm.|Too large for a 390 mm sheet.|Zu groß für eine 390-mm-Platte.|Te groot voor een plaat van 390 mm.
+Plantez toutes les faces dans les fentes.|Insert all the faces into the slots.|Stecken Sie alle Seiten in die Schlitze.|Steek alle zijden in de gleuven.
+Face|Face|Seite|Zijde
+Pour un pot de|For a pot of|Für einen Topf mit|Voor een pot van
+Un vrai cadran calculé pour votre latitude : il donne l'heure du soleil.|A real sundial calculated for your latitude: it shows solar time.|Eine echte Sonnenuhr, für Ihren Breitengrad berechnet: Sie zeigt die Sonnenzeit.|Een echte zonnewijzer, berekend voor jouw breedtegraad: hij geeft de zonnetijd.
+Votre latitude (degrés nord)|Your latitude (degrees north)|Ihr Breitengrad (Grad Nord)|Jouw breedtegraad (graden noord)
+Bruxelles : 50,8. Paris : 48,9. Genève : 46,2.|London: 51.5. Edinburgh: 55.9. New York: 40.7.|Berlin: 52,5. München: 48,1. Wien: 48,2.|Brussel: 50,8. Amsterdam: 52,4. Antwerpen: 51,2.
+Heures gravées|Engraved hours|Gravierte Stunden|Gegraveerde uren
+Heure d'été|Solar time plus one hour|Sommerzeit|Zomertijd
+Heure d'hiver|Solar time|Winterzeit|Wintertijd
+Devise|Motto|Spruch|Spreuk
+Je ne compte que les heures claires|I only count the sunny hours|Ich zähle nur die heiteren Stunden|Ik tel alleen de zonnige uren
+Posez-le bien à plat, la pointe haute de l'aiguille vers le nord.|Set it perfectly level, with the high end of the pointer facing north.|Stellen Sie sie genau waagerecht auf, die hohe Spitze des Zeigers nach Norden.|Zet hem goed vlak, met de hoge punt van de wijzer naar het noorden.
+L'heure du soleil peut différer de votre montre d'une demi-heure ou plus, selon le lieu et la saison.|Solar time can differ from your watch by half an hour or more, depending on the place and season.|Die Sonnenzeit kann je nach Ort und Jahreszeit eine halbe Stunde oder mehr von Ihrer Uhr abweichen.|De zonnetijd kan een half uur of meer verschillen van je horloge, naargelang de plaats en het seizoen.
+Aiguille|Pointer|Zeiger|Wijzer
+Cadran|Dial|Zifferblatt|Wijzerplaat
+Dessous|Underside|Unterseite|Onderkant
+Collez les deux disques, fentes bien alignées.|Glue the two discs, with the slots lined up.|Kleben Sie die beiden Scheiben, die Schlitze genau übereinander.|Lijm de twee schijven, met de gleuven precies boven elkaar.
+Plantez l'aiguille bien droite et collez.|Insert the pointer upright and glue.|Stecken Sie den Zeiger gerade ein und kleben Sie ihn fest.|Steek de wijzer recht erin en lijm hem vast.
+Aiguille inclinée de|Pointer angle:|Neigung des Zeigers:|Hoek van de wijzer:
+degrés.|degrees.|Grad.|graden.
+La photo de votre compagnon dans une grande empreinte, avec son nom.|A photo of your companion in a large paw print, with its name.|Das Foto Ihres Lieblings in einem großen Pfotenabdruck, mit seinem Namen.|De foto van je maatje in een grote pootafdruk, met zijn naam.
+Caramel|Caramel|Karamell|Karamel
+Le meilleur des chats|The best cat ever|Die beste Katze der Welt|De beste kat ooit
+Diamètre de la photo (mm)|Diameter of the photo (mm)|Durchmesser des Fotos (mm)|Diameter van de foto (mm)
+Découpez la photo un peu plus grande que le rond du milieu.|Cut the photo slightly larger than the round opening.|Schneiden Sie das Foto etwas größer als den Kreis in der Mitte zu.|Knip de foto iets groter dan de cirkel in het midden.
+La photo se glisse par le haut, entre le dos et la face.|The photo slides in from the top, between the back and the front.|Das Foto wird von oben zwischen Rückseite und Vorderseite geschoben.|De foto schuift er langs boven in, tussen de achterkant en de voorkant.
+Glissez le pied dans la fente du dos.|Slide the stand into the slot in the back.|Stecken Sie den Fuß in den Schlitz der Rückseite.|Schuif de voet in de gleuf van de achterkant.
+Logement de la photo|Photo slot layer|Fotofach|Fotovak
+Collez le logement sur le dos.|Glue the photo slot layer onto the back.|Kleben Sie das Fotofach auf die Rückseite.|Lijm het fotovak op de achterkant.
+Collez la face par-dessus.|Glue the front on top.|Kleben Sie die Vorderseite darauf.|Lijm de voorkant erbovenop.
+Plantez le pied dans le dos.|Insert the stand into the back.|Stecken Sie den Fuß in die Rückseite.|Steek de voet in de achterkant.
+Photo ronde de|Round photo of|Rundes Foto:|Ronde foto van
+Des tubes qui tintent autour d'un battant, avec un animal qui prend le vent.|Tubes that ring around a clapper, with an animal that catches the wind.|Röhren, die um einen Klöppel klingen, mit einem Tier, das den Wind fängt.|Buizen die klinken rond een klepel, met een dier dat wind vangt.
+Diamètre du plateau (mm)|Diameter of the top (mm)|Durchmesser der Platte (mm)|Diameter van de bovenplaat (mm)
+Longueur du plus grand tube (mm)|Length of the longest tube (mm)|Länge der längsten Röhre (mm)|Lengte van de langste buis (mm)
+Silhouette en bas|Silhouette at the bottom|Silhouette unten|Silhouet onderaan
+Battant|Clapper|Klöppel|Klepel
+Les tubes sont en aluminium, en cuivre ou en bambou : percez-les à 22 % de leur longueur, ils sonnent mieux.|Use aluminium, copper or bamboo tubes: drill them at 22% of their length for the best sound.|Nehmen Sie Röhren aus Aluminium, Kupfer oder Bambus: Bei 22 % ihrer Länge durchbohrt klingen sie am besten.|Gebruik buizen van aluminium, koper of bamboe: boor ze op 22% van hun lengte, dan klinken ze beter.
+Prenez du fil de pêche : il ne pourrit pas.|Use fishing line: it does not rot.|Nehmen Sie Angelschnur: Sie verrottet nicht.|Gebruik visdraad: die rot niet.
+tubes de|tubes of|Röhren:|buizen van
+Une plaque percée pour semer tous les légumes à la bonne distance.|A drilled plate for sowing every vegetable at the right distance.|Eine Lochplatte, um jedes Gemüse im richtigen Abstand zu säen.|Een plaat met gaten om alle groenten op de juiste afstand te zaaien.
+Côté (mm)|Side (mm)|Seite (mm)|Zijde (mm)
+Distance entre deux graines|Distance between two seeds|Abstand zwischen zwei Samen|Afstand tussen twee zaden
+2,5 cm : carottes, radis|2.5 cm: carrots, radishes|2,5 cm: Karotten, Radieschen|2,5 cm: wortelen, radijzen
+5 cm : oignons, épinards|5 cm: onions, spinach|5 cm: Zwiebeln, Spinat|5 cm: uien, spinazie
+7,5 cm : betteraves, haricots|7.5 cm: beetroot, beans|7,5 cm: Rote Bete, Bohnen|7,5 cm: bieten, bonen
+10 cm : ail, pois|10 cm: garlic, peas|10 cm: Knoblauch, Erbsen|10 cm: knoflook, erwten
+15 cm : salades|15 cm: lettuce|15 cm: Salat|15 cm: sla
+En quinconce|Staggered|Versetzt|Verspringend
+En lignes|In rows|In Reihen|In rijen
+Posez la plaque sur la terre ratissée, percez avec un crayon, semez, puis retirez-la.|Lay the plate on raked soil, make holes with a pencil, sow, then lift it off.|Legen Sie die Platte auf die geharkte Erde, stechen Sie mit einem Bleistift vor, säen Sie und nehmen Sie sie ab.|Leg de plaat op de geharkte grond, prik met een potlood, zaai en haal ze dan weg.
+Les encoches des bords servent à la placer juste à côté du semis précédent.|The notches on the edges help you place it right next to the previous sowing.|Mit den Kerben am Rand legen Sie sie genau neben die vorige Aussaat.|Met de inkepingen aan de rand leg je ze precies naast het vorige zaaisel.
+Plantez la poignée et collez.|Insert the handle and glue.|Stecken Sie den Griff ein und kleben Sie ihn fest.|Steek het handvat erin en lijm het vast.
+Un support à la bonne hauteur pour les gamelles du chien ou du chat.|A stand at the right height for the dog's or cat's bowls.|Ein Ständer in der richtigen Höhe für die Näpfe von Hund oder Katze.|Een standaard op de juiste hoogte voor de voerbakken van hond of kat.
+Nombre de gamelles|Number of bowls|Anzahl der Näpfe|Aantal voerbakken
+Diamètre sous le bord (mm)|Diameter below the rim (mm)|Durchmesser unter dem Rand (mm)|Diameter onder de rand (mm)
+Mesurez la gamelle juste sous son bord.|Measure the bowl just below its rim.|Messen Sie den Napf direkt unter dem Rand.|Meet de voerbak net onder de rand.
+Nom de l'animal|Name of the pet|Name des Tiers|Naam van het dier
+Rex|Rex|Rex|Rex
+Demandez au vétérinaire la bonne hauteur pour un grand chien.|Ask your vet about the right height for a large dog.|Fragen Sie bei einem großen Hund den Tierarzt nach der richtigen Höhe.|Vraag de dierenarts naar de juiste hoogte voor een grote hond.
+Un vernis pour jouets protège le bois des éclaboussures.|A toy-safe varnish protects the wood from splashes.|Ein für Spielzeug geeigneter Lack schützt das Holz vor Spritzern.|Een vernis voor speelgoed beschermt het hout tegen spatten.
+Collez des patins en feutre ou en caoutchouc sous les pieds.|Stick felt or rubber pads under the feet.|Kleben Sie Filz- oder Gummigleiter unter die Füße.|Kleef vilten of rubberen dopjes onder de poten.
+Trop long pour une plaque de 390 mm : prenez des gamelles plus petites ou une de moins.|Too long for a 390 mm sheet: use smaller bowls or one fewer.|Zu lang für eine 390-mm-Platte: Nehmen Sie kleinere Näpfe oder einen weniger.|Te lang voor een plaat van 390 mm: neem kleinere voerbakken of één minder.
+Couchez une façade à plat.|Lay one front flat.|Legen Sie eine Fassade flach hin.|Leg één gevel plat.
+Plantez les deux côtés.|Insert the two sides.|Stecken Sie die beiden Seiten ein.|Steek de twee zijkanten erin.
+Posez l'autre façade.|Add the other front.|Setzen Sie die andere Fassade auf.|Leg de andere gevel erop.
+Posez le dessus sur les tenons et collez.|Place the top on the tabs and glue.|Setzen Sie die Oberseite auf die Zapfen und kleben Sie sie fest.|Leg de bovenkant op de pennen en lijm vast.
+Une flèche et un animal qui tournent avec le vent, au-dessus des points cardinaux.|An arrow and an animal that turn with the wind, above the compass points.|Ein Pfeil und ein Tier, die sich im Wind drehen, über den Himmelsrichtungen.|Een pijl en een dier die met de wind meedraaien, boven de windrichtingen.
+Longueur de la flèche (mm)|Length of the arrow (mm)|Länge des Pfeils (mm)|Lengte van de pijl (mm)
+Hauteur du dessin (mm)|Height of the design (mm)|Höhe des Motivs (mm)|Hoogte van de tekening (mm)
+Flèche|Arrow|Pfeil|Pijl
+Il faut une tige ronde de 6 mm et une perle : la flèche tourne sur la perle.|You need a 6 mm round rod and a bead: the arrow turns on the bead.|Sie brauchen einen runden 6-mm-Stab und eine Perle: Der Pfeil dreht sich auf der Perle.|Je hebt een ronde staaf van 6 mm en een kraal nodig: de pijl draait op de kraal.
+Tournez la croix pour que le N regarde le nord, avec la boussole du téléphone.|Turn the cross so that the N faces north, using your phone's compass.|Drehen Sie das Kreuz mithilfe des Handykompasses so, dass das N nach Norden zeigt.|Draai het kruis zodat de N naar het noorden wijst, met het kompas van je telefoon.
+Croix, est et ouest|Cross, east and west|Kreuz, Ost und West|Kruis, oost en west
+Croix, nord et sud|Cross, north and south|Kreuz, Nord und Süd|Kruis, noord en zuid
+Collez une joue de chaque côté de la flèche : la tige passe entre les deux.|Glue a cheek plate on each side of the arrow: the rod passes between them.|Kleben Sie auf jede Seite des Pfeils eine Wange: Der Stab läuft dazwischen.|Lijm aan elke kant van de pijl een wang: de staaf loopt ertussen.
+Enfilez et collez les deux croix sur la tige.|Slide the two crosses onto the rod and glue them.|Schieben Sie die beiden Kreuzteile auf den Stab und kleben Sie sie fest.|Schuif de twee kruisdelen op de staaf en lijm ze vast.
+Croisez les pieds et collez la tige au milieu.|Cross the feet and glue the rod in the middle.|Stecken Sie die Füße über Kreuz und kleben Sie den Stab in die Mitte.|Kruis de voeten en lijm de staaf in het midden.
+Tige à couper à|Cut the rod to|Stab zuschneiden auf|Staaf afzagen op
+Un petit escalier à pots, pour que chaque plante ait sa part de lumière.|A little staircase for pots, so every plant gets its share of light.|Eine kleine Topftreppe, damit jede Pflanze genug Licht bekommt.|Een trapje voor potten, zodat elke plant genoeg licht krijgt.
+Nombre de marches|Number of steps|Anzahl der Stufen|Aantal treden
+Profondeur d'une marche (mm)|Depth of a step (mm)|Tiefe einer Stufe (mm)|Diepte van een trede (mm)
+Hauteur d'une marche (mm)|Height of a step (mm)|Höhe einer Stufe (mm)|Hoogte van een trede (mm)
+Marche|Step|Stufe|Trede
+Mettez une soucoupe sous chaque pot.|Put a saucer under each pot.|Stellen Sie einen Untersetzer unter jeden Topf.|Zet een schotel onder elke pot.
+Pour des pots lourds, prenez du bois de 5 mm.|For heavy pots, use 5 mm wood.|Nehmen Sie für schwere Töpfe 5 mm dickes Holz.|Gebruik voor zware potten hout van 5 mm.
+Côtés trop grands : réduisez les marches.|Sides too large: reduce the steps.|Seiten zu groß: Verkleinern Sie die Stufen.|Zijkanten te groot: maak de treden kleiner.
+Contremarche|Riser|Setzstufe|Stootbord
+Plantez les marches et les contremarches.|Insert the steps and the risers.|Stecken Sie Stufen und Setzstufen ein.|Steek de treden en de stootborden erin.
+Posez l'autre côté et collez.|Add the other side and glue.|Setzen Sie die andere Seite auf und kleben Sie alles.|Leg de andere zijkant erop en lijm vast.
+Une maison à étages pour les abeilles sauvages, les coccinelles et les perce-oreilles.|A house with several floors for wild bees, ladybirds and earwigs.|Ein Haus mit Etagen für Wildbienen, Marienkäfer und Ohrwürmer.|Een huis met verdiepingen voor wilde bijen, lieveheersbeestjes en oorwormen.
+Hauteur des étages (mm)|Height of the floors (mm)|Höhe der Etagen (mm)|Hoogte van de verdiepingen (mm)
+Cases par étage|Compartments per floor|Fächer pro Etage|Vakken per verdieping
+Remplissez les cases de tiges creuses, de pommes de pin, de paille et de bois percé.|Fill the compartments with hollow stems, pine cones, straw and drilled wood.|Füllen Sie die Fächer mit hohlen Stängeln, Zapfen, Stroh und gebohrtem Holz.|Vul de vakken met holle stengels, dennenappels, stro en hout met gaatjes.
+Accrochez-le au soleil du matin, à l'abri du vent, à un mètre du sol au moins.|Hang it in the morning sun, out of the wind, at least one metre above the ground.|Hängen Sie es in die Morgensonne, windgeschützt und mindestens einen Meter über dem Boden.|Hang het in de ochtendzon, uit de wind, minstens een meter boven de grond.
+Fronton|Gable|Giebel|Topgevel
+Façade percée|Drilled panel|Gelochte Platte|Plaat met gaatjes
+Croisez les étages et les cloisons comme une grille.|Interlock the floors and partitions like a grid.|Stecken Sie Etagen und Trennwände wie ein Gitter ineinander.|Kruis de verdiepingen en de tussenschotten als een rooster.
+Emboîtez la grille dans le dos.|Fit the grid into the back.|Stecken Sie das Gitter in die Rückwand.|Steek het rooster in de achterkant.
+Plantez les pans de toit dans le dos, puis fermez avec le fronton.|Insert the roof panels into the back, then close with the gable.|Stecken Sie die Dachflächen in die Rückwand und schließen Sie mit dem Giebel.|Steek de dakvlakken in de achterkant en sluit af met de topgevel.
+Glissez les façades percées dans leurs cases.|Slide the drilled panels into their compartments.|Schieben Sie die gelochten Platten in ihre Fächer.|Schuif de platen met gaatjes in hun vakken.
+Une jardinière entourée d'une petite barrière blanche, pour les herbes de cuisine.|A planter with a little white fence around it, for kitchen herbs.|Ein Pflanzkasten mit kleinem weißem Zaun, für Küchenkräuter.|Een plantenbak met een wit hekje eromheen, voor keukenkruiden.
+Pointe des planches|Tips of the boards|Spitzen der Latten|Punten van de latten
+Basilic, thym, persil|Basil, thyme, parsley|Basilikum, Thymian, Petersilie|Basilicum, tijm, peterselie
+Mettez les pots dedans, avec une soucoupe : la terre ne doit pas toucher le bois.|Put the pots inside with a saucer: soil should not touch the wood.|Stellen Sie die Töpfe mit Untersetzer hinein: Die Erde darf das Holz nicht berühren.|Zet de potten erin met een schotel: de aarde mag het hout niet raken.
+Petit côté|Short side|Kurze Seite|Korte zijde
+Barrière|Fence|Zaun|Hekje
+Plantez le fond et les petits côtés dans une barrière.|Insert the base and the short sides into one fence.|Stecken Sie Boden und kurze Seiten in einen Zaun.|Steek de bodem en de korte zijden in één hekje.
+Posez l'autre barrière et collez.|Add the other fence and glue.|Setzen Sie den anderen Zaun auf und kleben Sie alles.|Leg het andere hekje erop en lijm vast.
+Des cachettes à couvercle : le chien doit réfléchir pour trouver ses croquettes.|Hiding places with lids: the dog has to think to find its treats.|Verstecke mit Deckel: Der Hund muss nachdenken, um sein Futter zu finden.|Verstopplekjes met deksel: de hond moet nadenken om zijn brokjes te vinden.
+Cachettes par rangée|Hiding places per row|Verstecke pro Reihe|Verstopplekjes per rij
+Nombre de rangées|Number of rows|Anzahl der Reihen|Aantal rijen
+Diamètre d'une cachette (mm)|Diameter of a hiding place (mm)|Durchmesser eines Verstecks (mm)|Diameter van een verstopplekje (mm)
+Profondeur, en épaisseurs de bois|Depth, in layers of wood|Tiefe, in Holzschichten|Diepte, in lagen hout
+Nom du chien|Name of the dog|Name des Hundes|Naam van de hond
+Restez à côté pendant le jeu, et rangez-le après. Ce n'est pas un jouet à mâcher.|Stay close during the game and put it away afterwards. It is not a chew toy.|Bleiben Sie beim Spielen dabei und räumen Sie es danach weg. Es ist kein Kauspielzeug.|Blijf erbij tijdens het spel en berg het daarna op. Het is geen kauwspeeltje.
+Commencez sans couvercle, puis ajoutez-en un ou deux.|Start without lids, then add one or two.|Beginnen Sie ohne Deckel und nehmen Sie dann einen oder zwei dazu.|Begin zonder deksels en voeg er dan een of twee toe.
+Plaque percée|Drilled layer|Gelochte Schicht|Laag met gaten
+Plaque du dessus|Top layer|Obere Schicht|Bovenste laag
+Collez le fond, les plaques percées, puis la plaque du dessus.|Glue the base, the drilled layers, then the top layer.|Kleben Sie den Boden, die gelochten Schichten und dann die obere Schicht.|Lijm de bodem, de lagen met gaten en dan de bovenste laag.
+Collez deux boutons sur chaque couvercle.|Glue two knobs onto each lid.|Kleben Sie zwei Knöpfe auf jeden Deckel.|Lijm twee knoppen op elk deksel.
+cachettes de|hiding places of|Verstecke:|verstopplekjes van
+Un abri haut et étroit, avec des fentes juste assez larges pour les papillons.|A tall, narrow shelter with slots just wide enough for butterflies.|Ein hoher, schmaler Unterschlupf mit Schlitzen, gerade breit genug für Schmetterlinge.|Een hoge, smalle schuilplaats met gleuven net breed genoeg voor vlinders.
+Mettez quelques branches et des feuilles sèches à l'intérieur.|Put a few twigs and dry leaves inside.|Legen Sie ein paar Zweige und trockene Blätter hinein.|Leg er enkele takjes en droge bladeren in.
+Placez-la près des fleurs, au soleil, à un mètre du sol.|Place it near flowers, in the sun, one metre above the ground.|Hängen Sie es nah an Blumen in die Sonne, einen Meter über dem Boden.|Plaats het bij de bloemen, in de zon, een meter boven de grond.
+Plantez le plancher, les parois et le toit.|Insert the floor, the walls and the roof.|Stecken Sie Boden, Wände und Dach ein.|Steek de bodem, de wanden en het dak erin.
+Posez le dos sur les tenons. Une vis suffit : il se retire pour le nettoyage.|Place the back on the tabs. One screw is enough: it comes off for cleaning.|Setzen Sie die Rückwand auf die Zapfen. Eine Schraube genügt: Zum Reinigen lässt sie sich abnehmen.|Leg de achterkant op de pennen. Eén schroef volstaat: hij gaat eraf om schoon te maken.
+entrées de 8 mm.|entrances of 8 mm.|Eingänge von 8 mm.|ingangen van 8 mm.
+Les graines descendent toutes seules : à remplir une fois par semaine.|The seeds slide down on their own: fill it once a week.|Die Körner rutschen von selbst nach: einmal pro Woche auffüllen.|De zaden zakken vanzelf: één keer per week bijvullen.
+Profondeur du plateau (mm)|Depth of the tray (mm)|Tiefe der Schale (mm)|Diepte van het plateau (mm)
+À table !|Dinner time!|Essen ist fertig!|Aan tafel!
+Le toit se pose sans colle : soulevez-le pour remplir.|The roof rests without glue: lift it to refill.|Das Dach liegt ohne Kleber auf: Zum Auffüllen anheben.|Het dak ligt er los op: til het op om bij te vullen.
+Nettoyez-la à l'eau chaude une fois par mois, pour la santé des oiseaux.|Clean it with hot water once a month, for the birds' health.|Reinigen Sie ihn einmal im Monat mit heißem Wasser, der Gesundheit der Vögel zuliebe.|Maak hem één keer per maand schoon met heet water, voor de gezondheid van de vogels.
+Paroi en pente|Sloping wall|Schräge Wand|Schuine wand
+Plantez le plancher, les rebords et les deux parois en pente dans un côté.|Insert the floor, the edges and the two sloping walls into one side.|Stecken Sie Boden, Ränder und die beiden schrägen Wände in eine Seite.|Steek de bodem, de randen en de twee schuine wanden in één zijkant.
+Collez les deux pans du toit l'un à l'autre, et posez-les dessus sans les coller.|Glue the two roof halves together and rest them on top without gluing.|Kleben Sie die beiden Dachhälften aneinander und legen Sie sie ohne Kleber auf.|Lijm de twee dakhelften aan elkaar en leg ze er los op.
+Réserve d'environ|Holds about|Vorrat: etwa|Voorraad van ongeveer
+Une petite serre à toit ouvrant pour les semis du rebord de fenêtre.|A small greenhouse with an opening roof for seedlings on the windowsill.|Ein kleines Gewächshaus mit Klappdach für Setzlinge auf der Fensterbank.|Een kleine kas met een dak dat opengaat, voor zaailingen op de vensterbank.
+Collez du film plastique transparent ou du plexiglas fin derrière chaque cadre.|Stick clear plastic film or thin acrylic behind each frame.|Kleben Sie durchsichtige Folie oder dünnes Plexiglas hinter jeden Rahmen.|Kleef doorzichtige folie of dun plexiglas achter elk kader.
+Ouvrez un pan du toit quand il fait chaud : il est posé sans colle.|Open one roof half when it is hot: it rests without glue.|Öffnen Sie bei Wärme eine Dachhälfte: Sie liegt ohne Kleber auf.|Open een dakhelft als het warm is: ze ligt er los op.
+Mettez un plateau étanche au fond.|Put a waterproof tray in the bottom.|Legen Sie eine wasserdichte Schale auf den Boden.|Leg een waterdichte bak op de bodem.
+Mur vitré|Glazed wall|Glaswand|Glazen wand
+Faîtière|Ridge beam|Firstbalken|Nokbalk
+Pan vitré|Glazed roof panel|Glasdachfläche|Glazen dakvlak
+Plantez le fond, les murs et la faîtière dans un pignon.|Insert the base, the walls and the ridge beam into one gable.|Stecken Sie Boden, Wände und Firstbalken in einen Giebel.|Steek de bodem, de wanden en de nokbalk in één topgevel.
+Posez l'autre pignon et collez.|Add the other gable and glue.|Setzen Sie den anderen Giebel auf und kleben Sie alles.|Leg de andere topgevel erop en lijm vast.
+Collez le film derrière les cadres, puis posez les deux pans du toit.|Stick the film behind the frames, then add the two roof halves.|Kleben Sie die Folie hinter die Rahmen und legen Sie die beiden Dachhälften auf.|Kleef de folie achter de kaders en leg de twee dakhelften erop.
+Place au sol :|Floor space:|Bodenfläche:|Vloeroppervlak:
+Un panneau gravé sur son piquet, pour le portail, le potager ou la niche.|An engraved sign on a stake, for the gate, the vegetable garden or the kennel.|Ein graviertes Schild am Pfahl, für Tor, Gemüsegarten oder Hundehütte.|Een gegraveerd bord op een paaltje, voor de poort, de moestuin of het hondenhok.
+Attention au chien|Beware of the dog|Vorsicht, Hund|Pas op voor de hond
+Il est très câlin|He loves cuddles|Er kuschelt gern|Hij knuffelt graag
+Pour le portail, remplacez le piquet par deux vis.|For a gate, use two screws instead of the stake.|Am Tor nehmen Sie statt des Pfahls zwei Schrauben.|Gebruik aan een poort twee schroeven in plaats van het paaltje.
+Gravez assez profond : le texte se lira encore après quelques hivers.|Engrave deeply enough: the text will still be readable after a few winters.|Gravieren Sie tief genug: Der Text bleibt auch nach einigen Wintern lesbar.|Graveer diep genoeg: de tekst blijft ook na enkele winters leesbaar.
+Piquet|Stake|Pfahl|Paaltje
+Renfort|Brace|Verstärkung|Versteviging
+Couchez le panneau, texte dessous.|Lay the sign down, text underneath.|Legen Sie das Schild hin, Text nach unten.|Leg het bord neer, tekst naar onder.
+Collez le piquet au milieu, puis le renfort en travers.|Glue the stake in the middle, then the brace across it.|Kleben Sie den Pfahl in die Mitte und die Verstärkung quer darüber.|Lijm het paaltje in het midden en dan de versteviging dwars erover.
+Des animaux et des fleurs sur une tige, à piquer dans les pots de fleurs.|Animals and flowers on a stick, to push into flower pots.|Tiere und Blumen am Stiel, zum Einstecken in Blumentöpfe.|Dieren en bloemen op een stokje, om in bloempotten te steken.
+Longueur de la tige (mm)|Length of the stem (mm)|Länge des Stiels (mm)|Lengte van het stokje (mm)
+Peignez les deux faces : on les voit de partout.|Paint both sides: they can be seen from everywhere.|Bemalen Sie beide Seiten: Man sieht sie von überall.|Schilder beide kanten: je ziet ze van overal.
+Une goutte de colle sur la pointe évite que le bois boive l'eau de la terre.|A drop of glue on the tip stops the wood from soaking up water from the soil.|Ein Tropfen Leim auf der Spitze verhindert, dass das Holz Wasser aus der Erde zieht.|Een druppel lijm op de punt voorkomt dat het hout water uit de grond opzuigt.
+Pique|Stake|Stecker|Steker
+Choisissez au moins un dessin.|Choose at least one design.|Wählen Sie mindestens ein Motiv.|Kies minstens één tekening.
+piques de|stakes of|Stecker:|stekers van
+Un petit puits de pierres avec son toit et son seau, à remplir de fleurs.|A little stone well with a roof and bucket, to fill with flowers.|Ein kleiner Steinbrunnen mit Dach und Eimer, zum Bepflanzen mit Blumen.|Een stenen putje met dak en emmer, om met bloemen te vullen.
+Hauteur de la margelle (mm)|Height of the stone wall (mm)|Höhe der Mauer (mm)|Hoogte van het muurtje (mm)
+Hauteur des poteaux (mm)|Height of the posts (mm)|Höhe der Pfosten (mm)|Hoogte van de palen (mm)
+Mettez un pot avec sa soucoupe dans le puits.|Put a pot with its saucer in the well.|Stellen Sie einen Topf mit Untersetzer in den Brunnen.|Zet een pot met schotel in de put.
+La margelle est faite d'anneaux empilés : tournez chacun d'une demi-pierre avant de coller.|The wall is made of stacked rings: the stones shift by half a stone every two rings.|Die Mauer besteht aus gestapelten Ringen: Alle zwei Ringe sind die Steine um einen halben Stein versetzt.|Het muurtje bestaat uit gestapelde ringen: om de twee ringen verspringen de stenen een halve steen.
+La margelle est faite d'anneaux empilés : les pierres se décalent d'une demi-pierre tous les deux anneaux.|The wall is made of stacked rings: the stones shift by half a stone every two rings.|Die Mauer besteht aus gestapelten Ringen: Alle zwei Ringe sind die Steine um einen halben Stein versetzt.|Het muurtje bestaat uit gestapelde ringen: om de twee ringen verspringen de stenen een halve steen.
+Anneau de pierres|Stone ring|Steinring|Stenen ring
+Margelle|Well coping|Brunnenrand|Putrand
+Poteau|Post|Pfosten|Paal
+Posez le socle à plat et plantez les deux poteaux à sec, pour garder l'alignement.|Lay the base flat and insert the two posts dry, to keep everything lined up.|Legen Sie den Sockel flach hin und stecken Sie die Pfosten trocken ein, damit alles fluchtet.|Leg de voet plat en steek de twee palen er droog in, om alles op één lijn te houden.
+Empilez et collez les anneaux.|Stack and glue the rings.|Stapeln und kleben Sie die Ringe.|Stapel en lijm de ringen.
+Collez la margelle.|Glue the coping.|Kleben Sie den Brunnenrand auf.|Lijm de putrand.
+Plantez le toit entre les poteaux, et collez les poteaux.|Fit the roof between the posts, and glue the posts.|Stecken Sie das Dach zwischen die Pfosten und kleben Sie die Pfosten fest.|Steek het dak tussen de palen en lijm de palen vast.
+anneaux. Axe du seau : tige de 6 mm,|rings. Bucket axle: 6 mm rod,|Ringe. Eimerachse: 6-mm-Stab,|ringen. As van de emmer: staaf van 6 mm,
+Le foin reste propre et à portée des lapins, des cobayes et des chinchillas.|Hay stays clean and within reach of rabbits, guinea pigs and chinchillas.|Das Heu bleibt sauber und griffbereit für Kaninchen, Meerschweinchen und Chinchillas.|Het hooi blijft proper en binnen bereik van konijnen, cavia's en chinchilla's.
+Profondeur en haut (mm)|Depth at the top (mm)|Tiefe oben (mm)|Diepte bovenaan (mm)
+Espace entre deux barreaux (mm)|Space between two bars (mm)|Abstand zwischen zwei Stäben (mm)|Afstand tussen twee spijlen (mm)
+Fixez-le à la cage par les trous du dos, à hauteur de tête.|Fix it to the cage through the holes in the back, at head height.|Befestigen Sie sie durch die Löcher in der Rückwand in Kopfhöhe am Käfig.|Bevestig ze aan de kooi met de gaten achteraan, op kophoogte.
+Vérifiez qu'aucune tête ne passe entre les barreaux.|Check that no head can fit between the bars.|Prüfen Sie, dass kein Kopf zwischen die Stäbe passt.|Controleer dat er geen kop tussen de spijlen past.
+Grille|Grille|Gitter|Rooster
+Plantez le dos et la grille.|Insert the back and the grille.|Stecken Sie Rückwand und Gitter ein.|Steek de achterkant en het rooster erin.
+Barreaux espacés de|Bars spaced|Stababstand:|Afstand tussen de spijlen:
+Un porte-pot en bois à accrocher au plafond avec trois cordelettes.|A wooden pot holder to hang from the ceiling with three cords.|Ein Topfhalter aus Holz, der mit drei Schnüren an der Decke hängt.|Een houten pothouder die met drie koordjes aan het plafond hangt.
+Forme des montants|Shape of the uprights|Form der Streben|Vorm van de stijlen
+Nombre de montants|Number of uprights|Anzahl der Streben|Aantal stijlen
+Une cordelette solide de 3 mm suffit. Faites un double nœud sous l'anneau.|A strong 3 mm cord is enough. Tie a double knot under the ring.|Eine feste 3-mm-Schnur genügt. Machen Sie unter dem Ring einen Doppelknoten.|Een stevig koordje van 3 mm volstaat. Leg een dubbele knoop onder de ring.
+Vérifiez que le crochet du plafond porte le pot plein d'eau.|Check that the ceiling hook can carry the pot when freshly watered.|Prüfen Sie, ob der Deckenhaken den frisch gegossenen Topf trägt.|Controleer of de plafondhaak de pot met water kan dragen.
+Gardez une soucoupe dans le fond.|Keep a saucer in the bottom.|Lassen Sie einen Untersetzer auf dem Boden.|Laat een schotel op de bodem staan.
+Plantez tous les montants.|Insert all the uprights.|Stecken Sie alle Streben ein.|Steek alle stijlen erin.
+Un petit treillis à planter dans un pot, pour les grimpantes et les orchidées.|A small trellis to push into a pot, for climbers and orchids.|Ein kleines Rankgitter zum Einstecken in den Topf, für Kletterpflanzen und Orchideen.|Een klein klimrek om in een pot te steken, voor klimplanten en orchideeën.
+Éventail|Fan|Fächer|Waaier
+Largeur des barreaux (mm)|Width of the bars (mm)|Breite der Stäbe (mm)|Breedte van de spijlen (mm)
+Enfoncez les pieds de 8 cm au moins dans la terre.|Push the legs at least 8 cm into the soil.|Stecken Sie die Füße mindestens 8 cm tief in die Erde.|Steek de poten minstens 8 cm diep in de aarde.
+Attachez les tiges avec un lien souple, sans serrer.|Tie the stems loosely with a soft tie.|Binden Sie die Triebe locker mit einem weichen Band an.|Bind de stengels losjes vast met een zacht lint.
+Treillis|Trellis|Rankgitter|Klimrek
+À enfoncer de|Push in by|Einstecktiefe:|Insteekdiepte:
+Un cache-pot à cinq, six ou huit faces ajourées, avec des feuilles, des fleurs ou des alvéoles.|A plant pot cover with five, six or eight cut-out faces: leaves, flowers or honeycomb.|Ein Übertopf mit fünf, sechs oder acht durchbrochenen Seiten: Blätter, Blüten oder Waben.|Een sierpot met vijf, zes of acht opengewerkte zijden: bladeren, bloemen of honingraat.
