@@ -380,6 +380,22 @@
      "p": "ajouts/coupe-bandes-mybqaszu3.svg"
     }
    ]
+  },
+  "camion-route": {
+   "ph": [
+    {
+     "p": "ajouts/camion-route-mybqdpbk0.svg"
+    },
+    {
+     "p": "ajouts/camion-route-mybqdpbk1.svg"
+    },
+    {
+     "p": "ajouts/camion-route-mybqdpbk2.svg"
+    },
+    {
+     "p": "ajouts/camion-route-mybqdpbk3.svg"
+    }
+   ]
   }
  }
 }
