@@ -8789,3 +8789,21 @@ Mesurez votre soie et vos rivets avant de découper, et faites un essai en carto
 Finissez à l'huile de lin ou de tung, en deux couches fines.|Finish with linseed or tung oil, in two thin coats.|Zum Schluss Leinöl oder Tungöl in zwei dünnen Schichten auftragen.|Werk af met lijnolie of tungolie, in twee dunne lagen.
 Plaquette de l'autre côté|Scale for the other side|Griffschale der anderen Seite|Greepplaat voor de andere kant
 Collez une plaquette de chaque côté de la soie avec une colle époxy, puis posez les rivets. Arrondissez les bords au papier de verre.|Glue one scale on each side of the tang with epoxy, then fit the rivets. Round the edges with sandpaper.|Kleben Sie auf jede Seite des Erls eine Griffschale mit Epoxidkleber und setzen Sie die Nieten. Kanten mit Schleifpapier abrunden.|Lijm aan elke kant van de angel een greepplaat met epoxylijm en plaats de klinknagels. Rond de randen af met schuurpapier.
+Dans la fiche contact :|In the contact card:|In der Kontaktkarte:|In de contactkaart:
+En plus dans la fiche, sans le graver|Extra in the card, not engraved|Zusätzlich in der Karte, ohne Gravur|Extra in de kaart, niet gegraveerd
+Essayez le code QR avec un iPhone et un Android avant d'en faire vingt.|Test the QR code with an iPhone and an Android phone before making twenty.|Testen Sie den QR-Code mit einem iPhone und einem Android-Handy, bevor Sie zwanzig machen.|Test de QR-code met een iPhone en een Android voor je er twintig maakt.
+La fiche contact est écrite dans le code QR : elle s'ouvre sans Internet, mais ne se corrige plus une fois gravée.|The contact card is written inside the QR code: it opens without Internet, but cannot be changed once engraved.|Die Kontaktkarte steht im QR-Code selbst: Sie öffnet sich ohne Internet, lässt sich nach dem Gravieren aber nicht mehr ändern.|De contactkaart zit in de QR-code zelf: ze opent zonder internet, maar kan na het graveren niet meer gewijzigd worden.
+La fiche ne contient que le nom : ajoutez un numéro ou un courriel.|The card only holds the name: add a number or an email.|Die Karte enthält nur den Namen: Fügen Sie eine Nummer oder E-Mail hinzu.|De kaart bevat enkel de naam: voeg een nummer of e-mail toe.
+Le code QR contient|The QR code holds|Der QR-Code enthält|De QR-code bevat
+Ma fiche contact, à enregistrer|My contact card, ready to save|Meine Kontaktkarte zum Speichern|Mijn contactkaart, om op te slaan
+Ma fiche contact|My contact card|Meine Kontaktkarte|Mijn contactkaart
+Par exemple votre adresse ou un deuxième numéro, une ligne chacun.|For example your address or a second number, one per line.|Zum Beispiel Ihre Adresse oder eine zweite Nummer, je eine Zeile.|Bijvoorbeeld je adres of een tweede nummer, elk op een regel.
+Pas de code QR|No QR code|Kein QR-Code|Geen QR-code
+Texte trop long pour un code QR : 400 caractères au plus.|Text too long for a QR code: 400 characters at most.|Text zu lang für einen QR-Code: höchstens 400 Zeichen.|Tekst te lang voor een QR-code: maximaal 400 tekens.
+Une adresse de site ou un texte|A website address or a text|Eine Internetadresse oder ein Text|Een websiteadres of een tekst
+Écrivez le téléphone avec l'indicatif du pays, par exemple +32 ou +33 : il marchera aussi depuis l'étranger.|Write the phone number with the country code, for example +32 or +33: it will also work from abroad.|Schreiben Sie die Nummer mit Ländervorwahl, zum Beispiel +32 oder +33: Dann klappt sie auch aus dem Ausland.|Schrijf het telefoonnummer met de landcode, bijvoorbeeld +32 of +33: dan werkt het ook vanuit het buitenland.
+Un scan, et vous êtes dans les contacts|One scan, and you are in their contacts|Ein Scan, und Sie sind in den Kontakten|Eén scan en je staat bij de contacten
+Courriel|Email|E-Mail|E-mail
+Site Internet|Website|Website|Website
+Adresse|Address|Adresse|Adres
+Métal, laser fibre, carte de visite, QR, vCard, contact, société, aluminium, inox, carte|Metal, fibre laser, business card, QR, vCard, contact, company, aluminium, stainless steel, card|Metall, Faserlaser, Visitenkarte, QR, vCard, Kontakt, Firma, Aluminium, Edelstahl, Karte|Metaal, fiberlaser, visitekaartje, QR, vCard, contact, bedrijf, aluminium, rvs, kaart

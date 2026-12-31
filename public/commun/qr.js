@@ -1,11 +1,11 @@
-// QR code, octets UTF-8, correction M, versions 1 à 10. window.QR(texte) rend un tableau de lignes de 0 et 1, ou null si le texte est trop long.
+// QR code, octets UTF-8, correction M, versions 1 à 15. window.QR(texte) rend un tableau de lignes de 0 et 1, ou null si le texte est trop long.
 (()=>{const EX=[],LG=[];for(let i=0,x=1;i<255;i++){EX[i]=x;LG[x]=i;x<<=1;if(x&256)x^=285}for(let i=255;i<512;i++)EX[i]=EX[i-255];
 const mul=(a,b)=>a&&b?EX[LG[a]+LG[b]]:0,gen=n=>{let g=[1];for(let i=0;i<n;i++){const h=Array(g.length+1).fill(0);g.forEach((c,j)=>{h[j]^=c;h[j+1]^=mul(c,EX[i])});g=h}return g},reste=(d,n)=>{const g=gen(n),r=[...d,...Array(n).fill(0)];for(let i=0;i<d.length;i++){const c=r[i];if(c)g.forEach((q,j)=>{r[i+j]^=mul(q,c)})}return r.slice(d.length)};
 // [octets de correction par bloc, [nombre de blocs, octets de données], ...]
-const V=[0,[10,[1,16]],[16,[1,28]],[26,[1,44]],[18,[2,32]],[24,[2,43]],[16,[4,27]],[18,[4,31]],[22,[2,38],[2,39]],[22,[3,36],[2,37]],[26,[4,43],[1,44]]],AL=[0,[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50]];
+const V=[0,[10,[1,16]],[16,[1,28]],[26,[1,44]],[18,[2,32]],[24,[2,43]],[16,[4,27]],[18,[4,31]],[22,[2,38],[2,39]],[22,[3,36],[2,37]],[26,[4,43],[1,44]],[30,[1,50],[4,51]],[22,[6,36],[2,37]],[22,[8,37],[1,38]],[24,[4,40],[5,41]],[24,[5,41],[5,42]]],AL=[0,[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70]];
 const bch=(d,g,n)=>{let r=d<<n;const l=x=>32-Math.clz32(x);while(l(r)>=l(g))r^=g<<(l(r)-l(g));return d<<n|r};
 const MA=[(r,c)=>(r+c)%2,(r,c)=>r%2,(r,c)=>c%3,(r,c)=>(r+c)%3,(r,c)=>((r>>1)+(c/3|0))%2,(r,c)=>r*c%2+r*c%3,(r,c)=>(r*c%2+r*c%3)%2,(r,c)=>((r+c)%2+r*c%3)%2];
-window.QR=t=>{const o=[...new TextEncoder().encode(String(t))];let v=1;const cap=v=>V[v].slice(1).reduce((s,[a,b])=>s+a*b,0);while(v<=10&&o.length*8+4+(v>9?16:8)>cap(v)*8)v++;if(v>10||!o.length)return null;
+window.QR=t=>{const o=[...new TextEncoder().encode(String(t))];let v=1;const cap=v=>(V[v]||[0]).slice(1).reduce((s,[a,b])=>s+a*b,0);while(v<=15&&o.length*8+4+(v>9?16:8)>cap(v)*8)v++;if(v>15||!o.length)return null;
  const N=cap(v),B=[],bit=(x,n)=>{for(let i=n-1;i>=0;i--)B.push(x>>i&1)};bit(4,4);bit(o.length,v>9?16:8);o.forEach(x=>bit(x,8));for(let i=0;i<4&&B.length<N*8;i++)B.push(0);while(B.length%8)B.push(0);const D=[];for(let i=0;i<B.length;i+=8)D.push(parseInt(B.slice(i,i+8).join(''),2));for(let i=0;D.length<N;i++)D.push(i%2?17:236);
  const bl=[];let p=0;for(const[a,b]of V[v].slice(1))for(let i=0;i<a;i++){bl.push(D.slice(p,p+b));p+=b}const ec=bl.map(d=>reste(d,V[v][0])),S=[];for(let i=0;i<Math.max(...bl.map(d=>d.length));i++)for(const d of bl)if(i<d.length)S.push(d[i]);for(let i=0;i<V[v][0];i++)for(const e of ec)S.push(e[i]);
  const n=17+4*v,M=Array.from({length:n},()=>Array(n).fill(null)),pose=(r,c,x)=>{if(r>=0&&c>=0&&r<n&&c<n)M[r][c]=x};

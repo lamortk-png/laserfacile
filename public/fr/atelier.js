@@ -636,7 +636,7 @@ const OUTILS=[['Offrir et décorer',[['maison',"maison-decoree.html",'Maison dé
 ['courrier',"range-documents.html",'Range-documents','Étages pour feuilles et classeur debout',2,'Contreplaqué 3 à 5 mm',1,'Papier, courrier, factures, bureau, école, dossier, trieur, étagère, revues'],
 ['entree',"vide-poche-d-entree.html",'Vide-poche d\'entrée','Courrier, monnaie et clés',2,'Contreplaqué 3 mm',1,'Accroche-clés, casier, mur, rangement, cadeau'],
 ['cles',"accroche-cles.html",'Accroche-clés mural','Plaque gravée et crochets',2,'Contreplaqué 5 mm',1,'Entrée, crochet, rangement, mur']]],
-['Le métal au laser fibre',[['carte-metal',"carte-de-visite-metal.html",'Carte de visite en métal','Coordonnées et code QR, à graver',1,'Aluminium anodisé ou inox',0,'Métal, laser fibre, carte de visite, QR, contact, société, aluminium, inox, carte'],
+['Le métal au laser fibre',[['carte-metal',"carte-de-visite-metal.html",'Carte de visite en métal','Un scan, et vous êtes dans les contacts',1,'Aluminium anodisé ou inox',0,'Métal, laser fibre, carte de visite, QR, vCard, contact, société, aluminium, inox, carte'],
 ['plaque-serie',"plaques-numerotees.html",'Plaques numérotées','Les numéros se suivent tout seuls',1,'Aluminium anodisé ou inox',0,'Métal, laser fibre, numéro, série, inventaire, outil, QR, badge, clé, étiquette'],
 ['plaque-technique',"plaque-signaletique.html",'Plaque signalétique','Modèle, série, année, tension',1,'Inox ou aluminium',0,'Métal, laser fibre, machine, série, moto, restauration, technique, identification'],
 ['plaque-urgence','plaque-urgence.html','Plaque d\'urgence','Groupe sanguin et personne à prévenir',1,'Inox',0,'Métal, laser fibre, moto, motard, urgence, santé, allergie, secours, plaque militaire, porte-clés, collier'],

@@ -636,7 +636,7 @@ const OUTILS=[["Gifts and decoration",[['maison',"decorated-house.html","Decorat
 ['courrier',"document-organiser.html","Document organiser","Shelves for paper and upright file holder",2,"Plywood 3 to 5 mm",1,"Paper, post, mail, bills, desk, school, folder, sorter, shelf, magazines"],
 ['entree',"hallway-organiser.html","Hallway organiser","Mail, coins and keys",2,"Plywood, 3 mm",1,"Key holder, tray, wall, storage, gift"],
 ['cles',"key-holder.html","Wall key holder","Engraved plate and hooks",2,"Plywood, 5 mm",1,"Hallway, hook, rack, storage, wall"]]],
-["Metal with a fibre laser",[['carte-metal',"metal-business-card.html","Metal business card","Contact details and QR code, to engrave",1,"Anodised aluminium or stainless steel",0,"Metal, fibre laser, business card, QR, contact, company, aluminium, stainless steel, card"],
+["Metal with a fibre laser",[['carte-metal',"metal-business-card.html","Metal business card","One scan, and you are in their contacts",1,"Anodised aluminium or stainless steel",0,"Metal, fibre laser, business card, QR, vCard, contact, company, aluminium, stainless steel, card"],
 ['plaque-serie',"numbered-tags.html","Numbered tags","Numbers follow on by themselves",1,"Anodised aluminium or stainless steel",0,"Metal, fibre laser, number, serial, inventory, tool, QR, badge, key, label"],
 ['plaque-technique',"data-plate.html","Data plate","Model, serial, year, voltage",1,"Stainless steel or aluminium",0,"Metal, fibre laser, machine, serial, motorcycle, restoration, technical, identification"],
 ['plaque-urgence',"emergency-id-tag.html","Emergency tag","Blood group and emergency contact",1,"Stainless steel",0,"Metal, fibre laser, motorcycle, biker, emergency, health, allergy, rescue, dog tag, keyring, necklace"],

@@ -636,7 +636,7 @@ const OUTILS=[["Cadeaus en decoratie",[['maison',"versierd-huisje.html","Versier
 ['courrier',"documentenrek.html","Documentenrek","Vakken voor papier en staande houder",2,"Multiplex 3 tot 5 mm",1,"Papier, post, rekeningen, bureau, school, map, sorteerder, rek, tijdschriften"],
 ['entree',"sleutel-en-postrek.html","Sleutel- en postrek","Post, kleingeld en sleutels",2,"Multiplex, 3 mm",1,"Sleutelrek, vak, muur, opbergen, cadeau"],
 ['cles',"sleutelrek.html","Sleutelrek voor aan de muur","Gegraveerde plaat en haakjes",2,"Multiplex, 5 mm",1,"Hal, haak, opbergen, muur"]]],
-["Metaal met de fiberlaser",[['carte-metal',"metalen-visitekaartje.html","Metalen visitekaartje","Contactgegevens en QR-code om te graveren",1,"Geanodiseerd aluminium of rvs",0,"Metaal, fiberlaser, visitekaartje, QR, contact, bedrijf, aluminium, rvs, kaart"],
+["Metaal met de fiberlaser",[['carte-metal',"metalen-visitekaartje.html","Metalen visitekaartje","Eén scan en je staat bij de contacten",1,"Geanodiseerd aluminium of rvs",0,"Metaal, fiberlaser, visitekaartje, QR, vCard, contact, bedrijf, aluminium, rvs, kaart"],
 ['plaque-serie',"genummerde-plaatjes.html","Genummerde plaatjes","De nummers tellen vanzelf door",1,"Geanodiseerd aluminium of rvs",0,"Metaal, fiberlaser, nummer, serie, inventaris, gereedschap, QR, badge, sleutel, label"],
 ['plaque-technique',"typeplaatje.html","Typeplaatje","Model, serie, bouwjaar, spanning",1,"Rvs of aluminium",0,"Metaal, fiberlaser, machine, serie, motor, restauratie, techniek, identificatie"],
 ['plaque-urgence',"sos-plaatje.html","Sos-plaatje","Bloedgroep en contactpersoon",1,"Roestvrij staal",0,"Metaal, fiberlaser, motor, motorrijder, noodgeval, gezondheid, allergie, hulp, dogtag, sleutelhanger, ketting"],
