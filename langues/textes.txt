@@ -8705,3 +8705,71 @@ Cadeaux et prénoms|Gifts and names|Geschenke und Namen|Cadeaus en namen
 Maisons et bâtiments|Houses and buildings|Häuser und Gebäude|Huizen en gebouwen
 Voitures et engins|Cars and machines|Autos und Fahrzeuge|Auto's en voertuigen
 Maquettes et mécanismes|Models and mechanisms|Modelle und Mechaniken|Modellen en mechanismen
+Aluminium, titane ou inox|Aluminium, titanium or stainless steel|Aluminium, Titan oder Edelstahl|Aluminium, titanium of rvs
+Avec creux pour les doigts|With finger grooves|Mit Fingermulden|Met vingergroeven
+Bon pour l'aluminium anodisé, le titane, l'inox et le laiton.|Good for anodised aluminium, titanium, stainless steel and brass.|Geeignet für eloxiertes Aluminium, Titan, Edelstahl und Messing.|Geschikt voor geanodiseerd aluminium, titanium, rvs en messing.
+Branche de feuilles|Leafy branch|Blätterzweig|Tak met bladeren
+Cadre autour du texte|Frame around the text|Rahmen um den Text|Kader rond de tekst
+Changer le décor|Change the pattern|Muster ändern|Het motief wijzigen
+Couperet|Cleaver|Hackmesser|Hakmes
+Courbe, couteau pliant|Curved, folding knife|Gebogen, Klappmesser|Gebogen, zakmes
+Couteau bien fermé ou lame protégée par du ruban, tranchant loin de vous : calez-le à plat avant de régler la hauteur.|Knife firmly closed, or edge covered with tape and facing away from you: wedge it flat before setting the height.|Messer gut geschlossen oder Schneide mit Klebeband geschützt und von Ihnen weg: flach fixieren, dann die Höhe einstellen.|Mes goed gesloten of snede afgeplakt en van je af gericht: zet het vlak vast voor je de hoogte instelt.
+Couteau d'office|Paring knife|Schälmesser|Officemes
+Couteau de chasse|Hunting knife|Jagdmesser|Jachtmes
+Couteau de chef|Chef's knife|Kochmesser|Koksmes
+Couteau de table|Table knife|Tafelmesser|Tafelmes
+Couteau pliant|Folding knife|Klappmesser|Zakmes
+Couteau à trancher|Slicing knife|Tranchiermesser|Trancheermes
+Côté lame|Near the blade|Zur Klinge hin|Aan de kant van het lemmet
+Côté à graver|Side to engrave|Zu gravierende Seite|Te graveren kant
+Distance du tranchant (mm)|Distance from the edge (mm)|Abstand zur Schneide (mm)|Afstand tot de snede (mm)
+Démontez les plaquettes si vous le pouvez : elles se posent à plat, et la lame est loin.|Remove the scales if you can: they lie flat, and the blade is out of the way.|Nehmen Sie die Griffschalen ab, wenn es geht: Sie liegen flach, und die Klinge ist weit weg.|Haal de greepplaten eraf als dat kan: ze liggen vlak en het lemmet is ver weg.
+Forme du manche|Handle shape|Form des Griffs|Vorm van het heft
+Gardez au moins 4 mm : chauffer le fil de la lame l'abîme.|Keep at least 4 mm: heating the cutting edge damages it.|Lassen Sie mindestens 4 mm: Hitze schadet der Schneide.|Houd minstens 4 mm: hitte beschadigt de snede.
+Hauteur de la lame (mm)|Blade height (mm)|Klingenhöhe (mm)|Hoogte van het lemmet (mm)
+Hauteur du manche (mm)|Handle height (mm)|Griffhöhe (mm)|Hoogte van het heft (mm)
+Il reste trop peu de place : vérifiez la hauteur de la lame ou la distance du tranchant.|Too little room left: check the blade height or the distance from the edge.|Zu wenig Platz: Prüfen Sie die Klingenhöhe oder den Abstand zur Schneide.|Er blijft te weinig plaats over: controleer de hoogte van het lemmet of de afstand tot de snede.
+Jamais sur un manche en G10, en carbone, en résine ou en plastique inconnu : la fumée et la poussière sont dangereuses.|Never on a handle made of G10, carbon fibre, resin or unknown plastic: the fumes and dust are dangerous.|Niemals auf Griffen aus G10, Carbon, Harz oder unbekanntem Kunststoff: Rauch und Staub sind gefährlich.|Nooit op een heft van G10, carbon, hars of onbekend plastic: de rook en het stof zijn gevaarlijk.
+L'inox marqué en noir peut perdre sa protection contre la rouille. Une lame en acier au carbone rouille encore plus vite : huilez-la après la gravure.|Black-marked stainless steel can lose its protection against rust. A carbon steel blade rusts even faster: oil it after engraving.|Schwarz markierter Edelstahl kann seinen Rostschutz verlieren. Eine Klinge aus Kohlenstoffstahl rostet noch schneller: nach dem Gravieren einölen.|Zwart gemarkeerd rvs kan zijn bescherming tegen roest verliezen. Een lemmet van koolstofstaal roest nog sneller: olie het in na het graveren.
+Lame de couteau|Knife blade|Messerklinge|Meslemmet
+Lame de|Blade of|Klinge von|Lemmet van
+Lame à droite|Blade on the right|Klinge rechts|Lemmet rechts
+Lame à gauche|Blade on the left|Klinge links|Lemmet links
+Le contour de la lame est un repère. Il ne se grave pas.|The blade outline is a guide. It is not engraved.|Der Umriss der Klinge ist eine Hilfslinie. Er wird nicht graviert.|De omtrek van het lemmet is een hulplijn. Hij wordt niet gegraveerd.
+Le couteau|The knife|Das Messer|Het mes
+Lignes comme un damas|Damascus-style lines|Linien wie Damast|Lijnen zoals damast
+Longueur de la lame (mm)|Blade length (mm)|Klingenlänge (mm)|Lengte van het lemmet (mm)
+Longueur du manche (mm)|Handle length (mm)|Grifflänge (mm)|Lengte van het heft (mm)
+Manche de|Handle of|Griff von|Heft van
+Mesures|Measurements|Maße|Maten
+Montagnes, damas, vagues ou un nom|Mountains, damascus, waves or a name|Berge, Damast, Wellen oder ein Name|Bergen, damast, golven of een naam
+Motif antidérapant et initiales|Grip pattern and initials|Griffmuster und Initialen|Antislipmotief en initialen
+Métal, laser fibre, couteau, lame, chef, chasse, pliant, damas, montagne, cuisine, cadeau, prénom|Metal, fibre laser, knife, blade, chef, hunting, folding, damascus, mountain, kitchen, gift, name|Metall, Faserlaser, Messer, Klinge, Koch, Jagd, Klappmesser, Damast, Berg, Küche, Geschenk, Name|Metaal, fiberlaser, mes, lemmet, kok, jacht, zakmes, damast, berg, keuken, cadeau, naam
+Métal, laser fibre, couteau, manche, plaquette, pliant, écailles, initiales, titane, aluminium, cadeau|Metal, fibre laser, knife, handle, scale, folding, scales, initials, titanium, aluminium, gift|Metall, Faserlaser, Messer, Griff, Griffschale, Klappmesser, Schuppen, Initialen, Titan, Aluminium, Geschenk|Metaal, fiberlaser, mes, heft, greepplaat, zakmes, schubben, initialen, titanium, aluminium, cadeau
+Ovale allongé|Long oval|Langes Oval|Langwerpig ovaal
+Place du texte|Text position|Position des Textes|Plaats van de tekst
+Pointe à droite|Tip on the right|Spitze rechts|Punt rechts
+Pointe à gauche|Tip on the left|Spitze links|Punt links
+Près du manche|Near the handle|Am Griff|Bij het heft
+Quadrillage|Cross-hatch|Kreuzgitter|Ruitpatroon
+Restez loin du tranchant : la chaleur peut enlever la trempe, et la lame ne coupe plus aussi bien.|Stay away from the edge: heat can remove the temper, and the blade no longer cuts as well.|Bleiben Sie weg von der Schneide: Hitze kann die Härtung zerstören, dann schneidet die Klinge schlechter.|Blijf weg van de snede: hitte kan de harding wegnemen, en dan snijdt het lemmet minder goed.
+Rien à graver : écrivez un texte ou choisissez un décor.|Nothing to engrave: enter a text or choose a pattern.|Nichts zu gravieren: Geben Sie einen Text ein oder wählen Sie ein Muster.|Niets te graveren: vul een tekst in of kies een motief.
+Santoku|Santoku|Santoku|Santoku
+Taille courante de ce couteau|Usual size for this knife|Übliche Größe dieses Messers|Gangbare maat van dit mes
+Taille du motif (%)|Pattern size (%)|Größe des Musters (%)|Grootte van het motief (%)
+Texte et dessin seuls|Text and picture only|Nur Text und Motiv|Enkel tekst en tekening
+Texte ou initiales|Text or initials|Text oder Initialen|Tekst of initialen
+Texte très petit : écrivez moins ou raccourcissez.|Very small text: write less or shorten it.|Sehr kleiner Text: Schreiben Sie weniger oder kürzen Sie.|Heel kleine tekst: schrijf minder of kort in.
+Tresse|Braid|Flechtmuster|Vlecht
+Très près du tranchant : la chaleur peut abîmer le fil de la lame.|Very close to the edge: heat can damage it.|Sehr nah an der Schneide: Hitze kann sie beschädigen.|Heel dicht bij de snede: hitte kan die beschadigen.
+Un manche bombé n'est net qu'au milieu : gravez-le en deux fois, ou restez dans la partie plate.|A rounded handle is only sharp in the middle: engrave it in two goes, or stay on the flat part.|Ein gewölbter Griff ist nur in der Mitte scharf: In zwei Schritten gravieren oder auf dem flachen Teil bleiben.|Een bol heft is alleen in het midden scherp: graveer in twee keer, of blijf op het vlakke deel.
+Un manche en bois se grave avec un laser à diode ou CO2, pas avec une fibre.|A wooden handle is engraved with a diode or CO2 laser, not with a fibre laser.|Ein Holzgriff wird mit einem Dioden- oder CO2-Laser graviert, nicht mit einem Faserlaser.|Een houten heft graveer je met een diode- of CO2-laser, niet met een fiberlaser.
+Un motif antidérapant, un décor ou des initiales sur un manche en métal, vis et rivets évités.|A grip pattern, a scene or initials on a metal handle, avoiding screws and rivets.|Ein Griffmuster, ein Motiv oder Initialen auf einem Metallgriff, Schrauben und Nieten werden ausgespart.|Een antislipmotief, een decor of initialen op een metalen heft, schroeven en klinknagels worden vermeden.
+Un nom, un dessin ou un décor sur la lame, toujours à distance du tranchant.|A name, a picture or a pattern on the blade, always clear of the edge.|Ein Name, ein Motiv oder ein Muster auf der Klinge, immer mit Abstand zur Schneide.|Een naam, een tekening of een motief op het lemmet, altijd weg van de snede.
+Une gravure profonde retient la saleté. Pour la cuisine, marquez en surface, puis lavez et séchez tout de suite.|Deep engraving traps dirt. For the kitchen, mark the surface only, then wash and dry at once.|Tiefe Gravuren halten Schmutz fest. Für die Küche nur oberflächlich markieren, dann gleich waschen und trocknen.|Een diepe gravure houdt vuil vast. Markeer voor de keuken alleen het oppervlak, en was en droog meteen.
+Une lame en inox|A stainless steel blade|Eine Edelstahlklinge|Een lemmet van rvs
+Vers la pointe|Towards the tip|Zur Spitze hin|Naar de punt toe
+Vers le bout|Towards the end|Zum Ende hin|Naar het uiteinde toe
+Vis ou rivets|Screws or rivets|Schrauben oder Nieten|Schroeven of klinknagels
+Votre lentille grave|Your lens engraves|Ihre Linse graviert|Je lens graveert
+mm au plus : le décor est raccourci.|mm at most: the pattern is shortened.|mm höchstens: Das Muster wird gekürzt.|mm maximaal: het motief wordt ingekort.

@@ -1365,6 +1365,13 @@
 "ronde"
 ]
 },
+"lame-couteau": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
 "lames": {
 "d": [],
 "p": [
@@ -1507,6 +1514,13 @@
 "maisons-rue": {
 "d": [],
 "p": [
+"ronde"
+]
+},
+"manche-couteau": {
+"d": [],
+"p": [
+"elegante",
 "ronde"
 ]
 },
