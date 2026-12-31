@@ -84,7 +84,7 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Snijden, aantal keer<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>In LightBurn</h2><ol><li>Gebruik Bestand &gt; Openen, niet Importeren.</li><li>Leg de plaat in de nulhoek van de laser (linksonder) en gebruik Kader.</li><li>Probeer eerst één kerstbal op een reststuk.</li><li>Bril, verluchting, en blijf bij de laser.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=2163be4e"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=ee62f088"></script><script src="matieres.js?v=93fe36a6"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=8e0fe719"></script>
+<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=2163be4e"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=ee62f088"></script><script src="matieres.js?v=93afafc4"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=61e46ddf"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
@@ -184,7 +184,7 @@ ${sh([...o.b.cuts,...o.b.body],2)}
 <Notes ShowOnLoad="0" Notes="${esc("Namen: "+s.map(o=>o.r.n.trim()).join(', '))}"/>
 </LightBurnProject>`}
 $('go').onclick=async()=>{const y=layout(),fm=A.format(),files=await Promise.all(y.out.map(async(s,i)=>[`${S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel'}${y.out.length>1?'-planche-'+(i+1):''}.${fm}`,fm!=='lbrn2'?await A.exporte(s.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k]));return{x:o.x,y:o.y,p:{eng:z(orient([...o.b.head,...o.b.txt])),cut:z([...o.b.cuts,...o.b.body])}}})):lbrn(s,y.D)])),say=t=>$('msg').textContent=t;
- if($('dosg').checked){const it=y.out.map(q=>q.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k])),p={n:"Kerstbal",eng:z(orient([...o.b.head,...o.b.txt])),cut:A.eo(z([...o.b.cuts,...o.b.body]))},d=A.dosDe(p,'lisible');return{x:o.x,y:o.y,p:{...p,dos:d.eng,dosl:[]}}}));files.push(...(await A.verso(it,S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel','Boules')).F)}
+ if($('dosg').checked){const it=y.out.map(q=>q.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k])),p={n:"Kerstbal",eng:z(orient([...o.b.head,...o.b.txt])),cut:A.eo(z([...o.b.cuts,...o.b.body]))},d=A.dosDe(p,'lisible');return{x:o.x,y:o.y,p:{...p,dos:d.eng,dosl:[]}}}));files.push(...(await A.verso(it,S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel',"Ballen")).F)}
 
  await A.save(files);say($('dosg').checked?"Bestanden in je Downloads. Voor de achterkant: laat de gesneden plaat liggen, draai elk stuk om in zijn gat en start het bestand “dos” (achterkant) van die plaat.":"Bestand staat in je downloads.")};
 $('dosg').addEventListener('change',()=>{const d=$('z_dc');d.hidden=!$('dosg').checked;d.innerHTML=d.hidden?'':A.deuxCotes({out:[[{p:{cut:[A.circ(0,0,10,60)],dos:[1]}}]]})});

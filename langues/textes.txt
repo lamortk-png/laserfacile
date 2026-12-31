@@ -7704,3 +7704,47 @@ Frise sur l'arche|Trim on the arch|Zierleiste am Bogen|Sierrand op de boog
 Petit escalier|Small steps|Kleine Treppe|Trapje
 L'église|The church|Die Kirche|De kerk
 Tuiles du toit|Roof tiles|Dachziegel|Dakpannen
+Avec les flammes|With flames|Mit Flammen|Met vlammen
+Bougie|Candle|Kerze|Kaars
+Bougie croisée|Crossed candle|Gekreuzte Kerze|Gekruiste kaars
+Bougies en bois : elles se montent en croix. Pour les allumer, prenez des LED de 3 mm déjà câblées et collez le fil derrière.|Wooden candles: they slot together as a cross. To light them, use pre-wired 3 mm LEDs and glue the wire behind.|Holzkerzen: Sie werden über Kreuz zusammengesteckt. Zum Leuchten nehmen Sie fertig verkabelte 3-mm-LEDs und kleben das Kabel dahinter.|Houten kaarsen: je schuift ze kruiselings in elkaar. Om ze te laten branden neem je bedrade leds van 3 mm en lijm je de draad erachter.
+Boules|Baubles|Kugeln|Ballen
+Carrées|Square|Eckig|Vierkant
+Collez l'hélice, puis la pièce du sommet.|Glue on the propeller, then the top piece.|Kleben Sie den Flügel auf, dann das oberste Teil.|Lijm de propeller vast en daarna het topstuk.
+Collez une entretoise, le décor, une entretoise, puis le personnage.|Glue a spacer, the scenery, another spacer, then the figure.|Kleben Sie ein Zwischenstück, die Landschaft, noch ein Zwischenstück und dann die Figur auf.|Lijm een tussenstuk, het decor, nog een tussenstuk en dan de figuur.
+Croisez les deux moitiés de chaque bougie, puis plantez-les dans leur support.|Slot the two halves of each candle together, then push them into their holder.|Stecken Sie die beiden Hälften jeder Kerze über Kreuz zusammen und dann in ihren Halter.|Schuif de twee helften van elke kaars in elkaar en steek ze in hun houder.
+Cœur du sommet|Heart on top|Herz an der Spitze|Hart bovenop
+Derrière lui|Behind the figure|Hinter der Figur|Achter de figuur
+Des collines|Hills|Hügel|Heuvels
+Un village|A village|Ein Dorf|Een dorp
+Une forêt|A forest|Ein Wald|Een bos
+Découpes de l'arche|Cut-outs in the arch|Ausschnitte im Bogen|Uitsnijdingen in de boog
+En bois, avec une flamme|Wooden, with a flame|Aus Holz, mit Flamme|Van hout, met een vlam
+En bois, percées pour une LED de 3 mm|Wooden, drilled for a 3 mm LED|Aus Holz, mit Loch für eine 3-mm-LED|Van hout, met gat voor een led van 3 mm
+Forme des boules|Shape of the baubles|Form der Kugeln|Vorm van de ballen
+Graver les numéros|Engrave the numbers|Nummern gravieren|Nummers graveren
+Hauteur des bougies en bois (mm)|Height of the wooden candles (mm)|Höhe der Holzkerzen (mm)|Hoogte van de houten kaarsen (mm)
+Hauteur des branches|Height of the arms|Höhe der Arme|Hoogte van de armen
+La plus basse au milieu|Lowest in the middle|Niedrigster in der Mitte|Laagste in het midden
+La plus haute au milieu|Highest in the middle|Höchster in der Mitte|Hoogste in het midden
+Mes deux dessins|My two drawings|Meine zwei Motive|Mijn twee tekeningen
+Motifs gravés|Engraved patterns|Gravierte Motive|Gegraveerde motieven
+Neige sur le toit|Snow on the roof|Schnee auf dem Dach|Sneeuw op het dak
+Neuf|Nine|Neun|Negen
+Onze|Eleven|Elf|Elf
+Pales de l'hélice|Propeller blades|Flügelblätter|Bladen van de propeller
+Plumet sur le chapeau|Plume on the hat|Federbusch am Hut|Pluim op de hoed
+Support de bougie|Candle holder|Kerzenhalter|Kaarshouder
+Tout en haut|At the very top|Ganz oben|Helemaal bovenaan
+Toutes pareilles|All the same|Alle gleich|Allemaal gelijk
+Un mélange|A mix|Gemischt|Een mix
+Un sapin|A fir tree|Eine Tanne|Een den
+Vraies bougies LED|Real LED candles|Echte LED-Kerzen|Echte ledkaarsen
+bougies en bois.|wooden candles.|Holzkerzen.|houten kaarsen.
+bougies en bois|wooden candles|Holzkerzen|houten kaarsen
+Oui|Yes|Ja|Ja
+Comment faire ?|How do I do it?|Wie geht das?|Hoe doe je dat?
+En flocon|Snowflake|Schneeflocke|Sneeuwvlok
+boules.|baubles.|Kugeln.|ballen.
+chaussettes.|stockings.|Strümpfe.|sokken.
+mm au total.|mm in total.|mm insgesamt.|mm in totaal.

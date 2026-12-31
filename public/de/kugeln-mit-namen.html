@@ -84,7 +84,7 @@ ol{padding-left:22px;margin:10px 0}li{margin-bottom:6px}
 <label>Schnitt, Durchgänge<input id="cn" type="number" min="1" max="6"></label></div>
 <h2>In LightBurn</h2><ol><li>Nehmen Sie Datei &gt; Öffnen, nicht Importieren.</li><li>Legen Sie die Platte an die Ursprungsecke des Lasers (unten links) und nutzen Sie Rahmen.</li><li>Probieren Sie erst eine Kugel auf einem Reststück.</li><li>Schutzbrille, Lüftung, und beim Laser bleiben.</li></ol></section>
 </div></div>
-<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=2163be4e"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=23e7efa9"></script><script src="matieres.js?v=d71e45a3"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=36b4a837"></script>
+<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=2163be4e"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=23e7efa9"></script><script src="matieres.js?v=8a0f58a3"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=1d61308e"></script>
 <script>
 {
 const ART=window.DESSINS,FONTS=window.POLICES;
@@ -184,7 +184,7 @@ ${sh([...o.b.cuts,...o.b.body],2)}
 <Notes ShowOnLoad="0" Notes="${esc("Namen: "+s.map(o=>o.r.n.trim()).join(', '))}"/>
 </LightBurnProject>`}
 $('go').onclick=async()=>{const y=layout(),fm=A.format(),files=await Promise.all(y.out.map(async(s,i)=>[`${S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel'}${y.out.length>1?'-planche-'+(i+1):''}.${fm}`,fm!=='lbrn2'?await A.exporte(s.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k]));return{x:o.x,y:o.y,p:{eng:z(orient([...o.b.head,...o.b.txt])),cut:z([...o.b.cuts,...o.b.body])}}})):lbrn(s,y.D)])),say=t=>$('msg').textContent=t;
- if($('dosg').checked){const it=y.out.map(q=>q.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k])),p={n:"Kugel",eng:z(orient([...o.b.head,...o.b.txt])),cut:A.eo(z([...o.b.cuts,...o.b.body]))},d=A.dosDe(p,'lisible');return{x:o.x,y:o.y,p:{...p,dos:d.eng,dosl:[]}}}));files.push(...(await A.verso(it,S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel','Boules')).F)}
+ if($('dosg').checked){const it=y.out.map(q=>q.map(o=>{const k=y.D/100,z=r=>r.map(c=>c.map(p=>[p[0]*k,p[1]*k])),p={n:"Kugel",eng:z(orient([...o.b.head,...o.b.txt])),cut:A.eo(z([...o.b.cuts,...o.b.body]))},d=A.dosDe(p,'lisible');return{x:o.x,y:o.y,p:{...p,dos:d.eng,dosl:[]}}}));files.push(...(await A.verso(it,S.forme==='oeuf'?'oeufs-a-prenoms':'boules-noel',"Kugeln")).F)}
 
  await A.save(files);say($('dosg').checked?"Dateien in Ihren Downloads. Für die Rückseite: Lassen Sie die geschnittene Platte liegen, drehen Sie jedes Teil in seinem Loch um und starten Sie die Datei „dos“ (Rückseite) dieser Platte.":"Datei liegt in Ihren Downloads.")};
 $('dosg').addEventListener('change',()=>{const d=$('z_dc');d.hidden=!$('dosg').checked;d.innerHTML=d.hidden?'':A.deuxCotes({out:[[{p:{cut:[A.circ(0,0,10,60)],dos:[1]}}]]})});
