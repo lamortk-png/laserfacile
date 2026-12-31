@@ -225,6 +225,19 @@
      "p": "ajouts/montagne-mybg8yzp2.svg"
     }
    ]
+  },
+  "gare": {
+   "ph": [
+    {
+     "p": "ajouts/gare-mybgbgc50.svg"
+    },
+    {
+     "p": "ajouts/gare-mybgbgc51.svg"
+    },
+    {
+     "p": "ajouts/gare-mybgbgc52.svg"
+    }
+   ]
   }
  }
 }
