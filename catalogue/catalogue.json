@@ -199,6 +199,19 @@
      "p": "ajouts/temple-mybg4me92.svg"
     }
    ]
+  },
+  "phare": {
+   "ph": [
+    {
+     "p": "ajouts/phare-mybg5psl0.svg"
+    },
+    {
+     "p": "ajouts/phare-mybg5psl1.svg"
+    },
+    {
+     "p": "ajouts/phare-mybg5psl2.svg"
+    }
+   ]
   }
  }
 }
