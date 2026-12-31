@@ -238,6 +238,19 @@
      "p": "ajouts/gare-mybgbgc52.svg"
     }
    ]
+  },
+  "garage-moto": {
+   "ph": [
+    {
+     "p": "ajouts/garage-moto-mybgdmyd0.svg"
+    },
+    {
+     "p": "ajouts/garage-moto-mybgdmyd1.svg"
+    },
+    {
+     "p": "ajouts/garage-moto-mybgdmyd2.svg"
+    }
+   ]
   }
  }
 }
