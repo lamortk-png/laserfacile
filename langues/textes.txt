@@ -7659,3 +7659,48 @@ Collez les saxophones sur le pont.|Glue the saxophones onto the bridge.|Kleben S
 Collez le ruban devant, sur le socle.|Glue the ribbon at the front, on the base.|Kleben Sie das Band vorne an den Sockel.|Lijm het lint vooraan op de sokkel.
 pièces,|parts,|Teile,|stukken,
 bougies en tout. 39 ×|candles in total. 39 ×|Kerzen insgesamt. 39 ×|kaarsen in totaal. 39 ×
+Les murs et le toit|Walls and roof|Wände und Dach|Muren en dak
+Comme sur l'image|As in the picture|Wie auf dem Bild|Zoals op de foto
+Lisse|Smooth|Glatt|Glad
+Relief du toit|Roof relief|Dachrelief|Reliëf van het dak
+Gravé, moins de pièces|Engraved, fewer parts|Graviert, weniger Teile|Gegraveerd, minder stukken
+Un rang collé|One glued row|Eine aufgeklebte Reihe|Eén gelijmde rij
+Deux rangs collés|Two glued rows|Zwei aufgeklebte Reihen|Twee gelijmde rijen
+Les fenêtres|Windows|Fenster|Ramen
+Forme des fenêtres|Window shape|Form der Fenster|Vorm van de ramen
+Arrondies|Arched|Gewölbt|Rond bovenaan
+Droites|Straight|Gerade|Recht
+En pointe|Pointed|Spitz|Spits
+Partout où il y a la place|Wherever there is room|Überall, wo Platz ist|Overal waar plaats is
+Bacs à fleurs|Flower boxes|Blumenkästen|Bloembakken
+Sans fleurs|No flowers|Ohne Blumen|Zonder bloemen
+Sans cheminée|No chimney|Ohne Schornstein|Zonder schoorsteen
+Cheminées|Chimneys|Schornsteine|Schoorstenen
+Porche devant la porte|Porch in front of the door|Vordach vor der Tür|Portaal voor de deur
+Forme du socle|Base shape|Form des Sockels|Vorm van de sokkel
+Le balcon et le jardin|Balcony and garden|Balkon und Garten|Balkon en tuin
+Les couleurs et le texte|Colours and text|Farben und Text|Kleuren en tekst
+La tour|The tower|Der Turm|De toren
+Tour à gauche|Tower on the left|Turm links|Toren links
+Étages de la flèche|Layers of the spire|Lagen der Turmspitze|Lagen van de torenspits
+En haut de la tour|On top of the tower|Oben auf dem Turm|Boven op de toren
+En haut du clocher|On top of the bell tower|Oben auf dem Kirchturm|Boven op de klokkentoren
+Rangées de sapins|Rows of fir trees|Tannenreihen|Rijen dennen
+Pont et ruisseau|Bridge and stream|Brücke und Bach|Brug en beekje
+Buissons et réverbère|Bushes and street lamp|Büsche und Laterne|Struiken en lantaarn
+Empilez les étages de la flèche dans l'ordre et terminez par la pointe.|Stack the layers of the spire in order and finish with the top.|Stapeln Sie die Lagen der Turmspitze der Reihe nach und enden Sie mit der Spitze.|Stapel de lagen van de torenspits in volgorde en eindig met de punt.
+Le grand sapin|The big fir tree|Die große Tanne|De grote den
+Étages du sapin|Layers of the tree|Lagen der Tanne|Lagen van de den
+Les maisons|The houses|Die Häuser|De huizen
+La place|The square|Der Platz|Het plein
+Réverbères|Street lamps|Laternen|Lantaarns
+Petits sapins|Small fir trees|Kleine Tannen|Kleine dennen
+Motifs percés dans le socle|Cut-out patterns in the base|Ausgeschnittene Motive im Sockel|Uitgesneden motieven in de sokkel
+La roulotte|The wagon|Der Wohnwagen|De woonwagen
+Fenêtres des côtés|Side windows|Seitenfenster|Zijramen
+Deux petites fenêtres|Two small windows|Zwei kleine Fenster|Twee kleine ramen
+Rayons des roues|Wheel spokes|Radspeichen|Spaken van de wielen
+Frise sur l'arche|Trim on the arch|Zierleiste am Bogen|Sierrand op de boog
+Petit escalier|Small steps|Kleine Treppe|Trapje
+L'église|The church|Die Kirche|De kerk
+Tuiles du toit|Roof tiles|Dachziegel|Dakpannen
