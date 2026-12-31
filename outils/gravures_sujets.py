@@ -535,6 +535,8 @@ def _(d):
     a=S((-2,41),(-12,44),(-17,36),(-14,24),(-5,18),(1,20),(7,18),(16,24),(19,36),(14,44),(4,41));a=F.translate(F.scale(a,.72,.72,origin=(0,0)),-30,5);d.v(a,R,30,1.2,.95);d.n(trait([(-29.4,34),(-28.6,38),(-26,41)],1.6,1)).pose(feuille(10,3),-28.4,38,1,24)
     d.pose(eclat(4),2,34).pose(eclat(3),10,46).pose(eclat(3),-48,34)
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'gravures_motos.py')).read())
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'gravures_encre.py')).read())
+TOUT.update({k:TOUT.pop(k) for k in[k for k in TOUT if k.startswith('g_moto') or k=='g_scooter']})   # l'encre d'abord dans la liste
 # ---- écriture du fichier : coordonnées en centièmes, chaque point donné par rapport au précédent
 if __name__=='__main__':
     J={};X={};seul=set(sys.argv[1:])

@@ -7813,3 +7813,8 @@ Moto routière|Touring bike|Tourenmotorrad|Toermotor
 Moto custom|Cruiser|Cruiser|Cruiser
 Moto de cross|Motocross bike|Motocross-Maschine|Crossmotor
 Scooter rétro|Retro scooter|Retro-Roller|Retroscooter
+Trail à l'encre|Adventure bike, ink style|Reiseenduro, Tuschestil|Allroadmotor, inktstijl
+Roadster à l'encre|Roadster, ink style|Roadster, Tuschestil|Roadster, inktstijl
+Sportive à l'encre|Sport bike, ink style|Sportmotorrad, Tuschestil|Sportmotor, inktstijl
+Custom à l'encre|Cruiser, ink style|Cruiser, Tuschestil|Cruiser, inktstijl
+Café racer à l'encre|Café racer, ink style|Café Racer, Tuschestil|Caferacer, inktstijl
