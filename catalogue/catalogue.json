@@ -251,6 +251,19 @@
      "p": "ajouts/garage-moto-mybgdmyd2.svg"
     }
    ]
+  },
+  "refuge": {
+   "ph": [
+    {
+     "p": "ajouts/refuge-mybggz330.svg"
+    },
+    {
+     "p": "ajouts/refuge-mybggz331.svg"
+    },
+    {
+     "p": "ajouts/refuge-mybggz332.svg"
+    }
+   ]
   }
  }
 }
