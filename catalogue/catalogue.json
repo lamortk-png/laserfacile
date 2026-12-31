@@ -147,6 +147,19 @@
      "p": "ajouts/biplan-mybfsf1f2.svg"
     }
    ]
+  },
+  "helicoptere": {
+   "ph": [
+    {
+     "p": "ajouts/helicoptere-mybfuczo0.svg"
+    },
+    {
+     "p": "ajouts/helicoptere-mybfuczp1.svg"
+    },
+    {
+     "p": "ajouts/helicoptere-mybfuczp2.svg"
+    }
+   ]
   }
  }
 }
