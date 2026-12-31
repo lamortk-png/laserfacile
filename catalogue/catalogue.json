@@ -212,6 +212,19 @@
      "p": "ajouts/phare-mybg5psl2.svg"
     }
    ]
+  },
+  "montagne": {
+   "ph": [
+    {
+     "p": "ajouts/montagne-mybg8yzp0.svg"
+    },
+    {
+     "p": "ajouts/montagne-mybg8yzp1.svg"
+    },
+    {
+     "p": "ajouts/montagne-mybg8yzp2.svg"
+    }
+   ]
   }
  }
 }
