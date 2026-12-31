@@ -396,6 +396,22 @@
      "p": "ajouts/camion-route-mybqdpbk3.svg"
     }
    ]
+  },
+  "pick-up": {
+   "ph": [
+    {
+     "p": "ajouts/pick-up-mybqfall0.svg"
+    },
+    {
+     "p": "ajouts/pick-up-mybqfall1.svg"
+    },
+    {
+     "p": "ajouts/pick-up-mybqfall2.svg"
+    },
+    {
+     "p": "ajouts/pick-up-mybqfall3.svg"
+    }
+   ]
   }
  }
 }
