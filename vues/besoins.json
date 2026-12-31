@@ -789,6 +789,23 @@
 "ronde"
 ]
 },
+"creche-lumiere": {
+"d": [
+"sane",
+"sbalthazar",
+"sberger",
+"sboeuf",
+"sgaspard",
+"sjesus",
+"sjoseph",
+"smarie",
+"smelchior"
+],
+"p": [
+"main",
+"ronde"
+]
+},
 "cribbage": {
 "d": [],
 "p": [
@@ -894,6 +911,13 @@
 "p_maitresse"
 ],
 "p": [
+"ronde"
+]
+},
+"eglise-lumiere": {
+"d": [],
+"p": [
+"main",
 "ronde"
 ]
 },
@@ -1329,6 +1353,12 @@
 "ronde"
 ]
 },
+"kiosque-neige": {
+"d": [],
+"p": [
+"ronde"
+]
+},
 "labyrinthe": {
 "d": [],
 "p": [
@@ -1365,6 +1395,12 @@
 "smarie",
 "smelchior"
 ],
+"p": [
+"ronde"
+]
+},
+"lanterne-foret": {
+"d": [],
 "p": [
 "ronde"
 ]
@@ -2182,6 +2218,15 @@
 "ronde"
 ]
 },
+"rapporteur": {
+"d": [
+"papillon"
+],
+"p": [
+"main",
+"ronde"
+]
+},
 "ratelier-foin": {
 "d": [
 "lapin"
@@ -2592,6 +2637,13 @@
 "ronde"
 ]
 },
+"train-lumiere": {
+"d": [],
+"p": [
+"main",
+"ronde"
+]
+},
 "traineau": {
 "d": [
 "g_bougies"
@@ -2625,6 +2677,13 @@
 ],
 "p": [
 "affiche",
+"main",
+"ronde"
+]
+},
+"vase-lamelles": {
+"d": [],
+"p": [
 "main",
 "ronde"
 ]
@@ -2716,6 +2775,15 @@
 "d": [],
 "p": [
 "affiche",
+"ronde"
+]
+},
+"voute-neige": {
+"d": [
+"neige"
+],
+"p": [
+"main",
 "ronde"
 ]
 }
