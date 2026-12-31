@@ -178,6 +178,7 @@ server {
     add_header Referrer-Policy strict-origin-when-cross-origin always;
     add_header Cache-Control no-cache always;
     location /.well-known/acme-challenge/ { root /srv/laserfacile/acme; default_type text/plain; }
+    location = /visites.json { root /srv/laserfacile/visites; add_header Cache-Control no-store always; add_header X-Content-Type-Options nosniff always; }
     location / { try_files $uri $uri/ =404; }
 }
 N
