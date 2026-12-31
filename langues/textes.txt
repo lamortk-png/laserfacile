@@ -7818,3 +7818,99 @@ Roadster à l'encre|Roadster, ink style|Roadster, Tuschestil|Roadster, inktstijl
 Sportive à l'encre|Sport bike, ink style|Sportmotorrad, Tuschestil|Sportmotor, inktstijl
 Custom à l'encre|Cruiser, ink style|Cruiser, Tuschestil|Cruiser, inktstijl
 Café racer à l'encre|Café racer, ink style|Café Racer, Tuschestil|Caferacer, inktstijl
+Routière à l'encre|Touring bike, ink style|Reisemotorrad, Tuschestil|Toermotor, inktstijl
+Cross à l'encre|Motocross bike, ink style|Motocross, Tuschestil|Crossmotor, inktstijl
+Scooter à l'encre|Scooter, ink style|Roller, Tuschestil|Scooter, inktstijl
+Arbre aux cœurs|Heart tree|Herzbaum|Hartjesboom
+Bons à offrir|Gift coupons|Gutscheine zum Verschenken|Tegoedbonnen om te geven
+Coquetiers animaux|Animal egg cups|Tier-Eierbecher|Dieren-eierdopjes
+Arbre de Pâques|Easter tree|Osterbaum|Paasboom
+Fleur aux prénoms|Name flower|Namensblume|Namenbloem
+Des cœurs pour feuilles, vos prénoms au pied|Hearts for leaves, your names at the foot|Herzen als Blätter, eure Namen am Fuß|Hartjes als blaadjes, jullie namen onderaan
+Un massage, une balade : des bons en bois|A massage, a ride: coupons in wood|Eine Massage, ein Ausflug: Gutscheine aus Holz|Een massage, een ritje: bonnen van hout
+Un lapin garde l'œuf, un par personne|A rabbit guards the egg, one each|Ein Hase bewacht das Ei, einer pro Person|Een haasje bewaakt het ei, één per persoon
+Douze œufs décorés à suspendre|Twelve decorated eggs to hang|Zwölf verzierte Eier zum Aufhängen|Twaalf versierde eieren om op te hangen
+Un pétale par enfant, maman au milieu|One petal per child, mum in the middle|Ein Blütenblatt pro Kind, Mama in der Mitte|Eén bloemblad per kind, mama in het midden
+arbre, coeur, amour, saint-valentin, mariage, couple, cadeau, anniversaire|tree, heart, love, valentine, wedding, couple, gift, anniversary|Baum, Herz, Liebe, Valentinstag, Hochzeit, Paar, Geschenk, Jahrestag|boom, hart, liefde, valentijn, bruiloft, koppel, cadeau, verjaardag
+bon, cadeau, amour, saint-valentin, fête des mères, massage, câlin, couple|coupon, voucher, gift, love, valentine, mother's day, massage, hug, couple|Gutschein, Geschenk, Liebe, Valentinstag, Muttertag, Massage, Umarmung, Paar|bon, cadeau, liefde, valentijn, moederdag, massage, knuffel, koppel
+coquetier, oeuf, pâques, lapin, poule, table, petit déjeuner, enfant|egg cup, egg, easter, rabbit, hen, table, breakfast, child|Eierbecher, Ei, Ostern, Hase, Huhn, Tisch, Frühstück, Kind|eierdopje, ei, pasen, haas, kip, tafel, ontbijt, kind
+arbre, pâques, oeuf, lapin, printemps, décoration, prénom, table|tree, easter, egg, rabbit, spring, decoration, name, table|Baum, Ostern, Ei, Hase, Frühling, Dekoration, Name, Tisch|boom, pasen, ei, haas, lente, versiering, naam, tafel
+fleur, fête des mères, maman, mamie, grand-mère, prénom, enfant, cadeau, pot|flower, mother's day, mum, grandma, grandmother, name, child, gift, pot|Blume, Muttertag, Mama, Oma, Großmutter, Name, Kind, Geschenk, Topf|bloem, moederdag, mama, oma, grootmoeder, naam, kind, cadeau, pot
+Un petit arbre dont les feuilles sont des cœurs, avec vos deux prénoms sur le socle.|A little tree with hearts for leaves, and your two names on the base.|Ein kleiner Baum mit Herzen als Blättern und euren beiden Namen auf dem Sockel.|Een boompje met hartjes als blaadjes, en jullie twee namen op de voet.
+Nombre de cœurs|Number of hearts|Anzahl der Herzen|Aantal hartjes
+Forme de l'arbre|Shape of the tree|Form des Baums|Vorm van de boom
+Une boule|A ball|Eine Kugel|Een bol
+Un grand cœur|One big heart|Ein großes Herz|Eén groot hart
+Peignez les cœurs avant de croiser les deux silhouettes.|Paint the hearts before crossing the two shapes.|Bemalen Sie die Herzen, bevor Sie die beiden Formen ineinanderstecken.|Schilder de hartjes voordat je de twee vormen in elkaar schuift.
+Une petite guirlande LED posée au pied dessine des cœurs sur le mur.|A small LED string at the foot casts hearts on the wall.|Eine kleine LED-Lichterkette am Fuß wirft Herzen an die Wand.|Een klein ledsnoer aan de voet tekent hartjes op de muur.
+Arbre croisé|Crossed tree|Gekreuzter Baum|Gekruiste boom
+mm de haut,|mm tall,|mm hoch,|mm hoog,
+cœurs par silhouette.|hearts per shape.|Herzen pro Form.|hartjes per vorm.
+Des petits bons en bois, réunis par un ruban : un massage, une balade, un petit déjeuner au lit…|Little wooden coupons tied with a ribbon: a massage, a ride, breakfast in bed…|Kleine Holzgutscheine an einem Band: eine Massage, ein Ausflug, ein Frühstück im Bett…|Kleine houten bonnen aan een lint: een massage, een ritje, ontbijt op bed…
+Vos bons, séparés par des virgules|Your coupons, separated by commas|Ihre Gutscheine, durch Kommas getrennt|Je bonnen, gescheiden door komma's
+Un massage, Un petit déjeuner au lit, Une balade à moto, Un dîner aux chandelles, Une soirée film, Un gros câlin|A massage, Breakfast in bed, A motorbike ride, A candlelit dinner, A film night, A big hug|Eine Massage, Ein Frühstück im Bett, Eine Motorradtour, Ein Dinner bei Kerzenlicht, Ein Filmabend, Eine dicke Umarmung|Een massage, Ontbijt op bed, Een motorritje, Een diner bij kaarslicht, Een filmavond, Een dikke knuffel
+En haut de chaque bon|At the top of each coupon|Oben auf jedem Gutschein|Bovenaan elke bon
+Bon pour|Good for|Gutschein für|Goed voor
+Sur la couverture|On the cover|Auf dem Deckblatt|Op de omslag
+Prenez un bois fin, de 1,5 à 3 mm : le paquet reste léger.|Use thin wood, 1.5 to 3 mm: the bundle stays light.|Nehmen Sie dünnes Holz, 1,5 bis 3 mm: So bleibt das Päckchen leicht.|Neem dun hout, 1,5 tot 3 mm: zo blijft het pakje licht.
+Un ruban ou un anneau de porte-clés passe dans les trous.|A ribbon or a key ring goes through the holes.|Ein Band oder ein Schlüsselring passt durch die Löcher.|Een lint of een sleutelring past door de gaatjes.
+Écrivez la date au dos quand un bon est utilisé.|Write the date on the back when a coupon is used.|Schreiben Sie das Datum auf die Rückseite, wenn ein Gutschein eingelöst ist.|Schrijf de datum op de achterkant als een bon gebruikt is.
+Bon|Coupon|Gutschein|Bon
+Couverture|Cover|Deckblatt|Omslag
+Écrivez au moins un bon.|Write at least one coupon.|Schreiben Sie mindestens einen Gutschein.|Schrijf minstens één bon.
+bons et une couverture.|coupons and a cover.|Gutscheine und ein Deckblatt.|bonnen en een omslag.
+Un œuf à la coque, gardé par un lapin, une poule ou un mouton. Un par personne.|A boiled egg, guarded by a rabbit, a hen or a sheep. One each.|Ein Frühstücksei, bewacht von einem Hasen, einem Huhn oder einem Schaf. Eins pro Person.|Een gekookt eitje, bewaakt door een haas, een kip of een schaap. Eén per persoon.
+Diamètre du trou (mm)|Hole diameter (mm)|Lochdurchmesser (mm)|Diameter van het gat (mm)
+38 mm pour un œuf de poule moyen ou gros.|38 mm for a medium or large hen's egg.|38 mm für ein mittleres oder großes Hühnerei.|38 mm voor een middelgroot of groot kippenei.
+Hauteur du coquetier (mm)|Height of the egg cup (mm)|Höhe des Eierbechers (mm)|Hoogte van het eierdopje (mm)
+Vernissez avec un produit prévu pour le contact alimentaire.|Varnish with a food-safe product.|Lackieren Sie mit einem lebensmittelechten Mittel.|Lak met een product dat geschikt is voor contact met voedsel.
+Essayez un œuf dans l'anneau avant de coller.|Try an egg in the ring before gluing.|Probieren Sie ein Ei im Ring aus, bevor Sie kleben.|Probeer een ei in de ring voordat je lijmt.
+Avec un œuf en chocolat, c'est encore plus simple.|With a chocolate egg it is even easier.|Mit einem Schokoladenei ist es noch einfacher.|Met een chocolade-ei is het nog eenvoudiger.
+Croisez les deux pieds.|Cross the two feet.|Stecken Sie die beiden Füße ineinander.|Schuif de twee voeten in elkaar.
+Posez l'anneau sur les quatre tenons.|Place the ring on the four tabs.|Setzen Sie den Ring auf die vier Zapfen.|Leg de ring op de vier pennen.
+Plantez l'animal devant l'œuf.|Slot the animal in front of the egg.|Stecken Sie das Tier vor das Ei.|Steek het dier voor het ei.
+Une branche en bois et ses œufs décorés à suspendre, avec un prénom sur chacun.|A wooden tree and its decorated eggs to hang, with a name on each one.|Ein Holzbaum mit verzierten Eiern zum Aufhängen, auf jedem ein Name.|Een houten boom met versierde eieren om op te hangen, met op elk een naam.
+Prénoms sur les œufs, séparés par des virgules|Names on the eggs, separated by commas|Namen auf den Eiern, durch Kommas getrennt|Namen op de eieren, gescheiden door komma's
+Au pied de l'arbre|At the foot of the tree|Am Fuß des Baums|Onder aan de boom
+Laissez les enfants peindre les œufs avant de les accrocher.|Let the children paint the eggs before hanging them.|Lassen Sie die Kinder die Eier bemalen, bevor Sie sie aufhängen.|Laat de kinderen de eieren beschilderen voordat je ze ophangt.
+Un fil de coton de 6 cm suffit pour chaque œuf.|A 6 cm cotton thread is enough for each egg.|Ein 6 cm langer Baumwollfaden genügt pro Ei.|Een katoenen draadje van 6 cm is genoeg per ei.
+L'arbre se démonte : gardez-le à plat pour l'année prochaine.|The tree comes apart: store it flat for next year.|Der Baum lässt sich zerlegen: Bewahren Sie ihn flach für das nächste Jahr auf.|De boom kan uit elkaar: bewaar hem plat voor volgend jaar.
+Croisez les deux moitiés de l'arbre.|Cross the two halves of the tree.|Stecken Sie die beiden Baumhälften ineinander.|Schuif de twee helften van de boom in elkaar.
+Plantez le petit personnage devant.|Slot the little figure in front.|Stecken Sie die kleine Figur davor.|Steek het figuurtje ervoor.
+Suspendez les œufs avec un fil fin.|Hang the eggs with a thin thread.|Hängen Sie die Eier mit einem dünnen Faden auf.|Hang de eieren op met een dun draadje.
+mm de haut, 12 œufs.|mm tall, 12 eggs.|mm hoch, 12 Eier.|mm hoog, 12 eieren.
+Une grande fleur dans son pot : un pétale par enfant, et maman au milieu.|A big flower in its pot: one petal per child, and mum in the middle.|Eine große Blume im Topf: ein Blütenblatt pro Kind und Mama in der Mitte.|Een grote bloem in een pot: één bloemblad per kind, en mama in het midden.
+Maman|Mum|Mama|Mama
+Sur le pot|On the pot|Auf dem Topf|Op de pot
+Merci pour tout|Thank you for everything|Danke für alles|Bedankt voor alles
+Pointus|Pointed|Spitz|Puntig
+Faites peindre son pétale à chaque enfant.|Let each child paint their own petal.|Lassen Sie jedes Kind sein Blütenblatt bemalen.|Laat elk kind zijn eigen bloemblad schilderen.
+Les pétales de derrière, sans prénom, donnent de l'épaisseur à la fleur.|The petals at the back, without names, give the flower depth.|Die hinteren Blütenblätter ohne Namen geben der Blume Tiefe.|De achterste bloembladen, zonder naam, geven de bloem diepte.
+Pour une mamie, écrivez les prénoms des petits-enfants.|For a grandma, write the grandchildren's names.|Für eine Oma schreiben Sie die Namen der Enkelkinder.|Voor een oma schrijf je de namen van de kleinkinderen.
+Tige et pot|Stem and pot|Stiel und Topf|Steel en pot
+Pétales de derrière|Back petals|Hintere Blütenblätter|Achterste bloembladen
+Milieu de la fleur|Flower centre|Blütenmitte|Hart van de bloem
+Pot|Pot|Topf|Pot
+Bord du pot|Pot rim|Topfrand|Rand van de pot
+Collez sur la tige les pétales de derrière, ceux de devant, puis le milieu.|Glue the back petals onto the stem, then the front ones, then the centre.|Kleben Sie die hinteren Blütenblätter auf den Stiel, dann die vorderen, dann die Mitte.|Lijm op de steel eerst de achterste bloembladen, dan de voorste, dan het hart.
+Collez le pot et son bord devant.|Glue the pot and its rim in front.|Kleben Sie den Topf und seinen Rand davor.|Lijm de pot en de rand ervoor.
+Mes favoris|My favourites|Meine Favoriten|Mijn favorieten
+Ajouter à mes favoris|Add to my favourites|Zu meinen Favoriten|Aan mijn favorieten toevoegen
+Retirer de mes favoris|Remove from my favourites|Aus meinen Favoriten entfernen|Uit mijn favorieten verwijderen
+Dans mes favoris|In my favourites|In meinen Favoriten|In mijn favorieten
+Trier les modèles|Sort the designs|Modelle sortieren|Modellen sorteren
+Dans l'ordre du site|Site order|Reihenfolge der Seite|Volgorde van de site
+Les plus rapides d'abord|Quickest first|Schnellste zuerst|Snelste eerst
+Les plus faciles d'abord|Easiest first|Einfachste zuerst|Makkelijkste eerst
+Par ordre alphabétique|Alphabetical|Alphabetisch|Alfabetisch
+Cadeau en moins d'une heure|Gift in under an hour|Geschenk in unter einer Stunde|Cadeau in minder dan een uur
+Touchez le cœur d'un modèle pour le retrouver ici.|Tap the heart on a design to find it here.|Tippen Sie auf das Herz eines Modells, um es hier wiederzufinden.|Tik op het hartje van een model om het hier terug te vinden.
+Tous les modèles gardés, dans ce navigateur|All your saved designs, in this browser|Alle gemerkten Modelle, in diesem Browser|Alle bewaarde modellen, in deze browser
+Le guide complet du débutant|The full beginner's guide|Die ganze Anleitung für Einsteiger|De volledige beginnersgids
+Voir toutes les idées|See all the ideas|Alle Ideen ansehen|Alle ideeën bekijken
+Nos pages spéciales :|Our special pages:|Unsere Sonderseiten:|Onze speciale pagina's:
+Saint-Valentin|Valentine's Day|Valentinstag|Valentijnsdag
+Fête des mères|Mother's Day|Muttertag|Moederdag
+Vous l'avez fabriqué ? Montrez-le !|Have you made it? Show it!|Schon gebaut? Zeigen Sie es!|Zelf gemaakt? Laat het zien!
+Diamètre du trou :|Hole diameter:|Lochdurchmesser:|Diameter van het gat:
+Emma, Noah, Léa, Hugo, Zoé, Louis|Emma, Noah, Lily, Jack, Zoe, Leo|Emma, Noah, Lea, Paul, Mia, Leon|Emma, Noah, Lotte, Daan, Zoë, Finn

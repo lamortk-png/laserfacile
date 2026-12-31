@@ -1,0 +1,2400 @@
+{
+"debuter": {
+"fr": {
+"s": [
+[
+"materiel",
+"Ce qu'il vous faut",
+"",
+"liste",
+[
+[
+"Du bois de 3 mm",
+"Contreplaqué de peuplier ou MDF. C'est l'épaisseur de presque tous nos modèles. Mesurez la plaque au pied à coulisse : elle fait souvent 2,8 ou 3,2 mm."
+],
+[
+"De quoi être en sécurité",
+"Des lunettes prévues pour votre laser, une fenêtre ouverte ou un tuyau vers l'extérieur, et un extincteur à portée de main."
+],
+[
+"Un logiciel",
+"LightBurn ouvre tous nos fichiers. Si votre machine a son propre logiciel, choisissez le format SVG."
+],
+[
+"Pour finir",
+"De la colle à bois, du papier de verre fin (grain 180 à 240), du ruban de masquage et quelques pinces à linge."
+]
+]
+],
+[
+"regles",
+"Quatre règles à ne jamais oublier",
+"",
+"alerte-liste",
+[
+[
+"Rester à côté",
+"Un laser qui travaille ne se laisse jamais seul, même cinq minutes. Le bois peut prendre feu."
+],
+[
+"Protéger tous les yeux",
+"Les vôtres, ceux des enfants et des animaux. Un reflet suffit pour blesser."
+],
+[
+"Jamais de matière inconnue",
+"Pas de PVC, de vinyle ni de similicuir : la fumée est toxique et abîme la machine."
+],
+[
+"Sortir la fumée",
+"Même celle du bois. Elle irrite et contient des poussières très fines."
+]
+]
+],
+[
+"reglages",
+"D'abord, trois petits essais",
+"Une chute de bois suffit. Ces essais vous feront gagner des heures ensuite.",
+"modeles",
+[
+[
+"focus",
+""
+],
+[
+"grille-test",
+""
+],
+[
+"ajustement",
+""
+]
+]
+],
+[
+"essais",
+"Ce que ces essais vous apprennent",
+"",
+"liste",
+[
+[
+"La mise au point",
+"La bonne hauteur de la tête. Le trait le plus fin et le plus net est le bon."
+],
+[
+"La grille de test",
+"La vitesse et la puissance pour graver joli et découper net. Écrivez les bonnes valeurs dans « Votre laser », sur l'accueil : tous les modèles les suivront."
+],
+[
+"L'essai d'emboîtement",
+"La largeur d'encoche qui serre juste assez. Une pièce doit entrer à la main, sans marteau, et tenir toute seule."
+]
+]
+],
+[
+"premier",
+"Votre premier objet",
+"Une seule pièce, rien à assembler. Mettez un prénom, téléchargez, gravez.",
+"modeles",
+[
+[
+"porte-cles",
+""
+],
+[
+"marque-pages",
+""
+],
+[
+"dessous",
+""
+]
+]
+],
+[
+"lancer",
+"Lancer le travail dans LightBurn",
+"",
+"liste",
+[
+[
+"1. Ouvrir le fichier",
+"Il est dans vos Téléchargements. Les gravures et les découpes sont déjà sur des calques séparés."
+],
+[
+"2. Vérifier l'ordre",
+"Graver d'abord, découper ensuite, le contour en dernier. Sinon la pièce bouge avant la fin."
+],
+[
+"3. Bien poser le bois",
+"À plat, tenu par des aimants ou des pions. Un bois qui gondole n'est plus à la bonne hauteur."
+],
+[
+"4. Cadrer, puis démarrer",
+"« Cadrer » fait le tour du dessin sans brûler. Regardez que tout tient sur la plaque."
+]
+]
+],
+[
+"suite",
+"Votre premier assemblage, puis votre première maison",
+"Du plus simple au plus long. Montez toujours une fois à sec avant de coller.",
+"modeles",
+[
+[
+"support",
+""
+],
+[
+"boites",
+""
+],
+[
+"maison",
+""
+]
+]
+],
+[
+"ennuis",
+"Quand ça ne marche pas",
+"",
+"tableau",
+[
+[
+"Le bois n'est pas traversé",
+"Vérifiez la hauteur, nettoyez la lentille, puis ralentissez un peu ou ajoutez un passage."
+],
+[
+"Les bords sont noirs",
+"Allumez l'air, allez plus vite avec plus de passages, et couvrez le bois de ruban de masquage."
+],
+[
+"La gravure est pâle",
+"Ralentissez, ou resserrez les lignes. Le bois clair et sans vernis marque mieux."
+],
+[
+"Les pièces ne s'emboîtent pas",
+"Trop serré : élargissez les encoches d'un dixième. Trop lâche : rétrécissez-les. Refaites l'essai d'emboîtement à chaque nouvelle plaque."
+],
+[
+"Le dessin est décalé",
+"Contrôlez les courroies et les vis, et vérifiez que rien ne touche la tête pendant le travail."
+]
+]
+],
+[
+"mots",
+"Les mots à connaître",
+"",
+"liste",
+[
+[
+"Graver, marquer, découper",
+"Graver remplit une surface. Marquer trace une ligne fine. Découper traverse le bois."
+],
+[
+"Un passage",
+"Un tour complet du laser sur le même trait. Deux passages rapides brûlent souvent moins qu'un seul lent."
+],
+[
+"Le trait de coupe",
+"La largeur de bois brûlée par le laser : un à deux dixièmes de millimètre. C'est elle qui rend un emboîtement serré ou lâche."
+],
+[
+"L'assistance d'air",
+"Un petit souffle sur le point de coupe. Il chasse la fumée et garde les bords plus clairs."
+]
+]
+]
+],
+"t": "Je débute : par où commencer ?",
+"d": "Le guide du débutant : matériel, sécurité, premier essai, premier objet et première maquette au laser, pas à pas.",
+"i": "De la machine qu'on déballe à la première petite maison. Comptez un après-midi pour les réglages et le premier objet."
+},
+"en": {
+"s": [
+[
+"materiel",
+"What you need",
+"",
+"liste",
+[
+[
+"3 mm wood",
+"Poplar plywood or MDF. Almost all our designs use this thickness. Measure the sheet with a caliper: it is often 2.8 or 3.2 mm."
+],
+[
+"Safety gear",
+"Glasses made for your laser, an open window or a duct to the outside, and a fire extinguisher within reach."
+],
+[
+"Software",
+"LightBurn opens all our files. If your machine has its own software, choose the SVG format."
+],
+[
+"For finishing",
+"Wood glue, fine sandpaper (180 to 240 grit), masking tape and a few clothes pegs."
+]
+]
+],
+[
+"regles",
+"Four rules never to forget",
+"",
+"alerte-liste",
+[
+[
+"Stay next to it",
+"Never leave a working laser alone, not even for five minutes. Wood can catch fire."
+],
+[
+"Protect everyone's eyes",
+"Yours, the children's and the pets'. A reflection is enough to injure."
+],
+[
+"Never an unknown material",
+"No PVC, vinyl or imitation leather: the smoke is toxic and damages the machine."
+],
+[
+"Get the smoke out",
+"Even wood smoke. It irritates and contains very fine dust."
+]
+]
+],
+[
+"reglages",
+"First, three small tests",
+"A scrap of wood is enough. These tests will save you hours later.",
+"modeles",
+[
+[
+"focus",
+""
+],
+[
+"grille-test",
+""
+],
+[
+"ajustement",
+""
+]
+]
+],
+[
+"essais",
+"What these tests tell you",
+"",
+"liste",
+[
+[
+"The focus",
+"The right height for the head. The finest, sharpest line is the one."
+],
+[
+"The test grid",
+"The speed and power for nice engraving and clean cuts. Enter the good values in “Your laser” on the home page: every design will use them."
+],
+[
+"The fit test",
+"The slot width that grips just enough. A part should go in by hand, without a hammer, and stay put."
+]
+]
+],
+[
+"premier",
+"Your first object",
+"One piece, nothing to assemble. Add a name, download, engrave.",
+"modeles",
+[
+[
+"porte-cles",
+""
+],
+[
+"marque-pages",
+""
+],
+[
+"dessous",
+""
+]
+]
+],
+[
+"lancer",
+"Starting the job in LightBurn",
+"",
+"liste",
+[
+[
+"1. Open the file",
+"It is in your Downloads. Engraving and cutting are already on separate layers."
+],
+[
+"2. Check the order",
+"Engrave first, cut next, the outline last. Otherwise the part moves before the end."
+],
+[
+"3. Lay the wood flat",
+"Flat, held by magnets or pins. Warped wood is no longer at the right height."
+],
+[
+"4. Frame, then start",
+"“Frame” traces around the design without burning. Check that everything fits on the sheet."
+]
+]
+],
+[
+"suite",
+"Your first assembly, then your first house",
+"From the simplest to the longest. Always assemble once dry before gluing.",
+"modeles",
+[
+[
+"support",
+""
+],
+[
+"boites",
+""
+],
+[
+"maison",
+""
+]
+]
+],
+[
+"ennuis",
+"When it goes wrong",
+"",
+"tableau",
+[
+[
+"The wood is not cut through",
+"Check the height, clean the lens, then slow down a little or add a pass."
+],
+[
+"The edges are black",
+"Turn on the air, go faster with more passes, and cover the wood with masking tape."
+],
+[
+"The engraving is pale",
+"Slow down, or bring the lines closer. Pale, unvarnished wood marks better."
+],
+[
+"The parts do not fit",
+"Too tight: widen the slots by a tenth. Too loose: narrow them. Redo the fit test with every new sheet."
+],
+[
+"The design is shifted",
+"Check the belts and screws, and make sure nothing touches the head while it works."
+]
+]
+],
+[
+"mots",
+"Words to know",
+"",
+"liste",
+[
+[
+"Engrave, score, cut",
+"Engraving fills an area. Scoring draws a fine line. Cutting goes through the wood."
+],
+[
+"A pass",
+"One full trip of the laser along the same line. Two quick passes often burn less than one slow one."
+],
+[
+"The kerf",
+"The width of wood burnt away by the laser: one or two tenths of a millimetre. It decides whether a joint is tight or loose."
+],
+[
+"Air assist",
+"A small jet on the cutting point. It blows the smoke away and keeps the edges paler."
+]
+]
+]
+],
+"t": "New to lasers: where to start?",
+"d": "The beginner's guide: equipment, safety, first test, first object and first model, step by step.",
+"i": "From unpacking the machine to your first little house. Allow an afternoon for the settings and the first object."
+},
+"de": {
+"s": [
+[
+"materiel",
+"Was Sie brauchen",
+"",
+"liste",
+[
+[
+"Holz, 3 mm",
+"Pappelsperrholz oder MDF. Fast alle unsere Modelle sind dafür gemacht. Messen Sie die Platte mit einem Messschieber: Oft sind es 2,8 oder 3,2 mm."
+],
+[
+"Schutzausrüstung",
+"Eine für Ihren Laser passende Schutzbrille, ein offenes Fenster oder ein Schlauch nach draußen und ein Feuerlöscher in Reichweite."
+],
+[
+"Eine Software",
+"LightBurn öffnet alle unsere Dateien. Hat Ihre Maschine eine eigene Software, wählen Sie das Format SVG."
+],
+[
+"Zum Fertigstellen",
+"Holzleim, feines Schleifpapier (Körnung 180 bis 240), Malerkrepp und ein paar Wäscheklammern."
+]
+]
+],
+[
+"regles",
+"Vier Regeln, die immer gelten",
+"",
+"alerte-liste",
+[
+[
+"Dabeibleiben",
+"Lassen Sie einen arbeitenden Laser nie allein, auch nicht fünf Minuten. Holz kann Feuer fangen."
+],
+[
+"Alle Augen schützen",
+"Ihre, die der Kinder und die der Tiere. Schon eine Spiegelung kann verletzen."
+],
+[
+"Nie unbekanntes Material",
+"Kein PVC, kein Vinyl, kein Kunstleder: Der Rauch ist giftig und schadet der Maschine."
+],
+[
+"Rauch nach draußen",
+"Auch der von Holz. Er reizt und enthält sehr feinen Staub."
+]
+]
+],
+[
+"reglages",
+"Zuerst drei kleine Tests",
+"Ein Holzrest genügt. Diese Tests sparen Ihnen später Stunden.",
+"modeles",
+[
+[
+"focus",
+""
+],
+[
+"grille-test",
+""
+],
+[
+"ajustement",
+""
+]
+]
+],
+[
+"essais",
+"Was diese Tests zeigen",
+"",
+"liste",
+[
+[
+"Der Fokus",
+"Die richtige Höhe des Laserkopfs. Die feinste, schärfste Linie ist die richtige."
+],
+[
+"Das Testraster",
+"Tempo und Leistung für schöne Gravuren und saubere Schnitte. Tragen Sie die guten Werte auf der Startseite unter „Ihr Laser“ ein: Alle Modelle richten sich danach."
+],
+[
+"Der Stecktest",
+"Die Schlitzbreite, die gerade genug klemmt. Ein Teil soll von Hand hineingehen, ohne Hammer, und von selbst halten."
+]
+]
+],
+[
+"premier",
+"Ihr erstes Objekt",
+"Ein Teil, nichts zusammenzubauen. Namen eingeben, herunterladen, gravieren.",
+"modeles",
+[
+[
+"porte-cles",
+""
+],
+[
+"marque-pages",
+""
+],
+[
+"dessous",
+""
+]
+]
+],
+[
+"lancer",
+"Den Auftrag in LightBurn starten",
+"",
+"liste",
+[
+[
+"1. Datei öffnen",
+"Sie liegt in Ihren Downloads. Gravur und Schnitt sind schon auf getrennten Ebenen."
+],
+[
+"2. Reihenfolge prüfen",
+"Erst gravieren, dann schneiden, die Außenkontur zuletzt. Sonst verrutscht das Teil vorher."
+],
+[
+"3. Holz flach auflegen",
+"Flach, mit Magneten oder Haltern fixiert. Gewölbtes Holz liegt nicht mehr auf der richtigen Höhe."
+],
+[
+"4. Rahmen, dann starten",
+"„Rahmen“ fährt um das Motiv, ohne zu brennen. Prüfen Sie, ob alles auf die Platte passt."
+]
+]
+],
+[
+"suite",
+"Der erste Zusammenbau, dann das erste Haus",
+"Vom einfachsten zum längsten. Bauen Sie immer erst einmal ohne Leim zusammen.",
+"modeles",
+[
+[
+"support",
+""
+],
+[
+"boites",
+""
+],
+[
+"maison",
+""
+]
+]
+],
+[
+"ennuis",
+"Wenn es nicht klappt",
+"",
+"tableau",
+[
+[
+"Das Holz wird nicht durchtrennt",
+"Höhe prüfen, Linse reinigen, dann etwas langsamer fahren oder einen Durchgang mehr."
+],
+[
+"Die Kanten sind schwarz",
+"Luft einschalten, schneller mit mehr Durchgängen fahren und das Holz mit Malerkrepp abkleben."
+],
+[
+"Die Gravur ist blass",
+"Langsamer fahren oder die Linien enger setzen. Helles, unlackiertes Holz lässt sich besser gravieren."
+],
+[
+"Die Teile passen nicht",
+"Zu eng: Schlitze um ein Zehntel verbreitern. Zu locker: verschmälern. Den Stecktest bei jeder neuen Platte wiederholen."
+],
+[
+"Das Motiv ist verschoben",
+"Riemen und Schrauben prüfen und darauf achten, dass nichts den Kopf berührt."
+]
+]
+],
+[
+"mots",
+"Wichtige Begriffe",
+"",
+"liste",
+[
+[
+"Gravieren, ritzen, schneiden",
+"Gravieren füllt eine Fläche. Ritzen zieht eine feine Linie. Schneiden geht durch das Holz."
+],
+[
+"Ein Durchgang",
+"Eine volle Fahrt des Lasers über dieselbe Linie. Zwei schnelle Durchgänge verbrennen oft weniger als ein langsamer."
+],
+[
+"Die Schnittfuge",
+"Die Breite, die der Laser wegbrennt: ein bis zwei Zehntelmillimeter. Sie entscheidet, ob eine Verbindung eng oder locker sitzt."
+],
+[
+"Die Luftunterstützung",
+"Ein kleiner Luftstrahl auf den Schnittpunkt. Er vertreibt den Rauch und hält die Kanten heller."
+]
+]
+]
+],
+"t": "Erste Schritte mit dem Laser",
+"d": "Die Anleitung für Einsteiger: Material, Sicherheit, erster Test, erstes Objekt und erstes Modell, Schritt für Schritt.",
+"i": "Vom Auspacken der Maschine bis zum ersten kleinen Haus. Planen Sie einen Nachmittag für die Einstellungen und das erste Objekt ein."
+},
+"nl": {
+"s": [
+[
+"materiel",
+"Wat je nodig hebt",
+"",
+"liste",
+[
+[
+"Hout van 3 mm",
+"Populierenmultiplex of mdf. Bijna al onze modellen gebruiken deze dikte. Meet de plaat met een schuifmaat: vaak is het 2,8 of 3,2 mm."
+],
+[
+"Veiligheidsspullen",
+"Een bril die bij je laser past, een open raam of een slang naar buiten, en een brandblusser binnen handbereik."
+],
+[
+"Software",
+"LightBurn opent al onze bestanden. Heeft je machine eigen software, kies dan het SVG-formaat."
+],
+[
+"Voor de afwerking",
+"Houtlijm, fijn schuurpapier (korrel 180 tot 240), schilderstape en een paar wasknijpers."
+]
+]
+],
+[
+"regles",
+"Vier regels om nooit te vergeten",
+"",
+"alerte-liste",
+[
+[
+"Blijf erbij",
+"Laat een werkende laser nooit alleen, ook geen vijf minuten. Hout kan vlam vatten."
+],
+[
+"Bescherm ieders ogen",
+"Die van jou, van de kinderen en van de dieren. Een weerspiegeling is genoeg voor letsel."
+],
+[
+"Nooit onbekend materiaal",
+"Geen pvc, vinyl of kunstleer: de rook is giftig en beschadigt de machine."
+],
+[
+"Rook naar buiten",
+"Ook die van hout. Hij irriteert en bevat heel fijn stof."
+]
+]
+],
+[
+"reglages",
+"Eerst drie kleine proefjes",
+"Een restje hout is genoeg. Deze proefjes besparen je later uren.",
+"modeles",
+[
+[
+"focus",
+""
+],
+[
+"grille-test",
+""
+],
+[
+"ajustement",
+""
+]
+]
+],
+[
+"essais",
+"Wat deze proefjes je leren",
+"",
+"liste",
+[
+[
+"De scherpstelling",
+"De juiste hoogte van de kop. De fijnste, scherpste lijn is de goede."
+],
+[
+"Het testraster",
+"De snelheid en het vermogen om mooi te graveren en netjes te snijden. Vul de goede waarden in bij ‘Je laser’ op de startpagina: alle modellen volgen ze."
+],
+[
+"De pasproef",
+"De sleufbreedte die net genoeg klemt. Een onderdeel moet er met de hand in gaan, zonder hamer, en vanzelf blijven zitten."
+]
+]
+],
+[
+"premier",
+"Je eerste voorwerp",
+"Eén stuk, niets te monteren. Vul een naam in, download en graveer.",
+"modeles",
+[
+[
+"porte-cles",
+""
+],
+[
+"marque-pages",
+""
+],
+[
+"dessous",
+""
+]
+]
+],
+[
+"lancer",
+"De klus starten in LightBurn",
+"",
+"liste",
+[
+[
+"1. Bestand openen",
+"Het staat in je Downloads. Graveren en snijden staan al op aparte lagen."
+],
+[
+"2. Volgorde controleren",
+"Eerst graveren, dan snijden, de omtrek als laatste. Anders verschuift het onderdeel te vroeg."
+],
+[
+"3. Het hout vlak leggen",
+"Vlak, vastgehouden met magneten of klemmen. Kromgetrokken hout ligt niet meer op de juiste hoogte."
+],
+[
+"4. Omkaderen, dan starten",
+"‘Omkaderen’ gaat rond het ontwerp zonder te branden. Kijk of alles op de plaat past."
+]
+]
+],
+[
+"suite",
+"Je eerste montage, dan je eerste huisje",
+"Van eenvoudig naar langer. Zet alles altijd eerst droog in elkaar voordat je lijmt.",
+"modeles",
+[
+[
+"support",
+""
+],
+[
+"boites",
+""
+],
+[
+"maison",
+""
+]
+]
+],
+[
+"ennuis",
+"Als het niet lukt",
+"",
+"tableau",
+[
+[
+"Het hout is niet doorgesneden",
+"Controleer de hoogte, maak de lens schoon, ga dan iets langzamer of voeg een gang toe."
+],
+[
+"De randen zijn zwart",
+"Zet de lucht aan, ga sneller met meer gangen en plak het hout af met schilderstape."
+],
+[
+"De gravure is bleek",
+"Ga langzamer of zet de lijnen dichter bij elkaar. Licht, ongelakt hout tekent beter."
+],
+[
+"De onderdelen passen niet",
+"Te strak: maak de sleuven een tiende breder. Te los: maak ze smaller. Doe de pasproef opnieuw bij elke nieuwe plaat."
+],
+[
+"Het ontwerp is verschoven",
+"Controleer de riemen en schroeven, en let op dat niets de kop raakt tijdens het werk."
+]
+]
+],
+[
+"mots",
+"Woorden om te kennen",
+"",
+"liste",
+[
+[
+"Graveren, ritsen, snijden",
+"Graveren vult een vlak. Ritsen trekt een fijne lijn. Snijden gaat door het hout."
+],
+[
+"Een gang",
+"Eén volledige ronde van de laser over dezelfde lijn. Twee snelle gangen branden vaak minder dan één langzame."
+],
+[
+"De snijbreedte",
+"De breedte hout die de laser wegbrandt: een tot twee tiende millimeter. Die bepaalt of een verbinding strak of los zit."
+],
+[
+"Luchtondersteuning",
+"Een kleine luchtstroom op het snijpunt. Die blaast de rook weg en houdt de randen lichter."
+]
+]
+]
+],
+"t": "Beginnen met lasersnijden",
+"d": "De beginnersgids: materiaal, veiligheid, eerste test, eerste voorwerp en eerste maquette, stap voor stap.",
+"i": "Van het uitpakken van de machine tot je eerste huisje. Reken op een middag voor de instellingen en het eerste voorwerp."
+}
+},
+"saint-valentin": {
+"fr": {
+"s": [
+[
+"idees",
+"Nos quatre préférés",
+"",
+"modeles",
+[
+[
+"arbre-coeurs",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"boite-coeur",
+""
+],
+[
+"carte-bois",
+"#des=coeurs&txt=Je t'aime"
+]
+]
+],
+[
+"lumiere",
+"Pour une soirée tamisée",
+"Avec une bougie LED ou une petite guirlande à piles.",
+"modeles",
+[
+[
+"maison",
+"#th=amour"
+],
+[
+"tableau",
+""
+],
+[
+"lames",
+""
+],
+[
+"cercle",
+""
+]
+]
+],
+[
+"garder",
+"À garder toute l'année",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=coeurs&txt=Je t'aime"
+],
+[
+"porte-cles",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"lettre",
+""
+],
+[
+"prenom-decoupe",
+""
+],
+[
+"pochette",
+""
+],
+[
+"boucles",
+""
+],
+[
+"coffret",
+""
+]
+]
+],
+[
+"mots",
+"Des idées de mots",
+"",
+"liste",
+[
+[
+"Court",
+"« Toi et moi », « Depuis 2012 », « Pour toujours », ou simplement vos deux initiales."
+],
+[
+"Plus personnel",
+"La date de votre rencontre, le nom de la ville, ou une phrase que vous êtes les seuls à comprendre."
+],
+[
+"La finition",
+"Une peinture acrylique rouge bien diluée laisse voir les veines du bois. Peignez avant de graver : la gravure ressort en brun foncé."
+],
+[
+"Le bon moment",
+"Commencez dix jours avant le 14 février : un jour pour l'essai, un pour la peinture, un pour le montage."
+]
+]
+]
+],
+"t": "Saint-Valentin : cadeaux en bois à graver",
+"d": "Des idées de cadeaux de Saint-Valentin à découper au laser : arbre aux cœurs, bons à offrir, boîte cœur, lampes et cadres à vos prénoms. Fichiers gratuits.",
+"i": "Un cadeau fait à la main, avec vos deux prénoms dessus. Choisissez, changez le texte, découpez."
+},
+"en": {
+"s": [
+[
+"idees",
+"Our four favourites",
+"",
+"modeles",
+[
+[
+"arbre-coeurs",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"boite-coeur",
+""
+],
+[
+"carte-bois",
+"#des=coeurs&txt=I love you"
+]
+]
+],
+[
+"lumiere",
+"For a cosy evening",
+"With an LED candle or a small battery light string.",
+"modeles",
+[
+[
+"maison",
+"#th=amour"
+],
+[
+"tableau",
+""
+],
+[
+"lames",
+""
+],
+[
+"cercle",
+""
+]
+]
+],
+[
+"garder",
+"To keep all year",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=coeurs&txt=I love you"
+],
+[
+"porte-cles",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"lettre",
+""
+],
+[
+"prenom-decoupe",
+""
+],
+[
+"pochette",
+""
+],
+[
+"boucles",
+""
+],
+[
+"coffret",
+""
+]
+]
+],
+[
+"mots",
+"Ideas for the words",
+"",
+"liste",
+[
+[
+"Short",
+"“You and me”, “Since 2012”, “Forever”, or simply your two initials."
+],
+[
+"More personal",
+"The date you met, the name of the town, or a phrase only you two understand."
+],
+[
+"The finish",
+"Well-diluted red acrylic paint lets the grain show. Paint before engraving: the engraving stands out in dark brown."
+],
+[
+"Timing",
+"Start ten days before 14 February: one day for the test, one for painting, one for assembly."
+]
+]
+]
+],
+"t": "Valentine's Day: wooden gifts to laser",
+"d": "Valentine's gift ideas to laser cut: heart tree, love coupons, heart box, lamps and frames with your names. Free files.",
+"i": "A handmade gift with both your names on it. Choose, change the text, cut."
+},
+"de": {
+"s": [
+[
+"idees",
+"Unsere vier Favoriten",
+"",
+"modeles",
+[
+[
+"arbre-coeurs",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"boite-coeur",
+""
+],
+[
+"carte-bois",
+"#des=coeurs&txt=Ich liebe dich"
+]
+]
+],
+[
+"lumiere",
+"Für einen gemütlichen Abend",
+"Mit einer LED-Kerze oder einer kleinen Batterie-Lichterkette.",
+"modeles",
+[
+[
+"maison",
+"#th=amour"
+],
+[
+"tableau",
+""
+],
+[
+"lames",
+""
+],
+[
+"cercle",
+""
+]
+]
+],
+[
+"garder",
+"Für das ganze Jahr",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=coeurs&txt=Ich liebe dich"
+],
+[
+"porte-cles",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"lettre",
+""
+],
+[
+"prenom-decoupe",
+""
+],
+[
+"pochette",
+""
+],
+[
+"boucles",
+""
+],
+[
+"coffret",
+""
+]
+]
+],
+[
+"mots",
+"Ideen für den Text",
+"",
+"liste",
+[
+[
+"Kurz",
+"„Du und ich“, „Seit 2012“, „Für immer“ oder einfach eure beiden Initialen."
+],
+[
+"Persönlicher",
+"Das Datum eures Kennenlernens, der Name der Stadt oder ein Satz, den nur ihr versteht."
+],
+[
+"Die Oberfläche",
+"Stark verdünnte rote Acrylfarbe lässt die Maserung durchscheinen. Vor dem Gravieren streichen: Die Gravur hebt sich dunkelbraun ab."
+],
+[
+"Der richtige Zeitpunkt",
+"Fangen Sie zehn Tage vor dem 14. Februar an: ein Tag für den Test, einer für die Farbe, einer für den Zusammenbau."
+]
+]
+]
+],
+"t": "Valentinstag: Geschenke aus Holz",
+"d": "Geschenkideen zum Valentinstag für den Laser: Herzbaum, Gutscheine, Herzdose, Lampen und Rahmen mit euren Namen. Kostenlose Dateien.",
+"i": "Ein selbst gemachtes Geschenk mit euren beiden Namen. Aussuchen, Text ändern, schneiden."
+},
+"nl": {
+"s": [
+[
+"idees",
+"Onze vier favorieten",
+"",
+"modeles",
+[
+[
+"arbre-coeurs",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"boite-coeur",
+""
+],
+[
+"carte-bois",
+"#des=coeurs&txt=Ik hou van je"
+]
+]
+],
+[
+"lumiere",
+"Voor een sfeervolle avond",
+"Met een ledkaars of een klein lichtsnoer op batterijen.",
+"modeles",
+[
+[
+"maison",
+"#th=amour"
+],
+[
+"tableau",
+""
+],
+[
+"lames",
+""
+],
+[
+"cercle",
+""
+]
+]
+],
+[
+"garder",
+"Om het hele jaar te bewaren",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=coeurs&txt=Ik hou van je"
+],
+[
+"porte-cles",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"lettre",
+""
+],
+[
+"prenom-decoupe",
+""
+],
+[
+"pochette",
+""
+],
+[
+"boucles",
+""
+],
+[
+"coffret",
+""
+]
+]
+],
+[
+"mots",
+"Ideeën voor de tekst",
+"",
+"liste",
+[
+[
+"Kort",
+"‘Jij en ik’, ‘Sinds 2012’, ‘Voor altijd’, of gewoon jullie twee initialen."
+],
+[
+"Persoonlijker",
+"De datum waarop jullie elkaar leerden kennen, de naam van de stad, of een zin die alleen jullie begrijpen."
+],
+[
+"De afwerking",
+"Goed verdunde rode acrylverf laat de houtnerf zien. Verf vóór het graveren: de gravure steekt er donkerbruin bij af."
+],
+[
+"Op tijd beginnen",
+"Begin tien dagen vóór 14 februari: één dag voor de proef, één voor het verven, één voor de montage."
+]
+]
+]
+],
+"t": "Valentijnsdag: houten cadeaus",
+"d": "Valentijnscadeaus om te lasersnijden: hartjesboom, tegoedbonnen, hartendoos, lampen en lijsten met jullie namen. Gratis bestanden.",
+"i": "Een zelfgemaakt cadeau met jullie twee namen erop. Kies, verander de tekst en snijd."
+}
+},
+"paques": {
+"fr": {
+"s": [
+[
+"table",
+"Sur la table",
+"",
+"modeles",
+[
+[
+"arbre-paques",
+""
+],
+[
+"coquetier",
+""
+],
+[
+"marque-places",
+"#des=lapin"
+],
+[
+"lapins",
+""
+]
+]
+],
+[
+"enfants",
+"À faire avec les enfants",
+"Vous découpez, ils peignent. Le laser reste une affaire d'adulte.",
+"modeles",
+[
+[
+"boules-noel",
+"#th=paques"
+],
+[
+"panier",
+""
+],
+[
+"formes-lacer",
+""
+],
+[
+"pochoir",
+"#des=lapin&txt=PÂQUES"
+]
+]
+],
+[
+"maison",
+"Pour la fenêtre et le jardin",
+"",
+"modeles",
+[
+[
+"maison",
+"#th=paques"
+],
+[
+"couronne",
+""
+],
+[
+"suspensions",
+""
+],
+[
+"piques-animaux",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"panneau-jardin",
+""
+],
+[
+"tableau",
+""
+],
+[
+"carte-bois",
+"#des=lapin&txt=Joyeuses Pâques"
+]
+]
+],
+[
+"conseils",
+"Quelques conseils",
+"",
+"liste",
+[
+[
+"De jolies couleurs",
+"Mélangez une pointe de couleur dans du blanc : vous obtenez des tons pastel, plus doux que la couleur pure."
+],
+[
+"Près de la nourriture",
+"Poncez les traces de brûlé et prenez un vernis prévu pour le contact alimentaire. Un œuf dans sa coquille ne craint rien."
+],
+[
+"Dehors",
+"Le contreplaqué d'intérieur gonfle à la pluie. Trois couches de vernis extérieur, tranches comprises, le protègent pour la saison."
+],
+[
+"Avec des petits",
+"Pas de petites pièces avant trois ans, et arrondissez les pointes au papier de verre."
+]
+]
+]
+],
+"t": "Pâques : décorations en bois à découper",
+"d": "Décorations de Pâques à découper au laser : arbre et ses œufs, coquetiers, maison des lapins, paniers et marque-places. Fichiers gratuits.",
+"i": "Des œufs à peindre avec les enfants, des lapins qui gardent la table, un panier pour la chasse."
+},
+"en": {
+"s": [
+[
+"table",
+"On the table",
+"",
+"modeles",
+[
+[
+"arbre-paques",
+""
+],
+[
+"coquetier",
+""
+],
+[
+"marque-places",
+"#des=lapin"
+],
+[
+"lapins",
+""
+]
+]
+],
+[
+"enfants",
+"To make with the children",
+"You cut, they paint. The laser stays a grown-up's job.",
+"modeles",
+[
+[
+"boules-noel",
+"#th=paques"
+],
+[
+"panier",
+""
+],
+[
+"formes-lacer",
+""
+],
+[
+"pochoir",
+"#des=lapin&txt=EASTER"
+]
+]
+],
+[
+"maison",
+"For the window and the garden",
+"",
+"modeles",
+[
+[
+"maison",
+"#th=paques"
+],
+[
+"couronne",
+""
+],
+[
+"suspensions",
+""
+],
+[
+"piques-animaux",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"panneau-jardin",
+""
+],
+[
+"tableau",
+""
+],
+[
+"carte-bois",
+"#des=lapin&txt=Happy Easter"
+]
+]
+],
+[
+"conseils",
+"A few tips",
+"",
+"liste",
+[
+[
+"Pretty colours",
+"Mix a touch of colour into white: you get pastel shades, softer than pure colour."
+],
+[
+"Near food",
+"Sand off the burn marks and use a food-safe varnish. An egg in its shell is fine."
+],
+[
+"Outdoors",
+"Indoor plywood swells in the rain. Three coats of outdoor varnish, edges included, protect it for the season."
+],
+[
+"With little ones",
+"No small parts under the age of three, and round off the points with sandpaper."
+]
+]
+]
+],
+"t": "Easter: wooden decorations to laser cut",
+"d": "Easter decorations to laser cut: egg tree, egg cups, bunny house, baskets and place cards. Free files.",
+"i": "Eggs to paint with the children, rabbits guarding the table, a basket for the hunt."
+},
+"de": {
+"s": [
+[
+"table",
+"Auf dem Tisch",
+"",
+"modeles",
+[
+[
+"arbre-paques",
+""
+],
+[
+"coquetier",
+""
+],
+[
+"marque-places",
+"#des=lapin"
+],
+[
+"lapins",
+""
+]
+]
+],
+[
+"enfants",
+"Zum Basteln mit Kindern",
+"Sie schneiden, die Kinder malen. Der Laser bleibt Sache der Erwachsenen.",
+"modeles",
+[
+[
+"boules-noel",
+"#th=paques"
+],
+[
+"panier",
+""
+],
+[
+"formes-lacer",
+""
+],
+[
+"pochoir",
+"#des=lapin&txt=OSTERN"
+]
+]
+],
+[
+"maison",
+"Für Fenster und Garten",
+"",
+"modeles",
+[
+[
+"maison",
+"#th=paques"
+],
+[
+"couronne",
+""
+],
+[
+"suspensions",
+""
+],
+[
+"piques-animaux",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"panneau-jardin",
+""
+],
+[
+"tableau",
+""
+],
+[
+"carte-bois",
+"#des=lapin&txt=Frohe Ostern"
+]
+]
+],
+[
+"conseils",
+"Ein paar Tipps",
+"",
+"liste",
+[
+[
+"Schöne Farben",
+"Mischen Sie etwas Farbe in Weiß: So entstehen Pastelltöne, sanfter als die reine Farbe."
+],
+[
+"In der Nähe von Lebensmitteln",
+"Schleifen Sie Brandspuren ab und nehmen Sie lebensmittelechten Lack. Für ein Ei in der Schale besteht keine Gefahr."
+],
+[
+"Draußen",
+"Sperrholz für innen quillt bei Regen auf. Drei Schichten Außenlack, auch auf den Kanten, schützen es für die Saison."
+],
+[
+"Mit kleinen Kindern",
+"Keine Kleinteile unter drei Jahren, und Spitzen mit Schleifpapier abrunden."
+]
+]
+]
+],
+"t": "Ostern: Dekoration aus Holz",
+"d": "Osterdeko für den Laser: Osterbaum mit Eiern, Eierbecher, Hasenhaus, Körbchen und Tischkarten. Kostenlose Dateien.",
+"i": "Eier zum Bemalen mit den Kindern, Hasen, die den Tisch bewachen, ein Körbchen für die Eiersuche."
+},
+"nl": {
+"s": [
+[
+"table",
+"Op tafel",
+"",
+"modeles",
+[
+[
+"arbre-paques",
+""
+],
+[
+"coquetier",
+""
+],
+[
+"marque-places",
+"#des=lapin"
+],
+[
+"lapins",
+""
+]
+]
+],
+[
+"enfants",
+"Om met kinderen te maken",
+"Jij snijdt, zij schilderen. De laser blijft werk voor volwassenen.",
+"modeles",
+[
+[
+"boules-noel",
+"#th=paques"
+],
+[
+"panier",
+""
+],
+[
+"formes-lacer",
+""
+],
+[
+"pochoir",
+"#des=lapin&txt=PASEN"
+]
+]
+],
+[
+"maison",
+"Voor het raam en de tuin",
+"",
+"modeles",
+[
+[
+"maison",
+"#th=paques"
+],
+[
+"couronne",
+""
+],
+[
+"suspensions",
+""
+],
+[
+"piques-animaux",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"panneau-jardin",
+""
+],
+[
+"tableau",
+""
+],
+[
+"carte-bois",
+"#des=lapin&txt=Vrolijk Pasen"
+]
+]
+],
+[
+"conseils",
+"Enkele tips",
+"",
+"liste",
+[
+[
+"Mooie kleuren",
+"Meng een beetje kleur door wit: zo krijg je pasteltinten, zachter dan de pure kleur."
+],
+[
+"Bij eten",
+"Schuur brandsporen weg en gebruik een lak die geschikt is voor contact met voedsel. Een ei in de schaal is geen probleem."
+],
+[
+"Buiten",
+"Multiplex voor binnen zwelt op in de regen. Drie lagen buitenlak, ook op de randen, beschermen het voor het seizoen."
+],
+[
+"Met kleintjes",
+"Geen kleine onderdelen onder de drie jaar, en rond de punten af met schuurpapier."
+]
+]
+]
+],
+"t": "Pasen: houten versieringen",
+"d": "Paasversiering om te lasersnijden: paasboom met eieren, eierdopjes, hazenhuis, mandjes en naamkaartjes. Gratis bestanden.",
+"i": "Eieren om met de kinderen te schilderen, haasjes die de tafel bewaken, een mandje voor het zoeken."
+}
+},
+"fete-des-meres": {
+"fr": {
+"s": [
+[
+"fleurs",
+"Des fleurs qui durent",
+"",
+"modeles",
+[
+[
+"fleur-prenoms",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"soliflore",
+""
+],
+[
+"fleuriste",
+""
+]
+]
+],
+[
+"souvenirs",
+"Avec une photo ou un mot",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=bouquet&txt=Merci maman"
+],
+[
+"photo",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"carte-bois",
+"#des=bouquet&txt=Merci maman"
+]
+]
+],
+[
+"utile",
+"Joli et utile",
+"",
+"modeles",
+[
+[
+"bijoux",
+""
+],
+[
+"coffret",
+""
+],
+[
+"recettes",
+""
+],
+[
+"the",
+""
+],
+[
+"cache-pot",
+""
+],
+[
+"miroir",
+""
+],
+[
+"maquillage",
+""
+],
+[
+"lampe",
+""
+]
+]
+],
+[
+"conseils",
+"Pour réussir la surprise",
+"",
+"liste",
+[
+[
+"La bonne date",
+"Deuxième dimanche de mai en Belgique, en Allemagne et aux Pays-Bas. En France, dernier dimanche de mai, ou premier dimanche de juin quand il tombe à la Pentecôte."
+],
+[
+"Faire participer les enfants",
+"Un dessin d'enfant se grave très bien. Photographiez-le bien à plat, puis envoyez-le dans « Photo à graver »."
+],
+[
+"Vérifier les prénoms",
+"Relisez les accents et l'ordre des prénoms avant de graver. C'est l'erreur la plus fréquente, et elle ne s'efface pas."
+]
+]
+]
+],
+"t": "Fête des mères : cadeaux en bois",
+"d": "Cadeaux de fête des mères à découper au laser : fleur aux prénoms des enfants, bouquet en bois, cadre photo, porte-bijoux. Fichiers gratuits.",
+"i": "Des fleurs qui ne fanent pas et des cadeaux avec les prénoms des enfants. Pour maman, mamie ou marraine."
+},
+"en": {
+"s": [
+[
+"fleurs",
+"Flowers that last",
+"",
+"modeles",
+[
+[
+"fleur-prenoms",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"soliflore",
+""
+],
+[
+"fleuriste",
+""
+]
+]
+],
+[
+"souvenirs",
+"With a photo or a message",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=bouquet&txt=Thank you mum"
+],
+[
+"photo",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"carte-bois",
+"#des=bouquet&txt=Thank you mum"
+]
+]
+],
+[
+"utile",
+"Pretty and useful",
+"",
+"modeles",
+[
+[
+"bijoux",
+""
+],
+[
+"coffret",
+""
+],
+[
+"recettes",
+""
+],
+[
+"the",
+""
+],
+[
+"cache-pot",
+""
+],
+[
+"miroir",
+""
+],
+[
+"maquillage",
+""
+],
+[
+"lampe",
+""
+]
+]
+],
+[
+"conseils",
+"To make the surprise work",
+"",
+"liste",
+[
+[
+"The right date",
+"Second Sunday in May in the United States, Belgium, Germany and the Netherlands. In the United Kingdom it falls in March, three weeks before Easter."
+],
+[
+"Involve the children",
+"A child's drawing engraves very well. Photograph it flat, then load it into “Engraved photo”."
+],
+[
+"Check the names",
+"Check the spelling and the order of the names before engraving. It is the most common mistake, and it cannot be erased."
+]
+]
+]
+],
+"t": "Mother's Day: wooden gifts",
+"d": "Mother's Day gifts to laser cut: flower with the children's names, wooden bouquet, photo frame, jewellery stand. Free files.",
+"i": "Flowers that never fade and gifts with the children's names. For mum, grandma or godmother."
+},
+"de": {
+"s": [
+[
+"fleurs",
+"Blumen, die bleiben",
+"",
+"modeles",
+[
+[
+"fleur-prenoms",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"soliflore",
+""
+],
+[
+"fleuriste",
+""
+]
+]
+],
+[
+"souvenirs",
+"Mit Foto oder Botschaft",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=bouquet&txt=Danke Mama"
+],
+[
+"photo",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"carte-bois",
+"#des=bouquet&txt=Danke Mama"
+]
+]
+],
+[
+"utile",
+"Hübsch und nützlich",
+"",
+"modeles",
+[
+[
+"bijoux",
+""
+],
+[
+"coffret",
+""
+],
+[
+"recettes",
+""
+],
+[
+"the",
+""
+],
+[
+"cache-pot",
+""
+],
+[
+"miroir",
+""
+],
+[
+"maquillage",
+""
+],
+[
+"lampe",
+""
+]
+]
+],
+[
+"conseils",
+"Damit die Überraschung gelingt",
+"",
+"liste",
+[
+[
+"Das richtige Datum",
+"Zweiter Sonntag im Mai in Deutschland, Österreich, der Schweiz, Belgien und den Niederlanden."
+],
+[
+"Kinder mitmachen lassen",
+"Eine Kinderzeichnung lässt sich sehr gut gravieren. Flach fotografieren und in „Fotogravur“ laden."
+],
+[
+"Namen prüfen",
+"Schreibweise und Reihenfolge der Namen vor dem Gravieren prüfen. Das ist der häufigste Fehler, und er lässt sich nicht löschen."
+]
+]
+]
+],
+"t": "Muttertag: Geschenke aus Holz",
+"d": "Muttertagsgeschenke für den Laser: Blume mit den Namen der Kinder, Holzstrauß, Bilderrahmen, Schmuckständer. Kostenlose Dateien.",
+"i": "Blumen, die nicht welken, und Geschenke mit den Namen der Kinder. Für Mama, Oma oder Patin."
+},
+"nl": {
+"s": [
+[
+"fleurs",
+"Bloemen die blijven",
+"",
+"modeles",
+[
+[
+"fleur-prenoms",
+""
+],
+[
+"bouquet",
+""
+],
+[
+"soliflore",
+""
+],
+[
+"fleuriste",
+""
+]
+]
+],
+[
+"souvenirs",
+"Met een foto of een boodschap",
+"",
+"modeles",
+[
+[
+"cadre",
+"#des=bouquet&txt=Dank je mama"
+],
+[
+"photo",
+""
+],
+[
+"bons-pour",
+""
+],
+[
+"carte-bois",
+"#des=bouquet&txt=Dank je mama"
+]
+]
+],
+[
+"utile",
+"Mooi en handig",
+"",
+"modeles",
+[
+[
+"bijoux",
+""
+],
+[
+"coffret",
+""
+],
+[
+"recettes",
+""
+],
+[
+"the",
+""
+],
+[
+"cache-pot",
+""
+],
+[
+"miroir",
+""
+],
+[
+"maquillage",
+""
+],
+[
+"lampe",
+""
+]
+]
+],
+[
+"conseils",
+"Zo lukt de verrassing",
+"",
+"liste",
+[
+[
+"De juiste datum",
+"Tweede zondag van mei in Nederland, België en Duitsland. Rond Antwerpen vieren velen het op 15 augustus."
+],
+[
+"Laat de kinderen meedoen",
+"Een kindertekening laat zich heel goed graveren. Fotografeer hem vlak en laad hem in bij ‘Foto graveren’."
+],
+[
+"Controleer de namen",
+"Controleer de spelling en de volgorde van de namen voor het graveren. Het is de meest gemaakte fout, en die krijg je niet meer weg."
+]
+]
+]
+],
+"t": "Moederdag: houten cadeaus",
+"d": "Moederdagcadeaus om te lasersnijden: bloem met de namen van de kinderen, houten boeket, fotolijst, sieradenhouder. Gratis bestanden.",
+"i": "Bloemen die niet verwelken en cadeaus met de namen van de kinderen. Voor mama, oma of meter."
+}
+},
+"realisations": {
+"fr": {
+"s": [
+[
+"envoyer",
+"Envoyer votre photo",
+"",
+"liste",
+[
+[
+"Où ?",
+"Par mail à contact@laserfacile.com, une à trois photos."
+],
+[
+"Que faut-il écrire ?",
+"Le nom du modèle, le bois utilisé, et le prénom ou le pseudo à afficher."
+],
+[
+"Votre accord",
+"Écrivez que nous pouvons publier la photo ici. Elle doit être à vous, sans visage reconnaissable ni adresse. Un mail suffit pour la faire retirer."
+],
+[
+"Et ensuite ?",
+"Nous regardons chaque photo avant de la mettre en ligne. Toutes ne sont pas publiées."
+]
+]
+]
+],
+"t": "Vos réalisations",
+"d": "Les modèles de Laser Facile découpés et montés par les visiteurs. Envoyez-nous votre photo.",
+"i": "Vous avez découpé un de nos modèles ? Montrez-le aux autres.",
+"vide": "La première photo sera peut-être la vôtre.",
+"voir": "Voir le modèle"
+},
+"en": {
+"s": [
+[
+"envoyer",
+"Send your photo",
+"",
+"liste",
+[
+[
+"Where?",
+"By email to contact@laserfacile.com, one to three photos."
+],
+[
+"What should you write?",
+"The name of the design, the wood you used, and the first name or nickname to show."
+],
+[
+"Your permission",
+"Say that we may publish the photo here. It must be your own, with no recognisable face or address. One email is enough to have it removed."
+],
+[
+"And then?",
+"We look at every photo before putting it online. Not all are published."
+]
+]
+]
+],
+"t": "Your projects",
+"d": "Laser Facile designs cut and assembled by our visitors. Send us your photo.",
+"i": "Have you cut one of our designs? Show it to everyone.",
+"vide": "The first photo could be yours.",
+"voir": "See the design"
+},
+"de": {
+"s": [
+[
+"envoyer",
+"Ihr Foto schicken",
+"",
+"liste",
+[
+[
+"Wohin?",
+"Per E-Mail an contact@laserfacile.com, ein bis drei Fotos."
+],
+[
+"Was gehört dazu?",
+"Den Namen des Modells, das Holz und den Vornamen oder Spitznamen, der angezeigt werden soll."
+],
+[
+"Ihre Zustimmung",
+"Schreiben Sie, dass wir das Foto hier veröffentlichen dürfen. Es muss Ihr eigenes sein, ohne erkennbare Gesichter oder Adressen. Eine E-Mail genügt, um es entfernen zu lassen."
+],
+[
+"Und dann?",
+"Wir sehen uns jedes Foto an, bevor es online geht. Nicht alle werden veröffentlicht."
+]
+]
+]
+],
+"t": "Eure Werke",
+"d": "Modelle von Laser Facile, geschnitten und gebaut von unseren Besuchern. Schicken Sie uns Ihr Foto.",
+"i": "Haben Sie eines unserer Modelle geschnitten? Zeigen Sie es den anderen.",
+"vide": "Das erste Foto könnte Ihres sein.",
+"voir": "Modell ansehen"
+},
+"nl": {
+"s": [
+[
+"envoyer",
+"Je foto sturen",
+"",
+"liste",
+[
+[
+"Waarheen?",
+"Per e-mail naar contact@laserfacile.com, een tot drie foto's."
+],
+[
+"Wat schrijf je erbij?",
+"De naam van het model, het gebruikte hout, en de voornaam of bijnaam die we mogen tonen."
+],
+[
+"Je toestemming",
+"Schrijf dat we de foto hier mogen plaatsen. Hij moet van jezelf zijn, zonder herkenbaar gezicht of adres. Eén mail is genoeg om hem te laten verwijderen."
+],
+[
+"En dan?",
+"We bekijken elke foto voordat hij online komt. Niet alle worden geplaatst."
+]
+]
+]
+],
+"t": "Jullie creaties",
+"d": "Modellen van Laser Facile, gesneden en gebouwd door onze bezoekers. Stuur ons je foto.",
+"i": "Heb je een van onze modellen gesneden? Laat het aan anderen zien.",
+"vide": "De eerste foto kan die van jou zijn.",
+"voir": "Bekijk het model"
+}
+}
+}

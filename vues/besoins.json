@@ -23,6 +23,22 @@
 "ronde"
 ]
 },
+"arbre-coeurs": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
+"arbre-paques": {
+"d": [
+"lapin"
+],
+"p": [
+"main",
+"ronde"
+]
+},
 "arche-bougies": {
 "d": [
 "n_cerf",
@@ -175,6 +191,14 @@
 "d": [],
 "p": [
 "main",
+"ronde"
+]
+},
+"bons-pour": {
+"d": [],
+"p": [
+"classique",
+"elegante",
 "ronde"
 ]
 },
@@ -602,6 +626,14 @@
 "ronde"
 ]
 },
+"coquetier": {
+"d": [
+"lapin"
+],
+"p": [
+"ronde"
+]
+},
 "cottage": {
 "d": [
 "sapin"
@@ -849,6 +881,13 @@
 "feu-tricolore": {
 "d": [],
 "p": [
+"ronde"
+]
+},
+"fleur-prenoms": {
+"d": [],
+"p": [
+"main",
 "ronde"
 ]
 },
