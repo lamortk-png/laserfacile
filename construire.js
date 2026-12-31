@@ -75,6 +75,8 @@ DL.donnees(B);
  fs.writeFileSync(B+'/commun/admin-donnees.js','window.ADMIN='+JSON.stringify({depot:'lamortk-png/laserfacile',familles:fam,modeles:T,dessins:des,pages:Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('langues/site.json','utf8')).pages).flatMap(([k,q])=>['fr','en','de','nl'].filter(l=>q[l]).map(l=>[l+'/'+q[l],k])))})+';\n');fs.copyFileSync('admin/admin.js',B+'/commun/admin.js');fs.writeFileSync(B+'/admin.html',fs.readFileSync('admin/admin.html','utf8').replace(/%V%/g,V))}
 fs.writeFileSync(B+'/robots.txt',`User-agent: *\nAllow: /\nSitemap: ${C.adresse}/sitemap.xml\n`);
 fs.writeFileSync(B+'/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${Object.keys(C.pages).flatMap(p=>L.map(c=>`<url><loc>${url(c,p)}</loc></url>`)).join('\n')}\n</urlset>\n`);
+// preuve de propriété pour Google Search Console : ne pas retirer
+fs.writeFileSync(B+'/googlebd07e6be6bc69400.html','google-site-verification: googlebd07e6be6bc69400.html');
 fs.writeFileSync(B+'/version.txt',V+'\n');
 const R=Object.keys(reste);console.log('Version',V,'-',R.length,'textes sans traduction');for(const x of R)console.log('  ?',[...reste[x]].join(','),JSON.stringify(x));
 if(process.argv.includes('--tous'))for(const k of D.fr.keys())if(!vus.has(k))console.log('  inutilisé',k.slice(0,80));
