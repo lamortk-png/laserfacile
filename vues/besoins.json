@@ -430,6 +430,13 @@
 "ronde"
 ]
 },
+"camion-route": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
 "capsules": {
 "d": [
 "n_cafe"
@@ -675,6 +682,13 @@
 "p": [
 "classique",
 "elegante",
+"ronde"
+]
+},
+"coupe-bandes": {
+"d": [],
+"p": [
+"affiche",
 "ronde"
 ]
 },
@@ -1616,6 +1630,13 @@
 "ronde"
 ]
 },
+"moto-cross": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
 "mots": {
 "d": [],
 "p": [
@@ -1810,6 +1831,13 @@
 "d": [
 "coeurs"
 ],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"pick-up": {
+"d": [],
 "p": [
 "affiche",
 "ronde"
@@ -2079,6 +2107,13 @@
 "quatre": {
 "d": [],
 "p": [
+"ronde"
+]
+},
+"quatre-quatre": {
+"d": [],
+"p": [
+"affiche",
 "ronde"
 ]
 },
@@ -2525,6 +2560,16 @@
 "ronde"
 ]
 },
+"van-vacances": {
+"d": [
+"soleil"
+],
+"p": [
+"affiche",
+"main",
+"ronde"
+]
+},
 "veilleuse": {
 "d": [
 "lutinep",
@@ -2590,6 +2635,21 @@
 "d": [],
 "p": [
 "classique",
+"ronde"
+]
+},
+"voiture-ancienne": {
+"d": [],
+"p": [
+"affiche",
+"classique",
+"ronde"
+]
+},
+"voiture-sport": {
+"d": [],
+"p": [
+"affiche",
 "ronde"
 ]
 },

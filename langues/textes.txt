@@ -8346,3 +8346,136 @@ G2 Max 50 W fibre, lentille 150|G2 Max 50 W fibre, 150 lens|G2 Max 50 W Faser, L
 RENCONTRE MOTO|BIKER MEETING|MOTORRADTREFFEN|MOTORTREFFEN
 ARDENNES 2027|ARDENNES 2027|ARDENNEN 2027|ARDENNEN 2027
 WIFI|WI-FI|WLAN|WIFI
+4x4 d'expédition|Expedition off-roader|Expeditions-Geländewagen|Expeditie-terreinwagen
+Aile arrière|Rear wing panel|Kotflügel hinten|Achterspatbord
+Aile avant|Front wing panel|Kotflügel vorne|Voorspatbord
+Arrondi arrière|Rear curve|Rundung hinten|Achterronding
+Avant de caisse|Front of box|Stirnwand des Koffers|Voorkant laadbak
+Barre de calandre|Grille bar|Kühlergrill-Leiste|Grillelat
+Barre de phares|Headlight bar|Scheinwerferstange|Koplampenstang
+Bas de caisse|Side skirt|Schweller|Zijskirt
+Bas de la face|Lower front|Front unten|Onderkant voorzijde
+Bas de la malle|Lower boot|Kofferraum unten|Onderkant koffer
+Bas du hayon|Lower tailgate|Heckklappe unten|Onderkant achterklep
+Basse, large et pointue, avec un grand aileron et des prises d'air.|Low, wide and pointed, with a big rear wing and air intakes.|Flach, breit und spitz, mit großem Heckflügel und Lufteinlässen.|Laag, breed en puntig, met een grote achtervleugel en luchtinlaten.
+Basse, large, avec un grand aileron|Low, wide, with a big wing|Flach, breit, mit großem Heckflügel|Laag, breed, met een grote vleugel
+Becquet|Spoiler|Spoiler|Spoiler
+Bout de galerie|Rack end|Endstück des Dachträgers|Uiteinde dakrek
+Bras de fourche|Fork leg|Gabelholm|Vorkpoot
+Bras oscillant|Swingarm|Schwinge|Achterbrug
+Butoir|Bumper guard|Stoßstangenhorn|Bumperrozet
+Béquille|Stand|Ständer|Standaard
+Cache-moyeu|Hub cap|Nabenkappe|Naafdop
+Calandre|Grille|Kühlergrill|Grille
+Cale de becquet|Spoiler spacer|Spoiler-Klotz|Spoilerblokje
+Cale de pare-chocs|Bumper spacer|Stoßstangen-Klotz|Bumperblokje
+Camion au long cours|Long-haul truck|Fernlaster|Langeafstandstruck
+Camion, routier, poids lourd, remorque, transport, maquette, chauffeur, cadeau|Truck, lorry, haulage, trailer, transport, model, driver, gift|Lastwagen, LKW, Fernverkehr, Anhänger, Transport, Modell, Fahrer, Geschenk|Vrachtwagen, truck, trailer, transport, model, chauffeur, cadeau
+Capot moteur|Engine cover|Motorhaube hinten|Motorkap achter
+Capot|Bonnet|Motorhaube|Motorkap
+Casquette|Front roof edge|Dachkante vorne|Voorste dakrand
+Cerclage de phare|Headlight ring|Scheinwerferring|Koplampring
+Cheminées, réservoirs et caisse à votre nom|Stacks, tanks and a box in your name|Auspuffrohre, Tanks und Koffer mit Ihrem Namen|Uitlaten, tanks en laadbak met je naam
+Clignotant|Indicator|Blinker|Knipperlicht
+Cloison de benne|Bed wall|Trennwand der Ladefläche|Tussenwand laadbak
+Collecteur|Exhaust header|Krümmer|Uitlaatbocht
+Collez la béquille sous le moteur et plantez-la dans le socle.|Glue the stand under the engine and plug it into the base.|Kleben Sie den Ständer unter den Motor und stecken Sie ihn in den Sockel.|Lijm de standaard onder de motor en steek hem in de sokkel.
+Collez la calandre, la barre et les phares, puis le pare-chocs.|Glue on the grille, the bar and the headlights, then the bumper.|Kleben Sie Kühlergrill, Stange und Scheinwerfer an, dann die Stoßstange.|Lijm de grille, de stang en de koplampen vast, en dan de bumper.
+Collez la grille, les phares, les pare-chocs et le becquet.|Glue on the grille, headlights, bumpers and spoiler.|Kleben Sie Grill, Scheinwerfer, Stoßstangen und Spoiler an.|Lijm de grille, koplampen, bumpers en spoiler vast.
+Collez la grille, les phares, les pare-chocs et les passages de roue.|Glue on the grille, headlights, bumpers and wheel arches.|Kleben Sie Grill, Scheinwerfer, Stoßstangen und Radläufe an.|Lijm de grille, koplampen, bumpers en wielkasten vast.
+Collez la lame, les bas de caisse et les passages de roue.|Glue on the splitter, side skirts and wheel arches.|Kleben Sie Frontlippe, Schweller und Radläufe an.|Lijm de voorlip, zijskirts en wielkasten vast.
+Collez les couches d'une roue sur l'essieu : il garde les trous bien alignés.|Glue the layers of a wheel on the axle: it keeps the holes lined up.|Kleben Sie die Schichten eines Rades auf der Achse: So bleiben die Löcher ausgerichtet.|Lijm de lagen van een wiel op de as: zo blijven de gaten uitgelijnd.
+Collez les couches de chaque roue, crampons décalés, avec l'essieu comme guide.|Glue the layers of each wheel with staggered knobs, using the axle as a guide.|Kleben Sie die Schichten jedes Rades mit versetzten Stollen, die Achse dient als Führung.|Lijm de lagen van elk wiel met versprongen noppen, met de as als geleider.
+Collez les couches des ailes l'une sur l'autre, puis contre les flancs.|Glue the wing layers together, then onto the sides.|Kleben Sie die Schichten der Kotflügel aufeinander, dann an die Seiten.|Lijm de lagen van de spatborden op elkaar en dan tegen de zijkanten.
+Collez les couches une par une, bien alignées, avec des pinces à linge.|Glue the layers one by one, well aligned, using clothes pegs.|Kleben Sie die Schichten einzeln und genau ausgerichtet, mit Wäscheklammern.|Lijm de lagen een voor een, goed uitgelijnd, met wasknijpers.
+Collez les panneaux sur un seul flanc couché à plat, puis fermez avec l'autre flanc.|Glue the panels onto one side laid flat, then close with the other side.|Kleben Sie die Platten auf eine flach liegende Seite und schließen Sie mit der anderen.|Lijm de panelen op één plat liggende zijkant en sluit dan met de andere.
+Collez les phares, le médaillon et les pare-chocs.|Glue on the headlights, the badge and the bumpers.|Kleben Sie Scheinwerfer, Medaillon und Stoßstangen an.|Lijm de koplampen, het medaillon en de bumpers vast.
+Collez les réservoirs, les cheminées, la grille et les phares.|Glue on the tanks, the stacks, the grille and the headlights.|Kleben Sie Tanks, Auspuffrohre, Grill und Scheinwerfer an.|Lijm de tanks, uitlaten, grille en koplampen vast.
+Collez les supports, puis l'aileron et ses joues.|Glue the supports, then the wing and its end plates.|Kleben Sie die Stützen, dann den Heckflügel und seine Endplatten.|Lijm de steunen, dan de vleugel en de eindplaten.
+Collez les trois couches du cadre, puis le moteur, la selle et l'habillage de chaque côté.|Glue the three frame layers, then the engine, seat and bodywork on each side.|Kleben Sie die drei Rahmenschichten, dann Motor, Sitz und Verkleidung auf jeder Seite.|Lijm de drie framelagen, en dan de motor, het zadel en de kappen aan elke kant.
+Corps de phare|Headlight body|Scheinwerfergehäuse|Koplamphuis
+Coupé ancien|Vintage coupé|Oldtimer-Coupé|Klassieke coupé
+Coupé à bandes|Striped coupé|Coupé mit Streifen|Coupé met strepen
+Côté de galerie|Rack side|Seite des Dachträgers|Zijkant dakrek
+Dessin original, sans marque. Ajoutez votre propre nom sur la plaque.|Original design, no brand. Add your own name on the plate.|Eigener Entwurf, ohne Marke. Setzen Sie Ihren Namen auf das Kennzeichen.|Eigen ontwerp, zonder merk. Zet je eigen naam op de plaat.
+Dessin original, sans marque.|Original design, no brand.|Eigener Entwurf, ohne Marke.|Eigen ontwerp, zonder merk.
+Dessin sur la caisse|Design on the box|Motiv auf dem Koffer|Tekening op de laadbak
+Dos de cabine|Back of cab|Rückwand der Kabine|Achterkant cabine
+Déflecteur|Air deflector|Windabweiser|Windgeleider
+Enfilez les essieux, puis une rondelle et les couches de chaque roue.|Slide in the axles, then a washer and the layers of each wheel.|Stecken Sie die Achsen ein, dann eine Scheibe und die Schichten jedes Rades.|Schuif de assen erin, dan een ring en de lagen van elk wiel.
+Flanc de caisse|Box side|Seite des Koffers|Zijkant laadbak
+Fond de benne|Bed floor|Boden der Ladefläche|Bodem laadbak
+Fond de calandre|Grille backing|Rückplatte des Kühlergrills|Achterplaat grille
+Fond de galerie|Rack floor|Boden des Dachträgers|Bodem dakrek
+Galerie sur le toit|Roof rack|Dachträger|Dakrek
+Galerie, gros pneus et roue de secours|Rack, big tyres and spare wheel|Dachträger, große Reifen und Ersatzrad|Dakrek, grote banden en reservewiel
+Garde-boue arrière|Rear mudguard|Schutzblech hinten|Achterspatbord motor
+Garde-boue avant|Front mudguard|Schutzblech vorne|Voorspatbord motor
+Glissez les deux bras dans les tés, collez-les autour de la tête du cadre, puis posez la roue avant.|Slide both legs into the clamps, glue them around the frame head, then fit the front wheel.|Schieben Sie beide Holme in die Gabelbrücken, kleben Sie sie um den Rahmenkopf und setzen Sie das Vorderrad ein.|Schuif beide poten in de kroonplaten, lijm ze rond de framekop en plaats dan het voorwiel.
+Grand aileron|Big rear wing|Großer Heckflügel|Grote achtervleugel
+Grande calandre et ailes en vagues|Tall grille and flowing wings|Hoher Kühlergrill und geschwungene Kotflügel|Hoge grille en golvende spatborden
+Habillage du réservoir|Tank cover|Tankverkleidung|Tankkap
+Hayon|Tailgate|Heckklappe|Achterklep
+Initiales sur la calandre|Initials on the grille|Initialen auf dem Kühlergrill|Initialen op de grille
+La grande calandre, les ailes en vagues et le marchepied des années trente.|The tall grille, flowing wings and running boards of the thirties.|Hoher Kühlergrill, geschwungene Kotflügel und Trittbretter der Dreißigerjahre.|De hoge grille, golvende spatborden en treeplanken van de jaren dertig.
+Lame avant|Front splitter|Frontlippe|Voorlip
+Le petit bus rond et sa galerie|The little round bus and its rack|Der kleine runde Bus mit Dachträger|Het ronde busje met dakrek
+Les deux bandes|The two stripes|Die zwei Streifen|De twee strepen
+Les deux tés se glissent sur la fourche avant la roue avant.|Both clamps slide onto the fork before the front wheel goes in.|Beide Gabelbrücken kommen vor dem Vorderrad auf die Gabel.|Beide kroonplaten schuiven op de vork voordat het voorwiel erin gaat.
+Long capot et deux larges bandes|Long bonnet and two wide stripes|Lange Haube und zwei breite Streifen|Lange motorkap en twee brede strepen
+Lunette arrière|Rear window|Heckscheibe|Achterruit
+Malle|Boot|Kofferraum|Koffer
+Montez la cabine : tous les panneaux dans un flanc, puis l'autre flanc.|Assemble the cab: all the panels into one side, then the other side.|Bauen Sie die Kabine: alle Platten in eine Seite, dann die andere Seite.|Zet de cabine in elkaar: alle panelen in één zijkant, dan de andere.
+Montez la caisse de la même façon.|Assemble the box the same way.|Bauen Sie den Koffer genauso.|Zet de laadbak op dezelfde manier in elkaar.
+Montez la galerie et plantez ses pieds dans le toit.|Assemble the rack and plug its feet into the roof.|Bauen Sie den Dachträger und stecken Sie seine Füße ins Dach.|Zet het dakrek in elkaar en steek de voetjes in het dak.
+Montez la roue arrière entre les deux bras, puis le tout sur le cadre.|Fit the rear wheel between the two arms, then the whole onto the frame.|Setzen Sie das Hinterrad zwischen die beiden Arme, dann alles an den Rahmen.|Zet het achterwiel tussen de twee armen en dan het geheel op het frame.
+Moto, cross, enduro, tout-terrain, motard, maquette, cadeau, course|Motorcycle, dirt bike, enduro, off-road, biker, model, gift, race|Motorrad, Motocross, Enduro, Gelände, Biker, Modell, Geschenk, Rennen|Motor, cross, enduro, offroad, motorrijder, model, cadeau, race
+Moyeu de roue|Wheel hub|Radnabe|Wielnaaf
+Nom sur les côtés|Name on the sides|Name auf den Seiten|Naam op de zijkanten
+Numéro sur les portes|Number on the doors|Nummer auf den Türen|Nummer op de deuren
+Pare-chocs arrière|Rear bumper|Stoßstange hinten|Achterbumper
+Pare-chocs avant|Front bumper|Stoßstange vorne|Voorbumper
+Patte de pare-chocs|Bumper bracket|Stoßstangenhalter|Bumpersteun
+Peignez ou teintez les pièces à plat, avant le montage.|Paint or stain the parts flat, before assembly.|Bemalen oder beizen Sie die Teile flach liegend, vor dem Zusammenbau.|Verf of beits de onderdelen plat, voor de montage.
+Pick-up à double cabine|Double-cab pick-up|Pick-up mit Doppelkabine|Pick-up met dubbele cabine
+Plancher de caisse|Box floor|Boden des Koffers|Bodem van de laadruimte
+Plantez le guidon et collez la plaque.|Plug in the handlebar and glue on the plate.|Stecken Sie den Lenker ein und kleben Sie die Startnummer an.|Steek het stuur erin en lijm de nummerplaat vast.
+Plantez le plancher et les panneaux dans un flanc, puis fermez avec l'autre.|Plug the floor and panels into one side, then close with the other.|Stecken Sie Boden und Platten in eine Seite und schließen Sie mit der anderen.|Steek de bodem en de panelen in één zijkant en sluit met de andere.
+Plantez les deux longerons sous le plancher et collez.|Plug both chassis rails under the floor and glue.|Stecken Sie beide Längsträger unter den Boden und kleben Sie sie fest.|Steek beide langsliggers onder de bodem en lijm ze vast.
+Plantez les deux longerons sous les deux planchers et collez.|Plug both chassis rails under the two floors and glue.|Stecken Sie beide Längsträger unter die zwei Böden und kleben Sie sie fest.|Steek beide langsliggers onder de twee bodems en lijm ze vast.
+Plantez tous les panneaux dans un flanc, puis fermez avec l'autre.|Plug all the panels into one side, then close with the other.|Stecken Sie alle Platten in eine Seite und schließen Sie mit der anderen.|Steek alle panelen in één zijkant en sluit met de andere.
+Plaque d'immatriculation|Number plate|Kennzeichen|Kentekenplaat
+Plaque de numéro|Front number board|Startnummerntafel|Nummerbord voor
+Plaque latérale|Side panel|Seitentafel|Zijpaneel
+Pneus à crampons et longue fourche|Knobbly tyres and long fork|Stollenreifen und lange Gabel|Noppenbanden en lange vork
+Pneus à crampons, longue fourche et selle haute : une vraie silhouette de cross, couche après couche.|Knobbly tyres, long fork and tall seat: a true motocross shape, layer by layer.|Stollenreifen, lange Gabel und hoher Sitz: eine echte Motocross-Silhouette, Schicht für Schicht.|Noppenbanden, lange vork en hoog zadel: een echt crosssilhouet, laag voor laag.
+Portes de caisse|Box doors|Türen des Koffers|Deuren laadbak
+Poupe|Rear deck|Heckdeckel|Achterdek
+Prise d'air|Air intake|Lufteinlass|Luchtinlaat
+Quatre portes et une benne à remplir|Four doors and a bed to fill|Vier Türen und eine Ladefläche zum Füllen|Vier deuren en een laadbak om te vullen
+Renfort de pare-chocs|Bumper reinforcement|Stoßstangenverstärkung|Bumperversterking
+Roue de secours|Spare wheel|Ersatzrad|Reservewiel
+Roue à rayons|Spoked wheel|Speichenrad|Spaakwiel
+Rétroviseur|Mirror|Rückspiegel|Spiegel
+Silencieux|Silencer|Schalldämpfer|Uitlaatdemper
+Tableau de bord|Dashboard|Armaturenbrett|Dashboard
+Texte sur la caisse|Text on the box|Text auf dem Koffer|Tekst op de laadbak
+Texte sur le hayon|Text on the tailgate|Text auf der Heckklappe|Tekst op de achterklep
+Tiges de|Rods of|Stangen von|Stangen van
+Toit de caisse|Box roof|Dach des Koffers|Dak laadbak
+Té de fourche|Fork clamp|Gabelbrücke|Kroonplaat
+Un grand camion à capot, ses cheminées, ses réservoirs et une caisse où écrire votre nom.|A big long-nose truck with stacks, tanks and a box for your name.|Ein großer Hauben-Lkw mit Auspuffrohren, Tanks und einem Koffer für Ihren Namen.|Een grote truck met lange neus, uitlaten, tanks en een laadbak voor je naam.
+Un long capot, un arrière fuyant et deux larges bandes, comme dans les vieux films de poursuite.|A long bonnet, a sloping back and two wide stripes, like in old chase films.|Lange Haube, schräges Heck und zwei breite Streifen, wie in alten Verfolgungsfilmen.|Een lange motorkap, een aflopende achterkant en twee brede strepen, zoals in oude achtervolgingsfilms.
+Un petit bus rond des années soixante, ses cinq fenêtres de chaque côté et sa galerie à bagages.|A little round bus from the sixties, with five windows on each side and a luggage rack.|Ein kleiner runder Bus der Sechzigerjahre, mit fünf Fenstern pro Seite und Gepäckträger.|Een rond busje uit de jaren zestig, met vijf ramen aan elke kant en een bagagerek.
+Un tout-terrain carré avec sa galerie, ses gros pneus et sa roue de secours.|A boxy off-roader with its rack, big tyres and spare wheel.|Ein kantiger Geländewagen mit Dachträger, großen Reifen und Ersatzrad.|Een hoekige terreinwagen met dakrek, grote banden en reservewiel.
+Une grosse calandre, quatre portes et une benne où charger ses petits trésors.|A big grille, four doors and a bed for your little treasures.|Ein großer Kühlergrill, vier Türen und eine Ladefläche für kleine Schätze.|Een grote grille, vier deuren en een laadbak voor kleine schatten.
+Van des vacances|Holiday van|Urlaubsbus|Vakantiebusje
+Van, bus, combi, camping, vacances, rétro, plage, maquette, cadeau|Van, bus, camper, camping, holiday, retro, beach, model, gift|Van, Bus, Camper, Camping, Urlaub, Retro, Strand, Modell, Geschenk|Busje, camper, kamperen, vakantie, retro, strand, model, cadeau
+Vitre arrière|Back window|Rückscheibe|Achterraam
+Voiture de sport|Sports car|Sportwagen|Sportwagen
+Voiture, 4x4, tout-terrain, aventure, safari, maquette, garçon, cadeau|Car, 4x4, off-road, adventure, safari, model, boy, gift|Auto, Allrad, Gelände, Abenteuer, Safari, Modell, Junge, Geschenk|Auto, 4x4, terrein, avontuur, safari, model, jongen, cadeau
+Voiture, ancienne, ancêtre, collection, oldtimer, années trente, maquette, grand-père|Car, vintage, classic, collection, thirties, model, grandad|Auto, Oldtimer, Klassiker, Sammlung, Dreißiger, Modell, Opa|Auto, oldtimer, klassieker, verzameling, jaren dertig, model, opa
+Voiture, coupé, américaine, bandes, course, rétro, maquette, cadeau|Car, coupé, American, stripes, race, retro, model, gift|Auto, Coupé, amerikanisch, Streifen, Rennen, Retro, Modell, Geschenk|Auto, coupé, Amerikaans, strepen, race, retro, model, cadeau
+Voiture, pick-up, camionnette, benne, 4x4, maquette, cadeau|Car, pick-up, truck, bed, 4x4, model, gift|Auto, Pick-up, Pritsche, Allrad, Modell, Geschenk|Auto, pick-up, laadbak, 4x4, model, cadeau
+Voiture, sport, course, bolide, rapide, aileron, maquette, garçon, cadeau|Car, sport, race, fast, wing, model, boy, gift|Auto, Sport, Rennen, Flitzer, schnell, Heckflügel, Modell, Junge, Geschenk|Auto, sport, race, snel, vleugel, model, jongen, cadeau
+pièces. Largeur :|parts. Width:|Teile. Breite:|onderdelen. Breedte:
