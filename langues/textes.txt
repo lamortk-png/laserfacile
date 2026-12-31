@@ -7626,3 +7626,37 @@ Agrandir la photo|Enlarge the photo|Foto vergrößern|Foto vergroten
 Essayé en vrai.</b> Ce modèle a déjà été découpé et monté.|Tested for real.</b> This model has already been cut and assembled.|In echt getestet.</b> Dieses Modell wurde schon geschnitten und zusammengebaut.|Echt getest.</b> Dit model is al gesneden en in elkaar gezet.
 Ce modèle a déjà été découpé et monté.|This model has already been cut and assembled.|Dieses Modell wurde schon geschnitten und zusammengebaut.|Dit model is al gesneden en in elkaar gezet.
 Photos|Photos|Fotos|Foto's
+La citadelle, la collégiale, la Meuse et les saxophones de Dinant sous une arche de Noël. Choisissez les bougies, le décor et le texte.|Dinant's citadel, collegiate church, river Meuse and saxophones under a Christmas arch. Choose the candles, the scenery and the text.|Zitadelle, Stiftskirche, Maas und Saxofone von Dinant unter einem Weihnachtsbogen. Wählen Sie Kerzen, Dekor und Text.|De citadel, de collegiale kerk, de Maas en de saxofoons van Dinant onder een kerstboog. Kies de kaarsen, het decor en de tekst.
+Petit texte à l'arrière du socle|Small text on the back of the base|Kleiner Text hinten am Sockel|Kleine tekst achteraan op de sokkel
+Les bougies|The candles|Die Kerzen|De kaarsen
+Supports sur l'arche|Holders on the arch|Halter auf dem Bogen|Houders op de boog
+Bougies par support|Candles per holder|Kerzen pro Halter|Kaarsen per houder
+Une, au milieu|One, in the middle|Eine, in der Mitte|Eén, in het midden
+Deux, devant et derrière|Two, front and back|Zwei, vorne und hinten|Twee, vooraan en achteraan
+Hauteur des bougies (mm)|Candle height (mm)|Höhe der Kerzen (mm)|Hoogte van de kaarsen (mm)
+Sans compter la flamme.|Not counting the flame.|Ohne die Flamme.|Zonder de vlam.
+Flammes|Flames|Flammen|Vlammen
+Percées, pour une LED de 3 mm|With a hole for a 3 mm LED|Mit Loch für eine 3-mm-LED|Met een gaatje voor een led van 3 mm
+Sans flamme|No flame|Ohne Flamme|Zonder vlam
+Petits sapins sur l'arche|Small fir trees on the arch|Kleine Tannen auf dem Bogen|Kleine dennen op de boog
+Grands sapins sur les côtés|Large fir trees at the sides|Große Tannen an den Seiten|Grote dennen aan de zijkanten
+Branches en haut de l'arche|Branches at the top of the arch|Zweige oben am Bogen|Takken bovenaan de boog
+Ruban avec le texte|Ribbon with the text|Band mit dem Text|Lint met de tekst
+Saxophones sur le pont|Saxophones on the bridge|Saxofone auf der Brücke|Saxofoons op de brug
+Motifs devant|Shapes at the front|Motive vorne|Motieven vooraan
+Percer les motifs : la lumière passe au travers|Cut the shapes out so light shines through|Motive ausschneiden: Das Licht scheint hindurch|Motieven uitsnijden: het licht schijnt erdoor
+Prenez des plaques de 40 × 40 cm en bois de 3 mm. Le modèle est dessiné pour cette épaisseur.|Use 40 × 40 cm sheets of 3 mm wood. The model is drawn for this thickness.|Nehmen Sie Platten von 40 × 40 cm aus 3-mm-Holz. Das Modell ist für diese Dicke gezeichnet.|Neem platen van 40 × 40 cm in hout van 3 mm. Het model is voor deze dikte getekend.
+Sans support, rien ne relie le haut des deux arches : collez bien leurs pieds dans le socle.|Without holders, nothing links the tops of the two arches: glue their feet firmly into the base.|Ohne Halter sind die beiden Bögen oben nicht verbunden: Kleben Sie ihre Füße gut in den Sockel.|Zonder houders zijn de twee bogen bovenaan niet verbonden: lijm hun voeten goed vast in de sokkel.
+Sans flamme, ces bougies sont très courtes.|Without a flame, these candles are very short.|Ohne Flamme sind diese Kerzen sehr kurz.|Zonder vlam zijn deze kaarsen erg kort.
+Le boîtier à piles ou la prise USB reste derrière.|The battery box or USB plug stays at the back.|Batteriefach oder USB-Stecker bleiben hinten.|De batterijhouder of USB-stekker blijft achteraan.
+Pour les flammes percées, prenez des LED de 3 mm déjà câblées : le fil descend derrière la bougie et passe par le petit trou de la tablette.|For flames with a hole, use pre-wired 3 mm LEDs: the wire runs down behind the candle and through the small hole in the shelf.|Für die gelochten Flammen nehmen Sie fertig verdrahtete 3-mm-LEDs: Das Kabel läuft hinter der Kerze hinunter und durch das kleine Loch im Brettchen.|Neem voor de vlammen met een gaatje leds van 3 mm met draad: de draad loopt achter de kaars naar beneden en door het gaatje in het plankje.
+Les bougies sont en bois : elles ne s'allument pas.|The candles are wooden: they do not light up.|Die Kerzen sind aus Holz: Sie leuchten nicht.|De kaarsen zijn van hout: ze gaan niet aan.
+Collez les quatre côtés sous le socle. Celui avec le passage du câble va derrière.|Glue the four sides under the base. The one with the cable notch goes at the back.|Kleben Sie die vier Seiten unter den Sockel. Die mit der Kabelöffnung kommt nach hinten.|Lijm de vier zijkanten onder de sokkel. Die met de kabeldoorgang komt achteraan.
+Posez les tablettes : elles tiennent les deux arches ensemble. Vérifiez que tout est droit, puis collez.|Fit the shelves: they hold the two arches together. Check that everything is straight, then glue.|Setzen Sie die Brettchen auf: Sie halten die beiden Bögen zusammen. Prüfen Sie, ob alles gerade ist, dann kleben.|Plaats de plankjes: ze houden de twee bogen samen. Controleer of alles recht staat en lijm dan.
+Plantez les deux grands sapins devant l'arche.|Push the two large fir trees in front of the arch.|Stecken Sie die beiden großen Tannen vor den Bogen.|Steek de twee grote dennen voor de boog.
+Collez les branches en haut de l'arche.|Glue the branches at the top of the arch.|Kleben Sie die Zweige oben an den Bogen.|Lijm de takken bovenaan de boog.
+Collez les saxophones sur le pont.|Glue the saxophones onto the bridge.|Kleben Sie die Saxofone auf die Brücke.|Lijm de saxofoons op de brug.
+Collez le ruban devant, sur le socle.|Glue the ribbon at the front, on the base.|Kleben Sie das Band vorne an den Sockel.|Lijm het lint vooraan op de sokkel.
+pièces,|parts,|Teile,|stukken,
+bougies|candles|Kerzen|kaarsen
+bougie|candle|Kerze|kaars
