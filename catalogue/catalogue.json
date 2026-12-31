@@ -63,6 +63,22 @@
      "p": "ajouts/maisons-rue-mybcht9i3.svg"
     }
    ]
+  },
+  "maison-pierre": {
+   "ph": [
+    {
+     "p": "ajouts/maison-pierre-mybcm6ty0.svg"
+    },
+    {
+     "p": "ajouts/maison-pierre-mybcm6ty1.svg"
+    },
+    {
+     "p": "ajouts/maison-pierre-mybcm6ty2.svg"
+    },
+    {
+     "p": "ajouts/maison-pierre-mybcm6ty3.svg"
+    }
+   ]
   }
  }
 }
