@@ -7658,5 +7658,4 @@ Collez les branches en haut de l'arche.|Glue the branches at the top of the arch
 Collez les saxophones sur le pont.|Glue the saxophones onto the bridge.|Kleben Sie die Saxofone auf die Brücke.|Lijm de saxofoons op de brug.
 Collez le ruban devant, sur le socle.|Glue the ribbon at the front, on the base.|Kleben Sie das Band vorne an den Sockel.|Lijm het lint vooraan op de sokkel.
 pièces,|parts,|Teile,|stukken,
-bougies|candles|Kerzen|kaarsen
-bougie|candle|Kerze|kaars
+bougies en tout. 39 ×|candles in total. 39 ×|Kerzen insgesamt. 39 ×|kaarsen in totaal. 39 ×
