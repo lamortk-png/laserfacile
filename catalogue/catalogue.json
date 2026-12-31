@@ -47,6 +47,22 @@
      "p": "ajouts/village-clocher-mybc7n1d2.svg"
     }
    ]
+  },
+  "maisons-rue": {
+   "ph": [
+    {
+     "p": "ajouts/maisons-rue-mybcht9i0.svg"
+    },
+    {
+     "p": "ajouts/maisons-rue-mybcht9i1.svg"
+    },
+    {
+     "p": "ajouts/maisons-rue-mybcht9i2.svg"
+    },
+    {
+     "p": "ajouts/maisons-rue-mybcht9i3.svg"
+    }
+   ]
   }
  }
 }
