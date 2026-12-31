@@ -332,6 +332,22 @@
      "p": "ajouts/voiture-ancienne-mybq5wtz3.svg"
     }
    ]
+  },
+  "van-vacances": {
+   "ph": [
+    {
+     "p": "ajouts/van-vacances-mybq7hkr0.svg"
+    },
+    {
+     "p": "ajouts/van-vacances-mybq7hkr1.svg"
+    },
+    {
+     "p": "ajouts/van-vacances-mybq7hkr2.svg"
+    },
+    {
+     "p": "ajouts/van-vacances-mybq7hkr3.svg"
+    }
+   ]
   }
  }
 }
