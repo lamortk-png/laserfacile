@@ -8701,3 +8701,7 @@ Vase, fleurs, bouquet, fête des mères, maman, mamie, marguerite, rose, tulipe,
 Église, arche, étoile, sapin, réverbère, LED, lumière, socle, village, Noël|Church, arch, star, fir tree, street lamp, LED, light, base, village, Christmas|Kirche, Bogen, Stern, Tanne, Laterne, LED, Licht, Sockel, Dorf, Weihnachten|Kerk, boog, ster, den, straatlantaarn, led, licht, sokkel, dorp, Kerstmis
 Terminez par ces pièces, avec un point de colle.|Finish with these parts, using a dot of glue.|Zum Schluss kommen diese Teile, mit einem Punkt Leim.|Eindig met deze onderdelen, met een druppel lijm.
 Grand pan de toit|Large roof panel|Große Dachfläche|Groot dakvlak
+Cadeaux et prénoms|Gifts and names|Geschenke und Namen|Cadeaus en namen
+Maisons et bâtiments|Houses and buildings|Häuser und Gebäude|Huizen en gebouwen
+Voitures et engins|Cars and machines|Autos und Fahrzeuge|Auto's en voertuigen
+Maquettes et mécanismes|Models and mechanisms|Modelle und Mechaniken|Modellen en mechanismen
