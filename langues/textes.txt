@@ -7768,3 +7768,4 @@ Il sourit|Smiling|Er lächelt|Hij lacht
 Il fait un clin d'œil|Winking|Er zwinkert|Hij knipoogt
 Il dort|Sleeping|Er schläft|Hij slaapt
 Il est surpris|Surprised|Er staunt|Hij is verrast
+Dessin gravé|Engraved drawing|Graviertes Motiv|Gegraveerde tekening
