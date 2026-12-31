@@ -44,13 +44,14 @@ u:[{n:'Verre',t:3,g:[[5,80,500],[10,45,500]],iv:.02,fq:40,co:VER},
 {n:'Métal peint',t:1,g:[[5,60,1000],[10,33,1000]],iv:.033,fq:40,co:['#274b6d','#e3e7ea'],note:'Gourdes et gobelets peints : à plat, seule la petite zone au point est nette.'},
 {n:'Inox',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:MET},
 {n:'Laiton et cuivre',t:1,g:[[5,90,300],[10,50,300]],iv:.02,fq:40,co:['#d8b25a','#4d3a12']}],
-f:[{n:'Inox',t:1,g:[[20,80,500],[50,55,650,40],[60,40,450]],iv:.04,fq:30,co:MET,note:'Gravure claire ou grise, vite faite. Nettoyez d’abord à l’alcool.'},
-{n:'Inox, marquage noir',t:1,g:[[20,45,120],[50,32,170],[60,28,180]],iv:.01,fq:50,co:['#c3c8cc','#1d2126'],note:'Le métal est chauffé, pas creusé : c’est lent, avec des lignes très serrées. Trop chaud, le noir vire au brun.'},
-{n:'Aluminium anodisé',t:1,g:[[20,45,2000],[50,22,1500,60],[60,15,1500]],iv:.04,fq:40,co:['#343a40','#e3e7ea'],note:'Le plus facile : la couleur s’en va et le métal clair apparaît.'},
-{n:'Aluminium brut',t:1,g:[[20,75,500],[50,45,600,40],[60,35,600]],iv:.04,fq:35,co:['#d2d6d9','#50575d']},
-{n:'Laiton et cuivre',t:1,g:[[20,80,500],[50,70,400,40],[60,45,300]],iv:.04,fq:30,co:['#d8b25a','#4d3a12'],note:'Métaux très réfléchissants : gardez le capot fermé ou les bonnes lunettes.'},
-{n:'Titane',t:1,g:[[20,60,600],[50,30,600,40],[60,25,600]],iv:.04,fq:40,co:['#9ea6ad','#39424d']},
-{n:'Or et argent',t:1,g:[[20,85,450],[50,40,450,40],[60,35,450]],iv:.025,fq:30,co:['#e4c878','#5a4414'],note:'Marquage léger. Essayez sur un morceau sans valeur.'},
-{n:'Métal peint',t:1,g:[[20,60,1500],[50,28,1500,50],[60,25,1500]],iv:.04,fq:40,co:['#274b6d','#e3e7ea'],note:'Peinture ou laque seulement. Un revêtement plastique inconnu peut contenir du PVC : ne le gravez pas.'}]};
+f:[{n:'Inox',t:1,g:[[20,80,500],[30,68,560,35],[50,55,650,40],[60,40,450],[100,30,650,40]],iv:.04,fq:30,co:MET,note:'Gravure claire ou grise, vite faite. Nettoyez d’abord à l’alcool.'},
+{n:'Inox, marquage noir',t:1,g:[[20,45,120],[30,38,140],[50,32,170],[60,28,180],[100,20,220]],mo:[[20,75,250,40,150],[30,72,350,40,150],[60,65,500,35,150],[100,42,550,35,150]],iv:.01,fq:50,co:['#c3c8cc','#1d2126'],note:'Le métal est chauffé, pas creusé : c’est lent, avec des lignes très serrées. Trop chaud, le noir vire au brun.'},
+{n:'Aluminium anodisé',t:1,g:[[20,45,2000],[30,34,1800,50],[50,22,1500,60],[60,15,1500],[100,12,1800,60]],iv:.04,fq:40,co:['#343a40','#e3e7ea'],note:'Le plus facile : la couleur s’en va et le métal clair apparaît.'},
+{n:'Aluminium anodisé clair, marquage noir',t:1,mopa:1,g:[[20,60,600]],mo:[[20,65,600,250,10],[30,60,800,250,10],[60,45,1000,250,10],[100,30,1100,250,10]],iv:.003,fq:250,co:['#cfd4d8','#1d2126'],note:'Seulement avec un laser MOPA. Sur de l’aluminium anodisé argent, des impulsions très courtes noircissent la couche sans l’enlever.'},
+{n:'Aluminium brut',t:1,g:[[20,75,500],[30,60,540,38],[50,45,600,40],[60,35,600],[100,25,700,40]],iv:.04,fq:35,co:['#d2d6d9','#50575d']},
+{n:'Laiton et cuivre',t:1,g:[[20,80,500],[30,78,440,35],[50,70,400,40],[60,45,300],[100,40,450,40]],iv:.04,fq:30,co:['#d8b25a','#4d3a12'],note:'Métaux très réfléchissants : gardez le capot fermé ou les bonnes lunettes.'},
+{n:'Titane',t:1,g:[[20,60,600],[30,45,600,40],[50,30,600,40],[60,25,600],[100,18,700,40]],iv:.04,fq:40,co:['#9ea6ad','#39424d']},
+{n:'Or et argent',t:1,g:[[20,85,450],[30,62,450,35],[50,40,450,40],[60,35,450],[100,24,500,40]],iv:.025,fq:30,co:['#e4c878','#5a4414'],note:'Marquage léger. Essayez sur un morceau sans valeur.'},
+{n:'Métal peint',t:1,g:[[20,60,1500],[30,42,1500,45],[50,28,1500,50],[60,25,1500],[100,15,1600,50]],iv:.04,fq:40,co:['#274b6d','#e3e7ea'],note:'Peinture ou laque seulement. Un revêtement plastique inconnu peut contenir du PVC : ne le gravez pas.'}]};
 window.TYPES={d:{n:'diode',l:'Diode',lu:'455 nm'},c:{n:'CO2',l:'CO2',lu:'10 600 nm'},u:{n:'UV',l:'UV',lu:'355 nm',ga:1},f:{n:'fibre',l:'Fibre',lu:'1064 nm',ga:1}};
 window.DANGER=/pvc|vinyl|simili|sk[aä][iï]|polycarbonate|lexan|\babs\b|t[ée]flon|ptfe|n[ée]opr[èe]ne|poly.?ur[ée]thane|\bpu\b|carbone|fibre de verre|[ée]poxy|r[ée]sine|nylon|polystyr/i})();

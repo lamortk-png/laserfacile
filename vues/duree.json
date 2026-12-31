@@ -326,5 +326,21 @@
 "plaque-urgence": 13,
 "jeton-metal": 23,
 "objet-metal": 15,
-"nuancier-metal": 106
+"nuancier-metal": 106,
+"medaille-animal": 3,
+"porte-cles-metal": 10,
+"pendentif-metal": 2,
+"plaque-porte": 61,
+"etiquettes-metal": 25,
+"regle-metal": 13,
+"cadran-metal": 26,
+"marque-page-metal": 35,
+"plaque-voyage": 71,
+"boutons-manchette": 8,
+"plaque-trophee": 106,
+"plaque-qr": 50,
+"carte-atelier": 41,
+"couverts-metal": 10,
+"plaque-hommage": 113,
+"lentille-metal": 65
 }

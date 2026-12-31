@@ -283,6 +283,13 @@
 "ronde"
 ]
 },
+"boutons-manchette": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
 "bricoleur": {
 "d": [
 "chiot",
@@ -341,6 +348,12 @@
 ]
 },
 "cache-pot": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"cadran-metal": {
 "d": [],
 "p": [
 "ronde"
@@ -436,6 +449,12 @@
 ]
 },
 "carte": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"carte-atelier": {
 "d": [],
 "p": [
 "ronde"
@@ -672,6 +691,13 @@
 "ronde"
 ]
 },
+"couverts-metal": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
 "creche": {
 "d": [
 "mouton",
@@ -850,6 +876,12 @@
 ]
 },
 "etiquettes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"etiquettes-metal": {
 "d": [],
 "p": [
 "ronde"
@@ -1280,6 +1312,12 @@
 "ronde"
 ]
 },
+"lentille-metal": {
+"d": [],
+"p": [
+"ronde"
+]
+},
 "lettre": {
 "d": [],
 "p": [
@@ -1453,6 +1491,13 @@
 "ronde"
 ]
 },
+"marque-page-metal": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
 "marque-pages": {
 "d": [
 "hibou"
@@ -1471,6 +1516,12 @@
 ]
 },
 "mecanismes": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"medaille-animal": {
 "d": [],
 "p": [
 "ronde"
@@ -1700,6 +1751,13 @@
 "ronde"
 ]
 },
+"pendentif-metal": {
+"d": [],
+"p": [
+"elegante",
+"ronde"
+]
+},
 "pentominos": {
 "d": [],
 "p": [
@@ -1811,11 +1869,32 @@
 "ronde"
 ]
 },
+"plaque-hommage": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
 "plaque-maison": {
 "d": [
 "moto"
 ],
 "p": [
+"ronde"
+]
+},
+"plaque-porte": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
+"plaque-qr": {
+"d": [],
+"p": [
+"affiche",
 "ronde"
 ]
 },
@@ -1833,8 +1912,24 @@
 "ronde"
 ]
 },
+"plaque-trophee": {
+"d": [],
+"p": [
+"classique",
+"ronde"
+]
+},
 "plaque-urgence": {
 "d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"plaque-voyage": {
+"d": [
+"moto"
+],
 "p": [
 "affiche",
 "ronde"
@@ -1909,6 +2004,15 @@
 "moto"
 ],
 "p": [
+"ronde"
+]
+},
+"porte-cles-metal": {
+"d": [
+"moto"
+],
+"p": [
+"affiche",
 "ronde"
 ]
 },
@@ -2026,6 +2130,12 @@
 ]
 },
 "regle": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"regle-metal": {
 "d": [],
 "p": [
 "ronde"

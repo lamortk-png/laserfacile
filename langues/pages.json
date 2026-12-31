@@ -2433,6 +2433,30 @@
       [
        "nuancier-metal",
        ""
+      ],
+      [
+       "lentille-metal",
+       ""
+      ]
+     ]
+    ],
+    [
+     "machine",
+     "Votre machine",
+     "",
+     "liste",
+     [
+      [
+       "Les marques déjà dans la liste",
+       "ComMarker, Creality Falcon T1, FLUX, Gweike, LaserPecker, Monport, OMTech, Sculpfun et xTool. Choisissez la vôtre sur n'importe quel modèle pour métal : le site la retient."
+      ],
+      [
+       "La vôtre n'y est pas ?",
+       "Prenez « Autre laser fibre » avec la bonne puissance, puis votre lentille. Les réglages suivent la puissance, pas la marque."
+      ],
+      [
+       "Vos propres réglages",
+       "Ouvrez « Mes réglages pour ce métal » et écrivez ce qui marche chez vous. Tous nos modèles s'en servent ensuite."
       ]
      ]
     ],
@@ -2447,6 +2471,62 @@
        ""
       ],
       [
+       "plaque-qr",
+       ""
+      ],
+      [
+       "porte-cles-metal",
+       ""
+      ],
+      [
+       "medaille-animal",
+       ""
+      ],
+      [
+       "pendentif-metal",
+       ""
+      ],
+      [
+       "boutons-manchette",
+       ""
+      ],
+      [
+       "marque-page-metal",
+       ""
+      ],
+      [
+       "couverts-metal",
+       ""
+      ],
+      [
+       "objet-metal",
+       ""
+      ],
+      [
+       "jeton-metal",
+       ""
+      ],
+      [
+       "plaque-voyage",
+       ""
+      ],
+      [
+       "plaque-trophee",
+       ""
+      ],
+      [
+       "plaque-porte",
+       ""
+      ],
+      [
+       "plaque-hommage",
+       ""
+      ],
+      [
+       "plaque-urgence",
+       ""
+      ],
+      [
        "plaque-serie",
        ""
       ],
@@ -2455,15 +2535,19 @@
        ""
       ],
       [
-       "plaque-urgence",
+       "etiquettes-metal",
        ""
       ],
       [
-       "jeton-metal",
+       "cadran-metal",
        ""
       ],
       [
-       "objet-metal",
+       "carte-atelier",
+       ""
+      ],
+      [
+       "regle-metal",
        ""
       ]
      ]
@@ -2471,7 +2555,7 @@
     [
      "reglages",
      "Réglages de départ pour 50 W, non MOPA",
-     "Ce sont des points de départ tirés de tableaux publiés, pas encore vérifiés sur notre machine. Avec 20 ou 30 W, il faut plus de puissance ou moins de vitesse.",
+     "Ce sont des points de départ tirés de tableaux publiés, pas encore vérifiés sur notre machine. Pour les autres puissances, chaque modèle propose déjà ses valeurs.",
      "tableau",
      [
       [
@@ -2501,6 +2585,30 @@
       [
        "Métal peint",
        "Puissance 28 %, vitesse 1500 mm/s, fréquence 50 kHz, écart entre les lignes 0,04 mm."
+      ]
+     ]
+    ],
+    [
+     "regmopa",
+     "Réglages de départ pour un MOPA de 60 W",
+     "Un MOPA règle aussi la durée de chaque impulsion. C'est elle qui permet le noir sur l'aluminium et les couleurs.",
+     "tableau",
+     [
+      [
+       "Inox",
+       "Puissance 40 %, vitesse 450 mm/s, fréquence 30 kHz, écart 0,04 mm, impulsion 200 ns."
+      ],
+      [
+       "Inox, marquage noir",
+       "Puissance 65 %, vitesse 500 mm/s, fréquence 35 kHz, écart 0,01 mm, impulsion 150 ns."
+      ],
+      [
+       "Aluminium anodisé clair, marquage noir",
+       "Puissance 45 %, vitesse 1000 mm/s, fréquence 250 kHz, écart 0,003 mm, impulsion 10 ns."
+      ],
+      [
+       "Couleurs sur inox, pour commencer",
+       "Puissance 50 %, vitesse 750 mm/s, fréquence 200 kHz, écart 0,005 mm, impulsion 10 ns."
       ]
      ]
     ],
@@ -2611,7 +2719,7 @@
    ],
    "t": "Laser fibre : graver le métal",
    "d": "Bien débuter avec un laser fibre : sécurité, réglages pour l'inox, l'aluminium et le laiton, marquage noir, et modèles à graver gratuits.",
-   "i": "Cartes, plaques, jetons, briquets : un laser fibre marque le métal en quelques secondes. Voici par où commencer, surtout avec une machine non MOPA de 20 à 50 W."
+   "i": "Cartes, plaques, jetons, briquets : un laser fibre marque le métal en quelques secondes. Voici par où commencer, quelle que soit la marque de votre machine."
   },
   "en": {
    "s": [
@@ -2648,6 +2756,30 @@
       [
        "nuancier-metal",
        ""
+      ],
+      [
+       "lentille-metal",
+       ""
+      ]
+     ]
+    ],
+    [
+     "machine",
+     "Your machine",
+     "",
+     "liste",
+     [
+      [
+       "Brands already listed",
+       "ComMarker, Creality Falcon T1, FLUX, Gweike, LaserPecker, Monport, OMTech, Sculpfun and xTool. Choose yours on any metal design: the site remembers it."
+      ],
+      [
+       "Yours is missing?",
+       "Choose “Other fibre laser” with the right power, then your lens. The settings follow the power, not the brand."
+      ],
+      [
+       "Your own settings",
+       "Open “My settings for this metal” and enter what works for you. All our designs then use it."
       ]
      ]
     ],
@@ -2662,6 +2794,62 @@
        ""
       ],
       [
+       "plaque-qr",
+       ""
+      ],
+      [
+       "porte-cles-metal",
+       ""
+      ],
+      [
+       "medaille-animal",
+       ""
+      ],
+      [
+       "pendentif-metal",
+       ""
+      ],
+      [
+       "boutons-manchette",
+       ""
+      ],
+      [
+       "marque-page-metal",
+       ""
+      ],
+      [
+       "couverts-metal",
+       ""
+      ],
+      [
+       "objet-metal",
+       ""
+      ],
+      [
+       "jeton-metal",
+       ""
+      ],
+      [
+       "plaque-voyage",
+       ""
+      ],
+      [
+       "plaque-trophee",
+       ""
+      ],
+      [
+       "plaque-porte",
+       ""
+      ],
+      [
+       "plaque-hommage",
+       ""
+      ],
+      [
+       "plaque-urgence",
+       ""
+      ],
+      [
        "plaque-serie",
        ""
       ],
@@ -2670,15 +2858,19 @@
        ""
       ],
       [
-       "plaque-urgence",
+       "etiquettes-metal",
        ""
       ],
       [
-       "jeton-metal",
+       "cadran-metal",
        ""
       ],
       [
-       "objet-metal",
+       "carte-atelier",
+       ""
+      ],
+      [
+       "regle-metal",
        ""
       ]
      ]
@@ -2686,7 +2878,7 @@
     [
      "reglages",
      "Starting settings for 50 W, non-MOPA",
-     "These are starting points taken from published tables, not yet checked on our machine. With 20 or 30 W you need more power or less speed.",
+     "These are starting points taken from published tables, not yet checked on our machine. For other powers, every design already suggests its own values.",
      "tableau",
      [
       [
@@ -2716,6 +2908,30 @@
       [
        "Painted metal",
        "Power 28%, speed 1500 mm/s, frequency 50 kHz, line spacing 0.04 mm."
+      ]
+     ]
+    ],
+    [
+     "regmopa",
+     "Starting settings for a 60 W MOPA",
+     "A MOPA also sets the length of each pulse. That is what allows black on aluminium and colours.",
+     "tableau",
+     [
+      [
+       "Stainless steel",
+       "Power 40%, speed 450 mm/s, frequency 30 kHz, spacing 0.04 mm, pulse 200 ns."
+      ],
+      [
+       "Stainless steel, black marking",
+       "Power 65%, speed 500 mm/s, frequency 35 kHz, spacing 0.01 mm, pulse 150 ns."
+      ],
+      [
+       "Clear anodised aluminium, black marking",
+       "Power 45%, speed 1000 mm/s, frequency 250 kHz, spacing 0.003 mm, pulse 10 ns."
+      ],
+      [
+       "Colours on stainless steel, to begin",
+       "Power 50%, speed 750 mm/s, frequency 200 kHz, spacing 0.005 mm, pulse 10 ns."
       ]
      ]
     ],
@@ -2826,7 +3042,7 @@
    ],
    "t": "Fibre laser: engraving metal",
    "d": "Getting started with a fibre laser: safety, settings for stainless steel, aluminium and brass, black marking, and free designs to engrave.",
-   "i": "Cards, plates, tokens, lighters: a fibre laser marks metal in seconds. Here is where to start, especially with a 20 to 50 W non-MOPA machine."
+   "i": "Cards, plates, tokens, lighters: a fibre laser marks metal in seconds. Here is where to start, whatever the brand of your machine."
   },
   "de": {
    "s": [
@@ -2863,6 +3079,30 @@
       [
        "nuancier-metal",
        ""
+      ],
+      [
+       "lentille-metal",
+       ""
+      ]
+     ]
+    ],
+    [
+     "machine",
+     "Ihre Maschine",
+     "",
+     "liste",
+     [
+      [
+       "Marken in der Liste",
+       "ComMarker, Creality Falcon T1, FLUX, Gweike, LaserPecker, Monport, OMTech, Sculpfun und xTool. Wählen Sie Ihre auf einer beliebigen Metallvorlage: Die Website merkt sie sich."
+      ],
+      [
+       "Ihre fehlt?",
+       "Nehmen Sie „Anderer Faserlaser“ mit der passenden Leistung, dann Ihre Linse. Die Einstellungen richten sich nach der Leistung, nicht nach der Marke."
+      ],
+      [
+       "Ihre eigenen Einstellungen",
+       "Öffnen Sie „Meine Einstellungen für dieses Metall“ und tragen Sie ein, was bei Ihnen klappt. Alle Vorlagen nutzen es danach."
       ]
      ]
     ],
@@ -2877,6 +3117,62 @@
        ""
       ],
       [
+       "plaque-qr",
+       ""
+      ],
+      [
+       "porte-cles-metal",
+       ""
+      ],
+      [
+       "medaille-animal",
+       ""
+      ],
+      [
+       "pendentif-metal",
+       ""
+      ],
+      [
+       "boutons-manchette",
+       ""
+      ],
+      [
+       "marque-page-metal",
+       ""
+      ],
+      [
+       "couverts-metal",
+       ""
+      ],
+      [
+       "objet-metal",
+       ""
+      ],
+      [
+       "jeton-metal",
+       ""
+      ],
+      [
+       "plaque-voyage",
+       ""
+      ],
+      [
+       "plaque-trophee",
+       ""
+      ],
+      [
+       "plaque-porte",
+       ""
+      ],
+      [
+       "plaque-hommage",
+       ""
+      ],
+      [
+       "plaque-urgence",
+       ""
+      ],
+      [
        "plaque-serie",
        ""
       ],
@@ -2885,15 +3181,19 @@
        ""
       ],
       [
-       "plaque-urgence",
+       "etiquettes-metal",
        ""
       ],
       [
-       "jeton-metal",
+       "cadran-metal",
        ""
       ],
       [
-       "objet-metal",
+       "carte-atelier",
+       ""
+      ],
+      [
+       "regle-metal",
        ""
       ]
      ]
@@ -2901,7 +3201,7 @@
     [
      "reglages",
      "Startwerte für 50 W ohne MOPA",
-     "Das sind Ausgangswerte aus veröffentlichten Tabellen, noch nicht auf unserer Maschine geprüft. Mit 20 oder 30 W braucht es mehr Leistung oder weniger Tempo.",
+     "Das sind Ausgangswerte aus veröffentlichten Tabellen, noch nicht auf unserer Maschine geprüft. Für andere Leistungen schlägt jede Vorlage schon eigene Werte vor.",
      "tableau",
      [
       [
@@ -2931,6 +3231,30 @@
       [
        "Lackiertes Metall",
        "Leistung 28 %, Geschwindigkeit 1500 mm/s, Frequenz 50 kHz, Linienabstand 0,04 mm."
+      ]
+     ]
+    ],
+    [
+     "regmopa",
+     "Startwerte für einen MOPA mit 60 W",
+     "Ein MOPA-Laser stellt auch die Dauer jedes Pulses ein. Erst das macht Schwarz auf Aluminium und Farben möglich.",
+     "tableau",
+     [
+      [
+       "Edelstahl",
+       "Leistung 40 %, Geschwindigkeit 450 mm/s, Frequenz 30 kHz, Abstand 0,04 mm, Puls 200 ns."
+      ],
+      [
+       "Edelstahl, schwarze Markierung",
+       "Leistung 65 %, Geschwindigkeit 500 mm/s, Frequenz 35 kHz, Abstand 0,01 mm, Puls 150 ns."
+      ],
+      [
+       "Hell eloxiertes Aluminium, schwarze Markierung",
+       "Leistung 45 %, Geschwindigkeit 1000 mm/s, Frequenz 250 kHz, Abstand 0,003 mm, Puls 10 ns."
+      ],
+      [
+       "Farben auf Edelstahl, zum Anfangen",
+       "Leistung 50 %, Geschwindigkeit 750 mm/s, Frequenz 200 kHz, Abstand 0,005 mm, Puls 10 ns."
       ]
      ]
     ],
@@ -3041,7 +3365,7 @@
    ],
    "t": "Faserlaser: Metall gravieren",
    "d": "Der Einstieg mit dem Faserlaser: Sicherheit, Einstellungen für Edelstahl, Aluminium und Messing, schwarze Markierung und kostenlose Vorlagen.",
-   "i": "Karten, Schilder, Münzen, Feuerzeuge: Ein Faserlaser markiert Metall in Sekunden. So fangen Sie an, vor allem mit einem Gerät ohne MOPA von 20 bis 50 W."
+   "i": "Karten, Schilder, Münzen, Feuerzeuge: Ein Faserlaser markiert Metall in Sekunden. So fangen Sie an, ganz gleich, von welcher Marke Ihre Maschine ist."
   },
   "nl": {
    "s": [
@@ -3078,6 +3402,30 @@
       [
        "nuancier-metal",
        ""
+      ],
+      [
+       "lentille-metal",
+       ""
+      ]
+     ]
+    ],
+    [
+     "machine",
+     "Je machine",
+     "",
+     "liste",
+     [
+      [
+       "Merken in de lijst",
+       "ComMarker, Creality Falcon T1, FLUX, Gweike, LaserPecker, Monport, OMTech, Sculpfun en xTool. Kies de jouwe bij een metaalmodel: de site onthoudt het."
+      ],
+      [
+       "Staat de jouwe er niet bij?",
+       "Neem ‘Andere fiberlaser’ met het juiste vermogen, en dan je lens. De instellingen volgen het vermogen, niet het merk."
+      ],
+      [
+       "Je eigen instellingen",
+       "Open ‘Mijn instellingen voor dit metaal’ en vul in wat bij jou werkt. Al onze modellen gebruiken het daarna."
       ]
      ]
     ],
@@ -3092,6 +3440,62 @@
        ""
       ],
       [
+       "plaque-qr",
+       ""
+      ],
+      [
+       "porte-cles-metal",
+       ""
+      ],
+      [
+       "medaille-animal",
+       ""
+      ],
+      [
+       "pendentif-metal",
+       ""
+      ],
+      [
+       "boutons-manchette",
+       ""
+      ],
+      [
+       "marque-page-metal",
+       ""
+      ],
+      [
+       "couverts-metal",
+       ""
+      ],
+      [
+       "objet-metal",
+       ""
+      ],
+      [
+       "jeton-metal",
+       ""
+      ],
+      [
+       "plaque-voyage",
+       ""
+      ],
+      [
+       "plaque-trophee",
+       ""
+      ],
+      [
+       "plaque-porte",
+       ""
+      ],
+      [
+       "plaque-hommage",
+       ""
+      ],
+      [
+       "plaque-urgence",
+       ""
+      ],
+      [
        "plaque-serie",
        ""
       ],
@@ -3100,15 +3504,19 @@
        ""
       ],
       [
-       "plaque-urgence",
+       "etiquettes-metal",
        ""
       ],
       [
-       "jeton-metal",
+       "cadran-metal",
        ""
       ],
       [
-       "objet-metal",
+       "carte-atelier",
+       ""
+      ],
+      [
+       "regle-metal",
        ""
       ]
      ]
@@ -3116,7 +3524,7 @@
     [
      "reglages",
      "Startwaarden voor 50 W, zonder MOPA",
-     "Dit zijn startpunten uit gepubliceerde tabellen, nog niet getest op onze machine. Met 20 of 30 W heb je meer vermogen of minder snelheid nodig.",
+     "Dit zijn startpunten uit gepubliceerde tabellen, nog niet getest op onze machine. Voor andere vermogens stelt elk model al eigen waarden voor.",
      "tableau",
      [
       [
@@ -3146,6 +3554,30 @@
       [
        "Gelakt metaal",
        "Vermogen 28%, snelheid 1500 mm/s, frequentie 50 kHz, lijnafstand 0,04 mm."
+      ]
+     ]
+    ],
+    [
+     "regmopa",
+     "Startwaarden voor een MOPA van 60 W",
+     "Een MOPA regelt ook de duur van elke puls. Daardoor lukken zwart op aluminium en kleuren.",
+     "tableau",
+     [
+      [
+       "Rvs",
+       "Vermogen 40%, snelheid 450 mm/s, frequentie 30 kHz, afstand 0,04 mm, puls 200 ns."
+      ],
+      [
+       "Rvs, zwart markeren",
+       "Vermogen 65%, snelheid 500 mm/s, frequentie 35 kHz, afstand 0,01 mm, puls 150 ns."
+      ],
+      [
+       "Licht geanodiseerd aluminium, zwart markeren",
+       "Vermogen 45%, snelheid 1000 mm/s, frequentie 250 kHz, afstand 0,003 mm, puls 10 ns."
+      ],
+      [
+       "Kleuren op rvs, om te beginnen",
+       "Vermogen 50%, snelheid 750 mm/s, frequentie 200 kHz, afstand 0,005 mm, puls 10 ns."
       ]
      ]
     ],
@@ -3256,7 +3688,7 @@
    ],
    "t": "Fiberlaser: metaal graveren",
    "d": "Beginnen met een fiberlaser: veiligheid, instellingen voor rvs, aluminium en messing, zwart markeren, en gratis modellen om te graveren.",
-   "i": "Kaartjes, plaatjes, munten, aanstekers: een fiberlaser markeert metaal in enkele seconden. Zo begin je, vooral met een machine zonder MOPA van 20 tot 50 W."
+   "i": "Kaartjes, plaatjes, munten, aanstekers: een fiberlaser markeert metaal in enkele seconden. Zo begin je, welk merk machine je ook hebt."
   }
  }
 }

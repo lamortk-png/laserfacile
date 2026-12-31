@@ -8076,3 +8076,273 @@ au numéro|to number|bis Nummer|tot nummer
 Écart entre les lignes :|Line spacing:|Linienabstand:|Lijnafstand:
 Écrivez ce qui va à gauche, deux points, puis ce qui va à droite.|Write what goes on the left, a colon, then what goes on the right.|Schreiben Sie, was links steht, einen Doppelpunkt, dann, was rechts steht.|Schrijf wat links komt, een dubbelepunt, en dan wat rechts komt.
 Stylo|Pen|Kugelschreiber|Pen
+Adresse, numéro ou texte|Address, number or text|Adresse, Nummer oder Text|Adres, nummer of tekst
+Aluminium anodisé ou plaque peinte|Anodised aluminium or painted plate|Eloxiertes Aluminium oder lackierte Platte|Geanodiseerd aluminium of gelakte plaat
+Atelier Emma|Emma's workshop|Werkstatt Emma|Werkplaats Emma
+Atelier\nCompresseur\nÉclairage\nAspiration\nLaser\nRéserve|Workshop\nCompressor\nLighting\nExtraction\nLaser\nStorage|Werkstatt\nKompressor\nBeleuchtung\nAbsaugung\nLaser\nLager|Werkplaats\nCompressor\nVerlichting\nAfzuiging\nLaser\nBerging
+Autre laser fibre|Other fibre laser|Anderer Faserlaser|Andere fiberlaser
+Barre arrondie|Rounded bar|Abgerundeter Balken|Afgeronde staaf
+Boutons de manchette et bagues|Cufflinks and rings|Manschettenknöpfe und Ringe|Manchetknopen en ringen
+Bouts ronds|Round ends|Runde Enden|Ronde uiteinden
+Cadran gradué|Graduated dial|Skalenscheibe|Schaalverdeling
+Carré de|Square of|Quadrat von|Vierkant van
+Carte aide-mémoire d'atelier|Workshop cheat card|Spickkarte für die Werkstatt|Spiekkaart voor de werkplaats
+Cet essai demande un laser MOPA.|This test needs a MOPA laser.|Dieser Test braucht einen MOPA-Laser.|Voor deze test heb je een MOPA-laser nodig.
+Choisissez la forme la plus proche de la vôtre, puis réglez la largeur.|Choose the shape closest to yours, then set the width.|Wählen Sie die Form, die Ihrer am nächsten kommt, dann die Breite.|Kies de vorm die het meest op de jouwe lijkt en stel dan de breedte in.
+Clés : tailles normalisées ISO pour les vis à tête hexagonale et à six pans creux.|Spanners: ISO standard sizes for hex-head and socket-head screws.|Schlüssel: ISO-Normgrößen für Sechskant- und Innensechskantschrauben.|Sleutels: ISO-maten voor zeskant- en inbusbouten.
+Clés pour vis et écrous|Spanners for bolts and nuts|Schlüssel für Schrauben und Muttern|Sleutels voor bouten en moeren
+Code sous le titre|Code below the title|Code unter dem Titel|Code onder de titel
+Code à droite|Code on the right|Code rechts|Code rechts
+Coins coupés|Cut corners|Abgeschrägte Ecken|Afgeschuinde hoeken
+Coins décorés|Decorated corners|Verzierte Ecken|Versierde hoeken
+Col du Galibier : 2642 m\nCol de l'Iseran : 2764 m\nCormet de Roselend : 1968 m\nCol de la Bonette : 2802 m|Col du Galibier: 2642 m\nCol de l'Iseran: 2764 m\nCormet de Roselend: 1968 m\nCol de la Bonette: 2802 m|Col du Galibier: 2642 m\nCol de l'Iseran: 2764 m\nCormet de Roselend: 1968 m\nCol de la Bonette: 2802 m|Col du Galibier: 2642 m\nCol de l'Iseran: 2764 m\nCormet de Roselend: 1968 m\nCol de la Bonette: 2802 m
+Collez avec un ruban double face fin.|Fix with thin double-sided tape.|Mit dünnem doppelseitigem Klebeband befestigen.|Plak met dunne dubbelzijdige tape.
+Commencez l'adresse par https:// pour que le téléphone ouvre le site.|Start the address with https:// so the phone opens the site.|Beginnen Sie die Adresse mit https://, damit das Handy die Seite öffnet.|Begin het adres met https://, zodat de telefoon de site opent.
+Contreplaqué 3 : 12 mm/s\nMDF 3 : 10 mm/s\nLiège 2 : 25 mm/s|Plywood 3: 12 mm/s\nMDF 3: 10 mm/s\nCork 2: 25 mm/s|Sperrholz 3: 12 mm/s\nMDF 3: 10 mm/s\nKork 2: 25 mm/s|Multiplex 3: 12 mm/s\nMdf 3: 10 mm/s\nKurk 2: 25 mm/s
+Contrôle de la lentille|Lens check|Linse prüfen|Lens controleren
+Couverts et ustensiles|Cutlery and utensils|Besteck und Küchenhelfer|Bestek en keukengerei
+Creuse|Socket|Innen|Inbus
+Dans LightBurn, ouvrez la correction de la lentille et entrez vos mesures, puis recommencez.|In LightBurn, open the lens correction and enter your measurements, then repeat.|Öffnen Sie in LightBurn die Linsenkorrektur, tragen Sie Ihre Maße ein und wiederholen Sie den Test.|Open in LightBurn de lenscorrectie, vul je maten in en begin opnieuw.
+Dans un cimetière ou sur un banc public, demandez d'abord l'autorisation.|In a cemetery or on a public bench, ask for permission first.|Auf einem Friedhof oder an einer öffentlichen Bank fragen Sie zuerst um Erlaubnis.|Vraag op een begraafplaats of voor een openbare bank eerst toestemming.
+Date ou petit mot|Date or short word|Datum oder kurzes Wort|Datum of kort woord
+Dehors, prenez de l'inox : l'aluminium anodisé pâlit au soleil.|Outdoors, use stainless steel: anodised aluminium fades in the sun.|Draußen Edelstahl nehmen: Eloxiertes Aluminium verblasst in der Sonne.|Neem buiten rvs: geanodiseerd aluminium verbleekt in de zon.
+Dehors, prenez de l'inox ou du laiton épais, et gravez en plusieurs passages pour que le texte dure.|Outdoors, use thick stainless steel or brass, and engrave in several passes so the text lasts.|Draußen dicken Edelstahl oder Messing nehmen und in mehreren Durchgängen gravieren, damit der Text hält.|Neem buiten dik rvs of messing en graveer in meerdere gangen, zodat de tekst blijft.
+Dehors, prenez de l'inox ou du laiton épais.|Outdoors, use thick stainless steel or brass.|Draußen dicken Edelstahl oder Messing nehmen.|Neem buiten dik rvs of messing.
+Dernier chiffre|Last number|Letzte Zahl|Laatste cijfer
+Des initiales dans un cadre fin|Initials in a fine frame|Initialen in einem feinen Rahmen|Initialen in een fijn kader
+Dessin à la place des lettres|Design instead of the letters|Motiv statt Buchstaben|Tekening in plaats van letters
+Deux initiales dans un cadre fin, en deux exemplaires : pour un mariage ou un beau cadeau.|Two initials in a fine frame, as a pair: for a wedding or a lovely gift.|Zwei Initialen in einem feinen Rahmen, als Paar: für eine Hochzeit oder ein schönes Geschenk.|Twee initialen in een fijn kader, als paar: voor een huwelijk of een mooi cadeau.
+Deux rameaux|Two sprigs|Zwei Zweige|Twee takjes
+Dinant, 12 juin 2027|Dinant, 12 June 2027|Dinant, 12. Juni 2027|Dinant, 12 juni 2027
+Donnez le réseau « invités » de votre box, pas celui de la maison.|Give your router's guest network, not the main one.|Geben Sie das Gastnetz Ihres Routers an, nicht das Hauptnetz.|Geef het gastennetwerk van je router, niet het hoofdnetwerk.
+Dos de la médaille|Back of the tag|Rückseite der Marke|Achterkant van de penning
+Durée d'impulsion (ns)|Pulse length (ns)|Pulsdauer (ns)|Pulsduur (ns)
+Durée d'impulsion (ns), pour un MOPA|Pulse length (ns), for a MOPA|Pulsdauer (ns), für MOPA|Pulsduur (ns), voor een MOPA
+Durée d'impulsion :|Pulse length:|Pulsdauer:|Pulsduur:
+Emma et Noah, juillet 2027|Emma and Noah, July 2027|Emma und Noah, Juli 2027|Emma en Noah, juli 2027
+Emma, Noah et Lina|Emma, Noah and Lina|Emma, Noah und Lina|Emma, Noah en Lina
+Emma, Noah, Lina, Papa|Emma, Noah, Lina, Dad|Emma, Noah, Lina, Papa|Emma, Noah, Lina, Papa
+Encore un chapitre|One more chapter|Noch ein Kapitel|Nog één hoofdstuk
+Essayez le code avec deux téléphones avant de graver la vraie plaque.|Try the code with two phones before engraving the real plate.|Testen Sie den Code mit zwei Handys, bevor Sie das echte Schild gravieren.|Test de code met twee telefoons voordat je het echte bordje graveert.
+Facultatif.|Optional.|Freiwillig.|Niet verplicht.
+Faites relire les noms et les dates par quelqu'un d'autre.|Have someone else check the names and dates.|Lassen Sie Namen und Daten von jemand anderem prüfen.|Laat de namen en data door iemand anders nalezen.
+Falcon T1 20 W fibre|Falcon T1 20 W fibre|Falcon T1 20 W Faser|Falcon T1 20 W fiber
+Falcon T1 MOPA 60 W fibre|Falcon T1 MOPA 60 W fibre|Falcon T1 MOPA 60 W Faser|Falcon T1 MOPA 60 W fiber
+Fin et presque inusable, avec un prénom, un dessin et une petite phrase.|Thin and almost indestructible, with a name, a design and a short phrase.|Dünn und fast unverwüstlich, mit Name, Motiv und kurzem Spruch.|Dun en bijna onverwoestbaar, met een naam, een tekening en een korte zin.
+Foret|Drill|Bohrer|Boor
+Galvo 20 W fibre|Galvo 20 W fibre|Galvo 20 W Faser|Galvo 20 W fiber
+Galvo 30 W fibre|Galvo 30 W fibre|Galvo 30 W Faser|Galvo 30 W fiber
+Galvo 50 W fibre|Galvo 50 W fibre|Galvo 50 W Faser|Galvo 50 W fiber
+Graduer aussi l'autre bord|Mark the other edge too|Auch die andere Kante einteilen|Ook de andere rand verdelen
+Gradué de 0 à|Marked from 0 to|Skala von 0 bis|Verdeeld van 0 tot
+Gravez sur de l'aluminium anodisé ou une plaque peinte, avec très peu de puissance.|Engrave on anodised aluminium or a painted plate, with very little power.|Gravieren Sie auf eloxiertem Aluminium oder einer lackierten Platte, mit sehr wenig Leistung.|Graveer op geanodiseerd aluminium of een gelakte plaat, met heel weinig vermogen.
+Initiales|Initials|Initialen|Initialen
+Inox ou aluminium fin|Thin stainless steel or aluminium|Dünner Edelstahl oder Aluminium|Dun rvs of aluminium
+Inox ou argent|Stainless steel or silver|Edelstahl oder Silber|Rvs of zilver
+Inox ou laiton|Stainless steel or brass|Edelstahl oder Messing|Rvs of messing
+Laissez vide pour le titre habituel.|Leave empty for the usual title.|Leer lassen für den üblichen Titel.|Laat leeg voor de gewone titel.
+Laissez vide pour ne pas en mettre.|Leave empty for none.|Leer lassen, wenn keine gewünscht ist.|Laat leeg als je er geen wilt.
+Laiton ou aluminium|Brass or aluminium|Messing oder Aluminium|Messing of aluminium
+Laiton ou inox|Brass or stainless steel|Messing oder Edelstahl|Messing of rvs
+Laiton pour la première place, aluminium et cuivre pour les suivantes : le podium se lit tout seul.|Brass for first place, aluminium and copper for the next: the podium speaks for itself.|Messing für den ersten Platz, Aluminium und Kupfer für die nächsten: So erkennt man das Podest sofort.|Messing voor de eerste plaats, aluminium en koper voor de volgende: zo herken je het podium meteen.
+Largeur du réglet (mm)|Ruler width (mm)|Breite des Lineals (mm)|Breedte van de liniaal (mm)
+Largeur plate du manche (mm)|Flat width of the handle (mm)|Ebene Breite des Griffs (mm)|Vlakke breedte van het handvat (mm)
+Les coins sont flous ? La plaque n'est pas à plat, ou la lentille est trop grande pour ce travail.|Blurry corners? The plate is not flat, or the lens is too large for this job.|Unscharfe Ecken? Die Platte liegt nicht eben, oder die Linse ist zu groß für diese Arbeit.|Wazige hoeken? De plaat ligt niet vlak, of de lens is te groot voor dit werk.
+Les porte-clés vierges en aluminium ou en inox s'achètent par lot, déjà percés.|Blank aluminium or stainless steel keyrings are sold in packs, already drilled.|Blanko-Anhänger aus Aluminium oder Edelstahl gibt es im Paket, schon gelocht.|Blanco sleutelhangers van aluminium of rvs koop je per pak, met gat.
+Lieu et date|Place and date|Ort und Datum|Plaats en datum
+Ligne de montagnes|Mountain line|Berglinie|Berglijn
+Longueur graduée (mm)|Marked length (mm)|Länge der Skala (mm)|Lengte van de schaal (mm)
+Longueur à graver (mm)|Length to engrave (mm)|Gravurlänge (mm)|Te graveren lengte (mm)
+MaisonExemple|HomeExample|HausBeispiel|HuisVoorbeeld
+Manche|Handle|Griff|Handvat
+Marque-page en métal|Metal bookmark|Lesezeichen aus Metall|Metalen boekenlegger
+Mes réglages pour ce métal|My settings for this metal|Meine Einstellungen für dieses Metall|Mijn instellingen voor dit metaal
+Mesurez ensuite le réglet avec un pied à coulisse sur toute sa longueur.|Then measure the ruler with a caliper over its full length.|Messen Sie das Lineal danach mit dem Messschieber über die ganze Länge.|Meet de liniaal daarna met een schuifmaat over de hele lengte.
+Mesurez l'axe du bouton avant de choisir le trou.|Measure the shaft of the knob before choosing the hole.|Messen Sie die Achse des Knopfs, bevor Sie das Loch wählen.|Meet de as van de knop voordat je het gat kiest.
+Mesurez l'emplacement sur la coupe avant de commander les plaques.|Measure the space on the cup before ordering the plates.|Messen Sie den Platz auf dem Pokal, bevor Sie die Schilder bestellen.|Meet de plek op de beker voordat je de plaatjes bestelt.
+Mesurez le carré dans les deux sens au pied à coulisse, puis les deux diagonales : elles doivent être égales.|Measure the square both ways with a caliper, then the two diagonals: they must be equal.|Messen Sie das Quadrat in beiden Richtungen mit dem Messschieber, dann die beiden Diagonalen: Sie müssen gleich sein.|Meet het vierkant in beide richtingen met een schuifmaat, en dan de twee diagonalen: ze moeten gelijk zijn.
+Mesurez le plateau plat du bouton, pas le bord arrondi.|Measure the flat face of the cufflink, not the rounded edge.|Messen Sie die ebene Fläche des Knopfs, nicht den runden Rand.|Meet het vlakke deel van de knoop, niet de ronde rand.
+Mettez la fourchette sur une cale pour que le manche soit horizontal.|Rest the fork on a wedge so the handle is level.|Legen Sie die Gabel auf einen Keil, damit der Griff waagerecht liegt.|Leg de vork op een wig, zodat het handvat horizontaal ligt.
+Mon propre tableau|My own table|Meine eigene Tabelle|Mijn eigen tabel
+Mon tableau, une ligne par information|My table, one line per item|Meine Tabelle, eine Zeile pro Angabe|Mijn tabel, één regel per gegeven
+Mot de passe du wifi|Wi-Fi password|WLAN-Passwort|Wifi-wachtwoord
+Médaille pour chien et chat|Dog and cat tag|Marke für Hund und Katze|Penning voor hond en kat
+Métal, laser fibre, QR, wifi, restaurant, menu, gîte, site, scanner, téléphone|Metal, fibre laser, QR, wifi, restaurant, menu, holiday home, website, scan, phone|Metall, Faserlaser, QR, WLAN, Restaurant, Speisekarte, Ferienhaus, Website, scannen, Handy|Metaal, fiberlaser, QR, wifi, restaurant, menu, vakantiehuis, website, scannen, telefoon
+Métal, laser fibre, bijou, collier, bracelet, prénom, coordonnées, GPS, cadeau, cœur|Metal, fibre laser, jewellery, necklace, bracelet, name, coordinates, GPS, gift, heart|Metall, Faserlaser, Schmuck, Kette, Armband, Name, Koordinaten, GPS, Geschenk, Herz|Metaal, fiberlaser, sieraad, ketting, armband, naam, coördinaten, GPS, cadeau, hart
+Métal, laser fibre, bijou, mariage, initiales, monogramme, homme, cadeau, laurier|Metal, fibre laser, jewellery, wedding, initials, monogram, man, gift, laurel|Metall, Faserlaser, Schmuck, Hochzeit, Initialen, Monogramm, Mann, Geschenk, Lorbeer|Metaal, fiberlaser, sieraad, huwelijk, initialen, monogram, man, cadeau, laurier
+Métal, laser fibre, cadran, bouton, potentiomètre, graduation, ampli, façade, machine|Metal, fibre laser, dial, knob, potentiometer, scale, amplifier, panel, machine|Metall, Faserlaser, Skala, Knopf, Potentiometer, Einteilung, Verstärker, Frontplatte, Maschine|Metaal, fiberlaser, schaal, knop, potentiometer, verdeling, versterker, frontplaat, machine
+Métal, laser fibre, chien, chat, médaille, collier, os, animal, téléphone, perdu|Metal, fibre laser, dog, cat, tag, collar, bone, pet, phone, lost|Metall, Faserlaser, Hund, Katze, Marke, Halsband, Knochen, Haustier, Telefon, verloren|Metaal, fiberlaser, hond, kat, penning, halsband, bot, huisdier, telefoon, verloren
+Métal, laser fibre, fourchette, cuillère, couteau, barbecue, prénom, cuisine, mariage|Metal, fibre laser, fork, spoon, knife, barbecue, name, kitchen, wedding|Metall, Faserlaser, Gabel, Löffel, Messer, Grill, Name, Küche, Hochzeit|Metaal, fiberlaser, vork, lepel, mes, barbecue, naam, keuken, huwelijk
+Métal, laser fibre, lentille, correction, calibrage, mesure, réglage, test|Metal, fibre laser, lens, correction, calibration, measure, setting, test|Metall, Faserlaser, Linse, Korrektur, Kalibrierung, Messen, Einstellung, Test|Metaal, fiberlaser, lens, correctie, kalibratie, meten, instelling, test
+Métal, laser fibre, livre, lecture, prénom, cadeau, marque-page|Metal, fibre laser, book, reading, name, gift, bookmark|Metall, Faserlaser, Buch, Lesen, Name, Geschenk, Lesezeichen|Metaal, fiberlaser, boek, lezen, naam, cadeau, boekenlegger
+Métal, laser fibre, moto, cols, voyage, montagne, altitude, étapes, souvenir|Metal, fibre laser, motorcycle, passes, travel, mountain, altitude, stages, souvenir|Metall, Faserlaser, Motorrad, Pässe, Reise, Berge, Höhe, Etappen, Andenken|Metaal, fiberlaser, motor, bergpassen, reis, bergen, hoogte, etappes, aandenken
+Métal, laser fibre, porte, maison, nom, numéro, bureau, boîte aux lettres, sonnette|Metal, fibre laser, door, house, name, number, office, letterbox, doorbell|Metall, Faserlaser, Tür, Haus, Name, Nummer, Büro, Briefkasten, Klingel|Metaal, fiberlaser, deur, huis, naam, nummer, kantoor, brievenbus, deurbel
+Métal, laser fibre, porte-clés, prénom, plaque, moto, voiture, cœur, maison, cadeau|Metal, fibre laser, keyring, name, plate, motorcycle, car, heart, house, gift|Metall, Faserlaser, Schlüsselanhänger, Name, Kennzeichen, Motorrad, Auto, Herz, Haus, Geschenk|Metaal, fiberlaser, sleutelhanger, naam, nummerplaat, motor, auto, hart, huis, cadeau
+Métal, laser fibre, règle, réglet, mesure, graduation, atelier, millimètre|Metal, fibre laser, ruler, measure, scale, workshop, millimetre|Metall, Faserlaser, Lineal, Messen, Skala, Werkstatt, Millimeter|Metaal, fiberlaser, liniaal, meten, schaal, werkplaats, millimeter
+Métal, laser fibre, souvenir, hommage, arbre, banc, cimetière, animal, inauguration|Metal, fibre laser, memory, tribute, tree, bench, cemetery, pet, opening|Metall, Faserlaser, Erinnerung, Gedenken, Baum, Bank, Friedhof, Tier, Einweihung|Metaal, fiberlaser, herinnering, eerbetoon, boom, bank, begraafplaats, dier, inhuldiging
+Métal, laser fibre, taraudage, perçage, clé, pouces, conversion, atelier, mécanique|Metal, fibre laser, tapping, drilling, spanner, inches, conversion, workshop, mechanics|Metall, Faserlaser, Gewinde, Bohren, Schlüssel, Zoll, Umrechnung, Werkstatt, Mechanik|Metaal, fiberlaser, draadtappen, boren, sleutel, inch, omrekenen, werkplaats, mechanica
+Métal, laser fibre, trophée, coupe, podium, concours, sport, club, médaille|Metal, fibre laser, trophy, cup, podium, contest, sport, club, medal|Metall, Faserlaser, Trophäe, Pokal, Podest, Wettbewerb, Sport, Verein, Medaille|Metaal, fiberlaser, trofee, beker, podium, wedstrijd, sport, club, medaille
+Métal, laser fibre, étiquette, tableau électrique, interrupteur, tiroir, jardin, plantes, épices|Metal, fibre laser, label, electrical panel, switch, drawer, garden, plants, spices|Metall, Faserlaser, Etikett, Schaltschrank, Schalter, Schublade, Garten, Pflanzen, Gewürze|Metaal, fiberlaser, label, meterkast, schakelaar, lade, tuin, planten, kruiden
+Même taille de lettres partout|Same letter size everywhere|Überall gleiche Schriftgröße|Overal dezelfde lettergrootte
+Nom du réseau wifi|Wi-Fi network name|Name des WLANs|Naam van het wifinetwerk
+Nom, numéro et dessin|Name, number and design|Name, Nummer und Motiv|Naam, nummer en tekening
+Nombre de grandes divisions|Number of main divisions|Anzahl der Hauptteilungen|Aantal grote verdelingen
+Nombre de pièces|Number of pieces|Anzahl der Teile|Aantal stuks
+Nombre de porte-clés|Number of keyrings|Anzahl der Anhänger|Aantal sleutelhangers
+Ouverture (degrés)|Opening (degrees)|Öffnungswinkel (Grad)|Opening (graden)
+Pendentif à graver|Engraved pendant|Anhänger zum Gravieren|Hanger om te graveren
+Perles|Beads|Perlen|Parels
+Perçage pour taraudage|Tap drill sizes|Kernloch für Gewinde|Boormaten voor draad
+Petite ligne|Small line|Kleine Zeile|Kleine regel
+Petite phrase|Short phrase|Kurzer Spruch|Korte zin
+Petits traits entre deux|Small marks in between|Kleine Striche dazwischen|Kleine streepjes ertussen
+Plaque commémorative|Memorial plaque|Gedenktafel|Gedenkplaat
+Plaque de contrôle|Check plate|Prüfplatte|Controleplaat
+Plaque de porte et de boîte aux lettres|Door and letterbox sign|Schild für Tür und Briefkasten|Bordje voor deur en brievenbus
+Plaque souvenir de voyage|Travel plaque|Reiseplakette|Reisplaquette
+Plaque à scanner|Scan me sign|Schild zum Scannen|Bordje om te scannen
+Plaques de podium et de coupe|Podium and trophy plates|Schilder für Podest und Pokal|Plaatjes voor podium en beker
+Plus grand que la zone de votre lentille : raccourcissez le texte.|Larger than your lens area: shorten the text.|Größer als das Feld Ihrer Linse: Kürzen Sie den Text.|Groter dan het veld van je lens: maak de tekst korter.
+Poncez les coins et les bords.|Sand the corners and edges.|Ecken und Kanten schleifen.|Schuur de hoeken en randen.
+Porte-clés en métal|Metal keyring|Schlüsselanhänger aus Metall|Metalen sleutelhanger
+Posez le bijou sur de la pâte adhésive pour le garder bien à plat.|Set the jewel in adhesive putty to keep it flat.|Setzen Sie das Schmuckstück auf Klebeknete, damit es eben liegt.|Leg het sieraad op kleefgum om het vlak te houden.
+Pouce|Inch|Zoll|Inch
+Pouces et millimètres|Inches and millimetres|Zoll und Millimeter|Inches en millimeters
+Pour un arbre, un banc, une maison ou en souvenir d'un proche ou d'un animal.|For a tree, a bench, a house, or in memory of a loved one or a pet.|Für einen Baum, eine Bank, ein Haus oder zur Erinnerung an einen lieben Menschen oder ein Tier.|Voor een boom, een bank, een huis, of ter herinnering aan een dierbare of een huisdier.
+Pour un bouton de réglage, un four, un ampli ou une machine : les traits, les chiffres et le trou au milieu.|For a control knob, an oven, an amplifier or a machine: the marks, the numbers and the hole in the middle.|Für einen Drehknopf, einen Ofen, einen Verstärker oder eine Maschine: Striche, Zahlen und das Loch in der Mitte.|Voor een draaiknop, een oven, een versterker of een machine: de streepjes, de cijfers en het gat in het midden.
+Pour un bouton, un ampli ou une machine|For a knob, an amplifier or a machine|Für Knopf, Verstärker oder Maschine|Voor een knop, versterker of machine
+Pour un chat ou un petit chien, restez sous 28 mm : une médaille lourde gêne.|For a cat or a small dog, stay under 28 mm: a heavy tag is uncomfortable.|Für eine Katze oder einen kleinen Hund unter 28 mm bleiben: Eine schwere Marke stört.|Blijf voor een kat of kleine hond onder 28 mm: een zware penning zit in de weg.
+Pour un tableau électrique, coupez le courant et faites poser les étiquettes sur le capot, jamais à l'intérieur.|For an electrical panel, switch off the power and fix the labels on the cover, never inside.|Beim Schaltschrank den Strom abschalten und die Schilder auf der Abdeckung anbringen, nie innen.|Schakel bij een meterkast de stroom uit en plaats de labels op de afdekking, nooit binnenin.
+Premier chiffre|First number|Erste Zahl|Eerste cijfer
+Premier, deuxième, troisième : toutes les plaques d'un concours d'un seul coup.|First, second, third: all the plates for a contest in one go.|Erster, Zweiter, Dritter: alle Schilder eines Wettbewerbs auf einmal.|Eerste, tweede, derde: alle plaatjes van een wedstrijd in één keer.
+Prenez de l'inox ou de l'aluminium de 0,5 mm au plus, sinon le livre se marque.|Use stainless steel or aluminium of 0.5 mm at most, or the book will be marked.|Edelstahl oder Aluminium bis 0,5 mm nehmen, sonst drückt es sich im Buch ab.|Neem rvs of aluminium van hoogstens 0,5 mm, anders krijgt het boek afdrukken.
+Promark 20 W fibre|Promark 20 W fibre|Promark 20 W Faser|Promark 20 W fiber
+Promark MOPA 100 W fibre|Promark MOPA 100 W fibre|Promark MOPA 100 W Faser|Promark MOPA 100 W fiber
+Promark MOPA 20 W fibre|Promark MOPA 20 W fibre|Promark MOPA 20 W Faser|Promark MOPA 20 W fiber
+Promark MOPA 60 W fibre|Promark MOPA 60 W fibre|Promark MOPA 60 W Faser|Promark MOPA 60 W fiber
+Iris MOPA 20 W fibre|Iris MOPA 20 W fibre|Iris MOPA 20 W Faser|Iris MOPA 20 W fiber
+Prénom, date ou coordonnées, et un mot au dos|Name, date or coordinates, and a word on the back|Name, Datum oder Koordinaten und ein Wort auf der Rückseite|Naam, datum of coördinaten, en een woord op de achterkant
+Prénom, petite phrase et rameau|Name, short phrase and sprig|Name, kurzer Spruch und Zweig|Naam, korte zin en takje
+Quadrillage tous les 10 mm|Grid every 10 mm|Raster alle 10 mm|Raster om de 10 mm
+Quelques mots|A few words|Ein paar Worte|Enkele woorden
+Rameau de feuilles|Leafy sprig|Blätterzweig|Bladertakje
+Refaites ce contrôle à chaque changement de lentille.|Repeat this check whenever you change the lens.|Wiederholen Sie diese Prüfung nach jedem Linsenwechsel.|Herhaal deze controle telkens als je van lens wisselt.
+Revenir aux réglages du site|Go back to the site's settings|Zurück zu den Werten der Website|Terug naar de instellingen van de site
+Règle de 7 cm au bord|7 cm ruler along the edge|7-cm-Lineal am Rand|Liniaal van 7 cm aan de rand
+Réglet gradué|Metal ruler|Metalllineal|Metalen liniaal
+Réglet|Ruler|Lineal|Liniaal
+Sans trou, collez avec du ruban double face prévu pour l'extérieur.|Without holes, fix with double-sided tape made for outdoors.|Ohne Löcher mit doppelseitigem Klebeband für außen befestigen.|Plak zonder gaten met dubbelzijdige tape voor buiten.
+Sans|None|Ohne|Zonder
+Scannez-moi|Scan me|Scan mich|Scan mij
+Sens des aiguilles|Clockwise|Im Uhrzeigersinn|Met de klok mee
+Sens du texte|Text direction|Textrichtung|Tekstrichting
+Sens inverse|Anticlockwise|Gegen den Uhrzeigersinn|Tegen de klok in
+Sens|Direction|Richtung|Richting
+Seulement avec un laser MOPA. Sur de l’aluminium anodisé argent, des impulsions très courtes noircissent la couche sans l’enlever.|Only with a MOPA laser. On silver anodised aluminium, very short pulses blacken the layer without removing it.|Nur mit einem MOPA-Laser. Auf silbern eloxiertem Aluminium schwärzen sehr kurze Pulse die Schicht, ohne sie abzutragen.|Alleen met een MOPA-laser. Op zilverkleurig geanodiseerd aluminium maken heel korte pulsen de laag zwart zonder haar weg te halen.
+Six formes, un texte et un dessin|Six shapes, text and a design|Sechs Formen, Text und Motiv|Zes vormen, tekst en tekening
+Son jardin continue\nde fleurir avec nous.|Her garden keeps\nblooming with us.|Ihr Garten blüht\nmit uns weiter.|Haar tuin blijft\nmet ons bloeien.
+Son nom devant, votre numéro au dos|Its name in front, your number on the back|Vorne der Name, hinten Ihre Nummer|Vooraan de naam, achteraan je nummer
+Sur la moto, collez ou vissez la plaque loin des pièces qui bougent et de la vue du compteur.|On a motorcycle, fix the plate away from moving parts and from the view of the dials.|Am Motorrad das Schild fern von beweglichen Teilen und ohne die Instrumente zu verdecken befestigen.|Bevestig het plaatje op de motor uit de buurt van bewegende delen en zonder de teller te bedekken.
+Taille du plateau (mm)|Size of the flat face (mm)|Größe der Fläche (mm)|Grootte van het vlak (mm)
+Taraudage : ce sont les diamètres de perçage courants pour un pas normal.|Tapping: these are the usual drill sizes for coarse thread.|Gewinde: Das sind die üblichen Bohrdurchmesser für Regelgewinde.|Draadtappen: dit zijn de gewone boormaten voor normale spoed.
+Taraudage, clés, conversions et petite règle|Tapping, spanners, conversions and a small ruler|Gewinde, Schlüssel, Umrechnung und kleines Lineal|Draad, sleutels, omrekenen en een kleine liniaal
+Tenez la pièce dans une chute de bois percée au bon diamètre.|Hold the piece in a scrap of wood drilled to the right diameter.|Halten Sie das Teil in einem Holzrest mit passendem Loch.|Zet het stuk vast in een restje hout met een gat van de juiste maat.
+Texte principal|Main text|Haupttext|Hoofdtekst
+Texte très petit : agrandissez la pièce.|Very small text: enlarge the piece.|Sehr kleiner Text: Teil vergrößern.|Heel kleine tekst: maak het stuk groter.
+Texte très petit : écrivez plus court ou agrandissez.|Very small text: write less or enlarge.|Sehr kleiner Text: kürzer schreiben oder vergrößern.|Heel kleine tekst: schrijf korter of maak het groter.
+Toutes les places d'un seul coup|All the places in one go|Alle Plätze auf einmal|Alle plaatsen in één keer
+Traits au demi-millimètre|Half-millimetre marks|Striche alle halben Millimeter|Streepjes per halve millimeter
+Trou au milieu (mm)|Hole in the middle (mm)|Loch in der Mitte (mm)|Gat in het midden (mm)
+Trou pour la chaîne|Hole for the chain|Loch für die Kette|Gat voor de ketting
+Trou pour un ruban|Hole for a ribbon|Loch für ein Band|Gat voor een lint
+Une date, ou des coordonnées comme 50.26 N 4.91 E.|A date, or coordinates such as 50.26 N 4.91 E.|Ein Datum oder Koordinaten wie 50.26 N 4.91 E.|Een datum, of coördinaten zoals 50.26 N 4.91 E.
+Une fois le meilleur carré trouvé, écrivez ses valeurs dans « Mes réglages pour ce métal » : tous nos modèles suivront.|Once you have found the best square, enter its values in “My settings for this metal”: all our designs will follow.|Wenn Sie das beste Quadrat gefunden haben, tragen Sie seine Werte unter „Meine Einstellungen für dieses Metall“ ein: Alle Vorlagen richten sich danach.|Heb je het beste vierkantje gevonden, vul de waarden dan in bij ‘Mijn instellingen voor dit metaal’: al onze modellen volgen.
+Une liste de mots, une étiquette chacun|A list of words, one label each|Eine Wortliste, ein Schild pro Wort|Een lijst woorden, elk een label
+Une liste de mots, une étiquette pour chacun : tableau électrique, interrupteurs, tiroirs, plantes ou épices.|A list of words, one label for each: electrical panel, switches, drawers, plants or spices.|Eine Wortliste, ein Schild für jedes Wort: Schaltschrank, Schalter, Schubladen, Pflanzen oder Gewürze.|Een lijst woorden, een label voor elk: meterkast, schakelaars, lades, planten of kruiden.
+Une plaque par ligne|One plate per line|Ein Schild pro Zeile|Eén plaatje per regel
+Une règle en métal graduée au demi-millimètre, à votre nom.|A metal ruler with half-millimetre marks, in your name.|Ein Metalllineal mit Halbmillimeter-Skala und Ihrem Namen.|Een metalen liniaal met halve millimeters, met je naam erop.
+Une règle en métal à votre nom|A metal ruler in your name|Ein Metalllineal mit Ihrem Namen|Een metalen liniaal met je naam
+Une à trois lettres.|One to three letters.|Ein bis drei Buchstaben.|Een tot drie letters.
+Une étape par ligne|One stage per line|Eine Etappe pro Zeile|Eén etappe per regel
+Unité|Unit|Einheit|Eenheid
+Vitesse (mm/s)|Speed (mm/s)|Geschwindigkeit (mm/s)|Snelheid (mm/s)
+Vos cols et leurs altitudes|Your passes and their altitudes|Ihre Pässe und deren Höhen|Je bergpassen en hun hoogte
+Vos cols, vos étapes ou vos îles, avec l'altitude ou les kilomètres : à fixer au mur ou sur la moto.|Your passes, stages or islands, with altitude or kilometres: to fix on a wall or a motorcycle.|Ihre Pässe, Etappen oder Inseln mit Höhe oder Kilometern: für die Wand oder das Motorrad.|Je bergpassen, etappes of eilanden, met hoogte of kilometers: voor aan de muur of op de motor.
+Votre laser fibre mesure-t-il juste ?|Does your fibre laser measure true?|Misst Ihr Faserlaser genau?|Meet je fiberlaser juist?
+Votre lentille|Your lens|Ihre Linse|Je lens
+Votre nom|Your name|Ihr Name|Je naam
+Vous avez trouvé mieux avec la planche d'essais ? Écrivez-le ici : tous nos modèles suivront.|Found something better with the test sheet? Enter it here: all our designs will follow.|Mit der Testplatte etwas Besseres gefunden? Hier eintragen: Alle Vorlagen richten sich danach.|Iets beters gevonden met de testplaat? Vul het hier in: al onze modellen volgen.
+Vérifiez d'abord votre lentille avec « Contrôle de la lentille » : une règle fausse ne sert à rien.|Check your lens first with “Lens check”: a wrong ruler is useless.|Prüfen Sie zuerst Ihre Linse mit „Linse prüfen“: Ein falsches Lineal nützt nichts.|Controleer eerst je lens met ‘Lens controleren’: aan een foute liniaal heb je niets.
+Écrire aussi le mot de passe|Write the password too|Auch das Passwort schreiben|Ook het wachtwoord schrijven
+Écrivez court : le mot le plus long décide de la taille des lettres.|Keep it short: the longest word decides the letter size.|Kurz schreiben: Das längste Wort bestimmt die Schriftgröße.|Schrijf kort: het langste woord bepaalt de lettergrootte.
+Épaisseur des traits (mm)|Line thickness (mm)|Strichstärke (mm)|Lijndikte (mm)
+Étiquettes en métal|Metal labels|Metallschilder|Metalen labels
+04 00 00 00 00\nMerci de m'appeler|04 00 00 00 00\nPlease call me|04 00 00 00 00\nBitte anrufen|04 00 00 00 00\nBel me alsjeblieft
+1re place\n2e place\n3e place\nPrix du public|1st place\n2nd place\n3rd place\nAudience prize|1. Platz\n2. Platz\n3. Platz\nPublikumspreis|1e plaats\n2e plaats\n3e plaats\nPublieksprijs
+Aluminium anodisé clair, marquage noir|Clear anodised aluminium, black marking|Hell eloxiertes Aluminium, schwarze Markierung|Licht geanodiseerd aluminium, zwart markeren
+Au format carte bancaire : perçage pour taraudage, clés, conversions, avec une petite règle au bord.|Bank card size: tap drills, spanners, conversions, with a small ruler along the edge.|Im Scheckkartenformat: Kernlöcher, Schlüsselweiten, Umrechnungen, mit kleinem Lineal am Rand.|Op bankkaartformaat: boormaten voor draad, sleutels, omrekeningen, met een kleine liniaal aan de rand.
+CONCOURS DE PÊCHE|FISHING CONTEST|ANGELWETTBEWERB|VISWEDSTRIJD
+En souvenir de|In memory of|In Erinnerung an|Ter herinnering aan
+Il reste dans votre navigateur et dans le fichier. Toute personne qui scanne la plaque pourra se connecter.|It stays in your browser and in the file. Anyone who scans the plate will be able to connect.|Es bleibt in Ihrem Browser und in der Datei. Wer das Schild scannt, kann sich verbinden.|Het blijft in je browser en in het bestand. Iedereen die het bordje scant, kan verbinding maken.
+L'inox marqué en noir peut perdre sa protection contre la rouille : lavez à la main et séchez.|Stainless steel marked in black can lose its rust protection: wash by hand and dry.|Schwarz markierter Edelstahl kann seinen Rostschutz verlieren: von Hand spülen und abtrocknen.|Zwart gemarkeerd rvs kan zijn bescherming tegen roest verliezen: was met de hand af en droog goed.
+L'inox ne rouille pas et ne marque pas les poils. Le laiton fonce avec le temps.|Stainless steel does not rust or stain fur. Brass darkens over time.|Edelstahl rostet nicht und färbt nicht auf das Fell ab. Messing wird mit der Zeit dunkler.|Rvs roest niet en geeft niet af op de vacht. Messing wordt met de tijd donkerder.
+La loi demande souvent aussi une puce : la médaille ne la remplace pas.|The law often requires a microchip too: the tag does not replace it.|Oft ist auch ein Chip vorgeschrieben: Die Marke ersetzt ihn nicht.|Vaak is ook een chip verplicht: de penning vervangt die niet.
+La longueur dépend de votre lentille : 100 mm avec une 110, 130 mm avec une 150.|The length depends on your lens: 100 mm with a 110, 130 mm with a 150.|Die Länge hängt von Ihrer Linse ab: 100 mm mit einer 110er, 130 mm mit einer 150er.|De lengte hangt af van je lens: 100 mm met een 110, 130 mm met een 150.
+Le chiffre est la largeur que la lentille peut graver.|The number is the width the lens can engrave.|Die Zahl ist die Breite, die die Linse gravieren kann.|Het getal is de breedte die de lens kan graveren.
+Le code ouvre|The code opens|Der Code öffnet|De code opent
+Le concours|The contest|Der Wettbewerb|De wedstrijd
+Le grand rond|The large circle|Der große Kreis|De grote cirkel
+Le long du manche|Along the handle|Längs am Griff|Langs het handvat
+Le manche est souvent bombé : visez le milieu, à plat, et restez petit.|Handles are often curved: aim for the flat middle and stay small.|Griffe sind oft gewölbt: in der ebenen Mitte bleiben und klein gravieren.|Een handvat is vaak bol: blijf in het vlakke midden en graveer klein.
+Le métal fin se tord vite : gravez en un seul passage léger.|Thin metal warps quickly: engrave in one light pass.|Dünnes Metall verzieht sich schnell: in einem leichten Durchgang gravieren.|Dun metaal trekt snel krom: graveer in één lichte gang.
+Le nom devant, votre téléphone au dos : un animal perdu rentre plus vite à la maison.|The name in front, your phone number on the back: a lost pet gets home faster.|Vorne der Name, hinten Ihre Telefonnummer: So kommt ein entlaufenes Tier schneller nach Hause.|Vooraan de naam, achteraan je telefoonnummer: zo komt een verdwaald dier sneller thuis.
+Le nom, deux points, puis l'altitude ou la distance.|The name, a colon, then the altitude or distance.|Der Name, ein Doppelpunkt, dann die Höhe oder Entfernung.|De naam, een dubbelepunt, en dan de hoogte of afstand.
+Le trou touche les chiffres : réduisez-le ou agrandissez le cadran.|The hole touches the numbers: make it smaller or enlarge the dial.|Das Loch berührt die Zahlen: verkleinern oder die Scheibe vergrößern.|Het gat raakt de cijfers: maak het kleiner of de schaal groter.
+Le wifi de la maison|The home Wi-Fi|Das WLAN zu Hause|De wifi thuis
+Le wifi, un menu, un site ou un numéro : on approche le téléphone, et c'est fait.|Wi-Fi, a menu, a website or a number: point the phone at it, and that's it.|WLAN, Speisekarte, Website oder Nummer: Handy davorhalten, fertig.|Wifi, een menu, een website of een nummer: telefoon erbij houden en klaar.
+Le wifi, un site ou un menu en code QR|Wi-Fi, a website or a menu as a QR code|WLAN, Website oder Speisekarte als QR-Code|Wifi, een website of een menu als QR-code
+N'essayez pas sur du plaqué : la couche est si fine que le laser la traverse.|Do not try it on plated metal: the layer is so thin that the laser goes through.|Nicht auf vergoldeten oder versilberten Teilen: Die Schicht ist so dünn, dass der Laser sie durchbrennt.|Niet op verguld of verzilverd metaal: de laag is zo dun dat de laser erdoorheen gaat.
+Or et argent : très peu de puissance, et un essai sur un morceau sans valeur.|Gold and silver: very little power, and a test on a worthless piece.|Gold und Silber: sehr wenig Leistung und ein Test auf einem wertlosen Stück.|Goud en zilver: heel weinig vermogen, en een test op een waardeloos stukje.
+Or, argent ou inox|Gold, silver or stainless steel|Gold, Silber oder Edelstahl|Goud, zilver of rvs
+Si petit, un seul passage léger donne le trait le plus net.|At this size, one light pass gives the sharpest line.|Bei dieser Größe gibt ein einziger leichter Durchgang die schärfste Linie.|Zo klein geeft één lichte gang de scherpste lijn.
+Un appel téléphonique|A phone call|Einen Anruf|Een telefoongesprek
+Un carré, un rond et des repères aux bords : en deux minutes, vous savez si votre laser fibre mesure juste.|A square, a circle and marks at the edges: in two minutes you know whether your fibre laser measures true.|Ein Quadrat, ein Kreis und Marken am Rand: In zwei Minuten wissen Sie, ob Ihr Faserlaser genau misst.|Een vierkant, een cirkel en merktekens aan de randen: in twee minuten weet je of je fiberlaser juist meet.
+Un courriel|An email|Eine E-Mail|Een e-mail
+Un marquage noir sur aluminium anodisé (MOPA)|A black mark on anodised aluminium (MOPA)|Eine schwarze Markierung auf eloxiertem Aluminium (MOPA)|Een zwarte markering op geanodiseerd aluminium (MOPA)
+Un métal mat se scanne mieux qu'un métal poli.|Matt metal scans better than polished metal.|Mattes Metall lässt sich besser scannen als poliertes.|Mat metaal scant beter dan gepolijst metaal.
+Un nom, des dates et quelques mots|A name, dates and a few words|Ein Name, Daten und ein paar Worte|Een naam, data en enkele woorden
+Un nom, un numéro ou « Bureau », net et lisible, à visser ou à coller.|A name, a number or “Office”, crisp and readable, to screw or stick on.|Ein Name, eine Nummer oder „Büro“, klar lesbar, zum Schrauben oder Kleben.|Een naam, een nummer of ‘Kantoor’, scherp en leesbaar, om te schroeven of te plakken.
+Un prénom sur chaque manche : fourchettes, cuillères, couteaux, pinces à barbecue.|A name on every handle: forks, spoons, knives, barbecue tongs.|Ein Name auf jedem Griff: Gabeln, Löffel, Messer, Grillzangen.|Een naam op elk handvat: vorken, lepels, messen, barbecuetangen.
+Un prénom sur chaque manche|A name on every handle|Ein Name auf jedem Griff|Een naam op elk handvat
+Un prénom, une date ou des coordonnées GPS sur un bijou, avec un mot caché au dos.|A name, a date or GPS coordinates on a jewel, with a hidden word on the back.|Ein Name, ein Datum oder GPS-Koordinaten auf einem Schmuckstück, mit einem versteckten Wort auf der Rückseite.|Een naam, een datum of gps-coördinaten op een sieraad, met een verborgen woord op de achterkant.
+Un prénom, une plaque d'immatriculation ou un dessin, sur la forme de votre choix.|A name, a number plate or a design, on the shape of your choice.|Ein Name, ein Kennzeichen oder ein Motiv auf der Form Ihrer Wahl.|Een naam, een nummerplaat of een tekening, op de vorm van je keuze.
+Un site Internet|A website|Eine Website|Een website
+Un texte|A text|Einen Text|Een tekst
+au demi-millimètre|to the half millimetre|in halben Millimetern|per halve millimeter
+au millimètre|to the millimetre|in Millimetern|per millimeter
+manches, zone de|handles, area of|Griffe, Fläche von|handvatten, vlak van
+mm, rond de|mm, circle of|mm, Kreis von|mm, cirkel van
+plaques de|plates of|Schilder zu|plaatjes van
+grandes divisions,|main divisions,|Hauptteilungen,|grote verdelingen,
+petites.|small.|kleine.|kleine.
+étapes.|stages.|Etappen.|etappes.
+À 360 degrés, le premier et le dernier chiffre tombent au même endroit : seul le premier est gravé.|At 360 degrees the first and last numbers fall in the same place: only the first is engraved.|Bei 360 Grad liegen erste und letzte Zahl an derselben Stelle: Nur die erste wird graviert.|Bij 360 graden vallen het eerste en laatste cijfer samen: alleen het eerste wordt gegraveerd.
+À planter en terre|To stick in the soil|Zum Stecken in die Erde|Om in de grond te steken
+TARAUDAGE|TAP DRILLS|GEWINDE|DRAADTAPPEN
+CLÉS|SPANNERS|SCHLÜSSEL|SLEUTELS
+POUCES|INCHES|ZOLL|INCHES
+AIDE-MÉMOIRE|CHEAT SHEET|MERKZETTEL|SPIEKBRIEF
+VITESSE|SPEED|TEMPO|SNELHEID
+FAMILLE EXEMPLE|EXAMPLE FAMILY|FAMILIE BEISPIEL|FAMILIE VOORBEELD
+ALPES 2027|ALPS 2027|ALPEN 2027|ALPEN 2027
+Ce modèle se découpe : nous avons repris du bois, car la matière choisie avant se grave seulement.|This design is cut out: we went back to wood, because the material chosen before can only be engraved.|Diese Vorlage wird ausgeschnitten: Wir haben wieder Holz gewählt, denn das vorige Material lässt sich nur gravieren.|Dit model wordt uitgesneden: we namen weer hout, want het vorige materiaal kun je alleen graveren.
+Trou trop grand pour ce cadran : nous l'avons réduit.|Hole too large for this dial: we made it smaller.|Loch zu groß für diese Scheibe: Wir haben es verkleinert.|Gat te groot voor deze schaal: we hebben het kleiner gemaakt.
+G2 20 W fibre, lentille 110|G2 20 W fibre, 110 lens|G2 20 W Faser, Linse 110|G2 20 W fiber, lens 110
+G2 20 W fibre, lentille 150|G2 20 W fibre, 150 lens|G2 20 W Faser, Linse 150|G2 20 W fiber, lens 150
+G2 Pro 30 W fibre, lentille 110|G2 Pro 30 W fibre, 110 lens|G2 Pro 30 W Faser, Linse 110|G2 Pro 30 W fiber, lens 110
+G2 Pro 30 W fibre, lentille 150|G2 Pro 30 W fibre, 150 lens|G2 Pro 30 W Faser, Linse 150|G2 Pro 30 W fiber, lens 150
+G2 Max 50 W fibre, lentille 110|G2 Max 50 W fibre, 110 lens|G2 Max 50 W Faser, Linse 110|G2 Max 50 W fiber, lens 110
+G2 Max 50 W fibre, lentille 150|G2 Max 50 W fibre, 150 lens|G2 Max 50 W Faser, Linse 150|G2 Max 50 W fiber, lens 150
+RENCONTRE MOTO|BIKER MEETING|MOTORRADTREFFEN|MOTORTREFFEN
+ARDENNES 2027|ARDENNES 2027|ARDENNEN 2027|ARDENNEN 2027
+WIFI|WI-FI|WLAN|WIFI
