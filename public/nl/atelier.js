@@ -418,6 +418,7 @@ const OUTILS=[["Cadeaus en decoratie",[['maison',"versierd-huisje.html","Versier
 ['disque-frein',"remschijf-onderzetter.html","Remschijfonderzetter","Geperforeerd en gegolfd, voor schotels",1,"Multiplex of mdf, 3 mm",1,"Onderzetter, keuken, tafel, rem, motor"],
 ['moteur-relief',"motor-in-lagen.html","Motor in lagen","V-twin, laag voor laag",3,"Multiplex of mdf, 3 mm",1,"Motor, cilinder, mechaniek, garage, schilderij, tweecilinder"],
 ['casque-relief',"helm-in-lagen.html","Helm in lagen","Van opzij, met je nummer",2,"Multiplex of mdf, 3 mm",1,"Helm, nummer, piloot, race, trofee, garage"],
+['manche-bois',"houten-mesheft.html","Houten mesheft","Om te graveren, of twee greepplaten om te snijden",1,"Hardhout 3 tot 5 mm",1,"Mes, heft, greepplaat, klinknagel, hout, notelaar, olijf, initialen, schubben, berg, jacht, vissen, cadeau"],
 ['vase-lamelles',"lamellenvaas-met-bloemen.html","Lamellenvaas met bloemen","Een opengewerkt boeket met label",2,"Multiplex of mdf, 3 mm",1,"Vaas, bloemen, boeket, Moederdag, mama, oma, margriet, roos, tulp, lavendel, klaproos, zonnebloem, label, cadeau"],
 ['lanterne-foret',"boslantaarn.html","Boslantaarn","Zes vensters, herten en wolven",2,"Multiplex of mdf, 3 mm",1,"Lantaarn, bos, hert, hinde, wolf, vos, beer, uil, led, licht, kaars, herfst, Kerstmis"],
 ['kiosque-neige',"sneeuwvlokken-kiosk.html","Sneeuwvlokkenkiosk","Een dak vol sneeuwsterren en een decor",3,"Multiplex of mdf, 3 mm",1,"Kiosk, sneeuwvlok, sneeuw, kapel, kerststal, dorp, den, led, licht, lantaarn, Kerstmis"],

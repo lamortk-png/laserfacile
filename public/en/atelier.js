@@ -418,6 +418,7 @@ const OUTILS=[["Gifts and decoration",[['maison',"decorated-house.html","Decorat
 ['disque-frein',"brake-disc-trivet.html","Brake disc trivet","Drilled and wavy, for hot dishes",1,"Plywood or MDF, 3 mm",1,"Trivet, kitchen, table, brake, motorcycle"],
 ['moteur-relief',"layered-engine.html","Layered engine","A V-twin, layer by layer",3,"Plywood or MDF, 3 mm",1,"Engine, cylinder, mechanics, garage, picture, V-twin"],
 ['casque-relief',"layered-helmet.html","Layered helmet","Side view, with your number",2,"Plywood or MDF, 3 mm",1,"Helmet, number, rider, race, trophy, garage"],
+['manche-bois',"wooden-knife-handle.html","Wooden knife handle","To engrave, or two scales to cut",1,"Hardwood 3 to 5 mm",1,"Knife, handle, scale, rivet, wood, walnut, olive, initials, scales, mountain, hunting, fishing, gift"],
 ['vase-lamelles',"slatted-vase-flowers.html","Slatted vase and its flowers","A cut-out bouquet and its tag",2,"Plywood or MDF, 3 mm",1,"Vase, flowers, bouquet, Mother's Day, mum, grandma, daisy, rose, tulip, lavender, poppy, sunflower, tag, gift"],
 ['lanterne-foret',"forest-lantern.html","Forest lantern","Six windows, stags and wolves",2,"Plywood or MDF, 3 mm",1,"Lantern, forest, stag, doe, wolf, fox, bear, owl, LED, light, candle, autumn, Christmas"],
 ['kiosque-neige',"snowflake-gazebo.html","Snowflake gazebo","A roof pierced with snow stars and a scene inside",3,"Plywood or MDF, 3 mm",1,"Gazebo, snowflake, snow, chapel, nativity, village, fir tree, LED, light, lantern, Christmas"],
