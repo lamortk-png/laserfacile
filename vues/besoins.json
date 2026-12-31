@@ -2071,8 +2071,7 @@
 },
 "serre-livres": {
 "d": [
-"casque",
-"moto"
+"casque"
 ],
 "p": [
 "ronde"
@@ -2387,9 +2386,7 @@
 ]
 },
 "vitrine-moto": {
-"d": [
-"moto"
-],
+"d": [],
 "p": [
 "classique",
 "ronde"

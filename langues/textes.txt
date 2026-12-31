@@ -7802,3 +7802,14 @@ En planches|Planks|Aus Brettern|Van planken
 L'espace|Space|Weltraum|De ruimte
 Personnage de la seconde page|Character on the second page|Figur auf der zweiten Seite|Figuur op de tweede pagina
 La seconde page est celle de droite.|The second page is the one on the right.|Die zweite Seite ist die rechte.|De tweede pagina is de rechterkant.
+Motos détaillées|Detailed motorcycles|Detaillierte Motorräder|Gedetailleerde motoren
+Découper aussi la moto en bois|Also cut the motorcycle from wood|Auch das Motorrad aus Holz schneiden|Ook de motor uit hout snijden
+Socle de la moto|Motorcycle base|Sockel des Motorrads|Voet van de motor
+Plantez la moto dans son socle et posez-la dans la vitrine.|Push the motorcycle into its base and place it in the display case.|Stecken Sie das Motorrad in seinen Sockel und stellen Sie es in die Vitrine.|Steek de motor in zijn voet en zet hem in de vitrine.
+Moto trail|Adventure bike|Reiseenduro|Allroadmotor
+Moto roadster|Roadster motorcycle|Roadster-Motorrad|Roadster-motor
+Moto sportive|Sport bike|Sportmotorrad|Sportmotor
+Moto routière|Touring bike|Tourenmotorrad|Toermotor
+Moto custom|Cruiser|Cruiser|Cruiser
+Moto de cross|Motocross bike|Motocross-Maschine|Crossmotor
+Scooter rétro|Retro scooter|Retro-Roller|Retroscooter

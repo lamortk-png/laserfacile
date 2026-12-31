@@ -534,6 +534,7 @@ def _(d):
     [d.n(fuseau([(-43,y),(-33,y+1.4),(-24,y+.4)],.7)) for y in(-2,-6,-10,-14)];[d.n(fuseau([(-12,y+.4),(-4,y+1.4),(7,y)],.7)) for y in(10,6,2)];d.pose(etoile and D().c(etoile(0,0,6),OR,1),-3,-9)
     a=S((-2,41),(-12,44),(-17,36),(-14,24),(-5,18),(1,20),(7,18),(16,24),(19,36),(14,44),(4,41));a=F.translate(F.scale(a,.72,.72,origin=(0,0)),-30,5);d.v(a,R,30,1.2,.95);d.n(trait([(-29.4,34),(-28.6,38),(-26,41)],1.6,1)).pose(feuille(10,3),-28.4,38,1,24)
     d.pose(eclat(4),2,34).pose(eclat(3),10,46).pose(eclat(3),-48,34)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'gravures_motos.py')).read())
 # ---- écriture du fichier : coordonnées en centièmes, chaque point donné par rapport au précédent
 if __name__=='__main__':
     J={};X={};seul=set(sys.argv[1:])
