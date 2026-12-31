@@ -160,6 +160,19 @@
      "p": "ajouts/helicoptere-mybfuczp2.svg"
     }
    ]
+  },
+  "grue": {
+   "ph": [
+    {
+     "p": "ajouts/grue-mybg187f0.svg"
+    },
+    {
+     "p": "ajouts/grue-mybg187f1.svg"
+    },
+    {
+     "p": "ajouts/grue-mybg187f2.svg"
+    }
+   ]
   }
  }
 }
