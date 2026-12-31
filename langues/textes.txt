@@ -7769,3 +7769,34 @@ Il fait un clin d'œil|Winking|Er zwinkert|Hij knipoogt
 Il dort|Sleeping|Er schläft|Hij slaapt
 Il est surpris|Surprised|Er staunt|Hij is verrast
 Dessin gravé|Engraved drawing|Graviertes Motiv|Gegraveerde tekening
+En bois|Wooden|Aus Holz|Van hout
+En piquets|Pickets|Aus Latten|Met latjes
+En croisillons|Criss-cross|Über Kreuz|Gekruist
+En vague|Wavy|Gewellt|Golvend
+En fleur|Flower-shaped|Blütenförmig|Bloemvormig
+Sa hauteur (mm)|Its height (mm)|Höhe des Motivs (mm)|Hoogte van de tekening (mm)
+Au centre|In the middle|In der Mitte|In het midden
+intercalaires.|dividers.|Trennblätter.|tussenschotten.
+trous.|holes.|Löcher.|gaten.
+ronds.|discs.|Scheiben.|schijven.
+essais.|test squares.|Testfelder.|testvakjes.
+vitesses,|speeds,|Geschwindigkeiten,|snelheden,
+essais, soixante pions.|tries, sixty pegs.|Versuche, sechzig Steine.|beurten, zestig pionnen.
+bouteilles. Panier :|bottles. Basket:|Flaschen. Korb:|flessen. Mand:
+La vis de 4 mm traverse la tête ; une rondelle de chaque côté l'aide à tourner.|The 4 mm screw goes through the head; a washer on each side helps it turn.|Die 4-mm-Schraube geht durch den Kopf; eine Unterlegscheibe auf jeder Seite erleichtert das Drehen.|De schroef van 4 mm gaat door de kop; een sluitring aan elke kant helpt hem draaien.
+Les ailes|The sails|Die Flügel|De wieken
+En treillis|Lattice|Gitter|Rasterwerk
+Pleines|Solid|Voll|Dicht
+Avec des cœurs|With hearts|Mit Herzen|Met harten
+Avec des étoiles|With stars|Mit Sternen|Met sterren
+Nombre d'ailes|Number of sails|Anzahl der Flügel|Aantal wieken
+lames.|slats.|Lamellen.|lamellen.
+porte-cartes.|card holders.|Kartenhalter.|kaarthouders.
+cartes.|cards.|Karten.|kaarten.
+anneaux. Hauteur :|rings. Height:|Ringe. Höhe:|ringen. Hoogte:
+crochets.|hooks.|Haken.|haken.
+marque-pages.|bookmarks.|Lesezeichen.|boekenleggers.
+destinations.|destinations.|Ziele.|bestemmingen.
+cols.|passes.|Pässe.|passen.
+En planches|Planks|Aus Brettern|Van planken
+L'espace|Space|Weltraum|De ruimte
