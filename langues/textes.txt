@@ -7748,3 +7748,23 @@ En flocon|Snowflake|Schneeflocke|Sneeuwvlok
 boules.|baubles.|Kugeln.|ballen.
 chaussettes.|stockings.|Strümpfe.|sokken.
 mm au total.|mm in total.|mm insgesamt.|mm in totaal.
+Sur les ailes|On the wings|Auf den Flügeln|Op de vleugels
+Une cocarde|A roundel|Eine Kokarde|Een kokarde
+Pales du rotor|Rotor blades|Rotorblätter|Rotorbladen
+Nombre de côtes|Number of ribs|Anzahl der Rippen|Aantal ribben
+Colonnes cannelées|Fluted columns|Säulen mit Rillen|Gegroefde zuilen
+Empilez les marches et plantez le temple dessus.|Stack the steps and push the temple into them.|Stapeln Sie die Stufen und stecken Sie den Tempel darauf.|Stapel de treden en steek de tempel erop.
+Fenêtres découpées|Cut-out windows|Ausgeschnittene Fenster|Uitgesneden ramen
+Doubles toits|Double roofs|Doppelte Dächer|Dubbele daken
+Les bois|The antlers|Das Geweih|Het gewei
+Grands bois|Large antlers|Großes Geweih|Groot gewei
+Bois plus fins|Slender antlers|Schmales Geweih|Smal gewei
+Forme de l'écusson|Shape of the plaque|Form des Brettchens|Vorm van het schildje
+Écharpe|Scarf|Schal|Sjaal
+Nez rouge|Red nose|Rote Nase|Rode neus
+Un balai|A broom|Ein Besen|Een bezem
+Le visage|The face|Das Gesicht|Het gezicht
+Il sourit|Smiling|Er lächelt|Hij lacht
+Il fait un clin d'œil|Winking|Er zwinkert|Hij knipoogt
+Il dort|Sleeping|Er schläft|Hij slaapt
+Il est surpris|Surprised|Er staunt|Hij is verrast
