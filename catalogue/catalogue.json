@@ -364,6 +364,22 @@
      "p": "ajouts/voiture-sport-mybq93oj3.svg"
     }
    ]
+  },
+  "coupe-bandes": {
+   "ph": [
+    {
+     "p": "ajouts/coupe-bandes-mybqaszu0.svg"
+    },
+    {
+     "p": "ajouts/coupe-bandes-mybqaszu1.svg"
+    },
+    {
+     "p": "ajouts/coupe-bandes-mybqaszu2.svg"
+    },
+    {
+     "p": "ajouts/coupe-bandes-mybqaszu3.svg"
+    }
+   ]
   }
  }
 }
