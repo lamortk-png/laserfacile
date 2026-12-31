@@ -173,6 +173,19 @@
      "p": "ajouts/grue-mybg187f2.svg"
     }
    ]
+  },
+  "pont-suspendu": {
+   "ph": [
+    {
+     "p": "ajouts/pont-suspendu-mybg1nxc0.svg"
+    },
+    {
+     "p": "ajouts/pont-suspendu-mybg1nxc1.svg"
+    },
+    {
+     "p": "ajouts/pont-suspendu-mybg1nxc2.svg"
+    }
+   ]
   }
  }
 }
