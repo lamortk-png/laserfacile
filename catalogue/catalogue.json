@@ -134,6 +134,19 @@
      "p": "ajouts/manoir-foret-mybfoddo2.svg"
     }
    ]
+  },
+  "biplan": {
+   "ph": [
+    {
+     "p": "ajouts/biplan-mybfsf1f0.svg"
+    },
+    {
+     "p": "ajouts/biplan-mybfsf1f1.svg"
+    },
+    {
+     "p": "ajouts/biplan-mybfsf1f2.svg"
+    }
+   ]
   }
  }
 }
