@@ -7914,3 +7914,165 @@ Fête des mères|Mother's Day|Muttertag|Moederdag
 Vous l'avez fabriqué ? Montrez-le !|Have you made it? Show it!|Schon gebaut? Zeigen Sie es!|Zelf gemaakt? Laat het zien!
 Diamètre du trou :|Hole diameter:|Lochdurchmesser:|Diameter van het gat:
 Emma, Noah, Léa, Hugo, Zoé, Louis|Emma, Noah, Lily, Jack, Zoe, Leo|Emma, Noah, Lea, Paul, Mia, Leon|Emma, Noah, Lotte, Daan, Zoë, Finn
+Allergie : pénicilline|Allergy: penicillin|Allergie: Penicillin|Allergie: penicilline
+Allergies ou traitement|Allergies or medication|Allergien oder Medikamente|Allergieën of medicatie
+Aluminium anodisé ou inox|Anodised aluminium or stainless steel|Eloxiertes Aluminium oder Edelstahl|Geanodiseerd aluminium of rvs
+Au dos, une ligne par information|On the back, one line per item|Rückseite, eine Zeile pro Angabe|Achterkant, één regel per gegeven
+Autre objet|Another object|Anderer Gegenstand|Ander voorwerp
+Avant le numéro|Before the number|Vor der Nummer|Voor het nummer
+Aérez et filtrez : les fumées de métal ne se respirent pas.|Ventilate and filter: metal fumes must not be breathed in.|Lüften und filtern: Metalldämpfe darf man nicht einatmen.|Ventileer en filter: metaaldampen mag je niet inademen.
+Briquet tempête|Windproof lighter|Sturmfeuerzeug|Stormaansteker
+Briquet, couteau, gourde…|Lighter, knife, bottle…|Feuerzeug, Messer, Flasche…|Aansteker, mes, drinkfles…
+Carte de visite en métal|Metal business card|Visitenkarte aus Metall|Metalen visitekaartje
+Carte du commerce : 85,6 × 54 mm.|Standard blank: 85.6 × 54 mm.|Handelsübliche Karte: 85,6 × 54 mm.|Standaardkaartje: 85,6 × 54 mm.
+Cases du code QR très petites : raccourcissez le texte ou agrandissez le code.|Very small QR code squares: shorten the text or enlarge the code.|Sehr kleine Felder im QR-Code: Text kürzen oder Code vergrößern.|Heel kleine vakjes in de QR-code: maak de tekst korter of de code groter.
+Ce choix ne change pas votre laser pour le bois.|This choice does not change your laser for wood.|Diese Wahl ändert Ihren Laser für Holz nicht.|Deze keuze verandert je laser voor hout niet.
+Ces textes restent dans votre navigateur : rien n'est envoyé.|These texts stay in your browser: nothing is sent.|Diese Texte bleiben in Ihrem Browser: Nichts wird gesendet.|Deze teksten blijven in je browser: er wordt niets verzonden.
+Cet essai est prévu pour l'inox : choisissez cette matière.|This test is meant for stainless steel: choose that material.|Dieser Test ist für Edelstahl gedacht: Wählen Sie dieses Material.|Deze test is bedoeld voor rvs: kies dat materiaal.
+Clé USB en métal|Metal USB stick|USB-Stick aus Metall|Metalen USB-stick
+Code QR sur chaque plaque|QR code on every tag|QR-Code auf jedem Schild|QR-code op elk plaatje
+Commencez par une pièce sans valeur.|Start with a piece of no value.|Beginnen Sie mit einem wertlosen Teil.|Begin met een stuk zonder waarde.
+Contenu du code QR|QR code content|Inhalt des QR-Codes|Inhoud van de QR-code
+Coordonnées et code QR, à graver|Contact details and QR code, to engrave|Kontaktdaten und QR-Code zum Gravieren|Contactgegevens en QR-code om te graveren
+Coordonnées, une par ligne|Contact details, one per line|Kontaktdaten, eine pro Zeile|Contactgegevens, één per regel
+Couleurs : elles changent avec la chaleur, l'épaisseur et la qualité de l'inox. Un laser non MOPA en donne peu, et elles sont difficiles à refaire deux fois pareil.|Colours: they change with heat, thickness and the grade of steel. A non-MOPA laser gives only a few, and they are hard to repeat exactly.|Farben: Sie hängen von Wärme, Dicke und Stahlsorte ab. Ein Laser ohne MOPA liefert nur wenige, und sie lassen sich schwer genau wiederholen.|Kleuren: ze hangen af van warmte, dikte en soort rvs. Een laser zonder MOPA geeft er weinig, en ze zijn moeilijk precies te herhalen.
+Couteau : gardez la lame rangée et bloquée pendant tout le travail.|Knife: keep the blade folded and locked throughout the job.|Messer: Die Klinge bleibt während der ganzen Arbeit eingeklappt und gesichert.|Mes: houd het lemmet tijdens het hele werk ingeklapt en vergrendeld.
+Croix de secours|First-aid cross|Hilfekreuz|Hulpkruis
+Créations en bois|Wooden creations|Kreationen aus Holz|Creaties van hout
+De gauche à droite|From left to right|Von links nach rechts|Van links naar rechts
+Dernière ligne|Last line|Letzte Zeile|Laatste regel
+Des couleurs sur inox|Colours on stainless steel|Farben auf Edelstahl|Kleuren op rvs
+Des disques en laiton, inox ou aluminium se vendent par dix ou par cent.|Brass, stainless steel or aluminium discs are sold in tens or hundreds.|Scheiben aus Messing, Edelstahl oder Aluminium gibt es im Zehner- oder Hunderterpack.|Schijfjes van messing, rvs of aluminium koop je per tien of per honderd.
+Des perles|Beads|Perlen|Parels
+Des plaques qui se numérotent toutes seules : outils, clés, matériel, badges.|Tags that number themselves: tools, keys, equipment, badges.|Schilder, die sich selbst nummerieren: Werkzeug, Schlüssel, Geräte, Ausweise.|Plaatjes die zichzelf nummeren: gereedschap, sleutels, materiaal, badges.
+Dessin au-dessus|Design above|Motiv oben|Tekening erboven
+Dessin seul|Design only|Nur Motiv|Alleen tekening
+Dessin à gauche|Design on the left|Motiv links|Tekening links
+Deux filets|Two lines|Zwei Linien|Twee lijnen
+Deux trous|Two holes|Zwei Löcher|Twee gaten
+Dos de la plaque|Back of the tag|Rückseite der Marke|Achterkant van het plaatje
+Décapsuleur plat|Flat bottle opener|Flacher Flaschenöffner|Platte flesopener
+Emma Exemple|Emma Example|Emma Beispiel|Emma Voorbeeld
+ATELIER EXEMPLE|EXAMPLE WORKSHOP|WERKSTATT BEISPIEL|WERKPLAATS VOORBEELD
+En laiton, la gravure devient plus belle après un léger polissage.|On brass, the engraving looks better after a light polish.|Auf Messing wird die Gravur nach leichtem Polieren schöner.|Op messing wordt de gravure mooier na licht polijsten.
+Essayez le code QR avec votre téléphone avant d'en faire vingt.|Try the QR code with your phone before making twenty.|Testen Sie den QR-Code mit dem Handy, bevor Sie zwanzig Stück machen.|Test de QR-code met je telefoon voordat je er twintig maakt.
+Exemple : 1. Laissez vide pour ne pas numéroter.|Example: 1. Leave empty for no numbering.|Beispiel: 1. Leer lassen, um nicht zu nummerieren.|Voorbeeld: 1. Laat leeg om niet te nummeren.
+Facultatif : un téléphone, une date, un lieu.|Optional: a phone number, a date, a place.|Freiwillig: eine Telefonnummer, ein Datum, ein Ort.|Niet verplicht: een telefoonnummer, een datum, een plaats.
+Filet autour|Line around the edge|Linie am Rand|Lijn langs de rand
+Flasque|Hip flask|Flachmann|Heupfles
+Fréquence :|Frequency:|Frequenz:|Frequentie:
+Fréquence la plus basse (kHz)|Lowest frequency (kHz)|Niedrigste Frequenz (kHz)|Laagste frequentie (kHz)
+Fréquence la plus haute (kHz)|Highest frequency (kHz)|Höchste Frequenz (kHz)|Hoogste frequentie (kHz)
+Gourde ou gobelet|Bottle or tumbler|Trinkflasche oder Becher|Drinkfles of beker
+Gravure claire ou grise, vite faite. Nettoyez d’abord à l’alcool.|Light or grey engraving, quickly done. Clean with alcohol first.|Helle oder graue Gravur, schnell gemacht. Vorher mit Alkohol reinigen.|Lichte of grijze gravure, snel klaar. Maak eerst schoon met alcohol.
+Gravure, noir et couleurs sur inox|Engraving, black and colours on stainless steel|Gravur, Schwarz und Farben auf Edelstahl|Gravure, zwart en kleuren op rvs
+Groupe sanguin et personne à prévenir|Blood group and emergency contact|Blutgruppe und Notfallkontakt|Bloedgroep en contactpersoon
+Groupe sanguin|Blood group|Blutgruppe|Bloedgroep
+Hauteur à graver (mm)|Height to engrave (mm)|Gravurhöhe (mm)|Te graveren hoogte (mm)
+Inox ou aluminium|Stainless steel or aluminium|Edelstahl oder Aluminium|Rvs of aluminium
+Inox, marquage noir|Stainless steel, black marking|Edelstahl, schwarze Markierung|Rvs, zwart markeren
+Jeton et médaille ronde|Token and round medal|Münze und runde Medaille|Munt en ronde medaille
+Jusqu'à 25 carrés sur une chute : gravure claire, noir, ou essais de couleurs sur l'inox.|Up to 25 squares on a scrap: light engraving, black, or colour tests on stainless steel.|Bis zu 25 Quadrate auf einem Reststück: helle Gravur, Schwarz oder Farbtests auf Edelstahl.|Tot 25 vierkantjes op een reststuk: lichte gravure, zwart, of kleurproeven op rvs.
+La bonne fréquence|The right frequency|Die richtige Frequenz|De juiste frequentie
+La fréquence|The frequency|Die Frequenz|De frequentie
+La puissance|The power|Die Leistung|Het vermogen
+La zone à graver est plus grande que l'objet dessiné : vérifiez vos mesures.|The engraving area is larger than the object shown: check your measurements.|Die Gravurfläche ist größer als der gezeigte Gegenstand: Prüfen Sie Ihre Maße.|Het te graveren vlak is groter dan het getekende voorwerp: controleer je maten.
+Laiton, inox ou aluminium|Brass, stainless steel or aluminium|Messing, Edelstahl oder Aluminium|Messing, rvs of aluminium
+Lancez d'abord l'aperçu rouge (Cadrer) : le contour du dessin doit tomber sur les bords de la pièce.|Run the red preview (Frame) first: the outline must fall on the edges of the piece.|Starten Sie zuerst die rote Vorschau (Rahmen): Der Umriss muss auf den Kanten des Teils liegen.|Start eerst de rode voorvertoning (Omkaderen): de omtrek moet op de randen van het stuk vallen.
+Largeur à graver (mm)|Width to engrave (mm)|Gravurbreite (mm)|Te graveren breedte (mm)
+Laser fibre et métal|Fibre laser and metal|Faserlaser und Metall|Fiberlaser en metaal
+Laser fibre|Fibre laser|Faserlaser|Fiberlaser
+Le métal au laser fibre|Metal with a fibre laser|Metall mit dem Faserlaser|Metaal met de fiberlaser
+Le métal est chauffé, pas creusé : c’est lent, avec des lignes très serrées. Trop chaud, le noir vire au brun.|The metal is heated, not dug: it is slow, with very tight lines. Too hot, and the black turns brown.|Das Metall wird erhitzt, nicht abgetragen: langsam, mit sehr engen Linien. Zu heiß, und das Schwarz wird braun.|Het metaal wordt verhit, niet weggegraven: dat gaat traag, met lijnen heel dicht bij elkaar. Te heet en het zwart wordt bruin.
+Le numéro s'ajoute à la fin.|The number is added at the end.|Die Nummer wird am Ende angehängt.|Het nummer komt er achteraan bij.
+Le plus facile : la couleur s’en va et le métal clair apparaît.|The easiest: the colour goes and bright metal appears.|Am einfachsten: Die Farbe verschwindet, das helle Metall erscheint.|Het makkelijkst: de kleur verdwijnt en het lichte metaal verschijnt.
+Les cartes en aluminium anodisé noir ou bleu sont les plus faciles à graver.|Black or blue anodised aluminium cards are the easiest to engrave.|Karten aus schwarz oder blau eloxiertem Aluminium lassen sich am leichtesten gravieren.|Kaartjes van zwart of blauw geanodiseerd aluminium zijn het makkelijkst te graveren.
+Les numéros se suivent tout seuls|Numbers follow on by themselves|Die Nummern laufen von selbst weiter|De nummers tellen vanzelf door
+Les teintes montrées à l'écran sont un exemple : seul l'essai dira lesquelles sortent chez vous.|The shades on screen are only an example: the test alone will tell which ones you get.|Die Farbtöne am Bildschirm sind nur ein Beispiel: Erst der Test zeigt, welche bei Ihnen entstehen.|De tinten op het scherm zijn maar een voorbeeld: alleen de test laat zien welke jij krijgt.
+Les trous servent de repère : achetez des plaques déjà percées, ou percez-les après.|The holes are only a guide: buy pre-drilled tags, or drill them afterwards.|Die Löcher dienen als Hilfe: Kaufen Sie gelochte Schilder oder bohren Sie danach.|De gaten zijn een hulplijn: koop plaatjes met gaten, of boor ze achteraf.
+Lignes entre les cases|Lines between the boxes|Linien zwischen den Feldern|Lijnen tussen de vakken
+Lire le guide du laser fibre|Read the fibre laser guide|Anleitung zum Faserlaser lesen|Lees de gids over de fiberlaser
+Manche de couteau|Knife handle|Messergriff|Mesheft
+Mes propres valeurs|My own values|Meine eigenen Werte|Mijn eigen waarden
+Mes valeurs|My values|Meine Werte|Mijn waarden
+Mesurez la partie plate de l'objet et écrivez-la dans les deux cases.|Measure the flat part of the object and enter it in the two boxes.|Messen Sie die ebene Fläche des Gegenstands und tragen Sie sie in die beiden Felder ein.|Meet het vlakke deel van het voorwerp en vul het in de twee vakken in.
+Mettez une plaque dans le blouson et une autre sur les clés.|Keep one tag in your jacket and another on your keys.|Eine Marke in die Jacke, eine zweite an den Schlüsselbund.|Doe één plaatje in je jas en een tweede aan je sleutels.
+Modèle : MX-200\nN° de série : 0001\nAnnée : 2027\nTension : 230 V\nPoids : 12 kg|Model: MX-200\nSerial no.: 0001\nYear: 2027\nVoltage: 230 V\nWeight: 12 kg|Modell: MX-200\nSerien-Nr.: 0001\nBaujahr: 2027\nSpannung: 230 V\nGewicht: 12 kg|Model: MX-200\nSerienr.: 0001\nBouwjaar: 2027\nSpanning: 230 V\nGewicht: 12 kg
+Modèle, numéro de série, année, tension : la plaque propre pour une machine, un meuble ou une moto restaurée.|Model, serial number, year, voltage: a neat plate for a machine, a piece of furniture or a restored motorcycle.|Modell, Seriennummer, Baujahr, Spannung: ein sauberes Schild für eine Maschine, ein Möbelstück oder ein restauriertes Motorrad.|Model, serienummer, bouwjaar, spanning: een net plaatje voor een machine, een meubel of een gerestaureerde motor.
+Modèle, série, année, tension|Model, serial, year, voltage|Modell, Serie, Baujahr, Spannung|Model, serie, bouwjaar, spanning
+Métal, laser fibre, briquet, couteau, stylo, gourde, décapsuleur, flasque, clé USB, cadeau, prénom|Metal, fibre laser, lighter, knife, pen, bottle, bottle opener, hip flask, USB stick, gift, name|Metall, Faserlaser, Feuerzeug, Messer, Kugelschreiber, Trinkflasche, Flaschenöffner, Flachmann, USB-Stick, Geschenk, Name|Metaal, fiberlaser, aansteker, mes, pen, drinkfles, flesopener, heupfles, USB-stick, cadeau, naam
+Métal, laser fibre, carte de visite, QR, contact, société, aluminium, inox, carte|Metal, fibre laser, business card, QR, contact, company, aluminium, stainless steel, card|Metall, Faserlaser, Visitenkarte, QR, Kontakt, Firma, Aluminium, Edelstahl, Karte|Metaal, fiberlaser, visitekaartje, QR, contact, bedrijf, aluminium, rvs, kaart
+Métal, laser fibre, machine, série, moto, restauration, technique, identification|Metal, fibre laser, machine, serial, motorcycle, restoration, technical, identification|Metall, Faserlaser, Maschine, Serie, Motorrad, Restaurierung, Technik, Kennzeichnung|Metaal, fiberlaser, machine, serie, motor, restauratie, techniek, identificatie
+Métal, laser fibre, moto, motard, urgence, santé, allergie, secours, plaque militaire, porte-clés, collier|Metal, fibre laser, motorcycle, biker, emergency, health, allergy, rescue, dog tag, keyring, necklace|Metall, Faserlaser, Motorrad, Biker, Notfall, Gesundheit, Allergie, Rettung, Erkennungsmarke, Schlüsselanhänger, Kette|Metaal, fiberlaser, motor, motorrijder, noodgeval, gezondheid, allergie, hulp, dogtag, sleutelhanger, ketting
+Métal, laser fibre, médaille, pièce, caddie, souvenir, rencontre, club, moto, trophée|Metal, fibre laser, medal, coin, trolley, souvenir, meeting, club, motorcycle, trophy|Metall, Faserlaser, Medaille, Münze, Einkaufswagen, Andenken, Treffen, Club, Motorrad, Pokal|Metaal, fiberlaser, medaille, munt, winkelwagen, aandenken, treffen, club, motor, trofee
+Métal, laser fibre, numéro, série, inventaire, outil, QR, badge, clé, étiquette|Metal, fibre laser, number, serial, inventory, tool, QR, badge, key, label|Metall, Faserlaser, Nummer, Serie, Inventar, Werkzeug, QR, Ausweis, Schlüssel, Etikett|Metaal, fiberlaser, nummer, serie, inventaris, gereedschap, QR, badge, sleutel, label
+Métal, laser fibre, réglage, test, puissance, vitesse, fréquence, noir, couleur, inox, MOPA|Metal, fibre laser, setting, test, power, speed, frequency, black, colour, stainless steel, MOPA|Metall, Faserlaser, Einstellung, Test, Leistung, Geschwindigkeit, Frequenz, Schwarz, Farbe, Edelstahl, MOPA|Metaal, fiberlaser, instelling, test, vermogen, snelheid, frequentie, zwart, kleur, rvs, MOPA
+Métier ou société|Trade or company|Beruf oder Firma|Beroep of bedrijf
+Ne refaites pas une plaque d'origine obligatoire, comme celle du numéro de châssis : la loi l'interdit souvent.|Do not remake a compulsory original plate, such as the one with the frame number: it is often against the law.|Fertigen Sie kein vorgeschriebenes Originalschild nach, etwa das mit der Fahrgestellnummer: Das ist oft verboten.|Maak geen verplicht origineel plaatje na, zoals dat met het framenummer: dat is vaak verboden.
+Nettoyez la pièce à l'alcool avant et après : une trace de doigt se voit dans la gravure.|Clean the piece with alcohol before and after: a fingerprint shows in the engraving.|Reinigen Sie das Teil vorher und nachher mit Alkohol: Ein Fingerabdruck ist in der Gravur zu sehen.|Maak het stuk vooraf en achteraf schoon met alcohol: een vingerafdruk zie je in de gravure.
+Nettoyez le métal à l'alcool et faites la mise au point avant de lancer.|Clean the metal with alcohol and set the focus before starting.|Reinigen Sie das Metall mit Alkohol und stellen Sie den Fokus ein, bevor Sie starten.|Maak het metaal schoon met alcohol en stel scherp voordat je start.
+Nom, groupe sanguin, allergies et personne à prévenir : à porter sur soi, ou sur un blouson de moto.|Name, blood group, allergies and emergency contact: to wear, or to attach to a motorcycle jacket.|Name, Blutgruppe, Allergien und Notfallkontakt: zum Tragen oder für die Motorradjacke.|Naam, bloedgroep, allergieën en contactpersoon: om te dragen, of aan je motorjas.
+Nombre de chiffres|Number of digits|Anzahl der Stellen|Aantal cijfers
+Nombre de jetons|Number of tokens|Anzahl der Münzen|Aantal munten
+Nombre de plaques|Number of tags|Anzahl der Schilder|Aantal plaatjes
+Numéroter à partir de|Number from|Nummerieren ab|Nummeren vanaf
+Outil ou clé plate|Tool or spanner|Werkzeug oder Schraubenschlüssel|Gereedschap of steeksleutel
+Peinture ou laque seulement. Un revêtement plastique inconnu peut contenir du PVC : ne le gravez pas.|Paint or lacquer only. An unknown plastic coating may contain PVC: do not engrave it.|Nur Farbe oder Lack. Eine unbekannte Kunststoffbeschichtung kann PVC enthalten: nicht gravieren.|Alleen verf of lak. Een onbekende kunststoflaag kan pvc bevatten: niet graveren.
+Personne à prévenir|Emergency contact|Notfallkontakt|Contactpersoon bij nood
+Planche d'essais pour métal|Test sheet for metal|Testplatte für Metall|Testplaat voor metaal
+Planche d'essais|Test sheet|Testplatte|Testplaat
+Planche plus grande que la zone de votre lentille : prenez des carrés plus petits.|Sheet larger than your lens area: use smaller squares.|Platte größer als das Feld Ihrer Linse: Nehmen Sie kleinere Quadrate.|Plaat groter dan het veld van je lens: neem kleinere vierkantjes.
+Plaque d'urgence|Emergency tag|Notfallmarke|Sos-plaatje
+Plaque ovale à trou|Oval tag with hole|Ovale Marke mit Loch|Ovaal plaatje met gat
+Plaque signalétique|Data plate|Typenschild|Typeplaatje
+Plaques numérotées|Numbered tags|Nummerierte Schilder|Genummerde plaatjes
+Plus grand que la zone de votre lentille,|Larger than your lens area,|Größer als das Feld Ihrer Linse,|Groter dan het veld van je lens,
+Porte-clés rectangle|Rectangular keyring|Rechteckiger Schlüsselanhänger|Rechthoekige sleutelhanger
+Portez des lunettes prévues pour 1064 nm. Celles d'une diode bleue ne protègent pas.|Wear glasses made for 1064 nm. Those for a blue diode give no protection.|Tragen Sie eine Brille für 1064 nm. Die für eine blaue Diode schützt nicht.|Draag een bril voor 1064 nm. Die voor een blauwe diode beschermt niet.
+Pour deux plaques identiques, faites le fichier deux fois.|For two identical tags, run the file twice.|Für zwei gleiche Schilder die Datei zweimal gravieren.|Voer het bestand twee keer uit voor twee dezelfde plaatjes.
+Pour l'extérieur, prenez de l'inox : l'aluminium anodisé pâlit au soleil.|For outdoors, use stainless steel: anodised aluminium fades in the sun.|Für draußen Edelstahl nehmen: Eloxiertes Aluminium verblasst in der Sonne.|Neem voor buiten rvs: geanodiseerd aluminium verbleekt in de zon.
+Pour un laser fibre, pas encore essayé sur du vrai métal.|For a fibre laser, not yet tried on real metal.|Für Faserlaser, noch nicht auf echtem Metall getestet.|Voor een fiberlaser, nog niet getest op echt metaal.
+Pour une série, découpez un gabarit dans du bois avec votre diode ou votre CO2 : chaque pièce se pose au même endroit.|For a batch, cut a wooden jig with your diode or CO2 laser: every piece sits in the same place.|Für eine Serie eine Holzschablone mit Dioden- oder CO2-Laser schneiden: Jedes Teil liegt an derselben Stelle.|Snijd voor een serie een houten mal met je diode- of CO2-laser: elk stuk ligt op dezelfde plaats.
+Premier numéro|First number|Erste Nummer|Eerste nummer
+Prenez de l'inox : il ne rouille pas et supporte la transpiration.|Use stainless steel: it does not rust and withstands sweat.|Nehmen Sie Edelstahl: Er rostet nicht und verträgt Schweiß.|Neem rvs: het roest niet en kan tegen zweet.
+Puissance :|Power:|Leistung:|Vermogen:
+Quatre trous|Four holes|Vier Löcher|Vier gaten
+Rectangle à trou|Rectangle with hole|Rechteck mit Loch|Rechthoek met gat
+Restez dans les fréquences permises par votre machine : la notice les indique.|Stay within the frequencies your machine allows: see the manual.|Bleiben Sie bei den Frequenzen, die Ihre Maschine erlaubt: Sie stehen in der Anleitung.|Blijf binnen de frequenties die je machine toelaat: ze staan in de handleiding.
+Ronde à trou|Round with hole|Rund mit Loch|Rond met gat
+Sur un objet rond, restez dans une bande étroite, ou utilisez un axe rotatif : au bord, le métal n'est plus à la bonne hauteur.|On a round object, keep to a narrow strip or use a rotary axis: towards the edge the metal is no longer at the right height.|Bei runden Gegenständen in einem schmalen Streifen bleiben oder eine Drehachse nutzen: Am Rand stimmt die Höhe nicht mehr.|Blijf bij een rond voorwerp in een smalle strook of gebruik een draaias: aan de rand klopt de hoogte niet meer.
+Texte du code QR|QR code text|Text des QR-Codes|Tekst van de QR-code
+Texte en rond, dessin et numéro|Text around the edge, design and number|Text im Kreis, Motiv und Nummer|Tekst in een cirkel, tekening en nummer
+Texte long pour un si petit disque.|Long text for such a small disc.|Langer Text für eine so kleine Scheibe.|Lange tekst voor zo'n klein schijfje.
+Texte seul|Text only|Nur Text|Alleen tekst
+Texte trop long pour un code QR : 200 caractères au plus.|Text too long for a QR code: 200 characters at most.|Text zu lang für einen QR-Code: höchstens 200 Zeichen.|Tekst te lang voor een QR-code: maximaal 200 tekens.
+Texte très petit : agrandissez la plaque.|Very small text: enlarge the tag.|Sehr kleiner Text: Marke vergrößern.|Heel kleine tekst: maak het plaatje groter.
+Texte très petit : écrivez moins de lignes ou agrandissez.|Very small text: use fewer lines or enlarge.|Sehr kleiner Text: weniger Zeilen schreiben oder vergrößern.|Heel kleine tekst: schrijf minder regels of maak het groter.
+Tourner d'un quart de tour|Turn by a quarter|Um 90 Grad drehen|Een kwartslag draaien
+Trou pour un anneau|Hole for a ring|Loch für einen Ring|Gat voor een ring
+Un chiffre ou un mot court, à la place du dessin.|A number or a short word, instead of the design.|Eine Zahl oder ein kurzes Wort anstelle des Motivs.|Een cijfer of een kort woord, in plaats van de tekening.
+Un disque de métal gravé : souvenir d'une rencontre, jeton de caddie, médaille ou pièce de collection.|An engraved metal disc: event souvenir, trolley token, medal or collector's coin.|Eine gravierte Metallscheibe: Andenken an ein Treffen, Einkaufswagenchip, Medaille oder Sammlermünze.|Een gegraveerd metalen schijfje: aandenken aan een treffen, winkelwagenmunt, medaille of verzamelmunt.
+Un jeton de caddie mesure souvent 23 à 25 mm : mesurez votre pièce avant.|A trolley token is often 23 to 25 mm: measure your coin first.|Ein Einkaufswagenchip misst oft 23 bis 25 mm: Messen Sie Ihre Münze vorher.|Een winkelwagenmunt is vaak 23 tot 25 mm: meet je munt eerst.
+Un marquage noir sur inox|A black mark on stainless steel|Eine schwarze Markierung auf Edelstahl|Een zwarte markering op rvs
+Un nom, vos coordonnées et un code QR sur une carte en aluminium ou en inox.|A name, your contact details and a QR code on an aluminium or stainless steel card.|Name, Kontaktdaten und QR-Code auf einer Karte aus Aluminium oder Edelstahl.|Een naam, je contactgegevens en een QR-code op een kaartje van aluminium of rvs.
+Un objet en métal|A metal object|Ein Gegenstand aus Metall|Een metalen voorwerp
+Un texte et un dessin à la bonne taille|Text and a design at the right size|Text und Motiv in der richtigen Größe|Tekst en tekening in de juiste maat
+Un texte et un dessin, à la bonne taille pour l'objet que vous avez sous la main.|Text and a design, at the right size for the object you have at hand.|Text und Motiv in der richtigen Größe für den Gegenstand, den Sie zur Hand haben.|Tekst en een tekening, in de juiste maat voor het voorwerp dat je bij de hand hebt.
+Un trou|One hole|Ein Loch|Eén gat
+Une adresse de site, un numéro ou un texte. Laissez vide pour ne pas en mettre.|A web address, a number or a text. Leave empty for none.|Eine Webadresse, eine Nummer oder ein Text. Leer lassen, wenn keiner gewünscht ist.|Een webadres, een nummer of een tekst. Laat leeg als je er geen wilt.
+Une belle gravure|A nice engraving|Eine schöne Gravur|Een mooie gravure
+Une chute de métal|A metal scrap|Ein Metallrest|Een restje metaal
+Une corde|A rope|Ein Seil|Een touw
+Une fois le meilleur carré trouvé, écrivez ses valeurs sur l'accueil, dans « Votre laser », réglages avancés.|Once you have found the best square, enter its values on the home page, under “Your laser”, advanced settings.|Wenn Sie das beste Quadrat gefunden haben, tragen Sie seine Werte auf der Startseite unter „Ihr Laser“, erweiterte Einstellungen, ein.|Heb je het beste vierkantje gevonden, vul de waarden dan in op de startpagina, bij ‘Je laser’, geavanceerde instellingen.
+Une ligne par information|One line per item|Eine Zeile pro Angabe|Eén regel per gegeven
+Videz un briquet et retirez son intérieur avant de le graver.|Empty a lighter and take out its insert before engraving.|Feuerzeug leeren und den Einsatz herausnehmen, bevor Sie gravieren.|Maak een aansteker leeg en haal het binnenwerk eruit voordat je graveert.
+Vitesse la plus lente (mm/s)|Slowest speed (mm/s)|Langsamste Geschwindigkeit (mm/s)|Laagste snelheid (mm/s)
+Vitesse la plus rapide (mm/s)|Fastest speed (mm/s)|Schnellste Geschwindigkeit (mm/s)|Hoogste snelheid (mm/s)
+Votre laser fibre|Your fibre laser|Ihr Faserlaser|Je fiberlaser
+Vérifiez le groupe sanguin sur un document médical. Les secours feront toujours leur propre test.|Check the blood group on a medical document. Emergency services will always do their own test.|Prüfen Sie die Blutgruppe anhand eines ärztlichen Dokuments. Der Rettungsdienst testet immer selbst.|Controleer de bloedgroep op een medisch document. Hulpdiensten doen altijd hun eigen test.
+Zone à graver :|Area to engrave:|Gravurfläche:|Te graveren vlak:
+Zone à graver|Area to engrave|Gravurfläche|Te graveren vlak
+au numéro|to number|bis Nummer|tot nummer
+Écart entre les lignes :|Line spacing:|Linienabstand:|Lijnafstand:
+Écrivez ce qui va à gauche, deux points, puis ce qui va à droite.|Write what goes on the left, a colon, then what goes on the right.|Schreiben Sie, was links steht, einen Doppelpunkt, dann, was rechts steht.|Schrijf wat links komt, een dubbelepunt, en dan wat rechts komt.
+Stylo|Pen|Kugelschreiber|Pen

@@ -448,6 +448,13 @@
 "ronde"
 ]
 },
+"carte-metal": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
 "caserne": {
 "d": [
 "chiot",
@@ -1161,6 +1168,15 @@
 "ronde"
 ]
 },
+"jeton-metal": {
+"d": [
+"moto"
+],
+"p": [
+"affiche",
+"ronde"
+]
+},
 "jeu-anneaux": {
 "d": [],
 "p": [
@@ -1587,6 +1603,21 @@
 "ronde"
 ]
 },
+"nuancier-metal": {
+"d": [],
+"p": [
+"ronde"
+]
+},
+"objet-metal": {
+"d": [
+"moto"
+],
+"p": [
+"elegante",
+"ronde"
+]
+},
 "oie": {
 "d": [
 "canard",
@@ -1785,6 +1816,27 @@
 "moto"
 ],
 "p": [
+"ronde"
+]
+},
+"plaque-serie": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"plaque-technique": {
+"d": [],
+"p": [
+"affiche",
+"ronde"
+]
+},
+"plaque-urgence": {
+"d": [],
+"p": [
+"affiche",
 "ronde"
 ]
 },
