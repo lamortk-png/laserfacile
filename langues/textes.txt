@@ -7800,3 +7800,5 @@ destinations.|destinations.|Ziele.|bestemmingen.
 cols.|passes.|Pässe.|passen.
 En planches|Planks|Aus Brettern|Van planken
 L'espace|Space|Weltraum|De ruimte
+Personnage de la seconde page|Character on the second page|Figur auf der zweiten Seite|Figuur op de tweede pagina
+La seconde page est celle de droite.|The second page is the one on the right.|Die zweite Seite ist die rechte.|De tweede pagina is de rechterkant.
