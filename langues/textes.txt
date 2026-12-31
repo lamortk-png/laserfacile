@@ -8807,3 +8807,4 @@ Courriel|Email|E-Mail|E-mail
 Site Internet|Website|Website|Website
 Adresse|Address|Adresse|Adres
 Métal, laser fibre, carte de visite, QR, vCard, contact, société, aluminium, inox, carte|Metal, fibre laser, business card, QR, vCard, contact, company, aluminium, stainless steel, card|Metall, Faserlaser, Visitenkarte, QR, vCard, Kontakt, Firma, Aluminium, Edelstahl, Karte|Metaal, fiberlaser, visitekaartje, QR, vCard, contact, bedrijf, aluminium, rvs, kaart
+Le guide complet|The complete guide|Die komplette Anleitung|De complete handleiding
