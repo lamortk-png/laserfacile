@@ -675,6 +675,65 @@
 "ronde"
 ]
 },
+"couches-buggy": {
+"d": [
+"moto",
+"n_tente"
+],
+"p": [
+"ronde"
+]
+},
+"couches-casque": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"couches-custom": {
+"d": [
+"moto",
+"n_tente"
+],
+"p": [
+"ronde"
+]
+},
+"couches-pickup": {
+"d": [
+"n_cheval"
+],
+"p": [
+"ronde"
+]
+},
+"couches-sportive": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
+"couches-trail": {
+"d": [
+"moto",
+"n_tente"
+],
+"p": [
+"ronde"
+]
+},
+"couches-van": {
+"d": [
+"moto"
+],
+"p": [
+"ronde"
+]
+},
 "coulisse": {
 "d": [
 "coeurs"

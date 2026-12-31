@@ -8479,3 +8479,44 @@ Voiture, coupé, américaine, bandes, course, rétro, maquette, cadeau|Car, coup
 Voiture, pick-up, camionnette, benne, 4x4, maquette, cadeau|Car, pick-up, truck, bed, 4x4, model, gift|Auto, Pick-up, Pritsche, Allrad, Modell, Geschenk|Auto, pick-up, laadbak, 4x4, model, cadeau
 Voiture, sport, course, bolide, rapide, aileron, maquette, garçon, cadeau|Car, sport, race, fast, wing, model, boy, gift|Auto, Sport, Rennen, Flitzer, schnell, Heckflügel, Modell, Junge, Geschenk|Auto, sport, race, snel, vleugel, model, jongen, cadeau
 pièces. Largeur :|parts. Width:|Teile. Breite:|onderdelen. Breedte:
+Ajoutez les collines, puis le premier plan.|Add the hills, then the foreground.|Kleben Sie die Hügel auf, dann den Vordergrund.|Voeg de heuvels toe, dan de voorgrond.
+Arceaux, ressorts et sapins|Roll bars, springs and fir trees|Überrollbügel, Federn und Tannen|Rolbeugels, veren en dennen
+Avec le fond ouvert, collez une feuille de calque derrière et une guirlande LED. Jamais de vraie flamme.|With the open back, glue tracing paper behind it and add an LED string. Never a real flame.|Bei offenem Hintergrund kleben Sie Transparentpapier und eine LED-Lichterkette dahinter. Niemals eine echte Flamme.|Plak bij de open achtergrond kalkpapier en een ledslinger erachter. Nooit een echte vlam.
+Buggy et son paysage|Buggy and its landscape|Buggy mit Landschaft|Buggy met landschap
+Cale arrière|Rear support|Stütze hinten|Steun achteraan
+Casque de cross et son paysage|Motocross helmet and its landscape|Crosshelm mit Landschaft|Crosshelm met landschap
+Changer les montagnes et les arbres|Change the mountains and trees|Berge und Bäume ändern|Bergen en bomen wijzigen
+Chaque couche a sa teinte : peignez ou teintez-les avant de coller, du clair au foncé.|Each layer has its own shade: paint or stain them before gluing, from light to dark.|Jede Schicht hat ihren Farbton: vor dem Kleben streichen oder beizen, von hell nach dunkel.|Elke laag heeft haar eigen tint: verf of beits ze voor het lijmen, van licht naar donker.
+Chaque numéro donne un autre paysage.|Each number gives a different landscape.|Jede Nummer ergibt eine andere Landschaft.|Elk nummer geeft een ander landschap.
+Collez les deux cales derrière, bien droites.|Glue the two supports behind, nice and straight.|Kleben Sie die beiden Stützen gerade dahinter.|Lijm de twee steunen recht achteraan.
+Collez les montagnes sur le ciel, puis la forêt, bords bien alignés.|Glue the mountains onto the sky, then the forest, with the edges lined up.|Kleben Sie die Berge auf den Himmel, dann den Wald, Kanten genau bündig.|Lijm de bergen op de lucht, dan het bos, met de randen gelijk.
+Dans les petites fenêtres|In the small windows|In den kleinen Fenstern|In de kleine vensters
+Deux places, de grands ressorts et l'aventure derrière les arceaux.|Two seats, long springs and adventure behind the roll bars.|Zwei Sitze, lange Federn und das Abenteuer hinter den Bügeln.|Twee zitplaatsen, lange veren en avontuur achter de beugels.
+Fond ouvert, pour une guirlande LED|Open back, for an LED string|Offener Hintergrund für eine LED-Lichterkette|Open achtergrond, voor een ledslinger
+La mer dans les vitres|The sea in its windows|Das Meer in den Fenstern|De zee in de ramen
+La route des montagnes dans une grande routière|The mountain road inside a big cruiser|Die Bergstraße in einem großen Cruiser|De bergweg in een grote cruiser
+Le carénage pointu, la selle haute et une vallée entière à l'intérieur.|A pointed fairing, a high seat and a whole valley inside.|Spitze Verkleidung, hoher Sitz und ein ganzes Tal darin.|Een spitse kuip, een hoog zadel en een hele vallei erin.
+Le petit bus des vacances, la mer dans les vitres et un palmier devant.|The little holiday bus, the sea in its windows and a palm tree in front.|Der kleine Urlaubsbus, das Meer in den Fenstern und eine Palme davor.|Het vakantiebusje, de zee in de ramen en een palmboom ervoor.
+Montagnes au soleil|Mountains in the sun|Berge in der Sonne|Bergen in de zon
+Montagnes la nuit|Mountains at night|Berge bei Nacht|Bergen bij nacht
+Moto custom et son paysage|Cruiser motorcycle and its landscape|Cruiser mit Landschaft|Cruiser met landschap
+Moto sportive et son paysage|Sport bike and its landscape|Sportmotorrad mit Landschaft|Sportmotor met landschap
+Moto trail et son paysage|Adventure bike and its landscape|Reiseenduro mit Landschaft|Adventuremotor met landschap
+Petite taille : les branches des sapins deviennent fragiles.|Small size: the fir branches become fragile.|Kleine Größe: Die Tannenzweige werden zerbrechlich.|Klein formaat: de takken van de dennen worden breekbaar.
+Pick-up et son paysage|Pick-up and its landscape|Pick-up mit Landschaft|Pick-up met landschap
+Poncez les faces, collez avec peu de colle et serrez sous un poids, sans décaler les bords.|Sand the faces, use little glue and press under a weight without shifting the edges.|Flächen schleifen, wenig Leim verwenden und unter einem Gewicht pressen, ohne die Kanten zu verschieben.|Schuur de vlakken, gebruik weinig lijm en klem onder een gewicht, zonder de randen te verschuiven.
+Pour le mur, collez une attache dentée au dos, dans la partie pleine.|For the wall, glue a sawtooth hanger to the back, on the solid part.|Für die Wand kleben Sie einen Zackenaufhänger hinten auf den vollen Teil.|Lijm voor de muur een getand ophanghaakje op de rug, op het volle deel.
+Présentation|Display|Präsentation|Opstelling
+Prête pour le tour du monde, avec ses valises et ses pneus à crampons.|Ready to go round the world, with its cases and knobbly tyres.|Bereit für die Weltreise, mit Koffern und Stollenreifen.|Klaar voor een wereldreis, met koffers en noppenbanden.
+Surélevé, sur ses rochers|Lifted, on its rocks|Höhergelegt, auf seinen Felsen|Verhoogd, op zijn rotsen
+Un carénage pointu et toute une vallée|A pointed fairing and a whole valley|Spitze Verkleidung und ein ganzes Tal|Een spitse kuip en een hele vallei
+Un casque de profil avec sa grande visière, et une piste dans la montagne.|A helmet in profile with its big peak, and a mountain track.|Ein Helm im Profil mit großem Schirm und einer Bergpiste.|Een helm in profiel met zijn grote klep, en een bergpad.
+Un pick-up surélevé sur ses rochers, avec la montagne dans la carrosserie.|A lifted pick-up on its rocks, with the mountains in its body.|Ein höhergelegter Pick-up auf Felsen, mit den Bergen in der Karosserie.|Een verhoogde pick-up op zijn rotsen, met de bergen in de carrosserie.
+Une grande routière basse, et la route des montagnes dans son réservoir et ses roues.|A long, low cruiser with the mountain road in its tank and wheels.|Ein langer, tiefer Cruiser mit der Bergstraße in Tank und Rädern.|Een lange, lage cruiser met de bergweg in tank en wielen.
+Une montagne entière dans un casque|A whole mountain in a helmet|Ein ganzer Berg in einem Helm|Een hele berg in een helm
+Une route dans les collines|A road in the hills|Eine Straße in den Hügeln|Een weg in de heuvels
+Valises, crampons et bivouac sous la lune|Cases, knobbly tyres and a moonlit camp|Koffer, Stollen und ein Lager im Mondschein|Koffers, noppen en een kamp onder de maan
+Van et son paysage|Camper van and its landscape|Campingbus mit Landschaft|Kampeerbusje met landschap
+mm d'épaisseur. Hauteur :|mm thick. Height:|mm dick. Höhe:|mm dik. Hoogte:
+À accrocher au mur|To hang on the wall|Zum Aufhängen an der Wand|Om aan de muur te hangen
+À poser, avec deux cales|Free-standing, with two supports|Zum Hinstellen, mit zwei Stützen|Om neer te zetten, met twee steunen
