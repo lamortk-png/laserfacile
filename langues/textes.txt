@@ -8835,3 +8835,23 @@ Voir tous les modèles|See all models|Alle Modelle ansehen|Alle modellen bekijke
 Écriture du texte en plus|Lettering of the extra text|Schrift des zusätzlichen Textes|Lettertype van de extra tekst
 Modifier ce modèle|Edit this model|Dieses Modell anpassen|Dit model aanpassen
 Taille, textes, épaisseur du bois, dessins : le fichier se refait pour votre laser.|Size, texts, wood thickness, pictures: the file is rebuilt for your laser.|Größe, Texte, Holzdicke, Motive: Die Datei wird für Ihren Laser neu erstellt.|Formaat, teksten, houtdikte, tekeningen: het bestand wordt opnieuw gemaakt voor je laser.
+5 mm pour une guirlande classique, 3 mm pour un fil de cuivre. Mesurez la vôtre.|5 mm for ordinary fairy lights, 3 mm for copper wire lights. Measure yours.|5 mm für eine normale Lichterkette, 3 mm für Kupferdraht. Messen Sie Ihre nach.|5 mm voor een gewone lichtslinger, 3 mm voor koperdraad. Meet de jouwe.
+Allumez pour vérifier, puis fermez le toit sans le coller.|Switch on to check, then close the roof without gluing it.|Schalten Sie zur Probe ein und schließen Sie dann das Dach, ohne es zu kleben.|Zet de lichtjes aan om te testen en sluit dan het dak zonder het te lijmen.
+Blanc chaud|Warm white|Warmweiß|Warm wit
+Comptez les trous avant d'acheter la guirlande. Le fil en trop se range à l'intérieur.|Count the holes before you buy the lights. Extra wire fits inside.|Zählen Sie die Löcher, bevor Sie die Lichterkette kaufen. Übriger Draht passt ins Innere.|Tel de gaatjes voor je de lichtslinger koopt. Extra draad berg je binnenin op.
+Couleur des lumières|Colour of the lights|Farbe der Lichter|Kleur van de lichtjes
+Devant et derrière|Front and back|Vorne und hinten|Voor en achter
+Forme des lumières|Shape of the lights|Form der Lichter|Vorm van de lichtjes
+Gardez le toit ouvert et posez la pièce à plat, la gravure en dessous.|Keep the roof open and lay the part flat, engraving face down.|Lassen Sie das Dach offen und legen Sie das Teil flach hin, Gravur nach unten.|Hou het dak open en leg het onderdeel plat, met de gravure naar onder.
+Guirlande le long du toit|Fairy lights along the roof|Lichterkette am Dach entlang|Lichtslinger langs het dak
+Lumière à l'intérieur|Light inside|Licht im Inneren|Licht binnenin
+Multicolore|Multicoloured|Bunt|Veelkleurig
+Pas de place pour la guirlande : agrandissez le modèle ou prenez des trous plus petits.|No room for the lights: make the model larger or use smaller holes.|Kein Platz für die Lichterkette: Vergrößern Sie das Modell oder nehmen Sie kleinere Löcher.|Geen plaats voor de lichtslinger: maak het model groter of neem kleinere gaatjes.
+Petites ampoules et leur fil gravé|Small bulbs with their engraved wire|Kleine Glühbirnen mit graviertem Draht|Kleine lampjes met gegraveerde draad
+Petites étoiles|Small stars|Kleine Sterne|Kleine sterren
+Poussez chaque LED dans son trou par l'intérieur, avant de fermer le toit. Un point de colle chaude la tient.|Push each LED into its hole from the inside before closing the roof. A dot of hot glue holds it.|Drücken Sie jede LED von innen in ihr Loch, bevor Sie das Dach schließen. Ein Punkt Heißkleber hält sie.|Duw elke led van binnenuit in haar gaatje voor je het dak sluit. Een druppel smeltlijm houdt ze vast.
+Poussez une LED dans chaque trou par l'intérieur, dans l'ordre du trait rouge.|Push one LED into each hole from the inside, following the red line.|Drücken Sie von innen in jedes Loch eine LED, in der Reihenfolge der roten Linie.|Duw van binnenuit in elk gaatje een led, in de volgorde van de rode lijn.
+Sur la façade|On the front|An der Vorderseite|Op de voorgevel
+Tenez-les avec un petit point de colle chaude, hors tension.|Hold them with a small dot of hot glue, with the power off.|Fixieren Sie sie stromlos mit einem kleinen Punkt Heißkleber.|Zet ze vast met een druppeltje smeltlijm, met de stroom uit.
+Trou pour chaque LED (mm)|Hole for each LED (mm)|Loch für jede LED (mm)|Gaatje voor elke led (mm)
+lumières le long du toit.|lights along the roof.|Lichter am Dach entlang.|lichtjes langs het dak.
