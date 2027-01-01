@@ -2,7 +2,30 @@
  "v": 1,
  "caches": [],
  "ordre": {},
- "ajouts": [],
+ "ajouts": [
+  {
+   "id": "xmycvgm8e",
+   "t": {
+    "fr": "maisonnette cheminee"
+   },
+   "d": {
+    "fr": "Une maisonette toute simple"
+   },
+   "n": 1,
+   "m": "",
+   "fa": [
+    "mai"
+   ],
+   "img": "ajouts/xmycvgm8e-vgm8e.png",
+   "f": [
+    [
+     "lbrn2",
+     "ajouts/xmycvgm8e-vgm8e-lbrn2.xml",
+     "maisonnette-cheminee.lbrn2"
+    ]
+   ]
+  }
+ ],
  "modifs": {
   "cottage": {
    "fa": [
