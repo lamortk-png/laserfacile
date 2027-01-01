@@ -2,7 +2,7 @@
 window.LASERS=[
 ['f2-12','Creality','Falcon2 12 W',12,'d',400,415],['f2-22','Creality','Falcon2 22 W',22,'d',400,415],['f2-40','Creality','Falcon2 40 W',40,'d',400,415],
 ['f2p-22','Creality','Falcon2 Pro 22 W',22,'d',400,415],['f2p-40','Creality','Falcon2 Pro 40 W',40,'d',400,415],['f2p-60','Creality','Falcon2 Pro 60 W',60,'d',400,400],
-['fa-10','Creality','Falcon 10 W',10,'d',400,415],['fa1','Creality','Falcon A1 10 W',10,'d',381,305],['fa1p','Creality','Falcon A1 Pro 20 W',20,'d',358,268],
+['fa-5','Creality','Falcon 5 W',5,'d',400,415],['fa-10','Creality','Falcon 10 W',10,'d',400,415],['fa1','Creality','Falcon A1 10 W',10,'d',381,305],['fa1p','Creality','Falcon A1 Pro 20 W',20,'d',358,268],
 ['xs1-10','xTool','S1 10 W',10,'d',498,319],['xs1-20','xTool','S1 20 W',20,'d',498,319],['xs1-40','xTool','S1 40 W',40,'d',498,319],
 ['xm2-10','xTool','M2 10 W',10,'d',426,320,'non'],['xm2-20','xTool','M2 20 W',20,'d',426,320,'non'],['xm2-40','xTool','M2 40 W',40,'d',426,312,'non'],['xmu-10','xTool','M1 Ultra 10 W',10,'d',300,300,'non'],['xmu-20','xTool','M1 Ultra 20 W',20,'d',300,300,'non'],
 ['xd1-10','xTool','D1 Pro 10 W',10,'d',430,390],['xd1-20','xTool','D1 Pro 20 W',20,'d',430,390],
@@ -24,7 +24,7 @@ window.LASERS=[
 ['om-20','OMTech','Galvo 20 W fibre',20,'f',110,110],['om-30','OMTech','Galvo 30 W fibre',30,'f',150,150],['om-50','OMTech','Galvo 50 W fibre',50,'f',150,150],['om-m60','OMTech','MOPA 60 W fibre',60,'f',150,150,'mopa'],
 ['om-m80','OMTech','MOPA 80 W fibre',80,'f',175,175,'mopa'],['mp-20','Monport','GM 20 W fibre',20,'f',110,110],['mp-30','Monport','GM 30 W fibre',30,'f',150,150],['mp-50','Monport','GM 50 W fibre',50,'f',150,150],
 ['mp-m30','Monport','GM MOPA 30 W fibre',30,'f',175,175,'mopa'],['mp-m60','Monport','GM / GPro MOPA 60 W fibre',60,'f',175,175,'mopa'],['mp-gt50','Monport','GT 50 W fibre',50,'f',200,200],['lp5','LaserPecker','LP5, fibre 20 W',20,'f',100,100],
-['fx-20','FLUX','Promark 20 W fibre',20,'f',110,110],['fx-m20','FLUX','Promark MOPA 20 W fibre',20,'f',110,110,'mopa'],['fx-m60','FLUX','Promark MOPA 60 W fibre',60,'f',220,220,'mopa'],['fx-m100','FLUX','Promark MOPA 100 W fibre',100,'f',220,220,'mopa'],
+['fx-b2','FLUX','beamo II 30 W CO2',30,'c',360,240],['fx-b2i','FLUX','beamo II IR 2 W',2,'i',270,190],['fx-20','FLUX','Promark 20 W fibre',20,'f',110,110],['fx-m20','FLUX','Promark MOPA 20 W fibre',20,'f',110,110,'mopa'],['fx-m60','FLUX','Promark MOPA 60 W fibre',60,'f',220,220,'mopa'],['fx-m100','FLUX','Promark MOPA 100 W fibre',100,'f',220,220,'mopa'],
 ['af-20','Autre laser fibre','20 W fibre',20,'f',110,110],['af-30','Autre laser fibre','30 W fibre',30,'f',150,150],['af-50','Autre laser fibre','50 W fibre',50,'f',150,150],['af-m20','Autre laser fibre','MOPA 20 W fibre',20,'f',110,110,'mopa'],
 ['af-m30','Autre laser fibre','MOPA 30 W fibre',30,'f',150,150,'mopa'],['af-m60','Autre laser fibre','MOPA 60 W fibre',60,'f',175,175,'mopa'],['af-m100','Autre laser fibre','MOPA 100 W fibre',100,'f',175,175,'mopa'],['af-m200','Autre laser fibre','MOPA 200 W fibre',200,'f',175,175,'mopa']];
 // Réglages de départ en 3 mm. s : vitesse de gravure, m/p : puissance MDF/contreplaqué, l : traits, c : découpe [MDF, passages, contreplaqué, passages], cp : puissance de découpe [MDF, contreplaqué], max : épaisseur conseillée
@@ -36,7 +36,7 @@ window.PUISSANCES={d:[
 {w:33,s:6000,m:30,p:25,l:[3000,22],c:[450,2,500,1],cp:[100,100],max:8},
 {w:40,s:6000,m:22,p:20,l:[3000,17],c:[500,1,600,1],cp:[100,100],max:10},
 {w:60,s:6000,m:15,p:13,l:[3000,12],c:[650,1,800,1],cp:[100,100],max:12}],
-c:[{w:40,s:15000,m:28,p:25,l:[6000,15],c:[750,1,1000,1],cp:[75,70],max:6},
+c:[{w:30,s:15000,m:37,p:33,l:[6000,20],c:[600,1,800,1],cp:[85,80],max:5},{w:40,s:15000,m:28,p:25,l:[6000,15],c:[750,1,1000,1],cp:[75,70],max:6},
 {w:55,s:18000,m:22,p:20,l:[6000,12],c:[1080,1,1500,1],cp:[65,55],max:10},
 {w:80,s:18000,m:15,p:14,l:[6000,10],c:[1500,1,2000,1],cp:[65,55],max:12}],
 i:[{w:1.2,max:99}],u:[{w:5,max:99},{w:10,max:99}],f:[{w:20,max:99},{w:60,max:99}]};
