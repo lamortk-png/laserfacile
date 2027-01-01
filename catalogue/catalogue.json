@@ -4,6 +4,30 @@
  "ordre": {},
  "ajouts": [
   {
+   "id": "xmyd66lb1",
+   "t": {
+    "fr": "bonhomme neige boite"
+   },
+   "d": {
+    "fr": "Un boite avec couvercle"
+   },
+   "n": 1,
+   "m": "",
+   "fa": [
+    "noel"
+   ],
+   "img": "ajouts/xmyd66lb1-66lb1.png",
+   "f": [
+    [
+     "lbrn2",
+     "ajouts/xmyd66lb1-66lb1-lbrn2.xml",
+     "bonhomme-neige-boite.lbrn2"
+    ]
+   ],
+   "m3": "ajouts/xmyd66lb1-66lb1-3d.txt",
+   "mo": 1
+  },
+  {
    "id": "xmycx12vz",
    "t": {
     "fr": "Maisonnette à cheminée",
