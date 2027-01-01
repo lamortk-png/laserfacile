@@ -6,10 +6,16 @@
   {
    "id": "xmycx12vz",
    "t": {
-    "fr": "maisonnette cheminee"
+    "fr": "Maisonnette à cheminée",
+    "en": "Cottage with a chimney",
+    "de": "Häuschen mit Kamin",
+    "nl": "Huisje met schoorsteen"
    },
    "d": {
-    "fr": "Une maisonette toute simple"
+    "fr": "Une maisonnette toute simple",
+    "en": "A simple little house",
+    "de": "Ein ganz einfaches Häuschen",
+    "nl": "Een heel eenvoudig huisje"
    },
    "n": 1,
    "m": "",
@@ -24,12 +30,8 @@
      "maisonnette-cheminee.lbrn2"
     ]
    ],
-<<<<<<< Updated upstream
-   "m3": "ajouts/xmycx12vz-x12vz-3d.txt"
-=======
-   "m3": "ajouts/xmycvgm8e-m3b-3d.txt",
+   "m3": "ajouts/xmycx12vz-m3b-3d.txt",
    "mo": 1
->>>>>>> Stashed changes
   }
  ],
  "modifs": {
