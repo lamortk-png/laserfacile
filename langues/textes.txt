@@ -8808,3 +8808,5 @@ Site Internet|Website|Website|Website
 Adresse|Address|Adresse|Adres
 Métal, laser fibre, carte de visite, QR, vCard, contact, société, aluminium, inox, carte|Metal, fibre laser, business card, QR, vCard, contact, company, aluminium, stainless steel, card|Metall, Faserlaser, Visitenkarte, QR, vCard, Kontakt, Firma, Aluminium, Edelstahl, Karte|Metaal, fiberlaser, visitekaartje, QR, vCard, contact, bedrijf, aluminium, rvs, kaart
 Le guide complet|The complete guide|Die komplette Anleitung|De complete handleiding
+Votre laser ne marche pas avec LightBurn : ouvrez ce fichier dans le logiciel de votre machine.|Your laser does not work with LightBurn: open this file in your machine's own software.|Ihr Laser funktioniert nicht mit LightBurn: Öffnen Sie diese Datei in der Software Ihrer Maschine.|Je laser werkt niet met LightBurn: open dit bestand in de software van je machine.
+Le noir se grave, le bleu se trace, le rouge se découpe.|Black is engraved, blue is scored, red is cut.|Schwarz wird graviert, Blau angeritzt, Rot geschnitten.|Zwart wordt gegraveerd, blauw gelijnd, rood gesneden.

@@ -3804,7 +3804,7 @@
       ],
       [
        "SVG",
-       "Pour un autre logiciel de laser, ou pour retoucher le dessin. Vous mettez vous-même les vitesses."
+       "Pour un autre logiciel de laser, ou pour retoucher le dessin. Vous mettez vous-même les vitesses. C’est le format à prendre pour les machines qui n’acceptent pas LightBurn, comme la xTool M2."
       ],
       [
        "DXF",
@@ -4289,7 +4289,7 @@
       ],
       [
        "SVG",
-       "For other laser software, or to edit the drawing. You enter the speeds yourself."
+       "For other laser software, or to edit the drawing. You enter the speeds yourself. This is the one to use for machines that do not accept LightBurn, such as the xTool M2."
       ],
       [
        "DXF",
@@ -4774,7 +4774,7 @@
       ],
       [
        "SVG",
-       "Für andere Lasersoftware oder zum Bearbeiten. Die Geschwindigkeiten tragen Sie selbst ein."
+       "Für andere Lasersoftware oder zum Bearbeiten. Die Geschwindigkeiten tragen Sie selbst ein. Nehmen Sie dieses Format für Maschinen, die LightBurn nicht annehmen, etwa den xTool M2."
       ],
       [
        "DXF",
@@ -5259,7 +5259,7 @@
       ],
       [
        "SVG",
-       "Voor andere lasersoftware, of om de tekening te bewerken. De snelheden vul je zelf in."
+       "Voor andere lasersoftware, of om de tekening te bewerken. De snelheden vul je zelf in. Neem dit formaat voor machines die niet met LightBurn werken, zoals de xTool M2."
       ],
       [
        "DXF",
