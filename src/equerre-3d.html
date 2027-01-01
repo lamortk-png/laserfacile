@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Équerre de collage</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'equerre-3d',titre:'Équerre de collage',intro:'Elle tient deux panneaux de bois à angle droit pendant que la colle sèche. Le coin est creusé : la colle ne touche pas le plastique.',bois:true,
+champs:[{id:'l',l:'Longueur des bras (mm)',t:'num',min:30,max:120,step:1,v:46},{id:'p',l:'Profondeur de la rainure (mm)',t:'num',min:8,max:40,step:1,v:15}],
+aide:['Il en faut deux pour un coin, huit pour une boîte entière.','Montez à sec d\'abord, puis collez et glissez une équerre en haut et une en bas du coin.','Retirez-les quand la colle est prise, avant qu\'elle soit tout à fait dure.'],vue:[.6,.75,1],
+faire(v,I){const g=I.ep+I.jb,e=5,L=v.l,f=3,H=f+v.p,c=e+g/2;let b=rr(L/2,L/2,L,L,4);const k=e+g+12;if(k<L-4)b=diff(b,offset(offset([box2(k,k,L+30,L+30)],-4),4));const r=union([box2(e,e,L+1,e+g)],[box2(e,e,e+g,L+1)]),R=Math.min(g/2+2.55,c-2.2);
+ return{ops:[{p:b,h:H},...entree(r,f,H),{p:circ(c,c,2*R),z:f,h:H,moins:1},{p:circ(c,c,Math.max(3,g+1)),z:-1,h:9,moins:1}]}}});
+</script></body></html>

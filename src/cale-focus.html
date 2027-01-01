@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Cale de mise au point</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'cale-focus',titre:'Cale de mise au point',intro:'Posez-la sur le bois, descendez la tête du laser jusqu\'à la toucher : la distance est bonne à chaque fois.',
+champs:[{id:'h',l:'Distance à régler (mm)',t:'num',min:2,max:100,step:.1,v:20},{id:'l',l:'Largeur (mm)',t:'num',min:14,max:60,step:1,v:24},{id:'tr',l:'Trou pour l\'accrocher',t:'check',v:true}],
+fichier:v=>'cale-'+v.h+'-mm',
+aide:['La bonne distance est dans la notice de votre laser. Elle se mesure sous la tête, à l\'endroit que la notice indique.','Retirez toujours la cale avant de lancer le laser.','Mesurez la cale imprimée au pied à coulisse : si elle est un peu trop haute ou trop basse, corrigez la distance ici.'],
+faire(v){const n=String(v.h).replace('.',document.documentElement.lang==='en'?'.':','),w=v.l,L=w+(v.tr?10:0),q=[{p:rr(0,0,L,w,3),h:v.h},{p:mot(n,v.tr?-5:0,0,w*.78,w*.4),z:v.h-.6,h:2,moins:1}];if(v.tr)q.push({p:circ(L/2-6.5,0,5),z:-1,h:v.h+5,moins:1});return{ops:q}}});
+</script></body></html>

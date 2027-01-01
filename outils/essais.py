@@ -18,10 +18,10 @@ with sync_playwright() as p:
                 f=[t[max(0,m.start()-25):m.end()+25].replace('\n',' ') for m in FR.finditer(t)]
                 f=[y for y in f if not(c=='nl' and re.search(r'\b(et|sur|de la)\b',y) is None and False)]
                 if f:print(c,k,f[:4])
-            go=g.query_selector('#go')
+            g.wait_for_timeout(1500) if g.query_selector('#i-ma') else 0;go=g.query_selector('#go')
             if go and not go.is_disabled():
                 with g.expect_download() as d:go.click()
-                q=f'{S}/{c}-{d.value.suggested_filename}';d.value.save_as(q);X.parse(q)
+                q=f'{S}/{c}-{d.value.suggested_filename}';d.value.save_as(q);b_=open(q,'rb').read() if q.endswith('.stl') else None;assert b_ is None or len(b_)>484 and len(b_)==84+50*int.from_bytes(b_[80:84],'little'),q;b_ or X.parse(q)
                 if k in('photo','boites','boules-noel'):print('  ',c,d.value.suggested_filename,re.findall('<name Value="([^"]*)"',open(q).read())[:3],'|',g.inner_text('#cpt,#count'))
             elif go:print('BLOQUÉ',c,k,g.inner_text('#warn'))
             g.screenshot(path=f'{S}/p-{c}-{k}.png')

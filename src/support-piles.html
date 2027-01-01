@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Support pour boîtier à piles</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'support-piles',titre:'Support pour boîtier à piles',intro:'Le boîtier de votre guirlande se range dedans, vissé ou collé derrière le modèle. Mesurez votre boîtier, le support prend sa taille.',jeu:true,
+champs:[{h:'Votre boîtier'},{id:'l',l:'Longueur (mm)',t:'num',min:20,max:180,step:.5,v:75},{id:'p',l:'Largeur (mm)',t:'num',min:12,max:120,step:.5,v:40},{id:'e',l:'Épaisseur (mm)',t:'num',min:6,max:60,step:.5,v:22},{id:'f',l:'Le fil sort',t:'sel',v:'bout',o:[['bout','Par un petit côté'],['cote','Par un grand côté']]},{h:'Le support'},{id:'vis',l:'Pattes avec trous de vis',t:'check',v:true},{id:'o',l:'Encoche pour les doigts',t:'check',v:true}],
+aide:['Mesurez le boîtier à l\'endroit le plus large, bouton et vis compris.','Posez l\'interrupteur vers le dessus : il doit rester accessible.','Le boîtier à piles se change sans rien démonter.'],
+faire(v,I){const j=I.jp,w=v.l+2*j,d=v.p+2*j,H=2+Math.max(6,v.e*.7),m=2.2,q=[{p:rr(0,0,w+2*m,d+2*m,3),h:H}];if(v.vis)for(const s of[-1,1])q.push({p:rr(s*(w/2+m+4),0,18,16,4),h:3});
+ q.push(...entree(rr(0,0,w,d,1),2,H));if(v.vis)for(const s of[-1,1]){const x=s*(w/2+m+7.5);q.push({p:circ(x,0,3.6),z:-1,h:6,moins:1},{p:circ(x,0,7),z:3,h:H,moins:1})}
+ const c=v.f==='cote';q.push({p:c?[box2(-w/2+6,d/2-1,-w/2+11,d/2+m+1)]:[box2(w/2-1,-d/2+2,w/2+m+1,-d/2+7)],z:4,h:H,moins:1});if(v.o){const k=Math.min(24,w*.4);q.push({p:[[[-k/2,H*.45+3],[k/2,H*.45+3],[k/2+6,H+2],[-k/2-6,H+2]]],h:d+2*m+20,m:[90,0,0],d:[0,d/2+m+10,0],moins:1})}return{ops:q}}});
+</script></body></html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Mât pour guirlande LED</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'mat-led',titre:'Mât pour guirlande LED',intro:'Il se place dans une maison ou une lanterne. On enroule la guirlande à fil fin dans les crans, et la lumière se répartit bien.',
+champs:[{id:'h',l:'Hauteur (mm)',t:'num',min:35,max:200,step:1,v:75},{id:'d',l:'Largeur du pied (mm)',t:'num',min:30,max:120,step:1,v:44}],
+aide:['Mesurez la hauteur libre dans le modèle avant de choisir celle du mât.','Commencez par le bas, et passez le fil dans l\'encoche du pied pour qu\'il ne tire pas.','Les quatre trous servent à le visser. Un point de colle suffit aussi.','Uniquement des LED : jamais de vraie bougie, ni d\'ampoule qui chauffe.'],regl:()=>['Une bordure autour du pied (« brim »), car la pièce est haute et fine.'],vue:[-.9,.45,1],
+faire(v){const H=v.h,a=[0,90,180,270],ai=a.reduce((s,d)=>union(s,rot([box2(-1.6,-1.6,11,1.6)],d*Math.PI/180)),circ(0,0,8)),q=[{p:circ(0,0,v.d),h:3},{p:ai,h:H}],cr=[[8.6,0],[11.2,-2.6],[11.2,4.2],[8.6,1.2]];
+ for(let k=0;;k++){const z0=12+k*9;if(z0+12>H)break;a.forEach((d,i)=>{const z=z0+i*2.25;if(z+4.5<H)q.push({p:[cr],h:6,m:[90,0,0],d:[0,3,z],r:d,moins:1})})}
+ for(const d of[45,135,225,315])q.push({p:rot(circ(v.d/2-5.5,0,3.6),d*Math.PI/180),z:-1,h:9,moins:1});q.push({p:[box2(v.d/2-4.5,-1.3,v.d/2+9,1.3)],z:-1,h:5,moins:1});return{ops:q}}});
+</script></body></html>

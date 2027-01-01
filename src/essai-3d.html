@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Pièce d'essai pour l'impression 3D</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'essai-3d',titre:'Pièce d\'essai pour l\'impression 3D',intro:'Elle mesure le jeu de votre imprimante : entre deux pièces en plastique, et avec votre bois. À faire une seule fois.',bois:true,
+champs:[{id:'quoi',l:'Que voulez-vous essayer ?',t:'sel',v:'tout',full:true,o:[['tout','Les deux essais'],['plastique','Plastique dans plastique'],['bois','Votre bois dans une fente']]}],
+aide:v=>[...(v.quoi!=='bois'?['Essayez le bouchon carré dans les cinq trous. Gardez le plus petit où il entre à la main sans forcer, et écrivez son chiffre dans « Jeu entre deux pièces ».']:[]),...(v.quoi!=='plastique'?['Glissez une chute de votre bois dans les fentes. Gardez celle qui tient bien sans forcer, et écrivez son chiffre dans « Jeu pour le bois ».']:[]),'Les autres pièces du site reprennent ces deux chiffres.'],jeu:true,bois:true,
+faire(v,I){const q=[],n=x=>(document.documentElement.lang==='en'?String(x):String(x).replace('.',',')),a=v.quoi!=='bois',b=v.quoi!=='plastique';
+ if(a){const y=b?30:0;q.push({p:rr(46,y+13.5,92,27,3),h:6});[.1,.2,.3,.4,.5].forEach((j,i)=>{const c=rect(11+i*17.5,y+17,10+j,10+j);q.push({p:c,z:-1,h:8,moins:1},{p:offset(c,.4),z:-1,h:1.4,moins:1},{p:mot(n(j),11+i*17.5,y+6,11,5),z:5.4,h:1,moins:1})});
+  const Y=y+42;q.push({p:rr(46,Y,18,18,3),h:4});q.push({p:rect(46,Y,10,10),h:17});for(let i=0;i<4;i++)q.push({p:rect(46,Y,10-(i+1)*.5,10-(i+1)*.5),h:17.25+i*.25})}
+ if(b){const J=[-.2,0,.1,.2,.3,.4,.6];let c=rr(47,12,94,24,3);J.forEach((j,i)=>{const x=11+i*12,f=I.ep+j;c=diff(c,[box2(x-f/2,11,x+f/2,30),[[x-f/2,23],[x+f/2,23],[x+f/2+.8,24.1],[x-f/2-.8,24.1]]])});q.push({p:c,h:6});J.forEach((j,i)=>q.push({p:mot(n(j),11+i*12,5.5,9.5,4.6),z:5.4,h:1,moins:1}))}
+ return{ops:q}}});
+</script></body></html>

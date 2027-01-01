@@ -687,7 +687,16 @@ const OUTILS=[["Schenken und dekorieren",[['maison',"dekohaus.html","Dekohaus","
 ['etiquettes',"reststueck-etiketten.html","Etiketten für Reststücke","Material, Dicke und bewährte Einstellung",1,"Ein Reststück Ihres Materials",0,"Aufbewahrung, Geschwindigkeit, Leistung, Platte, Werkstatt"],
 ['pochoir',"schablone.html","Wiederverwendbare Schablone","Ein Wort oder Motiv zum Malen",1,"MDF, 2 bis 3 mm",0,"Logo, Name, Kiste, Paket, Farbe, markieren"],
 ['telechargements',"kostenlose-downloads.html","Kostenlose Downloads","LightBurn-Einstellungen, Tests und SVG-Motive",0,'',0,"Download, kostenlos, clb, Materialbibliothek, Einstellung, Geschwindigkeit, Leistung, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, Motiv, Alphabet"],
-['conseils',"tipps.html","Tipps","Licht, Holz, Leim, Farbe, Sicherheit",0,'',0,"Hilfe, Anfänger, Rauch, Schutzbrille, Lack, LED"]]]],NIV=['',"Leicht","Mittel","Anspruchsvoll"];
+['conseils',"tipps.html","Tipps","Licht, Holz, Leim, Farbe, Sicherheit",0,'',0,"Hilfe, Anfänger, Rauch, Schutzbrille, Lack, LED"]]],
+["3D-Druck",[
+['essai-3d','essai-3d.html',"Teststück für den 3D-Druck","Das Spiel Ihres Druckers, mit Ihrem Holz",1,'PLA',0,"3D-Drucker, STL, Toleranz, kalibrieren, Ender, Creality, Bambu"],
+['equerre-3d','equerre-3d.html',"Klebewinkel","Zwei Platten im rechten Winkel beim Kleben",1,'PLA',0,"3D-Drucker, STL, rechter Winkel, Kleber, Zwinge, Schachtel, Haus"],
+['mat-led',"led-lichtmast-3d-druck.html","Mast für LED-Lichterkette","Gleichmäßiges Licht im Haus",1,'PLA',0,"3D-Drucker, STL, Licht, Laterne, Draht"],
+['support-piles',"batteriefach-halter-3d-druck.html","Halter für Batteriefach","Passend zu Ihrem Batteriefach",1,'PLA',0,"3D-Drucker, STL, Lichterkette, LED, Batterie"],
+['pied-3d','pied-3d.html',"Fuß für Platten","Eine Holzplatte, die aufrecht steht",1,'PLA',0,"3D-Drucker, STL, Bild, Silhouette, Deko"],
+['porte-cles-3d','porte-cles-3d.html',"Schlüsselanhänger mit Relief","Ein Name in einer oder zwei Farben",1,'PLA',0,"3D-Drucker, STL, Name, Geschenk"],
+['emporte-piece',"ausstechform-3d-druck.html","Ausstechform","Die Form Ihrer Wahl, für Teig",1,'PLA',0,"3D-Drucker, STL, Keks, Kuchen, Salzteig, Ton, Küche"],
+['cale-focus',"fokuslehre-3d-druck.html","Fokuslehre","Jedes Mal der richtige Abstand",1,'PLA',0,"3D-Drucker, STL, Fokus, Höhe, Laser, Einstellung"]]]],NIV=['',"Leicht","Mittel","Anspruchsvoll"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};
 // recherche, collée en haut de chaque page : vide, elle montre tout ; sinon elle filtre par mots
 const plat=t=>String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/ß/g,'ss');

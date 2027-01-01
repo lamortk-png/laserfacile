@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Emporte-pièce</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'emporte-piece',titre:'Emporte-pièce',intro:'Choisissez un dessin : sa forme devient un emporte-pièce pour la pâte à biscuits, la pâte à sel ou l\'argile.',
+champs:[{id:'des',l:'Dessin',t:'sel',v:'sapin',o:A.DESSINS},{id:'t',l:'Hauteur du dessin (mm)',t:'num',min:30,max:150,step:1,v:75},{id:'h',l:'Hauteur des parois (mm)',t:'num',min:8,max:25,step:1,v:14}],
+fichier:v=>'emporte-piece-'+(v.des==='aucun'?'':A.nomD(v.des)),
+aide:['Les rainures d\'une pièce imprimée gardent des restes de pâte. Pour manger les biscuits, posez un film alimentaire sur la pâte avant de couper, et n\'utilisez pas la pièce longtemps.','Lavez-la à la main, à l\'eau tiède : le lave-vaisselle déforme le PLA.','Le bord large est le côté où l\'on appuie.','Sur l\'aperçu, le dessin est à l\'envers : il sera à l\'endroit une fois la pièce retournée sur la pâte.'],vue:[-1.45,.95,1],
+faire(v,I,al){if(v.des==='aucun')return null;let c=A.silhouette(v.des,v.t).cut;c=move(c,0,0).map(r=>r.map(p=>[-p[0],p[1]]).reverse());c=offset(offset(offset(c,1.5),-2.5),1).filter(r=>area(r)>0).sort((a,b)=>area(b)-area(a)).slice(0,1);if(!c.length)return null;const e=I.bu*2+.05,p=offset(c,e),l=offset(c,4.5);return{ops:[{p:l,h:2.4},{p,h:v.h},{p:c,z:-1,h:v.h+5,moins:1}]}}});
+</script></body></html>

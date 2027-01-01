@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Porte-clés en relief</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css"></head><body>
+<script src="../commun/opentype.min.js"></script><script src="../commun/clipper.js"></script><script src="../commun/dessins.js"></script><script src="../commun/motifs.js"></script><script src="../commun/polices.js"></script><script src="lasers.js"></script><script src="matieres.js"></script><script src="atelier.js"></script><script src="../commun/solide.js"></script><script src="imprime.js"></script>
+<script>
+const{box2,union,diff,offset,inter,move,rot,bb,area}=A,{entree,mot,rect,rr,circ}=IMPRIME;
+IMPRIME({id:'porte-cles-3d',titre:'Porte-clés en relief',intro:'Un prénom en relief, avec un fond qui suit les lettres. Facile et rapide : une bonne première pièce.',
+champs:[{id:'txt',l:'Prénom ou texte',t:'text',v:'Emma',maxLength:18},{id:'pol',l:'Écriture',t:'sel',v:'ronde',o:A.POL},{id:'h',l:'Hauteur des lettres (mm)',t:'num',min:6,max:40,step:1,v:13},{id:'bo',l:'Bord autour des lettres (mm)',t:'num',min:1.5,max:8,step:.5,v:3.2},{id:'e',l:'Épaisseur du fond (mm)',t:'num',min:1.2,max:6,step:.2,v:2.4},{id:'r',l:'Relief des lettres (mm)',t:'num',min:.4,max:4,step:.2,v:1.4},{id:'an',l:'Anneau',t:'check',v:true}],
+fichier:v=>'porte-cles-'+v.txt,
+aide:v=>['Pour deux couleurs, mettez une pause à '+String(v.e).replace('.',document.documentElement.lang==='en'?'.':',')+' mm de hauteur dans votre logiciel, et changez le fil à ce moment.','Une écriture fine passe mal en petit : agrandissez-la, ou choisissez « Ronde ».'],vue:[-1.45,1,1],
+faire(v,I,al){const s=String(v.txt||'').trim();if(!s)return null;const M=A.haut(A.glyphs('M',v.pol)),k=v.h/M;let t=A.glyphs(s,v.pol);t=move(t,0,0,k);const b=bb(t);t=move(t,-(b[0]+b[2])/2,-k*M/2,1);const q=bb(t);
+ let f=offset(t,v.bo);f=offset(offset(f,3),-3).filter(r=>area(r)>0);if(f.length>1){f=union(f,[box2(q[0],-v.h*.18,q[2],v.h*.18)])}const x=q[0]-v.bo-2.6;if(v.an)f=union(f,circ(x,0,11.2),[box2(x,-3,q[0]+1,3)]);f=offset(offset(f,2),-2).filter(r=>area(r)>0);
+ const fin=offset(t,-I.bu*.45);if(!fin.length)al.push('Lettres trop fines pour votre buse : agrandissez-les ou changez d\'écriture.');return{ops:[{p:f,h:v.e},...(v.an?[{p:circ(x,0,5.2),z:-1,h:9,moins:1}]:[]),{p:t,z:v.e-.2,h:v.r+.2}],coul:v.e}}});
+</script></body></html>

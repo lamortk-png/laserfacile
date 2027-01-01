@@ -8884,3 +8884,118 @@ Réglette réduite à|Gauge reduced to|Lehre verkürzt auf|Meetlat ingekort tot
 fentes pour tenir sur votre plaque.|slots to fit on your sheet.|Schlitze, damit sie auf Ihre Platte passt.|sleuven om op je plaat te passen.
 Hauteur des textes :|Text height:|Texthöhe:|Teksthoogte:
 mm. Diamètre des trous :|mm. Hole diameter:|mm. Lochdurchmesser:|mm. Diameter van de gaatjes:
+Pièce d'essai pour l'impression 3D|Test piece for 3D printing|Teststück für den 3D-Druck|Teststuk voor 3D-printen
+Le jeu de votre imprimante, avec votre bois|Your printer's clearance, with your wood|Das Spiel Ihres Druckers, mit Ihrem Holz|De speling van je printer, met je eigen hout
+Imprimante 3D, STL, tolérance, calibrer, Ender, Creality, Bambu|3D printer, STL, tolerance, calibrate, Ender, Creality, Bambu|3D-Drucker, STL, Toleranz, kalibrieren, Ender, Creality, Bambu|3D-printer, STL, tolerantie, kalibreren, Ender, Creality, Bambu
+Équerre de collage|Gluing square|Klebewinkel|Lijmhoek
+Deux panneaux bien droits pendant le collage|Two panels held square while gluing|Zwei Platten im rechten Winkel beim Kleben|Twee panelen haaks tijdens het lijmen
+Imprimante 3D, STL, angle droit, colle, serre-joint, boîte, maison|3D printer, STL, right angle, glue, clamp, box, house|3D-Drucker, STL, rechter Winkel, Kleber, Zwinge, Schachtel, Haus|3D-printer, STL, rechte hoek, lijm, klem, doos, huis
+Mât pour guirlande LED|Post for LED string lights|Mast für LED-Lichterkette|Mast voor led-lichtsnoer
+La lumière bien répartie dans une maison|Even light inside a house|Gleichmäßiges Licht im Haus|Goed verdeeld licht in een huisje
+Imprimante 3D, STL, lumière, lanterne, fil|3D printer, STL, light, lantern, wire|3D-Drucker, STL, Licht, Laterne, Draht|3D-printer, STL, licht, lantaarn, draad
+Support pour boîtier à piles|Battery box holder|Halter für Batteriefach|Houder voor batterijbakje
+À la taille de votre boîtier|Sized to fit your battery box|Passend zu Ihrem Batteriefach|Op maat van je batterijbakje
+Imprimante 3D, STL, guirlande, LED, pile|3D printer, STL, string lights, LED, battery|3D-Drucker, STL, Lichterkette, LED, Batterie|3D-printer, STL, lichtsnoer, led, batterij
+Pied pour panneau|Foot for a panel|Fuß für Platten|Voet voor een paneel
+Un panneau de bois qui tient debout|A wooden panel that stands up|Eine Holzplatte, die aufrecht steht|Een houten paneel dat rechtop staat
+Imprimante 3D, STL, tableau, silhouette, décor|3D printer, STL, picture, silhouette, decoration|3D-Drucker, STL, Bild, Silhouette, Deko|3D-printer, STL, schilderij, silhouet, decoratie
+Porte-clés en relief|Raised name key ring|Schlüsselanhänger mit Relief|Sleutelhanger met reliëf
+Un prénom en une ou deux couleurs|A name in one or two colours|Ein Name in einer oder zwei Farben|Een naam in één of twee kleuren
+Imprimante 3D, STL, prénom, cadeau|3D printer, STL, name, gift|3D-Drucker, STL, Name, Geschenk|3D-printer, STL, naam, cadeau
+Emporte-pièce|Cookie cutter|Ausstechform|Uitsteekvorm
+La forme de votre choix, pour la pâte|The shape of your choice, for dough|Die Form Ihrer Wahl, für Teig|De vorm van je keuze, voor deeg
+Imprimante 3D, STL, biscuit, gâteau, pâte à sel, argile, cuisine|3D printer, STL, cookie, cake, salt dough, clay, kitchen|3D-Drucker, STL, Keks, Kuchen, Salzteig, Ton, Küche|3D-printer, STL, koekje, taart, zoutdeeg, klei, keuken
+Cale de mise au point|Focus spacer|Fokuslehre|Focusblokje
+La bonne distance à chaque fois|The right distance every time|Jedes Mal der richtige Abstand|Elke keer de juiste afstand
+Imprimante 3D, STL, focus, hauteur, laser, réglage|3D printer, STL, focus, height, laser, setting|3D-Drucker, STL, Fokus, Höhe, Laser, Einstellung|3D-printer, STL, focus, hoogte, laser, instelling
+Imprimer en 3D|3D printing|3D-Druck|3D-printen
+Impression 3D|3D printing|3D-Druck|3D-printen
+Plastique conseillé|Suggested plastic|Empfohlener Kunststoff|Aanbevolen kunststof
+Nouvelle pièce, pas encore essayée en vrai.|New part, not yet tried for real.|Neues Teil, noch nicht in echt ausprobiert.|Nieuw onderdeel, nog niet in het echt getest.
+Imprimez d'abord|First print|Drucken Sie zuerst|Print eerst
+la pièce d'essai|the test piece|das Teststück|het teststuk
+, pour connaître le jeu de votre imprimante.|, to find out your printer's clearance.|, um das Spiel Ihres Druckers zu kennen.|, om de speling van je printer te kennen.
+Voir le plateau|Show the print bed|Druckbett zeigen|Printbed tonen
+Créer le fichier STL|Create the STL file|STL-Datei erstellen|STL-bestand maken
+Ouvrez-le dans Cura, Creality Print, PrusaSlicer ou Bambu Studio, qui le prépare pour votre imprimante. Les mesures sont en millimètres.|Open it in Cura, Creality Print, PrusaSlicer or Bambu Studio, which prepares it for your printer. Sizes are in millimetres.|Öffnen Sie sie in Cura, Creality Print, PrusaSlicer oder Bambu Studio, um sie für Ihren Drucker vorzubereiten. Alle Maße sind in Millimetern.|Open het in Cura, Creality Print, PrusaSlicer of Bambu Studio, dat het klaarmaakt voor je printer. De maten zijn in millimeter.
+Réglages conseillés|Suggested settings|Empfohlene Einstellungen|Aanbevolen instellingen
+Votre imprimante|Your printer|Ihr Drucker|Je printer
+Autre imprimante|Other printer|Anderer Drucker|Andere printer
+Hauteur possible (mm)|Maximum height (mm)|Maximale Höhe (mm)|Maximale hoogte (mm)
+Buse|Nozzle|Düse|Nozzle
+Épaisseur du bois (mm)|Wood thickness (mm)|Holzdicke (mm)|Dikte van het hout (mm)
+Mesurez-la : un bois de 3 mm fait souvent 2,8 à 3,2 mm.|Measure it: 3 mm wood is often 2.8 to 3.2 mm.|Messen Sie nach: 3-mm-Holz ist oft 2,8 bis 3,2 mm dick.|Meet het na: hout van 3 mm is vaak 2,8 tot 3,2 mm.
+Jeu pour le bois (mm)|Clearance for wood (mm)|Spiel für das Holz (mm)|Speling voor het hout (mm)
+La fente est plus large que le bois de ce chiffre.|The slot is wider than the wood by this amount.|Um diesen Wert ist der Schlitz breiter als das Holz.|De gleuf is zoveel breder dan het hout.
+Jeu entre deux pièces (mm)|Clearance between two parts (mm)|Spiel zwischen zwei Teilen (mm)|Speling tussen twee delen (mm)
+Plus grand si ça serre, plus petit si ça bouge.|Larger if it is tight, smaller if it is loose.|Größer, wenn es klemmt, kleiner, wenn es wackelt.|Groter als het klemt, kleiner als het los zit.
+Cette forme ne peut pas être calculée. Changez un réglage.|This shape cannot be calculated. Change a setting.|Diese Form kann nicht berechnet werden. Ändern Sie eine Einstellung.|Deze vorm kan niet worden berekend. Wijzig een instelling.
+Trop grand pour votre imprimante :|Too big for your printer:|Zu groß für Ihren Drucker:|Te groot voor je printer:
+Votre plateau ne contient pas tout. Dans ce fichier :|Not everything fits on your bed. In this file:|Nicht alles passt auf Ihr Druckbett. In dieser Datei:|Niet alles past op je printbed. In dit bestand:
+g de plastique.|g of plastic.|g Kunststoff.|g kunststof.
+mm, environ|mm, about|mm, etwa|mm, ongeveer
+Rien à imprimer avec ces réglages.|Nothing to print with these settings.|Mit diesen Einstellungen gibt es nichts zu drucken.|Niets om te printen met deze instellingen.
+Plastique :|Plastic:|Kunststoff:|Kunststof:
+Couches de|Layers of|Schichten von|Lagen van
+mm, pour une buse de|mm, for a nozzle of|mm, bei einer Düse von|mm, voor een nozzle van
+Trois parois, remplissage de 15 à 20 %.|Three walls, 15 to 20% infill.|Drei Wände, 15 bis 20 % Füllung.|Drie wanden, 15 tot 20% vulling.
+Sans supports : la pièce est déjà posée dans le bon sens.|No supports: the part already lies the right way.|Ohne Stützen: Das Teil liegt schon richtig.|Zonder support: het onderdeel ligt al goed.
+Regardez l'aperçu des couches dans votre logiciel avant de lancer l'impression.|Check the layer preview in your software before you start printing.|Sehen Sie sich vor dem Druck die Schichtvorschau in Ihrer Software an.|Bekijk de lagen in je software voordat je begint te printen.
+Fichier créé. Ouvrez-le dans votre logiciel d'impression.|File created. Open it in your printing software.|Datei erstellt. Öffnen Sie sie in Ihrer Drucksoftware.|Bestand gemaakt. Open het in je printsoftware.
+Votre navigateur est trop ancien pour calculer cette pièce. Mettez-le à jour, ou prenez-en un autre.|Your browser is too old to calculate this part. Update it, or use another one.|Ihr Browser ist zu alt, um dieses Teil zu berechnen. Aktualisieren Sie ihn oder nehmen Sie einen anderen.|Je browser is te oud om dit onderdeel te berekenen. Werk hem bij of neem een andere.
+Posez-la sur le bois, descendez la tête du laser jusqu'à la toucher : la distance est bonne à chaque fois.|Place it on the wood and lower the laser head until it touches: the right distance every time.|Legen Sie sie auf das Holz und senken Sie den Laserkopf, bis er sie berührt: So stimmt der Abstand jedes Mal.|Leg het op het hout en laat de laserkop zakken tot hij het raakt: elke keer de juiste afstand.
+Distance à régler (mm)|Distance to set (mm)|Einzustellender Abstand (mm)|In te stellen afstand (mm)
+La bonne distance est dans la notice de votre laser. Elle se mesure sous la tête, à l'endroit que la notice indique.|The right distance is in your laser's manual. It is measured under the head, at the point the manual shows.|Der richtige Abstand steht in der Anleitung Ihres Lasers. Gemessen wird unter dem Kopf, an der dort gezeigten Stelle.|De juiste afstand staat in de handleiding van je laser. Meet onder de kop, op de plek die de handleiding aangeeft.
+Retirez toujours la cale avant de lancer le laser.|Always remove the spacer before starting the laser.|Nehmen Sie die Lehre immer weg, bevor Sie den Laser starten.|Haal het blokje altijd weg voordat je de laser start.
+Mesurez la cale imprimée au pied à coulisse : si elle est un peu trop haute ou trop basse, corrigez la distance ici.|Measure the printed spacer with calipers: if it is slightly too tall or too short, correct the distance here.|Messen Sie die gedruckte Lehre mit dem Messschieber: Ist sie etwas zu hoch oder zu niedrig, korrigieren Sie den Abstand hier.|Meet het geprinte blokje met een schuifmaat: is het iets te hoog of te laag, pas dan hier de afstand aan.
+Choisissez un dessin : sa forme devient un emporte-pièce pour la pâte à biscuits, la pâte à sel ou l'argile.|Choose a design: its outline becomes a cutter for cookie dough, salt dough or clay.|Wählen Sie ein Motiv: Seine Form wird zum Ausstecher für Plätzchenteig, Salzteig oder Ton.|Kies een tekening: de vorm wordt een uitsteker voor koekjesdeeg, zoutdeeg of klei.
+Hauteur des parois (mm)|Height of the walls (mm)|Höhe der Wände (mm)|Hoogte van de wanden (mm)
+Les rainures d'une pièce imprimée gardent des restes de pâte. Pour manger les biscuits, posez un film alimentaire sur la pâte avant de couper, et n'utilisez pas la pièce longtemps.|The grooves of a printed part hold bits of dough. If you will eat the cookies, lay cling film over the dough before cutting, and do not keep using the cutter for long.|In den Rillen eines gedruckten Teils bleiben Teigreste hängen. Sollen die Plätzchen gegessen werden, legen Sie vor dem Ausstechen Frischhaltefolie auf den Teig und benutzen Sie die Form nicht lange.|In de groefjes van een geprint onderdeel blijft deeg zitten. Wil je de koekjes eten, leg dan huishoudfolie op het deeg voor je uitsteekt, en gebruik de vorm niet lang.
+Lavez-la à la main, à l'eau tiède : le lave-vaisselle déforme le PLA.|Wash it by hand in lukewarm water: a dishwasher warps PLA.|Waschen Sie sie mit der Hand in lauwarmem Wasser: Die Spülmaschine verformt PLA.|Was hem met de hand in lauw water: de vaatwasser vervormt PLA.
+Le bord large est le côté où l'on appuie.|The wide rim is the side you press on.|Der breite Rand ist die Seite, auf die man drückt.|De brede rand is de kant waarop je drukt.
+Sur l'aperçu, le dessin est à l'envers : il sera à l'endroit une fois la pièce retournée sur la pâte.|In the preview the design is mirrored: it will be the right way round once the cutter is turned over onto the dough.|In der Vorschau ist das Motiv gespiegelt: Umgedreht auf dem Teig stimmt es wieder.|In het voorbeeld staat de tekening in spiegelbeeld: omgedraaid op het deeg klopt hij weer.
+Elle tient deux panneaux de bois à angle droit pendant que la colle sèche. Le coin est creusé : la colle ne touche pas le plastique.|It holds two wooden panels at a right angle while the glue dries. The corner is hollowed out so the glue does not touch the plastic.|Er hält zwei Holzplatten im rechten Winkel, während der Kleber trocknet. Die Ecke ist ausgespart: Der Kleber berührt den Kunststoff nicht.|Hij houdt twee houten panelen haaks terwijl de lijm droogt. De hoek is uitgehold: de lijm raakt het plastic niet.
+Longueur des bras (mm)|Length of the arms (mm)|Länge der Schenkel (mm)|Lengte van de armen (mm)
+Profondeur de la rainure (mm)|Depth of the groove (mm)|Tiefe der Nut (mm)|Diepte van de groef (mm)
+Il en faut deux pour un coin, huit pour une boîte entière.|You need two for one corner, eight for a whole box.|Zwei Stück für eine Ecke, acht für eine ganze Schachtel.|Je hebt er twee nodig voor één hoek, acht voor een hele doos.
+Montez à sec d'abord, puis collez et glissez une équerre en haut et une en bas du coin.|Assemble dry first, then glue and slide one square onto the top and one onto the bottom of the corner.|Erst trocken zusammenbauen, dann kleben und je einen Winkel oben und unten auf die Ecke stecken.|Zet het eerst droog in elkaar, lijm daarna en schuif een hoek boven en een onder op de hoek.
+Retirez-les quand la colle est prise, avant qu'elle soit tout à fait dure.|Remove them once the glue has set, before it is fully hard.|Nehmen Sie sie ab, wenn der Kleber angezogen hat, bevor er ganz hart ist.|Haal ze weg als de lijm houdt, voordat hij helemaal hard is.
+Elle mesure le jeu de votre imprimante : entre deux pièces en plastique, et avec votre bois. À faire une seule fois.|It measures your printer's clearance: between two plastic parts, and with your wood. You only need to do it once.|Es misst das Spiel Ihres Druckers: zwischen zwei Kunststoffteilen und mit Ihrem Holz. Einmal genügt.|Het meet de speling van je printer: tussen twee plastic delen en met je hout. Eén keer is genoeg.
+Que voulez-vous essayer ?|What do you want to test?|Was möchten Sie testen?|Wat wil je testen?
+Les deux essais|Both tests|Beide Tests|Beide tests
+Plastique dans plastique|Plastic into plastic|Kunststoff in Kunststoff|Plastic in plastic
+Votre bois dans une fente|Your wood in a slot|Ihr Holz in einem Schlitz|Je hout in een gleuf
+Essayez le bouchon carré dans les cinq trous. Gardez le plus petit où il entre à la main sans forcer, et écrivez son chiffre dans « Jeu entre deux pièces ».|Try the square plug in the five holes. Keep the smallest one it enters by hand without force, and write its number in “Clearance between two parts”.|Probieren Sie den quadratischen Stopfen in den fünf Löchern. Nehmen Sie das kleinste, in das er von Hand ohne Kraft passt, und tragen Sie die Zahl bei „Spiel zwischen zwei Teilen“ ein.|Probeer de vierkante stop in de vijf gaten. Kies het kleinste waar hij met de hand zonder kracht in gaat, en vul dat getal in bij ‘Speling tussen twee delen’.
+Glissez une chute de votre bois dans les fentes. Gardez celle qui tient bien sans forcer, et écrivez son chiffre dans « Jeu pour le bois ».|Slide a scrap of your wood into the slots. Keep the one that holds well without force, and write its number in “Clearance for wood”.|Schieben Sie einen Rest Ihres Holzes in die Schlitze. Nehmen Sie den, der ohne Kraft gut hält, und tragen Sie die Zahl bei „Spiel für das Holz“ ein.|Schuif een restje van je hout in de gleuven. Kies de gleuf die goed houdt zonder kracht, en vul dat getal in bij ‘Speling voor het hout’.
+Les autres pièces du site reprennent ces deux chiffres.|The other parts on the site use these two numbers.|Die anderen Teile der Seite übernehmen diese beiden Zahlen.|De andere onderdelen op de site nemen deze twee getallen over.
+Il se place dans une maison ou une lanterne. On enroule la guirlande à fil fin dans les crans, et la lumière se répartit bien.|It goes inside a house or a lantern. Wind the thin-wire string lights through the notches and the light spreads evenly.|Er steht in einem Haus oder einer Laterne. Die Lichterkette mit dünnem Draht wird in die Kerben gewickelt, das Licht verteilt sich gut.|Hij staat in een huisje of een lantaarn. Wikkel het lichtsnoer met dun draad in de inkepingen en het licht verdeelt zich goed.
+Largeur du pied (mm)|Width of the foot (mm)|Breite des Fußes (mm)|Breedte van de voet (mm)
+Mesurez la hauteur libre dans le modèle avant de choisir celle du mât.|Measure the free height inside the model before choosing the height of the post.|Messen Sie die freie Höhe im Modell, bevor Sie die Höhe des Mastes wählen.|Meet de vrije hoogte in het model voordat je de hoogte van de mast kiest.
+Commencez par le bas, et passez le fil dans l'encoche du pied pour qu'il ne tire pas.|Start at the bottom, and run the wire through the notch in the foot so it does not pull.|Beginnen Sie unten und führen Sie den Draht durch die Kerbe im Fuß, damit er nicht zieht.|Begin onderaan en leid de draad door de inkeping in de voet, zodat hij niet trekt.
+Les quatre trous servent à le visser. Un point de colle suffit aussi.|The four holes are for screws. A dab of glue works too.|Die vier Löcher sind für Schrauben. Ein Tropfen Kleber genügt auch.|De vier gaten zijn voor schroeven. Een druppel lijm kan ook.
+Une bordure autour du pied (« brim »), car la pièce est haute et fine.|A brim around the foot, because the part is tall and thin.|Ein Rand um den Fuß („Brim“), weil das Teil hoch und schmal ist.|Een rand om de voet (‘brim’), want het onderdeel is hoog en smal.
+Un panneau de bois se glisse dans la fente et tient debout : tableau, décor, plaque gravée ou silhouette.|A wooden panel slides into the slot and stands up: picture, decoration, engraved plaque or silhouette.|Eine Holzplatte wird in den Schlitz geschoben und steht: Bild, Deko, graviertes Schild oder Silhouette.|Een houten paneel schuift in de gleuf en blijft staan: schilderij, decoratie, gegraveerd bord of silhouet.
+Hauteur du pied (mm)|Height of the foot (mm)|Höhe des Fußes (mm)|Hoogte van de voet (mm)
+Longueur le long du panneau (mm)|Length along the panel (mm)|Länge entlang der Platte (mm)|Lengte langs het paneel (mm)
+Il en faut deux, un de chaque côté du panneau.|You need two, one at each end of the panel.|Sie brauchen zwei, einen an jedem Ende der Platte.|Je hebt er twee nodig, een aan elk uiteinde van het paneel.
+Pour un grand panneau, prenez un pied plus large : au moins un cinquième de la hauteur du panneau.|For a large panel, use a wider foot: at least one fifth of the panel's height.|Nehmen Sie für eine große Platte einen breiteren Fuß: mindestens ein Fünftel der Plattenhöhe.|Neem voor een groot paneel een bredere voet: minstens een vijfde van de hoogte van het paneel.
+Pied élargi, pour garder des bords solides.|Foot widened, to keep the sides strong.|Fuß verbreitert, damit die Seiten stabil bleiben.|Voet verbreed, zodat de zijkanten stevig blijven.
+Un prénom en relief, avec un fond qui suit les lettres. Facile et rapide : une bonne première pièce.|A raised name on a base that follows the letters. Quick and easy: a good first print.|Ein Name im Relief, mit einem Grund, der den Buchstaben folgt. Einfach und schnell: ein guter erster Druck.|Een naam in reliëf, met een achtergrond die de letters volgt. Makkelijk en snel: een goede eerste print.
+Bord autour des lettres (mm)|Border around the letters (mm)|Rand um die Buchstaben (mm)|Rand om de letters (mm)
+Épaisseur du fond (mm)|Thickness of the base (mm)|Dicke des Grundes (mm)|Dikte van de achtergrond (mm)
+Relief des lettres (mm)|Height of the relief (mm)|Relief der Buchstaben (mm)|Reliëf van de letters (mm)
+Pour deux couleurs, mettez une pause à|For two colours, add a pause at|Für zwei Farben legen Sie eine Pause bei|Voor twee kleuren zet je een pauze op
+mm de hauteur dans votre logiciel, et changez le fil à ce moment.|mm height in your software, and change the filament at that point.|mm Höhe in Ihrer Software ein und wechseln dort das Filament.|mm hoogte in je software, en wissel je daar van filament.
+Une écriture fine passe mal en petit : agrandissez-la, ou choisissez « Ronde ».|Thin lettering prints badly when small: make it larger, or choose “Rounded”.|Feine Schrift gelingt klein schlecht: Vergrößern Sie sie oder wählen Sie „Rund“.|Een fijn lettertype lukt klein niet goed: maak het groter of kies ‘Rond’.
+Lettres trop fines pour votre buse : agrandissez-les ou changez d'écriture.|Letters too thin for your nozzle: make them larger or change the lettering.|Buchstaben zu fein für Ihre Düse: Vergrößern Sie sie oder wählen Sie eine andere Schrift.|Letters te dun voor je nozzle: maak ze groter of kies een ander lettertype.
+Le boîtier de votre guirlande se range dedans, vissé ou collé derrière le modèle. Mesurez votre boîtier, le support prend sa taille.|Your string lights' battery box sits inside, screwed or glued behind the model. Measure your box and the holder takes its size.|Das Batteriefach Ihrer Lichterkette sitzt darin, hinter dem Modell angeschraubt oder geklebt. Messen Sie es, der Halter passt sich an.|Het batterijbakje van je lichtsnoer zit erin, achter het model geschroefd of gelijmd. Meet je bakje, de houder neemt de maat over.
+Votre boîtier|Your battery box|Ihr Batteriefach|Je batterijbakje
+Épaisseur (mm)|Thickness (mm)|Dicke (mm)|Dikte (mm)
+Le fil sort|The wire comes out|Das Kabel kommt heraus|De draad komt eruit
+Par un petit côté|On a short side|An einer kurzen Seite|Aan een korte kant
+Par un grand côté|On a long side|An einer langen Seite|Aan een lange kant
+Pattes avec trous de vis|Tabs with screw holes|Laschen mit Schraublöchern|Lipjes met schroefgaten
+Encoche pour les doigts|Finger notch|Griffmulde|Uitsparing voor de vingers
+Mesurez le boîtier à l'endroit le plus large, bouton et vis compris.|Measure the box at its widest point, including switch and screws.|Messen Sie das Fach an der breitesten Stelle, mit Schalter und Schrauben.|Meet het bakje op het breedste punt, met schakelaar en schroeven.
+Posez l'interrupteur vers le dessus : il doit rester accessible.|Keep the switch facing up, so you can reach it.|Legen Sie den Schalter nach oben: Er muss erreichbar bleiben.|Leg de schakelaar naar boven: je moet erbij kunnen.
+Le boîtier à piles se change sans rien démonter.|The battery box can be changed without taking anything apart.|Das Batteriefach lässt sich wechseln, ohne etwas zu zerlegen.|Het batterijbakje kun je wisselen zonder iets te demonteren.
