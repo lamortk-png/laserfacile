@@ -23,7 +23,7 @@ function script(s,c,f){let o='',i=0;for(const n of js(s).sort((a,b)=>a.s-b.s)){
   if(/\$\($/.test(s.slice(0,n.s)))continue;let r=n.v;const low=/^[a-zéèà]+$/.test(n.v.trim());
   const cle=(f==='atelier.js'&&(n.v==='Contreplaqué'||n.v==='MDF'))||(f==='matieres.js'&&/[{]n:$/.test(s.slice(0,n.s))&&!/TYPES=\{[^\n]*$/.test(s.slice(0,n.s).split('\n').pop()));
   if(cle)continue;
-  if(low&&n.k==='l'&&!['pièces','pièce','plaques','plaque','boules','boule','diode','fibre'].includes(n.v))continue;
+  if(low&&n.k==='l'&&!['pièces','pièce','plaques','plaque','boules','boule','diode','fibre','infrarouge'].includes(n.v))continue;
   r=pages(texte(r,c,f),c).replace(/href="([a-z-]+\.html(?:#\w+)?)"/g,(m,h)=>`href="${pages(h,c)}"`);if(f==='lasers.js'&&c!=='fr')r=r.replace(/\bfibre\b/,D[c].get('fibre'));
   if(r===n.v)continue;o+=s.slice(i,n.s)+(n.k==='l'?JSON.stringify(r).replace(/<\//g,'<\\/'):r.replace(/\\/g,'\\\\').replace(/`/g,'\\`').replace(/\$\{/g,'\\${'));i=n.e}
  return o+s.slice(i)}

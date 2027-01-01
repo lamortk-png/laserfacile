@@ -8865,3 +8865,8 @@ Posez les pans du toit sur les tenons. Ne les collez pas si vous voulez pouvoir 
 Terminez par cette pièce : collez-la sur le dessus.|Finish with this part: glue it on top.|Zum Schluss dieses Teil: Kleben Sie es oben auf.|Eindig met dit onderdeel: lijm het bovenop.
 Petite pièce|Small part|Kleines Teil|Klein onderdeel
 Taille, textes, lumières, épaisseur du bois : le fichier se refait pour votre laser. La notice de montage est comprise.|Size, texts, lights, wood thickness: the file is rebuilt for your laser. Assembly instructions included.|Größe, Texte, Lichter, Holzdicke: Die Datei wird für Ihren Laser neu erstellt. Die Montageanleitung ist dabei.|Formaat, teksten, lichtjes, houtdikte: het bestand wordt opnieuw gemaakt voor je laser. De montagehandleiding hoort erbij.
+Infrarouge|Infrared|Infrarot|Infrarood
+infrarouge|infrared|Infrarot|infrarood
+Votre laser pour le métal|Your laser for metal|Ihr Laser für Metall|Je laser voor metaal
+Ce module grave et marque les métaux et certains plastiques ; pour le bois et la découpe, choisissez le module diode.|This module engraves and marks metals and some plastics; for wood and for cutting, choose the diode module.|Dieses Modul graviert und markiert Metalle und einige Kunststoffe; für Holz und zum Schneiden wählen Sie das Diodenmodul.|Deze module graveert en markeert metalen en sommige kunststoffen; kies voor hout en om te snijden de diodemodule.
+Gravure claire ou grise. Nettoyez d’abord à l’alcool et soignez la mise au point.|Light or grey engraving. Clean with alcohol first and take care with the focus.|Helle oder graue Gravur. Reinigen Sie zuerst mit Alkohol und stellen Sie den Fokus sorgfältig ein.|Lichte of grijze gravure. Reinig eerst met alcohol en stel de focus zorgvuldig in.

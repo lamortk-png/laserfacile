@@ -9,7 +9,7 @@ window.LASERS=[
 ['xp2s','xTool','P2 / P2S 55 W CO2',55,'c',600,305],['xx1','xTool','X1 55 W CO2',55,'c',615,320,'non'],['xp3','xTool','P3 80 W CO2',80,'c',915,458,'non'],
 ['wvi-10','WeCreat','Vista 10 W',10,'d',414,290],['wv-20','WeCreat','Vision 20 W',20,'d',420,290],['wvp-45','WeCreat','Vision Pro 45 W',45,'d',500,320],
 ['ss-11','Sculpfun','S30 Ultra 11 W',11,'d',600,600],['ss-22','Sculpfun','S30 Ultra 22 W',22,'d',600,600],['ss-33','Sculpfun','S30 Ultra 33 W',33,'d',600,600],
-['s30-5','Sculpfun','S30 5 W',5,'d',380,385],['s30-10','Sculpfun','S30 Pro 10 W',10,'d',380,385],['s30-20','Sculpfun','S30 Pro Max 20 W',20,'d',370,363],['ss-10','Sculpfun','S10 10 W',10,'d',410,400],['ss9','Sculpfun','S9 5.5 W',5.5,'d',410,415],['ss6p','Sculpfun','S6 Pro 5.5 W',5.5,'d',410,415],
+['s30-5','Sculpfun','S30 5 W',5,'d',380,385],['s30-10','Sculpfun','S30 Pro 10 W',10,'d',380,385],['s30-20','Sculpfun','S30 Pro Max 20 W',20,'d',370,363],['ss-10','Sculpfun','S10 10 W',10,'d',410,400],['ss9','Sculpfun','S9 5.5 W',5.5,'d',410,415],['ss6p','Sculpfun','S6 Pro 5.5 W',5.5,'d',410,415],['sic-12','Sculpfun','iCube Ultra 12 W',12,'d',150,150],['sic-ir','Sculpfun','iCube Ultra IR 1.2 W',1.2,'i',150,135],
 ['ol-10','Ortur','Laser Master 3 10 W',10,'d',400,400],['ol-20','Ortur','Laser Master 3 20 W',20,'d',400,380],['ol-40','Ortur','Laser Master 3 40 W',40,'d',400,380],
 ['ol2-10','Ortur','Laser Master 2 S2 10 W',10,'d',390,410],['tt-55','Twotrees','TTS-55 Pro 5.5 W',5.5,'d',300,300],
 ['as-20','Atomstack','A20 Pro V2 20 W',20,'d',400,365],['as-24','Atomstack','A24 Ultra 24 W',24,'d',365,305],['as-48','Atomstack','A40 Pro V2 48 W',48,'d',385,385],['as-k','Atomstack','Kraft 20 W',20,'d',498,320],['as-5','Atomstack','A5 Pro 5.5 W',5.5,'d',410,400],['as-h','Atomstack','Hurricane 55 W CO2',55,'c',497,299],
@@ -39,4 +39,4 @@ window.PUISSANCES={d:[
 c:[{w:40,s:15000,m:28,p:25,l:[6000,15],c:[750,1,1000,1],cp:[75,70],max:6},
 {w:55,s:18000,m:22,p:20,l:[6000,12],c:[1080,1,1500,1],cp:[65,55],max:10},
 {w:80,s:18000,m:15,p:14,l:[6000,10],c:[1500,1,2000,1],cp:[65,55],max:12}],
-u:[{w:5,max:99},{w:10,max:99}],f:[{w:20,max:99},{w:60,max:99}]};
+i:[{w:1.2,max:99}],u:[{w:5,max:99},{w:10,max:99}],f:[{w:20,max:99},{w:60,max:99}]};

@@ -1,4 +1,4 @@
-// Matières par type de laser. d : diode bleue, c : CO2, u : UV, f : fibre.
+// Matières par type de laser. d : diode bleue, c : CO2, i : infrarouge, u : UV, f : fibre.
 // g : gravure par puissance [watts, puissance %, vitesse mm/s] ; c : découpe [watts, %, mm/s, passages] à l'épaisseur t ; sans c, la matière se grave seulement.
 // iv : intervalle entre les lignes (mm) ; fq : fréquence (kHz) ; co : couleurs de l'aperçu [matière, gravure]
 (()=>{const cuir='Cuir naturel au tannage végétal. Jamais de similicuir : il contient souvent du PVC.',B=['#dcb27a','#56300f'],MET=['#c3c8cc','#3a4147'],ARD=['#444c53','#dde2e5'],VER=['#cfe6ea','#ffffff'];
@@ -30,6 +30,15 @@ c:[{n:'MDF',t:3,bois:1},{n:'Contreplaqué',t:3,bois:1},
 {n:'Ardoise',t:5,g:[[55,30,300],[80,21,300]],co:ARD},
 {n:'Aluminium anodisé',t:1,g:[[55,80,150],[80,56,150]],co:['#343a40','#e3e7ea']},
 {n:'Inox',t:1,g:[[55,100,20],[80,70,20]],co:MET,note:'Seulement avec un produit de marquage : le CO2 ne marque pas l’inox nu, et le métal brillant renvoie le faisceau.'}],
+// i : module infrarouge 1064 nm sur portique (1 à 2 W), sans fréquence à régler. Inox : essai publié sur l'iCube Ultra (100 %, 4000 mm/min) ; plastique : d'après la notice du module IR-2 ; le reste est estimé.
+i:[{n:'Inox',t:1,g:[[1.2,100,66.667]],iv:.03,co:MET,note:'Gravure claire ou grise. Nettoyez d’abord à l’alcool et soignez la mise au point.'},
+{n:'Aluminium anodisé',t:1,g:[[1.2,100,100]],iv:.03,co:['#343a40','#e3e7ea'],note:'Le plus facile : la couleur s’en va et le métal clair apparaît.'},
+{n:'Aluminium brut',t:1,g:[[1.2,100,33.333]],iv:.03,co:['#d2d6d9','#50575d']},
+{n:'Laiton et cuivre',t:1,g:[[1.2,100,25]],iv:.03,co:['#d8b25a','#4d3a12'],note:'Métaux très réfléchissants : gardez le capot fermé ou les bonnes lunettes.'},
+{n:'Titane',t:1,g:[[1.2,100,66.667]],iv:.03,co:['#9ea6ad','#39424d']},
+{n:'Or et argent',t:1,g:[[1.2,100,25]],iv:.03,co:['#e4c878','#5a4414'],note:'Marquage léger. Essayez sur un morceau sans valeur.'},
+{n:'Métal peint',t:1,g:[[1.2,100,100]],iv:.03,co:['#274b6d','#e3e7ea'],note:'Peinture ou laque seulement. Un revêtement plastique inconnu peut contenir du PVC : ne le gravez pas.'},
+{n:'Plastique PP, PE ou PET',t:2,g:[[1.2,100,66.667]],iv:.03,co:['#e9ecef','#3a4147'],note:'Vérifiez la matière avant : jamais de PVC ni de vinyle.'}],
 u:[{n:'Verre',t:3,g:[[5,80,500],[10,45,500]],iv:.02,fq:40,co:VER},
 {n:'Acrylique',t:3,g:[[5,50,800],[10,28,800]],iv:.025,fq:40,co:['#bfe0ee','#ffffff'],note:'Transparent ou coloré.'},
 {n:'Plastique PP, PE ou PET',t:2,g:[[5,50,1000],[10,28,1000]],iv:.03,fq:40,co:['#e9ecef','#3a4147'],note:'Vérifiez la matière avant : jamais de PVC ni de vinyle.'},
@@ -53,5 +62,5 @@ f:[{n:'Inox',t:1,g:[[20,80,500],[30,68,560,35],[50,55,650,40],[60,40,450],[100,3
 {n:'Titane',t:1,g:[[20,60,600],[30,45,600,40],[50,30,600,40],[60,25,600],[100,18,700,40]],iv:.04,fq:40,co:['#9ea6ad','#39424d']},
 {n:'Or et argent',t:1,g:[[20,85,450],[30,62,450,35],[50,40,450,40],[60,35,450],[100,24,500,40]],iv:.025,fq:30,co:['#e4c878','#5a4414'],note:'Marquage léger. Essayez sur un morceau sans valeur.'},
 {n:'Métal peint',t:1,g:[[20,60,1500],[30,42,1500,45],[50,28,1500,50],[60,25,1500],[100,15,1600,50]],iv:.04,fq:40,co:['#274b6d','#e3e7ea'],note:'Peinture ou laque seulement. Un revêtement plastique inconnu peut contenir du PVC : ne le gravez pas.'}]};
-window.TYPES={d:{n:'diode',l:'Diode',lu:'455 nm'},c:{n:'CO2',l:'CO2',lu:'10 600 nm'},u:{n:'UV',l:'UV',lu:'355 nm',ga:1},f:{n:'fibre',l:'Fibre',lu:'1064 nm',ga:1}};
+window.TYPES={d:{n:'diode',l:'Diode',lu:'455 nm'},c:{n:'CO2',l:'CO2',lu:'10 600 nm'},i:{n:'infrarouge',l:'Infrarouge',lu:'1064 nm',gr:1},u:{n:'UV',l:'UV',lu:'355 nm',ga:1},f:{n:'fibre',l:'Fibre',lu:'1064 nm',ga:1}};
 window.DANGER=/pvc|vinyl|simili|sk[aä][iï]|polycarbonate|lexan|\babs\b|t[ée]flon|ptfe|n[ée]opr[èe]ne|poly.?ur[ée]thane|\bpu\b|carbone|fibre de verre|[ée]poxy|r[ée]sine|nylon|polystyr/i})();
