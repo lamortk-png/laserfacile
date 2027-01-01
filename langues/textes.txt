@@ -8878,3 +8878,9 @@ Aimer notre page Facebook|Like our Facebook page|Unsere Facebook-Seite liken|Vin
 Ce modèle vous plaît ? Partagez-le : le site est gratuit, et c'est notre seule récompense.|Do you like this design? Share it: the site is free, and that is our only reward.|Gefällt Ihnen dieses Modell? Teilen Sie es: Die Seite ist kostenlos, und das ist unser einziger Lohn.|Vind je dit model leuk? Deel het: de site is gratis, en dat is onze enige beloning.
 Faites connaître le site|Help spread the word|Empfehlen Sie die Seite weiter|Help de site bekend te maken
 Laser Facile est gratuit et le restera. Le partager est notre seule récompense.|Laser Facile is free and always will be. Sharing it is our only reward.|Laser Facile ist kostenlos und bleibt es. Wenn Sie es teilen, ist das unser einziger Lohn.|Laser Facile is gratis en blijft dat. Het delen is onze enige beloning.
+Essais réduits à|Tests reduced to|Tests verkleinert auf|Tests verkleind tot
+mm pour tenir sur votre plaque.|mm to fit on your sheet.|mm, damit sie auf Ihre Platte passen.|mm om op je plaat te passen.
+Réglette réduite à|Gauge reduced to|Lehre verkürzt auf|Meetlat ingekort tot
+fentes pour tenir sur votre plaque.|slots to fit on your sheet.|Schlitze, damit sie auf Ihre Platte passt.|sleuven om op je plaat te passen.
+Hauteur des textes :|Text height:|Texthöhe:|Teksthoogte:
+mm. Diamètre des trous :|mm. Hole diameter:|mm. Lochdurchmesser:|mm. Diameter van de gaatjes:
