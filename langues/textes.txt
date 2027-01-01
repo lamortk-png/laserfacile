@@ -8870,3 +8870,11 @@ infrarouge|infrared|Infrarot|infrarood
 Votre laser pour le métal|Your laser for metal|Ihr Laser für Metall|Je laser voor metaal
 Ce module grave et marque les métaux et certains plastiques ; pour le bois et la découpe, choisissez l’autre laser de la machine.|This module engraves and marks metals and some plastics; for wood and for cutting, choose the machine’s other laser.|Dieses Modul graviert und markiert Metalle und einige Kunststoffe; für Holz und zum Schneiden wählen Sie den anderen Laser der Maschine.|Deze module graveert en markeert metalen en sommige kunststoffen; kies voor hout en om te snijden de andere laser van de machine.
 Gravure claire ou grise. Nettoyez d’abord à l’alcool et soignez la mise au point.|Light or grey engraving. Clean with alcohol first and take care with the focus.|Helle oder graue Gravur. Reinigen Sie zuerst mit Alkohol und stellen Sie den Fokus sorgfältig ein.|Lichte of grijze gravure. Reinig eerst met alcohol en stel de focus zorgvuldig in.
+Partager|Share|Teilen|Delen
+Mail|Email|E-Mail|Mail
+Copier le lien|Copy link|Link kopieren|Link kopiëren
+Lien copié.|Link copied.|Link kopiert.|Link gekopieerd.
+Aimer notre page Facebook|Like our Facebook page|Unsere Facebook-Seite liken|Vind onze Facebookpagina leuk
+Ce modèle vous plaît ? Partagez-le : le site est gratuit, et c'est notre seule récompense.|Do you like this design? Share it: the site is free, and that is our only reward.|Gefällt Ihnen dieses Modell? Teilen Sie es: Die Seite ist kostenlos, und das ist unser einziger Lohn.|Vind je dit model leuk? Deel het: de site is gratis, en dat is onze enige beloning.
+Faites connaître le site|Help spread the word|Empfehlen Sie die Seite weiter|Help de site bekend te maken
+Laser Facile est gratuit et le restera. Le partager est notre seule récompense.|Laser Facile is free and always will be. Sharing it is our only reward.|Laser Facile ist kostenlos und bleibt es. Wenn Sie es teilen, ist das unser einziger Lohn.|Laser Facile is gratis en blijft dat. Het delen is onze enige beloning.

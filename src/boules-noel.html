@@ -42,7 +42,7 @@ select{-webkit-appearance:none;appearance:none;padding-right:30px;background:#ff
 <div><svg id="big" viewBox="-62 -96 124 152" role="img" aria-label="Aperçu de la boule choisie"></svg>
 <div class="view"><button id="vb" type="button" aria-pressed="true">Gravée</button><button id="vp" type="button" aria-pressed="false">Peinte</button></div>
 <h2 id="gt">Choisir un modèle</h2><div id="th" class="puces"></div><div id="gal"></div><button id="all" type="button">Même modèle pour tous</button></div>
-<div><div style="margin-top:22px"><h1>Boules et œufs à prénoms</h1></div>
+<div><div style="margin-top:22px"><h1>Boules et œufs à prénoms</h1></div><div id="ptb"></div>
 <div class="panel"><div id="rows"></div>
 <button id="add" type="button">Ajouter un prénom</button>
 <p class="note">Prénoms d'exemple à remplacer. Entrée ajoute une ligne ; vous pouvez aussi coller toute une liste.</p>
@@ -187,4 +187,6 @@ function start(){const o=load()||{};if(o.rows&&!Array.isArray(o.rows))delete o.r
  A.bois($('bois'),()=>{lit();for(const k of RG)$(k).value=S[k];render()});S.rows.forEach(r=>{if(!MODELS.some(m=>m[0]===r.m))r.m='noel'});gallery();rows();render()}
 start();A.refait.push(()=>{gallery(thm);render()});
 }
+
+document.getElementById('ptb').innerHTML=A.partager(document.querySelector('h1').textContent);
 </script></body></html>
