@@ -4,7 +4,7 @@
  "ordre": {},
  "ajouts": [
   {
-   "id": "xmycvgm8e",
+   "id": "xmycx12vz",
    "t": {
     "fr": "maisonnette cheminee"
    },
@@ -16,15 +16,15 @@
    "fa": [
     "mai"
    ],
-   "img": "ajouts/xmycvgm8e-m3a.png",
+   "img": "ajouts/xmycx12vz-x12vz.png",
    "f": [
     [
      "lbrn2",
-     "ajouts/xmycvgm8e-vgm8e-lbrn2.xml",
+     "ajouts/xmycx12vz-x12vz-lbrn2.xml",
      "maisonnette-cheminee.lbrn2"
     ]
    ],
-   "m3": "ajouts/xmycvgm8e-m3a-3d.txt"
+   "m3": "ajouts/xmycx12vz-x12vz-3d.txt"
   }
  ],
  "modifs": {
