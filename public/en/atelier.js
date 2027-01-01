@@ -249,7 +249,7 @@ const svg=(b,inner,pad=6,l="Preview")=>`<svg viewBox="${b[0]-pad} ${-b[3]-pad} $
 // ---- page d'un outil
 const $=i=>document.getElementById(i);
 // Langues et pied de page (window.SITE est écrit par la fabrication du site)
-function langues(){const T=window.SITE;if(!T)return null;const s=document.createElement('select');s.className='lg';s.setAttribute('aria-label',T.choix);s.innerHTML=T.l.map(([c,n])=>`<option value="${c}" lang="${c}">${n}</option>`).join('');s.value=document.documentElement.lang;s.onchange=()=>{try{localStorage.setItem('langue',s.value)}catch{}location.href=T.l.find(l=>l[0]===s.value)[2]};return s}
+function langues(){const T=window.SITE;if(!T)return null;const s=document.createElement('select');s.className='lg';s.setAttribute('aria-label',T.choix);s.innerHTML=T.l.map(([c,n])=>`<option value="${c}" lang="${c}">${n}</option>`).join('');s.value=document.documentElement.lang;s.onchange=()=>{try{localStorage.setItem('langue',s.value)}catch{}location.href=T.l.find(l=>l[0]===s.value)[2]+(/[?&]m=/.test(location.search)?location.search:'')};return s}
 function pied(){const T=window.SITE;if(!T||document.querySelector('footer'))return;const f=document.createElement('footer');f.innerHTML=T.pied;document.body.append(f)}
 addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-lg]').forEach(e=>{const c=document.createElement('div');c.style.display='contents';e.before(c);chercher(c);const s=langues();if(s)e.append(s)});pied()});
 // retouches faites depuis la page d'administration : nom, textes, photos et conseils d'un modèle du site

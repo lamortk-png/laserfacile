@@ -8811,3 +8811,27 @@ Le guide complet|The complete guide|Die komplette Anleitung|De complete handleid
 Votre laser ne marche pas avec LightBurn : ouvrez ce fichier dans le logiciel de votre machine.|Your laser does not work with LightBurn: open this file in your machine's own software.|Ihr Laser funktioniert nicht mit LightBurn: Öffnen Sie diese Datei in der Software Ihrer Maschine.|Je laser werkt niet met LightBurn: open dit bestand in de software van je machine.
 Le noir se grave, le bleu se trace, le rouge se découpe.|Black is engraved, blue is scored, red is cut.|Schwarz wird graviert, Blau angeritzt, Rot geschnitten.|Zwart wordt gegraveerd, blauw gelijnd, rood gesneden.
 Dans xTool Studio, tout le rouge arrive en « Graver contour » : choisissez « Couper » avant de lancer.|In xTool Studio, all the red comes in as “Score”: choose “Cut” before you start.|In xTool Studio sind alle roten Linien zuerst nur zum Anritzen eingestellt: Stellen Sie sie vor dem Start auf Schneiden.|In xTool Studio staat al het rood eerst op lijnen graveren: kies snijden voor je start.
+L'ajout sort de la pièce. Rapprochez-le.|What you added is outside the part. Move it closer.|Ihr Zusatz liegt außerhalb des Teils. Rücken Sie ihn näher.|Je toevoeging valt buiten het onderdeel. Schuif ze dichterbij.
+Le bois est épais pour cette taille : agrandissez un peu le modèle.|The wood is thick for this size: make the model a little larger.|Das Holz ist dick für diese Größe: Vergrößern Sie das Modell etwas.|Het hout is dik voor dit formaat: maak het model wat groter.
+pièces. La plus grande mesure|parts. The largest measures|Teile. Das größte misst|onderdelen. Het grootste meet
+Ajouter quelque chose|Add something|Etwas hinzufügen|Iets toevoegen
+Après un changement de taille ou d'épaisseur, montez d'abord à sec, sans colle.|After changing the size or thickness, do a dry fit first, without glue.|Stecken Sie das Modell nach einer Änderung von Größe oder Dicke zuerst ohne Leim zusammen.|Zet het model na een wijziging van formaat of dikte eerst droog in elkaar, zonder lijm.
+Ce modèle n'est plus là|This model is no longer here|Dieses Modell gibt es nicht mehr|Dit model is er niet meer
+Comme sur le modèle|As on the model|Wie auf dem Modell|Zoals op het model
+Dessin en plus|Extra picture|Zusätzliches Motiv|Extra tekening
+Garder les gravures du modèle|Keep the model's engravings|Gravuren des Modells behalten|Gravures van het model behouden
+La taille|Size|Größe|Formaat
+Le site place l'ajout dans la plus grande place libre de la pièce. Déplacez-le si besoin.|The site puts your addition in the largest free space on the part. Move it if needed.|Die Website setzt Ihren Zusatz in den größten freien Bereich des Teils. Verschieben Sie ihn bei Bedarf.|De site zet je toevoeging op de grootste vrije plek van het onderdeel. Verplaats ze als dat nodig is.
+Les tenons et les fentes suivent l'épaisseur de votre bois.|Tabs and slots follow the thickness of your wood.|Zapfen und Schlitze richten sich nach der Dicke Ihres Holzes.|Pennen en sleuven volgen de dikte van je hout.
+Les textes|Texts|Texte|Teksten
+Modifier un modèle|Edit a model|Modell anpassen|Een model aanpassen
+Sur quelle pièce|On which part|Auf welchem Teil|Op welk onderdeel
+Taille de l'ajout (%)|Size of the addition (%)|Größe des Zusatzes (%)|Formaat van de toevoeging (%)
+Texte en plus|Extra text|Zusätzlicher Text|Extra tekst
+Tourner l'ajout (degrés)|Turn the addition (degrees)|Zusatz drehen (Grad)|Toevoeging draaien (graden)
+Vers la droite (mm)|To the right (mm)|Nach rechts (mm)|Naar rechts (mm)
+Vers le haut (mm)|Upwards (mm)|Nach oben (mm)|Naar boven (mm)
+Voir tous les modèles|See all models|Alle Modelle ansehen|Alle modellen bekijken
+Écriture du texte en plus|Lettering of the extra text|Schrift des zusätzlichen Textes|Lettertype van de extra tekst
+Modifier ce modèle|Edit this model|Dieses Modell anpassen|Dit model aanpassen
+Taille, textes, épaisseur du bois, dessins : le fichier se refait pour votre laser.|Size, texts, wood thickness, pictures: the file is rebuilt for your laser.|Größe, Texte, Holzdicke, Motive: Die Datei wird für Ihren Laser neu erstellt.|Formaat, teksten, houtdikte, tekeningen: het bestand wordt opnieuw gemaakt voor je laser.
