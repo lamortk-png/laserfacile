@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Stoomlocomotief uit de 3D-printer - Laser Facile</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../commun/atelier.css?v=2df0089c"><script>if(/^(fr|en|de|nl)\b/i.test(navigator.language)){const h=document.documentElement,m=document.createElement('meta');h.setAttribute('translate','no');h.classList.add('notranslate');m.name='google';m.content='notranslate';document.head.append(m)}</script>
+<meta name="description" content="Een stoomlocomotief met tender, met je naam en je nummer. De wielen draaien en alles print zonder ondersteuning, kleur per kleur.">
+<link rel="canonical" href="https://laserfacile.com/nl/stoomlocomotief-3d-print.html">
+<link rel="alternate" hreflang="fr" href="https://laserfacile.com/fr/locomotive-vapeur-3d.html">
+<link rel="alternate" hreflang="en" href="https://laserfacile.com/en/3d-printed-steam-locomotive.html">
+<link rel="alternate" hreflang="de" href="https://laserfacile.com/de/dampflokomotive-3d-druck.html">
+<link rel="alternate" hreflang="nl" href="https://laserfacile.com/nl/stoomlocomotief-3d-print.html">
+<link rel="alternate" hreflang="x-default" href="https://laserfacile.com/en/3d-printed-steam-locomotive.html">
+<link rel="icon" href="../commun/icone.svg" type="image/svg+xml"><link rel="icon" href="../commun/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="../commun/icone-180.png">
+<meta property="og:title" content="Stoomlocomotief uit de 3D-printer - Laser Facile"><meta property="og:description" content="Een stoomlocomotief met tender, met je naam en je nummer. De wielen draaien en alles print zonder ondersteuning, kleur per kleur."><meta property="og:image" content="https://laserfacile.com/partage/locomotive-3d.png?v=bf4f9"><meta property="og:image:width" content="800"><meta property="og:image:height" content="420"><meta property="og:image:alt" content="Stoomlocomotief uit de 3D-printer - Laser Facile"><meta property="og:site_name" content="Laser Facile"><meta property="og:locale" content="nl_NL"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://laserfacile.com/nl/stoomlocomotief-3d-print.html"><meta property="og:type" content="website"><meta name="theme-color" content="#1d4a78">
+<script>window.SITE={"mail":"contact@laserfacile.com","choix":"Taal kiezen","l":[["fr","Français","../fr/locomotive-vapeur-3d.html"],["en","English","../en/3d-printed-steam-locomotive.html"],["de","Deutsch","../de/dampflokomotive-3d-druck.html"],["nl","Nederlands","../nl/stoomlocomotief-3d-print.html"]],"pied":"<div><span>© 2027 Laser Facile<\/span><a href=\"gratis-downloads.html\">Gratis downloads<\/a><a href=\"beginnen.html\">Beginnen<\/a><a href=\"complete-handleiding.html\">De complete handleiding<\/a><a href=\"tips.html\">Tips<\/a><a href=\"jullie-creaties.html\">Jullie creaties<\/a><a href=\"info.html\">Over deze site en privacy<\/a><a href=\"https://www.facebook.com/profile.php?id=61597961417797\" target=\"_blank\" rel=\"noopener\">Laser Facile op Facebook<\/a><a href=\"mailto:contact@laserfacile.com\">Contact<\/a><\/div>"}</script></head><body>
+<script src="../commun/opentype.min.js?v=bf410e0f"></script><script src="../commun/clipper.js?v=2bfb10f0"></script><script src="../commun/dessins.js?v=4f3d6b16"></script><script src="../commun/motifs.js?v=c4d80a33"></script><script src="../commun/polices.js?v=9aa1620c"></script><script src="lasers.js?v=6a2e75a5"></script><script src="matieres.js?v=4b3a0e4f"></script><script src="../commun/catalogue.js"></script><script src="atelier.js?v=67aae4a1"></script><script src="../commun/solide.js?v=253e3d2f"></script><script src="imprime.js?v=5c83287d"></script>
+<script>
+// Cotes en millimètres à l'échelle 1:87, agrandies par k. x vers l'avant, z depuis le rail.
+const{box2,union,diff,offset,inter}=A,C=(x,y,d,n)=>[A.circ(x,y,d/2,n||Math.max(24,Math.min(96,Math.round(d*5))))],R=(a,b,c,d)=>[box2(a,b,c,d)];
+const TE={vert:[46,112,74],bleu:[44,86,142],bordeaux:[134,40,50],noir:[62,64,68],rouge:[196,48,40],gris:[140,146,152],jaune:[226,170,50]},NC=[['vert',"Groen"],['bleu',"Blauw"],['bordeaux','Bordeaux'],['noir',"Zwart"],['rouge',"Rood"],['gris',"Grijs"],['jaune',"Geel"]];
+IMPRIME({id:'locomotive-3d',kit:true,titre:"Stoomlocomotief uit de 3D-printer",intro:"Een stoomlocomotief met tender, met je naam en je nummer. De wielen draaien en alles print zonder ondersteuning, kleur per kleur.",jeu:true,
+champs:[{h:"De locomotief"},{id:'k',l:"Grootte",t:'sel',v:'1.6',full:true,o:[['1.25',"Klein: ongeveer 19 cm lang"],['1.6',"Middel: ongeveer 25 cm lang"],['2',"Groot: ongeveer 31 cm lang"]]},{id:'num',l:"Nummer op de cabine",t:'text',maxLength:6,v:'1835'},{id:'nom',l:"Tekst op de tender",t:'text',maxLength:16,v:"België"},{id:'ch',l:"Schoorsteen",t:'sel',v:'droite',o:[['droite',"Eenvoudig"],['evasee',"Trechtervormig"]]},{id:'lan',l:"Twee lantaarns vooraan",t:'check',v:true},
+{h:"Kleuren van het voorbeeld"},{id:'c1',l:"Cabine en tender",t:'sel',v:'vert',o:NC},{id:'c2',l:"Onderstel en wielen",t:'sel',v:'rouge',o:NC}],
+fichier:v=>'locomotive '+v.nom,vue:[-.95,.38,1],
+regl:()=>["Print de wielen en kleine onderdelen traag: 30 mm/s is genoeg.","Voeg een rand (brim) van 3 mm toe als kleine onderdelen loskomen van de plaat."],
+aide:()=>["Zet alles eerst droog in elkaar en lijm dan met een druppel secondelijm. Lijm nooit een as vast in het onderstel: hij moet draaien.","Wielen: steek de as door het onderstel en lijm het andere wiel op het vierkante uiteinde. Houd de twee kleine krukgaten aan dezelfde kant.","Stangen: leg ze op de drie grote wielen en lijm de pennen met kop in de wielen, niet in de stang.","Ketel: lijm hem in de uitsparing van het onderstel, daarna de deur vooraan en de schoorsteen en twee koepels in hun uitsparingen.","Cabine: die past in de groeven, tegen de ketel. Lijm het dak er als laatste op.","Tender: lijm de bak op zijn onderstel, leg de kolen erin en verbind hem langs onder met de locomotief, met de stang en twee pennen met kop.","Dit is een model om neer te zetten of met de hand te duwen. Het rijdt niet op modelspoorrails.","Kleine onderdelen kunnen worden ingeslikt: niet voor kinderen jonger dan drie jaar."],
+faire(v,I,al){const k=+v.k,J=I.jp/k,pcs=[],add=(g,ops,...pose)=>pcs.push({g,ops,pose}),P=(d,m,x)=>({d,m,x});
+ const cone=(x,y,d0,d1,z,h,n=6)=>Array.from({length:n},(_,i)=>({p:C(x,y,d0+(d1-d0)*(i+1)/n),z:z+h*i/n-(i?.02:0),h:h/n+.04})),axY=(x,z,d,L)=>({p:C(0,0,d),h:L,m:[90,0,0],d:[x,L/2,z]}),axX=(y,z,d,x,L)=>({p:C(0,0,d),h:L,m:[0,90,0],d:[x,y,z]}),moins=q=>({...q,moins:1});
+ const DR=[-28,-8,12],AV=39,TW=[-58.5,-73,-87.5],AX=3.2,CAR=2.3,PI=2,tr=AX+2*J;
+ // ---- châssis, imprimé à l'envers
+ {const z=h=>22-h,o=[{p:R(-46,-13.5,51,13.5),h:2},{p:R(-45,-5,49,5),z:1.9,h:17.1},{p:R(48.5,-13.5,51,13.5),z:1.9,h:12.1}];
+ for(const s of[-1,1]){o.push({p:R(23,s>0?4.9:-13.4,31.2,s>0?13.4:-4.9),z:1.9,h:11.6},axX(s*9.4,z(8.5),8,23,8.2),axX(s*9.4,z(8.5),5,22.5,9.2),{p:R(-45,s>0?12:-13.5,-39.5,s>0?13.5:-12),z:1.9,h:12.1})}
+ for(const x of DR)o.push(axY(x,z(9),6,11.5));o.push(axY(AV,z(6.5),5.6,11.5));
+ for(const h of[11,15.4])o.push(moins({p:R(-44,-1.3,-40.5,1.3),h:30,m:[90,0,0],d:[0,15,z(h)]}));
+ o.push(moins({p:offset(union(R(-45,-12.5,-23,-10.8),R(-45,10.8,-23,12.5),R(-24.7,-12.5,-23,12.5)),J/2),z:-1,h:1.9}),moins({p:offset(R(-23.2,-4.4,46,4.4),J/2),z:-1,h:2.2}));
+ for(const x of DR)o.push(moins(axY(x,z(9),tr,30)));o.push(moins(axY(AV,z(6.5),tr,30)));for(const s of[-1,1])o.push(moins(axX(s*9,z(12),2.6+J,47,6)));o.push(moins({p:C(-42,0,PI+J*.6),z:15.4,h:6}));
+ add(2,o,P([0,0,22],[180,0,0],[0,0,-6]))}
+ // ---- châssis du tender
+ {const z=h=>16.5-h,o=[{p:R(-98,-13,-50,13),h:2},{p:R(-95.8,-5,-51,5),z:1.9,h:11.6},{p:R(-98,-13,-95.6,13),z:1.9,h:6.6}];for(const x of TW)o.push(axY(x,z(6.5),5.6,11.5));for(const x of TW)o.push(moins(axY(x,z(6.5),tr,30)));for(const s of[-1,1])o.push(moins(axX(s*9,z(12),2.6+J,-99,6)));o.push(moins({p:C(-53.5,0,PI+J*.6),z:9.9,h:6}));add(2,o,P([0,0,16.5],[180,0,0],[-16,0,-6]))}
+ // ---- roues : côté axe, côté carré
+ const roue=(r,ri,n,cr)=>{const fo=(f=1)=>{let q=[...C(0,0,5.2)];for(let i=0;i<n;i++)q=union(q,A.rot(R(-.6,0,.6,ri+.3),2*Math.PI/n*(i+.5)));if(cr){q=union(q,C(4.5,0,4.3),inter(C(0,0,2*ri+.4),R(-ri-1,-4.6,-ri*.58,4.6)))}return q},an=(d,z,h)=>({p:diff(C(0,0,d),C(0,0,2*ri)),z,h}),s=fo();
+  const pin=cr?[moins({p:C(4.5,0,PI+J*.6),z:-1,h:6})]:[],bou=x=>Array.from({length:4},(_,i)=>an(2*r+1.5*(i+1)/4,x+i*.19,.21));
+  return[[{p:s,h:2.8},an(2*r,0,3.2),...bou(1.7),an(2*r+1.5,2.44,.76),{p:C(0,0,AX),h:15},{p:[box2(-CAR/2,-CAR/2,CAR/2,CAR/2)],z:14.9,h:3.1},...pin],[{p:s,h:2.9},an(2*r,0,3.2),an(2*r+1.5,0,.76),moins({p:offset([box2(-CAR/2,-CAR/2,CAR/2,CAR/2)],J*.35),z:-1,h:6}),...pin]]};
+ const pr=(xs,z)=>[xs.map(x=>P([x,-9.1,z],[-90,0,0],[x<-50?-16:0,-13,-6])),xs.map(x=>P([x,5.9,z],[-90,0,0],[x<-50?-16:0,13,-6]))];
+ {const[a,b]=roue(9,7.2,12,1),[c,d]=roue(6.5,5,8,0),[p,q]=pr(DR,9),[e,f]=pr([AV,...TW],6.5);add(2,a,...p);add(2,b,...q);add(2,c,...e);add(2,d,...f)}
+ // ---- bielles, axes à tête, barre d'attelage, tampons
+ const X=DR.map(x=>x+4.5);
+ add(3,[{p:diff(union(R(X[0],-1.1,X[2],1.1),...X.map(x=>C(x,0,4.6))),X.flatMap(x=>C(x,0,PI+2*J))),h:1.6}],P([0,-10.9,9],[-90,0,0],[0,-20,-6]),P([0,9.3,9],[-90,0,0],[0,20,-6]));
+ add(3,[{p:C(0,0,3.9),h:.8},{p:C(0,0,PI),h:5.3}],...X.flatMap(x=>[P([x,-11.8,9],[-90,0,0],[0,-27,-6]),P([x,11.8,9],[90,0,0],[0,27,-6])]),P([-42,0,.3],null,[0,0,-16]),P([-53.5,0,.3],null,[-16,0,-16]));
+ add(3,[{p:diff(union(R(-53.5,-1.5,-42,1.5),C(-53.5,0,5),C(-42,0,5)),[...C(-53.5,0,PI+2*J),...C(-42,0,PI+2*J)]),h:1.6}],P([0,0,1.2],null,[-8,0,-11]));
+ add(3,[{p:C(0,0,5.2),h:.8},...cone(0,0,4.4,2.6,.78,.9,3),{p:C(0,0,2.6),h:5.5}],...[-9,9].flatMap(y=>[P([54.3,y,12],[0,-90,0],[12,0,-6]),P([-101.3,y,12],[0,90,0],[-28,0,-6])]));
+ // ---- chaudière, imprimée debout sur l'avant : X vers le haut du modèle, Z vers l'arrière
+ {const fb=[A.rr(-.9,0,22.2,19.2,2.4)],ba=union(C(0,0,20,120),R(-12,-4.4,0,4.4)),o=[{p:ba,h:69},{p:R(-13.1,-4.4,0,4.4),h:69},{p:union(C(0,0,21.4,120),R(-12,-6.5,0,6.5)),h:16}];
+ for(const z of[27,38])o.push({p:C(0,0,20.8,120),z,h:1});for(const s of[-1,1])o.push({p:C(3.5,s*10,1.5),h:47});
+ for(let i=1;i<=14;i++)o.push({p:inter(offset(ba,i*.45),fb),z:45+i*.5,h:i<14?.52:17});
+ for(const[x,d]of[[39,7.4],[20,8],[5,7]])o.push(moins({p:C(0,0,d+J),h:12,m:[0,90,0],d:[8.2,0,46-x]}));o.push(moins({p:diff(C(0,0,18.2,90),C(0,0,17,90)),z:-1,h:1.4}));add(0,o,P([46,0,34],[0,-90,0],[0,0,10]))}
+ add(0,v.ch==='droite'?[{p:C(0,0,7.4),h:2},...cone(0,0,7.1,5.6,1.98,1),{p:C(0,0,5.6),h:8.4},...cone(0,0,5.8,7.6,8.3,1.1),{p:C(0,0,7.6),z:9.3,h:1.5},moins({p:C(0,0,3.6),z:6,h:9})]:[{p:C(0,0,7.4),h:2},...cone(0,0,7.1,4.8,1.98,1),{p:C(0,0,4.8),h:4.2},...cone(0,0,4.8,10,4,5.4,16),...cone(0,0,10,7,9.3,1.5,6),moins({p:C(0,0,3),z:6,h:9})],P([39,0,42.2],null,[0,0,20]));
+ const dome=(d,h)=>[{p:C(0,0,d),h},...Array.from({length:14},(_,i)=>({p:C(0,0,Math.max(.6,d*Math.sqrt(1-((i+.5)/14)**2))),z:h-.02+d/2*.9*i/14,h:d/2*.9/14+.02}))];
+ add(0,dome(8,3.6),P([20,0,42.2],null,[0,0,20]));add(0,dome(7,2.8),P([5,0,42.2],null,[0,0,20]));
+ add(0,[{p:C(0,0,16.8,90),h:.9},...Array.from({length:7},(_,i)=>({p:C(0,0,15.6*Math.sqrt(1-(i/7.6)**2),80),z:.88+i*.22,h:.24})),{p:C(0,0,2),h:3.4},...[-3.4,3.4].map(x=>({p:R(x-.6,0,x+.6,7.9),h:1.9}))],P([46,0,34],[0,90,0],[14,0,10]));
+ // ---- toit et charbon
+ add(0,[{p:inter(diff(C(0,0,43,160),C(0,0,40,160)),R(5,-14,40,14)),h:24.5}],P([-23,0,26.4],[0,-90,0],[0,0,30]));
+ {let g=7;const al_=()=>(g=g*16807%2147483647)/2147483647,o=[{p:offset(R(-94.9,-10.4,-53.1,10.4),-J/2),h:4.6}];for(let i=0;i<46;i++){const x=-91.5+al_()*35,y=(al_()-.5)*15,r=2.2+al_()*1.3,n=5+Math.floor(al_()*3),a=al_()*6,h=1.2+3.6*(1-Math.abs(y)/9)*(.5+al_()*.5);const po=f=>[Array.from({length:n},(_,j)=>[x+r*f*Math.cos(a+j*6.2832/n),y+r*f*Math.sin(a+j*6.2832/n)])];o.push({p:po(1),z:4,h},{p:po(.78),z:4,h:h+.5},{p:po(.5),z:4,h:h+.9})}add(0,o,P([0,0,29],null,[-16,0,24]))}
+ // ---- cabine
+ {const mot=(t,x,y,w,h)=>t.trim()?A.text(t.trim(),'ronde',x,y,w,h):[],cote=diff(R(-45,-.8,-23,20),[box2(-43.2,2.2,-36.4,17.6),...offset(offset(R(-33.6,10.2,-26,17),-1),1)]),o=[{p:union(R(-.8,-12.5,20,12.5),inter(C(4.4,0,40,160),R(10,-12.5,30,12.5))),h:1.7,m:[0,-90,0],d:[-23,0,0]}];
+ for(const y of[-10.8,12.5])o.push({p:cote,h:1.7,m:[90,0,0],d:[0,y,0]});const pl=diff(R(-34.8,2.2,-25,8.2),R(-34.2,2.8,-25.6,7.6)),t=mot(v.num,0,0,7.4,3.4);
+ const gr=s=>{const q=[...diff([A.rr(0,0,9.8,6,1)],[A.rr(0,0,8.8,5,.6)]),...t];return s<0?moins({p:q,h:2,m:[90,0,0],d:[-29.9,-12.05,5.2]}):moins({p:q,h:2,m:[90,0,180],d:[-29.9,12.05,5.2]})};o.push(gr(-1),gr(1));add(1,o,P([0,0,22],null,[0,0,20]));
+ // ---- caisse du tender
+ const ca=R(-96.5,-12,-51.5,12),n=mot(v.nom,0,0,36,7.5),q=[{p:ca,h:19.5},{p:offset(ca,.5),h:1.4},{p:offset(ca,.25),z:17.4,h:.3},{p:offset(ca,.5),z:17.65,h:1.85},moins({p:offset(ca,-1.6),z:12.5,h:9})];if(n.length)q.push(moins({p:n,h:2,m:[90,0,0],d:[-74,-11.5,9.3]}),moins({p:n,h:2,m:[90,0,180],d:[-74,11.5,9.3]}));add(1,q,P([0,0,16.5],null,[-16,0,8]))}
+ if(v.lan)add(3,[{p:[A.rr(0,0,3.4,3.4,.5)],h:3.8},...[3,2.2,1.4].map((w,i)=>({p:[A.rr(0,0,w,w,.3)],z:3.78+i*.4,h:.42})),moins({p:C(0,0,2.2),h:3,m:[0,90,0],d:[1.3,0,2]})],P([48.7,-9,22],null,[12,0,4]),P([48.7,9,22],null,[12,0,4]));
+ return{k,pal:[[74,76,80],TE[v.c1]||TE.vert,TE[v.c2]||TE.rouge,[206,176,104]],gr:[['noir',0,"Zwarte onderdelen"],['cabine',1,"Cabine en tender"],['roues',2,"Onderstel en wielen"],['details',3,"Stangen en details"]],pcs}}});
+</script></body></html>

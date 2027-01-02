@@ -695,6 +695,7 @@ const OUTILS=[["Cadeaus en decoratie",[['maison',"versierd-huisje.html","Versier
 ['mat-led',"led-mast-3d-print.html","Mast voor led-lichtsnoer","Goed verdeeld licht in een huisje",1,'PLA',0,"3D-printer, STL, licht, lantaarn, draad"],
 ['support-piles',"houder-batterijbakje-3d-print.html","Houder voor batterijbakje","Op maat van je batterijbakje",1,'PLA',0,"3D-printer, STL, lichtsnoer, led, batterij"],
 ['pied-3d',"paneelvoet-3d-print.html","Voet voor een paneel","Een houten paneel dat rechtop staat",1,'PLA',0,"3D-printer, STL, schilderij, silhouet, decoratie"],
+['locomotive-3d',"stoomlocomotief-3d-print.html","Stoomlocomotief uit de 3D-printer","Met tender, je naam en je nummer",2,'PLA',0,"3D-printer, STL, trein, stoom, model, Belgisch, tender, spoorweg, speelgoed"],
 ['porte-cles-3d',"sleutelhanger-3d-print.html","Sleutelhanger met reliëf","Een naam in één of twee kleuren",1,'PLA',0,"3D-printer, STL, naam, cadeau"],
 ['emporte-piece',"uitsteekvorm-3d-print.html","Uitsteekvorm","De vorm van je keuze, voor deeg",1,'PLA',0,"3D-printer, STL, koekje, taart, zoutdeeg, klei, keuken"],
 ['cale-focus',"focusblokje-3d-print.html","Focusblokje","Elke keer de juiste afstand",1,'PLA',0,"3D-printer, STL, focus, hoogte, laser, instelling"]]]],NIV=['',"Makkelijk","Gemiddeld","Gevorderd"];

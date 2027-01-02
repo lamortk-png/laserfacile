@@ -695,6 +695,7 @@ const OUTILS=[["Gifts and decoration",[['maison',"decorated-house.html","Decorat
 ['mat-led',"3d-printed-led-light-post.html","Post for LED string lights","Even light inside a house",1,'PLA',0,"3D printer, STL, light, lantern, wire"],
 ['support-piles',"3d-printed-battery-box-holder.html","Battery box holder","Sized to fit your battery box",1,'PLA',0,"3D printer, STL, string lights, LED, battery"],
 ['pied-3d',"3d-printed-panel-foot.html","Foot for a panel","A wooden panel that stands up",1,'PLA',0,"3D printer, STL, picture, silhouette, decoration"],
+['locomotive-3d',"3d-printed-steam-locomotive.html","3D printed steam locomotive","With its tender, your name and your number",2,'PLA',0,"3D printer, STL, train, steam, model, Belgian, tender, railway, toy"],
 ['porte-cles-3d',"3d-printed-name-key-ring.html","Raised name key ring","A name in one or two colours",1,'PLA',0,"3D printer, STL, name, gift"],
 ['emporte-piece',"3d-printed-cookie-cutter.html","Cookie cutter","The shape of your choice, for dough",1,'PLA',0,"3D printer, STL, cookie, cake, salt dough, clay, kitchen"],
 ['cale-focus',"3d-printed-focus-spacer.html","Focus spacer","The right distance every time",1,'PLA',0,"3D printer, STL, focus, height, laser, setting"]]]],NIV=['',"Easy","Medium","Advanced"];

@@ -695,6 +695,7 @@ const OUTILS=[["Schenken und dekorieren",[['maison',"dekohaus.html","Dekohaus","
 ['mat-led',"led-lichtmast-3d-druck.html","Mast für LED-Lichterkette","Gleichmäßiges Licht im Haus",1,'PLA',0,"3D-Drucker, STL, Licht, Laterne, Draht"],
 ['support-piles',"batteriefach-halter-3d-druck.html","Halter für Batteriefach","Passend zu Ihrem Batteriefach",1,'PLA',0,"3D-Drucker, STL, Lichterkette, LED, Batterie"],
 ['pied-3d',"plattenfuss-3d-druck.html","Fuß für Platten","Eine Holzplatte, die aufrecht steht",1,'PLA',0,"3D-Drucker, STL, Bild, Silhouette, Deko"],
+['locomotive-3d',"dampflokomotive-3d-druck.html","Dampflokomotive aus dem 3D-Drucker","Mit Tender, Ihrem Namen und Ihrer Nummer",2,'PLA',0,"3D-Drucker, STL, Zug, Dampf, Modell, belgisch, Tender, Eisenbahn, Spielzeug"],
 ['porte-cles-3d',"schluesselanhaenger-3d-druck.html","Schlüsselanhänger mit Relief","Ein Name in einer oder zwei Farben",1,'PLA',0,"3D-Drucker, STL, Name, Geschenk"],
 ['emporte-piece',"ausstechform-3d-druck.html","Ausstechform","Die Form Ihrer Wahl, für Teig",1,'PLA',0,"3D-Drucker, STL, Keks, Kuchen, Salzteig, Ton, Küche"],
 ['cale-focus',"fokuslehre-3d-druck.html","Fokuslehre","Jedes Mal der richtige Abstand",1,'PLA',0,"3D-Drucker, STL, Fokus, Höhe, Laser, Einstellung"]]]],NIV=['',"Leicht","Mittel","Anspruchsvoll"];

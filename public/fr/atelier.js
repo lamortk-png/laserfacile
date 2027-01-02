@@ -695,6 +695,7 @@ const OUTILS=[['Offrir et décorer',[['maison',"maison-decoree.html",'Maison dé
 ['mat-led',"mat-guirlande-led-3d.html",'Mât pour guirlande LED','La lumière bien répartie dans une maison',1,'PLA',0,'Imprimante 3D, STL, lumière, lanterne, fil'],
 ['support-piles',"support-boitier-piles-3d.html",'Support pour boîtier à piles','À la taille de votre boîtier',1,'PLA',0,'Imprimante 3D, STL, guirlande, LED, pile'],
 ['pied-3d',"pied-panneau-3d.html",'Pied pour panneau','Un panneau de bois qui tient debout',1,'PLA',0,'Imprimante 3D, STL, tableau, silhouette, décor'],
+['locomotive-3d',"locomotive-vapeur-3d.html",'Locomotive à vapeur à imprimer','Avec son tender, votre nom et votre numéro',2,'PLA',0,'Imprimante 3D, STL, train, vapeur, maquette, belge, tender, chemin de fer, jouet'],
 ['porte-cles-3d',"porte-cles-relief-3d.html",'Porte-clés en relief','Un prénom en une ou deux couleurs',1,'PLA',0,'Imprimante 3D, STL, prénom, cadeau'],
 ['emporte-piece',"emporte-piece-3d.html",'Emporte-pièce','La forme de votre choix, pour la pâte',1,'PLA',0,'Imprimante 3D, STL, biscuit, gâteau, pâte à sel, argile, cuisine'],
 ['cale-focus',"cale-mise-au-point-3d.html",'Cale de mise au point','La bonne distance à chaque fois',1,'PLA',0,'Imprimante 3D, STL, focus, hauteur, laser, réglage']]]],NIV=['','Facile','Moyen','Avancé'];
