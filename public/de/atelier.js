@@ -689,12 +689,12 @@ const OUTILS=[["Schenken und dekorieren",[['maison',"dekohaus.html","Dekohaus","
 ['telechargements',"kostenlose-downloads.html","Kostenlose Downloads","LightBurn-Einstellungen, Tests und SVG-Motive",0,'',0,"Download, kostenlos, clb, Materialbibliothek, Einstellung, Geschwindigkeit, Leistung, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, Motiv, Alphabet"],
 ['conseils',"tipps.html","Tipps","Licht, Holz, Leim, Farbe, Sicherheit",0,'',0,"Hilfe, Anfänger, Rauch, Schutzbrille, Lack, LED"]]],
 ["3D-Druck",[
-['essai-3d','essai-3d.html',"Teststück für den 3D-Druck","Das Spiel Ihres Druckers, mit Ihrem Holz",1,'PLA',0,"3D-Drucker, STL, Toleranz, kalibrieren, Ender, Creality, Bambu"],
-['equerre-3d','equerre-3d.html',"Klebewinkel","Zwei Platten im rechten Winkel beim Kleben",1,'PLA',0,"3D-Drucker, STL, rechter Winkel, Kleber, Zwinge, Schachtel, Haus"],
+['essai-3d',"3d-druck-teststueck.html","Teststück für den 3D-Druck","Das Spiel Ihres Druckers, mit Ihrem Holz",1,'PLA',0,"3D-Drucker, STL, Toleranz, kalibrieren, Ender, Creality, Bambu"],
+['equerre-3d',"klebewinkel-3d-druck.html","Klebewinkel","Zwei Platten im rechten Winkel beim Kleben",1,'PLA',0,"3D-Drucker, STL, rechter Winkel, Kleber, Zwinge, Schachtel, Haus"],
 ['mat-led',"led-lichtmast-3d-druck.html","Mast für LED-Lichterkette","Gleichmäßiges Licht im Haus",1,'PLA',0,"3D-Drucker, STL, Licht, Laterne, Draht"],
 ['support-piles',"batteriefach-halter-3d-druck.html","Halter für Batteriefach","Passend zu Ihrem Batteriefach",1,'PLA',0,"3D-Drucker, STL, Lichterkette, LED, Batterie"],
-['pied-3d','pied-3d.html',"Fuß für Platten","Eine Holzplatte, die aufrecht steht",1,'PLA',0,"3D-Drucker, STL, Bild, Silhouette, Deko"],
-['porte-cles-3d','porte-cles-3d.html',"Schlüsselanhänger mit Relief","Ein Name in einer oder zwei Farben",1,'PLA',0,"3D-Drucker, STL, Name, Geschenk"],
+['pied-3d',"plattenfuss-3d-druck.html","Fuß für Platten","Eine Holzplatte, die aufrecht steht",1,'PLA',0,"3D-Drucker, STL, Bild, Silhouette, Deko"],
+['porte-cles-3d',"schluesselanhaenger-3d-druck.html","Schlüsselanhänger mit Relief","Ein Name in einer oder zwei Farben",1,'PLA',0,"3D-Drucker, STL, Name, Geschenk"],
 ['emporte-piece',"ausstechform-3d-druck.html","Ausstechform","Die Form Ihrer Wahl, für Teig",1,'PLA',0,"3D-Drucker, STL, Keks, Kuchen, Salzteig, Ton, Küche"],
 ['cale-focus',"fokuslehre-3d-druck.html","Fokuslehre","Jedes Mal der richtige Abstand",1,'PLA',0,"3D-Drucker, STL, Fokus, Höhe, Laser, Einstellung"]]]],NIV=['',"Leicht","Mittel","Anspruchsvoll"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};

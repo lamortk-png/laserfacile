@@ -689,12 +689,12 @@ const OUTILS=[["Gifts and decoration",[['maison',"decorated-house.html","Decorat
 ['telechargements',"free-downloads.html","Free downloads","LightBurn settings, tests and SVG designs",0,'',0,"Download, free, clb, material library, settings, speed, power, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, design, alphabet"],
 ['conseils',"tips.html","Tips","Light, wood, glue, paint, safety",0,'',0,"Help, beginner, smoke, goggles, varnish, LED"]]],
 ["3D printing",[
-['essai-3d','essai-3d.html',"Test piece for 3D printing","Your printer's clearance, with your wood",1,'PLA',0,"3D printer, STL, tolerance, calibrate, Ender, Creality, Bambu"],
-['equerre-3d','equerre-3d.html',"Gluing square","Two panels held square while gluing",1,'PLA',0,"3D printer, STL, right angle, glue, clamp, box, house"],
+['essai-3d',"3d-printing-test-piece.html","Test piece for 3D printing","Your printer's clearance, with your wood",1,'PLA',0,"3D printer, STL, tolerance, calibrate, Ender, Creality, Bambu"],
+['equerre-3d',"3d-printed-gluing-square.html","Gluing square","Two panels held square while gluing",1,'PLA',0,"3D printer, STL, right angle, glue, clamp, box, house"],
 ['mat-led',"3d-printed-led-light-post.html","Post for LED string lights","Even light inside a house",1,'PLA',0,"3D printer, STL, light, lantern, wire"],
 ['support-piles',"3d-printed-battery-box-holder.html","Battery box holder","Sized to fit your battery box",1,'PLA',0,"3D printer, STL, string lights, LED, battery"],
-['pied-3d','pied-3d.html',"Foot for a panel","A wooden panel that stands up",1,'PLA',0,"3D printer, STL, picture, silhouette, decoration"],
-['porte-cles-3d','porte-cles-3d.html',"Raised name key ring","A name in one or two colours",1,'PLA',0,"3D printer, STL, name, gift"],
+['pied-3d',"3d-printed-panel-foot.html","Foot for a panel","A wooden panel that stands up",1,'PLA',0,"3D printer, STL, picture, silhouette, decoration"],
+['porte-cles-3d',"3d-printed-name-key-ring.html","Raised name key ring","A name in one or two colours",1,'PLA',0,"3D printer, STL, name, gift"],
 ['emporte-piece',"3d-printed-cookie-cutter.html","Cookie cutter","The shape of your choice, for dough",1,'PLA',0,"3D printer, STL, cookie, cake, salt dough, clay, kitchen"],
 ['cale-focus',"3d-printed-focus-spacer.html","Focus spacer","The right distance every time",1,'PLA',0,"3D printer, STL, focus, height, laser, setting"]]]],NIV=['',"Easy","Medium","Advanced"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};

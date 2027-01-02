@@ -689,12 +689,12 @@ const OUTILS=[["Cadeaus en decoratie",[['maison',"versierd-huisje.html","Versier
 ['telechargements',"gratis-downloads.html","Gratis downloads","LightBurn-instellingen, tests en SVG-motieven",0,'',0,"Downloaden, gratis, clb, materiaalbibliotheek, instelling, snelheid, vermogen, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, motief, alfabet"],
 ['conseils',"tips.html","Tips","Licht, hout, lijm, verf, veiligheid",0,'',0,"Hulp, beginner, rook, bril, vernis, led"]]],
 ["3D-printen",[
-['essai-3d','essai-3d.html',"Teststuk voor 3D-printen","De speling van je printer, met je eigen hout",1,'PLA',0,"3D-printer, STL, tolerantie, kalibreren, Ender, Creality, Bambu"],
-['equerre-3d','equerre-3d.html',"Lijmhoek","Twee panelen haaks tijdens het lijmen",1,'PLA',0,"3D-printer, STL, rechte hoek, lijm, klem, doos, huis"],
+['essai-3d',"3d-print-teststuk.html","Teststuk voor 3D-printen","De speling van je printer, met je eigen hout",1,'PLA',0,"3D-printer, STL, tolerantie, kalibreren, Ender, Creality, Bambu"],
+['equerre-3d',"lijmhoek-3d-print.html","Lijmhoek","Twee panelen haaks tijdens het lijmen",1,'PLA',0,"3D-printer, STL, rechte hoek, lijm, klem, doos, huis"],
 ['mat-led',"led-mast-3d-print.html","Mast voor led-lichtsnoer","Goed verdeeld licht in een huisje",1,'PLA',0,"3D-printer, STL, licht, lantaarn, draad"],
 ['support-piles',"houder-batterijbakje-3d-print.html","Houder voor batterijbakje","Op maat van je batterijbakje",1,'PLA',0,"3D-printer, STL, lichtsnoer, led, batterij"],
-['pied-3d','pied-3d.html',"Voet voor een paneel","Een houten paneel dat rechtop staat",1,'PLA',0,"3D-printer, STL, schilderij, silhouet, decoratie"],
-['porte-cles-3d','porte-cles-3d.html',"Sleutelhanger met reliëf","Een naam in één of twee kleuren",1,'PLA',0,"3D-printer, STL, naam, cadeau"],
+['pied-3d',"paneelvoet-3d-print.html","Voet voor een paneel","Een houten paneel dat rechtop staat",1,'PLA',0,"3D-printer, STL, schilderij, silhouet, decoratie"],
+['porte-cles-3d',"sleutelhanger-3d-print.html","Sleutelhanger met reliëf","Een naam in één of twee kleuren",1,'PLA',0,"3D-printer, STL, naam, cadeau"],
 ['emporte-piece',"uitsteekvorm-3d-print.html","Uitsteekvorm","De vorm van je keuze, voor deeg",1,'PLA',0,"3D-printer, STL, koekje, taart, zoutdeeg, klei, keuken"],
 ['cale-focus',"focusblokje-3d-print.html","Focusblokje","Elke keer de juiste afstand",1,'PLA',0,"3D-printer, STL, focus, hoogte, laser, instelling"]]]],NIV=['',"Makkelijk","Gemiddeld","Gevorderd"];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};

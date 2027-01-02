@@ -17,14 +17,14 @@ function un(x,c,f){ // un segment de texte, espaces conservés
 function texte(s,c,f){if(!/[<>]/.test(s))return un(s,c,f);if(D[c].has(s.trim()))return un(s,c,f);
  s=s.replace(/(placeholder|aria-label|title|alt)="([^"]*)"/g,(m,a,x)=>`${a}="${un(x,c,f).replace(/"/g,'&quot;')}"`);
  return s.split(/(<[^>]*>|^[^<]*?>|<[^>]*$)/).map((x,i)=>i%2?x:un(x,c,f)).join('')}
-const pages=(s,c)=>s.replace(/^([a-z-]+)\.html(#\w+)?$/,(m,p,h='')=>C.pages[p]?C.pages[p][c]+'.html'+h:m);
+const pages=(s,c)=>s.replace(/^([a-z0-9-]+)\.html(#\w+)?$/,(m,p,h='')=>C.pages[p]?C.pages[p][c]+'.html'+h:m);
 function script(s,c,f){let o='',i=0;for(const n of js(s).sort((a,b)=>a.s-b.s)){
   if(n.s<i)continue;if(n.k==='p'){const r=pages(n.v,c);if(r!==n.v){o+=s.slice(i,n.s)+JSON.stringify(r);i=n.e}continue}
   if(/\$\($/.test(s.slice(0,n.s)))continue;let r=n.v;const low=/^[a-zéèà]+$/.test(n.v.trim());
   const cle=(f==='atelier.js'&&(n.v==='Contreplaqué'||n.v==='MDF'))||(f==='matieres.js'&&/[{]n:$/.test(s.slice(0,n.s))&&!/TYPES=\{[^\n]*$/.test(s.slice(0,n.s).split('\n').pop()));
   if(cle)continue;
   if(low&&n.k==='l'&&!['pièces','pièce','plaques','plaque','boules','boule','diode','fibre','infrarouge'].includes(n.v))continue;
-  r=pages(texte(r,c,f),c).replace(/href="([a-z-]+\.html(?:#\w+)?)"/g,(m,h)=>`href="${pages(h,c)}"`);if(f==='lasers.js'&&c!=='fr')r=r.replace(/\bfibre\b/,D[c].get('fibre'));
+  r=pages(texte(r,c,f),c).replace(/href="([a-z0-9-]+\.html(?:#\w+)?)"/g,(m,h)=>`href="${pages(h,c)}"`);if(f==='lasers.js'&&c!=='fr')r=r.replace(/\bfibre\b/,D[c].get('fibre'));
   if(r===n.v)continue;o+=s.slice(i,n.s)+(n.k==='l'?JSON.stringify(r).replace(/<\//g,'<\\/'):r.replace(/\\/g,'\\\\').replace(/`/g,'\\`').replace(/\$\{/g,'\\${'));i=n.e}
  return o+s.slice(i)}
 const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
@@ -56,7 +56,7 @@ for(const c of L){const d=B+'/'+c;fs.mkdirSync(d);if(fs.existsSync('vues/'+c)){f
  for(const f of [...fs.readdirSync('src').filter(f=>f.endsWith('.html')),...VAR.map(q=>q.id+'.html')]){const p=f.slice(0,-5);let h=lire(f);
   // scripts et textes traités séparément
   h=h.split(/(<script>[\s\S]*?<\/script>|<style>[\s\S]*?<\/style>)/).map(x=>x.startsWith('<script>')?'<script>'+script(x.slice(8,-9),c,f)+'</script>':x.startsWith('<style>')?x:texte(x,c,f)).join('');
-  h=h.replace(/href="([a-z-]+\.html(?:#\w+)?)"/g,(m,x)=>`href="${pages(x,c)}"`).replace('lang="fr"',`lang="${c}"`);
+  h=h.replace(/href="([a-z0-9-]+\.html(?:#\w+)?)"/g,(m,x)=>`href="${pages(x,c)}"`).replace('lang="fr"',`lang="${c}"`);
   const src=lire(f),intro=(src.match(/intro:'((?:\\.|[^'])*)'/)||[])[1],t0=src.match(/<title>(.*?)( - Laser Facile)?<\/title>/)[1];
   const nom=p==='index'?I[c].titre:(D[c].get(t0)||t0)+' - Laser Facile',de=p==='index'?I[c].d:intro?D[c].get(intro.replace(/\\'/g,"'"))||intro:I[c].d;
   h=h.replace(/<title>.*?<\/title>/,()=>`<title>${esc(nom)}</title>`).replace('</head>',()=>tete(c,p,nom,de)+`<script>window.SITE=${JSON.stringify(p==='index'?{...site(c,p),dl:[TE[c].band.replace('{nm}',DL.nombres.nm),TE[c].band_b,C.pages.telechargements[c]+'.html']}:site(c,p)).replace(/<\//g,'<\\/')}</script></head>`);

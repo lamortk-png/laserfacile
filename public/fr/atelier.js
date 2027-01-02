@@ -689,12 +689,12 @@ const OUTILS=[['Offrir et décorer',[['maison',"maison-decoree.html",'Maison dé
 ['telechargements','telechargements.html','Téléchargements gratuits','Réglages LightBurn, tests et motifs SVG',0,'',0,'Télécharger, gratuit, clb, bibliothèque de matériaux, réglage, vitesse, puissance, xTool, Atomstack, Ortur, Sculpfun, Longer, Creality, CO2, SVG, motif, alphabet'],
 ['conseils','conseils.html','Conseils','Lumière, bois, colle, peinture, sécurité',0,'',0,'Aide, débuter, fumée, lunettes, vernis, LED']]],
 ['Imprimer en 3D',[
-['essai-3d','essai-3d.html','Pièce d\'essai pour l\'impression 3D','Le jeu de votre imprimante, avec votre bois',1,'PLA',0,'Imprimante 3D, STL, tolérance, calibrer, Ender, Creality, Bambu'],
-['equerre-3d','equerre-3d.html','Équerre de collage','Deux panneaux bien droits pendant le collage',1,'PLA',0,'Imprimante 3D, STL, angle droit, colle, serre-joint, boîte, maison'],
+['essai-3d',"piece-essai-impression-3d.html",'Pièce d\'essai pour l\'impression 3D','Le jeu de votre imprimante, avec votre bois',1,'PLA',0,'Imprimante 3D, STL, tolérance, calibrer, Ender, Creality, Bambu'],
+['equerre-3d',"equerre-de-collage-3d.html",'Équerre de collage','Deux panneaux bien droits pendant le collage',1,'PLA',0,'Imprimante 3D, STL, angle droit, colle, serre-joint, boîte, maison'],
 ['mat-led',"mat-guirlande-led-3d.html",'Mât pour guirlande LED','La lumière bien répartie dans une maison',1,'PLA',0,'Imprimante 3D, STL, lumière, lanterne, fil'],
 ['support-piles',"support-boitier-piles-3d.html",'Support pour boîtier à piles','À la taille de votre boîtier',1,'PLA',0,'Imprimante 3D, STL, guirlande, LED, pile'],
-['pied-3d','pied-3d.html','Pied pour panneau','Un panneau de bois qui tient debout',1,'PLA',0,'Imprimante 3D, STL, tableau, silhouette, décor'],
-['porte-cles-3d','porte-cles-3d.html','Porte-clés en relief','Un prénom en une ou deux couleurs',1,'PLA',0,'Imprimante 3D, STL, prénom, cadeau'],
+['pied-3d',"pied-panneau-3d.html",'Pied pour panneau','Un panneau de bois qui tient debout',1,'PLA',0,'Imprimante 3D, STL, tableau, silhouette, décor'],
+['porte-cles-3d',"porte-cles-relief-3d.html",'Porte-clés en relief','Un prénom en une ou deux couleurs',1,'PLA',0,'Imprimante 3D, STL, prénom, cadeau'],
 ['emporte-piece',"emporte-piece-3d.html",'Emporte-pièce','La forme de votre choix, pour la pâte',1,'PLA',0,'Imprimante 3D, STL, biscuit, gâteau, pâte à sel, argile, cuisine'],
 ['cale-focus',"cale-mise-au-point-3d.html",'Cale de mise au point','La bonne distance à chaque fois',1,'PLA',0,'Imprimante 3D, STL, focus, hauteur, laser, réglage']]]],NIV=['','Facile','Moyen','Avancé'];
 const temps=s=>{const m=s/60;return m<1.5?'1 min':m<60?Math.round(m<12?m:Math.round(m/5)*5)+' min':Math.floor(Math.round(m/5)*5/60)+' h '+String(Math.round(m/5)*5%60).padStart(2,'0')};
