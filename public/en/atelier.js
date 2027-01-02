@@ -403,6 +403,7 @@ const OUTILS=[["Gifts and decoration",[['maison',"decorated-house.html","Decorat
 ['veilleuse',"layered-night-light.html","Layered night light","A lit scene, nine themes",2,'MDF 3 mm',1,"Lamp, light, LED, bedroom, child, night, birth"],
 ['lampe',"living-hinge-lamp.html","Living hinge lamp","A slotted panel that rolls up",3,"Plywood, 3 mm",1,"Light, LED, lampshade, bedside, flexible wood"],
 ['coulisse',"sliding-photo-frame.html","Sliding photo frame","The photo in the heart, a hidden message behind",2,"Plywood, 3 mm",1,"Photo, frame, love, Valentine, wedding, couple, gift, message, surprise, secret, sliding, ribbon, anniversary"],
+['livre-boite',"wooden-book-living-hinge.html","Wooden book with a flexible spine","A secret box or an album with your title",2,"Plywood, 3 mm",1,"Book, secret box, hiding place, album, notebook, spell book, guest book, living hinge, flexible wood, folding, gift"],
 ['pochette',"money-gift-envelope.html","Money gift envelope","Flexible flap, button and engraved picture",2,"2 or 3 mm plywood",0,"Money, banknote, envelope, card, birthday, wedding, communion, Valentine, gift, living hinge"],
 ['message',"light-up-word-house.html","Light-up word house","Cut-out words in front of string lights",2,"Plywood or MDF, 3 mm",0,"Light, LED, string lights, phrase, quote, name, gift, decoration"],
 ['scene',"layered-landscape-frame.html","Layered landscape frame","The photo becomes the sky of a scene",2,'MDF 3 mm',0,"Photo, mountain, sea, city, holidays, gift"],

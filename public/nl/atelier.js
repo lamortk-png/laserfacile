@@ -403,6 +403,7 @@ const OUTILS=[["Cadeaus en decoratie",[['maison',"versierd-huisje.html","Versier
 ['veilleuse',"nachtlampje-in-lagen.html","Nachtlampje in lagen","Een verlicht tafereel, negen thema's",2,'MDF 3 mm',1,"Lamp, licht, led, slaapkamer, kind, nacht, geboorte"],
 ['lampe',"lamp-van-buigzaam-hout.html","Lamp van buigzaam hout","Een gespleten paneel dat je oprolt",3,"Multiplex, 3 mm",1,"Licht, led, lampenkap, nachtkastje, buigzaam"],
 ['coulisse',"schuivende-fotolijst.html","Schuivende fotolijst","De foto in het hart, een verborgen boodschap erachter",2,"Multiplex, 3 mm",1,"Foto, kader, lijst, liefde, Valentijn, huwelijk, koppel, cadeau, boodschap, verrassing, geheim, schuiven, lint, verjaardag"],
+['livre-boite',"houten-boek-buigbare-rug.html","Houten boek met buigzame rug","Een geheim kistje of een album met je eigen titel",2,"Multiplex, 3 mm",1,"Boek, geheim kistje, schuilplaats, album, notitieboek, toverboek, gastenboek, levend scharnier, buigzaam hout, vouwen, cadeau"],
 ['pochette',"geldenvelop.html","Geschenkenvelop voor geld","Soepele klep, knop en gegraveerde tekening",2,"Multiplex 2 of 3 mm",0,"Geld, biljet, envelop, kaart, verjaardag, huwelijk, communie, Valentijn, cadeau, buigscharnier"],
 ['message',"lichthuisje-met-tekst.html","Lichthuisje met tekst","Uitgesneden woorden voor een lichtsnoer",2,"Multiplex of mdf, 3 mm",0,"Licht, LED, lichtsnoer, spreuk, citaat, naam, cadeau, decoratie"],
 ['scene',"landschapskader.html","Landschapskader met diepte","De foto wordt de lucht van een tafereel",2,'MDF 3 mm',0,"Foto, berg, zee, stad, vakantie, cadeau"],
