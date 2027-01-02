@@ -5,12 +5,8 @@
  "ajouts": [
   {
    "id": "xmyd66lb1",
-   "t": {
-    "fr": "bonhomme neige boite"
-   },
-   "d": {
-    "fr": "Un boite avec couvercle"
-   },
+   "t": {"fr": "Boîte bonhomme de neige", "en": "Snowman box", "de": "Schneemann-Schachtel", "nl": "Sneeuwpopdoos"},
+   "d": {"fr": "Une boîte avec couvercle", "en": "A box with a lid", "de": "Eine Schachtel mit Deckel", "nl": "Een doos met deksel"},
    "n": 1,
    "m": "",
    "fa": [
