@@ -8999,3 +8999,5 @@ Encoche pour les doigts|Finger notch|Griffmulde|Uitsparing voor de vingers
 Mesurez le boîtier à l'endroit le plus large, bouton et vis compris.|Measure the box at its widest point, including switch and screws.|Messen Sie das Fach an der breitesten Stelle, mit Schalter und Schrauben.|Meet het bakje op het breedste punt, met schakelaar en schroeven.
 Posez l'interrupteur vers le dessus : il doit rester accessible.|Keep the switch facing up, so you can reach it.|Legen Sie den Schalter nach oben: Er muss erreichbar bleiben.|Leg de schakelaar naar boven: je moet erbij kunnen.
 Le boîtier à piles se change sans rien démonter.|The battery box can be changed without taking anything apart.|Das Batteriefach lässt sich wechseln, ohne etwas zu zerlegen.|Het batterijbakje kun je wisselen zonder iets te demonteren.
+Changer les gravures|Change the engravings|Gravuren ändern|Gravures wijzigen
+Écriture du nouveau texte|Lettering of the new text|Schrift des neuen Textes|Lettertype van de nieuwe tekst
